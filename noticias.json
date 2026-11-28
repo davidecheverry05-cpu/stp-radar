@@ -1,5 +1,5 @@
 {
- "actualizado": "28 nov 2026, 6:45 a. m.",
+ "actualizado": "28 nov 2026, 9:45 a. m.",
  "cinta": [
   [
    "NASDAQ",
@@ -44,13 +44,66 @@
    "u"
   ],
   [
-   "BLACK FRIDAY",
-   "9.700 M$",
-   "gasto online hasta las 6:30 p. m., +12,8 % (Adobe)",
+   "FED 9 DIC",
+   "92 %",
+   "probabilidad de subida de 0,25 % (Robinhood)",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-11-27",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Cierra United Fidelity, la mayor quiebra de un banco en EE. UU. en más de dos años",
+   "paso": "El viernes por la noche, los reguladores cerraron United Fidelity Bank, de Evansville (Indiana), porque probablemente no podía pagar sus obligaciones. Tenía 5.900 millones de dólares en activos y 5.400 millones en depósitos, y es la mayor quiebra bancaria desde la de Republic Bank en abril de 2024 y la séptima de 2026. First Citizens se queda con 4.500 millones en depósitos y 3.100 millones en préstamos, con un descuento de unos 2.600 millones sobre los activos; los clientes conservan su dinero y su seguro, y al fondo de garantía (FDIC) le costará unos 1.830 millones.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Es un banco pequeño y los clientes están protegidos, pero si aparecen más quiebras la Fed podría pensarse dos veces seguir subiendo tasas, y eso le quitaría apoyo al dólar."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Los sustos en los bancos suelen llevar dinero hacia el oro como refugio."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "No afecta a las tecnológicas de forma directa, pero un miedo bancario el lunes puede frenar el rebote de la bolsa."
+    ]
+   ],
+   "clave": "Por ahora es un caso aislado y bien resuelto, pero con tasas tan altas vigila si aparecen más bancos con problemas: eso cambiaría los planes de la Fed.",
+   "fuente": [
+    "MarketScreener (Reuters)",
+    "https://ae.marketscreener.com/news/united-fidelity-bank-shut-in-biggest-us-bank-failure-in-2-years-first-citizens-buys-assets-ce7851d9d08bff20"
+   ]
+  },
+  {
+   "dia": "2026-11-27",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La OPEP+ decide el domingo su producción para 2027 entre presiones de EE. UU. e Irak",
+   "paso": "La OPEP+ se reúne el domingo 29 para fijar sus cuotas de 2027, y tres fuentes dicen a Reuters que sus miembros ya acordaron en principio mantenerlas sin cambios en el primer trimestre. Irak, cuya cuota es de 4,431 millones de barriles al día, pide que su capacidad se calcule en 6 millones, pero el estudio externo la deja en 4,9 millones. Además, según Reuters, el Gobierno de EE. UU. animó este año a Irak y a Venezuela a plantearse salir de la OPEP, que ya perdió a Emiratos Árabes Unidos en mayo.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Si la OPEP+ mantiene la producción baja y el petróleo sigue caro, la inflación de EE. UU. aguanta y la Fed tiene motivos para subir tasas, lo que apoya al dólar."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Un petróleo cerca de 95 $ encarece costes y presiona las tasas: un freno para las tecnológicas si el crudo sube tras la reunión."
+    ]
+   ],
+   "clave": "Lo más probable es que no cambie nada el domingo; la sorpresa sería que Irak amenace con irse, porque una OPEP más débil podría abaratar el petróleo a medio plazo.",
+   "fuente": [
+    "OilPrice.com (Reuters)",
+    "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html"
+   ]
+  },
   {
    "dia": "2026-11-27",
    "cat": "USD",
