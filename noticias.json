@@ -1,10 +1,10 @@
 {
- "actualizado": "29 nov 2026, 12:50 p. m.",
+ "actualizado": "29 nov 2026, 6:50 p. m.",
  "cinta": [
   [
-   "NASDAQ",
-   "+2,31 %",
-   "cierre en 24.129,50 tras la media sesión",
+   "FUT NASDAQ 100",
+   "+0,3 %",
+   "apertura del domingo; S&P 500 +0,1 %",
    "u"
   ],
   [
@@ -38,10 +38,10 @@
    "u"
   ],
   [
-   "TSLA",
-   "400 $",
-   "+5,22 % el viernes; +15,7 % en la semana",
-   "u"
+   "BRENT",
+   "95,44 $",
+   "−1,2 % el viernes; +3 % en la semana",
+   "d"
   ],
   [
    "FED 9 DIC",
@@ -54,8 +54,83 @@
   {
    "dia": "2026-11-29",
    "cat": "USD",
+   "score": 6,
+   "titulo": "Arabia Saudí ataca a los hutíes y estos amenazan con golpear sus puertos del mar Rojo",
+   "paso": "El domingo, la coalición que lidera Arabia Saudí bombardeó objetivos hutíes en Yemen después de interceptar misiles balísticos lanzados contra el país, uno de ellos dirigido a Riad. También destruyó en Saada una plataforma de lanzamiento usada para atacar Jazán. Los hutíes respondieron con la amenaza de atacar los puertos saudíes del mar Rojo, y Pakistán anunció el envío de tropas a Arabia Saudí bajo el pacto de defensa firmado en agosto.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Si el conflicto encarece el petróleo, la inflación de EE. UU. aguanta y la Fed tiene más motivos para seguir subiendo tasas, lo que apoya al dólar."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Más tensión en el Golfo suele llevar algo de dinero al oro como refugio."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Un petróleo más caro sube costes e inflación: un freno para las tecnológicas si los ataques llegan a cortar exportaciones."
+    ]
+   ],
+   "clave": "El petróleo acaba de salir de la OPEP+ sin sorpresas, pero cualquier ataque a un puerto saudí puede subirlo de golpe: vigila el Brent esta semana.",
+   "fuente": [
+    "CNBC",
+    "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+   ]
+  },
+  {
+   "dia": "2026-11-29",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Los futuros abren la semana con leves subidas antes de un examen clave: el empleo del viernes",
+   "paso": "En la reapertura del domingo por la noche, los futuros del Nasdaq 100 subían un 0,3 %, los del S&P 500 un 0,1 % y los del Dow Jones estaban planos. El contrato del Nasdaq 100 ganó un 6,5 % la semana pasada, pero sigue un 15 % por debajo de su máximo del 6 de octubre. La semana trae el ISM manufacturero (se espera 55) y las ofertas de empleo JOLTS el martes, el empleo privado ADP el miércoles (80.000 previstos) y el informe oficial de empleo el viernes.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "El rebote intenta seguir, aunque con poco volumen: la apertura del domingo es el momento más flojo de la semana."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Datos de empleo fuertes darían a la Fed motivos para subir más en 2027 y apoyarían al dólar; datos flojos le quitarían fuerza."
+    ]
+   ],
+   "clave": "El arranque es tranquilo, pero el empleo del viernes es el último gran dato antes de la Fed del 9 de diciembre: ahí se decide si el rebote aguanta.",
+   "fuente": [
+    "CNBC",
+    "https://cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+   ]
+  },
+  {
+   "dia": "2026-11-27",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Hackean Cloud One, la nube de la Fuerza Aérea de EE. UU. que funciona con Microsoft, Amazon y Alphabet",
+   "paso": "Según Reuters, que cita a cinco fuentes, unos atacantes entraron en Cloud One, una de las mayores nubes del ejército de EE. UU., que combina servicios de Microsoft, Amazon, Oracle y Alphabet. El ataque se descubrió en el último mes durante una mejora del sistema y aprovechó un fallo de software que todavía no se ha identificado; no se sabe quién lo hizo ni si se robaron datos. Se frenaron las migraciones de programas, se bloquearon actualizaciones y el Mando Cibernético está evaluando los daños.",
+   "impacto": [
+    [
+     "MSFT · AMZN · GOOGL",
+     "neu",
+     "No se ha culpado a ninguna de ellas, pero sus contratos con el Gobierno dependen de que su nube se vea segura: cualquier detalle nuevo que las señale puede pesar en sus acciones."
+    ]
+   ],
+   "clave": "Por ahora es un riesgo de imagen más que de cuentas: vigila si la investigación apunta a alguno de los proveedores de nube.",
+   "fuente": [
+    "Yahoo News (Reuters)",
+    "https://www.yahoo.com/news/us/articles/exclusive-hackers-breach-us-air-110252874.html"
+   ]
+  },
+  {
+   "dia": "2026-11-29",
+   "cat": "USD",
    "score": 7,
+   "principal": true,
    "titulo": "La OPEP+ mantiene su producción a principios de 2027, pero no logra fijar cuotas para todo el año",
+   "cifra": "5 M",
+   "cifraTxt": "barriles diarios que sobrarían en 2027, según Rystad Energy: cerca del 5 % de la demanda mundial",
    "paso": "En su reunión del domingo, la OPEP+ decidió dejar sin cambios sus objetivos de producción para el primer trimestre de 2027, aunque el comunicado oficial no incluyó cuotas. No pudo fijar las del resto del año porque Irak y Kazajistán rechazaron, por considerarlo demasiado bajo, el estudio que mide cuánto petróleo pueden producir; la próxima reunión para cerrarlas será en junio de 2027. Rystad Energy calcula que en 2027 sobrarán unos 5 millones de barriles al día, cerca del 5 % de la demanda mundial.",
    "impacto": [
     [
@@ -291,10 +366,7 @@
    "dia": "2026-11-27",
    "cat": "M7",
    "score": 8,
-   "principal": true,
    "titulo": "Wall Street cierra la media sesión en verde: el Nasdaq sube un 2,3 % y el Dow logra su mejor semana desde 2022",
-   "cifra": "+2,31 %",
-   "cifraTxt": "subida del Nasdaq el viernes; el Nasdaq 100 recupera casi toda la caída del martes y el miércoles",
    "paso": "En la sesión corta del viernes, que terminó a la 1:00 p. m. de Nueva York, el Nasdaq subió un 2,31 %, hasta 24.129,50 puntos; el S&P 500 un 1,6 %, hasta 7.297,49, y el Dow Jones un 1,18 %, hasta 50.774,94, con lo que cierra su mejor semana desde 2022. El fondo del Nasdaq 100 (QQQ) ganó un 2,69 % y recuperó casi toda la caída del martes y el miércoles. Nvidia, que llegó a caer por la mañana, cerró con +0,80 %, y Anthropic subió un 10,98 %, hasta 91,88 $.",
    "impacto": [
     [
@@ -2057,6 +2129,11 @@
    "2026-12-01",
    "ISM manufacturero y ofertas de empleo (JOLTS)",
    "Primeros datos de la semana del empleo: pueden mover el dólar y los bonos."
+  ],
+  [
+   "2026-12-02",
+   "Empleo privado ADP de noviembre",
+   "Se esperan 80.000 nuevos empleos (antes 86.000): primera pista del informe del viernes."
   ],
   [
    "2026-12-03",
