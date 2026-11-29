@@ -1,16 +1,10 @@
 {
- "actualizado": "28 nov 2026, 6:45 p. m.",
+ "actualizado": "29 nov 2026, 12:50 p. m.",
  "cinta": [
   [
    "NASDAQ",
    "+2,31 %",
    "cierre en 24.129,50 tras la media sesión",
-   "u"
-  ],
-  [
-   "S&P 500",
-   "+1,6 %",
-   "cierre en 7.297,49",
    "u"
   ],
   [
@@ -44,13 +38,67 @@
    "u"
   ],
   [
+   "TSLA",
+   "400 $",
+   "+5,22 % el viernes; +15,7 % en la semana",
+   "u"
+  ],
+  [
    "FED 9 DIC",
-   "92 %",
-   "probabilidad de subida de 0,25 % (Robinhood)",
+   "98,6 %",
+   "probabilidad de subida de 0,25 % (CME FedWatch)",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-11-29",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "La OPEP+ mantiene su producción a principios de 2027, pero no logra fijar cuotas para todo el año",
+   "paso": "En su reunión del domingo, la OPEP+ decidió dejar sin cambios sus objetivos de producción para el primer trimestre de 2027, aunque el comunicado oficial no incluyó cuotas. No pudo fijar las del resto del año porque Irak y Kazajistán rechazaron, por considerarlo demasiado bajo, el estudio que mide cuánto petróleo pueden producir; la próxima reunión para cerrarlas será en junio de 2027. Rystad Energy calcula que en 2027 sobrarán unos 5 millones de barriles al día, cerca del 5 % de la demanda mundial.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Sin recortes nuevos, el petróleo no recibe un empujón extra: la inflación por energía no empeora por esta decisión y la Fed seguirá mirando el empleo y los precios."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Si las peleas dentro de la OPEP+ y el exceso de oferta abaratan el crudo en 2027, bajarían costes e inflación, algo bueno para las tecnológicas."
+    ]
+   ],
+   "clave": "La OPEP+ compra tiempo, pero está dividida: si Irak cumple su amenaza de irse, el grupo pierde fuerza y el petróleo podría abaratarse en 2027.",
+   "fuente": [
+    "Globe TV (Reuters)",
+    "https://globetv.app/news/opec-holds-q1-2027-oil-targets-steady-as-iran-war-and-capacity-disputes-stall-new-quotas-6b0c5267ec065"
+   ]
+  },
+  {
+   "dia": "2026-11-27",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Tesla cierra en 400 $ y gana un 15,7 % en la semana mientras avanzan las charlas de fusión con SpaceX",
+   "paso": "Tesla subió un 5,22 % en la media sesión del viernes y cerró en 400 $, cerca de un 15,7 % por encima de los 345,82 $ del 20 de noviembre; la acción de SpaceX subió un 4,83 %, hasta 133,59 $. Según el Financial Times, cinco consejeros de ambas empresas negocian una posible fusión pagada con acciones, valorada en unos 3,5 billones de dólares, aunque una persona cercana dice que aún no están cerca de un acuerdo. Tesla celebra su junta anual el 3 de diciembre, y los asesores de voto ISS y Glass Lewis recomiendan votar contra la reelección de su presidenta, Robyn Denholm.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "El mercado apuesta a que la fusión con SpaceX le dé más valor, aunque sus beneficios siguen débiles: su margen operativo fue de solo el 2,6 % en el tercer trimestre."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Tesla es de las empresas que más pesan en el índice: su subida ayudó al rebote de la semana."
+    ]
+   ],
+   "clave": "La subida descansa en la fusión, no en las ventas: la junta del 3 de diciembre y cualquier cifra del canje pueden mover mucho la acción.",
+   "fuente": [
+    "CEO Economy",
+    "https://ceoeconomy.com/article/tesla-spacex-merger-special-committees-tesla-400"
+   ]
+  },
   {
    "dia": "2026-11-28",
    "cat": "USD",
@@ -1991,11 +2039,6 @@
  ],
  "agenda": [
   [
-   "2026-11-29",
-   "Reunión de la OPEP+",
-   "Decide la producción de petróleo para 2027: puede mover el crudo y la inflación."
-  ],
-  [
    "2026-11-30",
    "Discurso de Ueda (Banco de Japón)",
    "El gobernador habla ante empresarios en Nagoya: pistas sobre la subida de diciembre y el USDJPY."
@@ -2011,24 +2054,34 @@
    "Conferencia de Nvidia y entrevista a puerta cerrada de Huang con tres comités de la Cámara."
   ],
   [
+   "2026-12-01",
+   "ISM manufacturero y ofertas de empleo (JOLTS)",
+   "Primeros datos de la semana del empleo: pueden mover el dólar y los bonos."
+  ],
+  [
    "2026-12-03",
    "Junta anual de accionistas de Tesla",
-   "No incluye votación sobre la fusión con SpaceX."
+   "No incluye votación sobre la fusión con SpaceX; ISS y Glass Lewis piden votar contra la reelección de Denholm."
   ],
   [
    "2026-12-03",
    "Jensen Huang declara ante el Senado",
-   "Comité Bancario: control de exportaciones de chips a China. Puede mover a NVDA."
+   "Comité Bancario, audiencia pública y en directo: control de exportaciones de chips a China. Puede mover a NVDA."
   ],
   [
    "2026-12-04",
    "Informe de empleo de noviembre",
-   "Se esperan unos 90.000 empleos. Un dato fuerte apoyaría otra subida de la Fed en enero; uno flojo ayudaría al oro."
+   "Se esperan unos 90.000 empleos y paro en el 4,1 %. Un dato fuerte apoyaría otra subida de la Fed en enero; uno flojo ayudaría al oro."
   ],
   [
    "2026-12-09",
    "Decisión de tasas de la Fed",
-   "Reunión 8–9 de diciembre. El mercado da un 98 % de probabilidad a una subida de 0,25 %."
+   "Reunión 8–9 de diciembre. El mercado da un 98,6 % de probabilidad a una subida de 0,25 %."
+  ],
+  [
+   "2026-12-10",
+   "Inflación CPI de noviembre",
+   "Llega el día después de la decisión de la Fed: marcará las apuestas para enero."
   ],
   [
    "2026-12-15",
@@ -2044,11 +2097,6 @@
    "2026-12-18",
    "Decisión del Banco de Japón",
    "Se espera una subida al 1,5 % desde el 1,25 %: clave para el USDJPY cerca de 160."
-  ],
-  [
-   "2026-12-10",
-   "Inflación CPI de noviembre",
-   "Llega el día después de la decisión de la Fed: marcará las apuestas para enero."
   ],
   [
    "2026-12-23",
