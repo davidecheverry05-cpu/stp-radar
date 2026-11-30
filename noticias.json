@@ -1,53 +1,53 @@
 {
- "actualizado": "30 nov 2026, 9:50 a. m.",
+ "actualizado": "30 nov 2026, 12:44 p. m.",
  "cinta": [
   [
    "NASDAQ",
-   "+0,7 %",
-   "apertura del lunes; S&P 500 +0,5 %",
+   "+1,0 %",
+   "media sesión del lunes; S&P 500 +0,47 %",
+   "u"
+  ],
+  [
+   "TSLA",
+   "+4,9 %",
+   "avanzan las charlas de fusión con SpaceX",
+   "u"
+  ],
+  [
+   "AMZN",
+   "+4,3 %",
+   "arranca re:Invent con apps de oficina y chips",
    "u"
   ],
   [
    "DXY",
-   "104,15",
-   "cerca de su nivel más alto desde marzo de 2025",
+   "104,19",
+   "+0,14 %; va camino de ganar un 2,2 % en noviembre",
    "u"
   ],
   [
    "EURUSD",
-   "1,0914",
-   "desde 1,0938; Francia entra en recesión",
+   "1,0918",
+   "−0,15 %; cerca de su mínimo de 20 meses",
    "d"
   ],
   [
    "USDJPY",
-   "159,69",
-   "sigue justo por debajo de 160",
+   "159,68",
+   "+0,1 %; justo por debajo de 160",
    "u"
   ],
   [
    "BONO 10A",
-   "4,93 %",
-   "lunes; el de 30 años en 5,31 %",
+   "4,928 %",
+   "casi plano; el de 30 años en 5,305 %",
    "n"
   ],
   [
    "ORO",
-   "3.650 $",
-   "futuros −0,5 % antes de la apertura",
+   "3.629 $",
+   "−0,65 % al contado; las tasas altas le pesan",
    "d"
-  ],
-  [
-   "WTI",
-   "84,39 $",
-   "+1,6 %; la OPEP+ no fijó cuotas para 2027",
-   "u"
-  ],
-  [
-   "FED 9 DIC",
-   "100 %",
-   "subida de 0,25 % ya descontada por el mercado",
-   "u"
   ]
  ],
  "noticias": [
@@ -76,6 +76,83 @@
    "fuente": [
     "The Herald Business (WSJ)",
     "https://mbiz.heraldcorp.com/article/10954072"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Tesla sube cerca de un 5 % porque la fusión con SpaceX avanza y CLSA eleva su precio objetivo a 520 $",
+   "paso": "La acción de Tesla subía un 4,92 % el lunes, mientras la de SpaceX caía en las primeras operaciones, después de que el Wall Street Journal informara de que la fusión entre las dos empresas avanza hacia un posible acuerdo antes de fin de año. Ese mismo día, el banco CLSA mejoró su recomendación a «comprar más que el mercado» y subió su precio objetivo de 400 $ a 520 $, calculando una prima del 35 % para los accionistas de Tesla. El analista Dan Ives cree que el canje debería valorar a Tesla en unos 500 $ por acción, un 25 % por encima del cierre del viernes.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Cuanto mayor sea la prima del canje, más valor reciben sus accionistas: el mercado empieza a ponerle precio a la fusión."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Tesla es de las que más pesan en el índice: su subida ayuda al rebote de la tecnología."
+    ]
+   ],
+   "clave": "La acción ya descuenta parte de la prima: si el acuerdo llega con menos del 20 % o se retrasa tras la junta del jueves, la subida puede deshacerse rápido.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Amazon sube un 4,3 %: lanza apps de oficina contra Microsoft y Google y prepara la venta de sus chips de IA",
+   "paso": "Al arrancar su conferencia de la nube re:Invent en Las Vegas, Amazon presentó Quick Docs, Quick Sheets y Quick Slides, apps de documentos, hojas de cálculo y presentaciones con IA para competir con Microsoft y Google. Además, su jefe de chips, Peter DeSantis, dijo a Bloomberg que empezará a vender a otras empresas sistemas listos para usar con sus chips Trainium; desde finales de 2027 podrán instalarlos en sus propios centros de datos. La acción subía un 4,34 % y el discurso principal será el martes a las 11:30 a. m. de Nueva York, con Sam Altman (OpenAI) como invitado.",
+   "impacto": [
+    [
+     "AMZN",
+     "up",
+     "Abre dos negocios nuevos: software para empleados y venta de chips fuera de su nube, que suman ingresos a largo plazo."
+    ],
+    [
+     "MSFT · GOOGL",
+     "neu",
+     "Les sale un rival más en sus apps de oficina, aunque Microsoft ya tiene a millones de empresas usando sus programas."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Vender Trainium fuera de su nube pone a Amazon a competir con Nvidia, pero no antes de finales de 2027."
+    ]
+   ],
+   "clave": "Amazon quiere cobrar por toda la cadena de la IA, del chip al programa: el discurso del martes dirá cuánto de esto se convierte en ventas.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/technology/article/amazon-takes-aim-at-microsoft-and-nvidia-as-its-cloud-conference-kicks-off-151806551.html"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "La UE pondrá bajo sus reglas más duras a las nubes de Amazon y Microsoft",
+   "paso": "Según dos fuentes citadas por Reuters, la Comisión Europea se prepara para declarar «guardianes de acceso» a Amazon Web Services y Microsoft Azure bajo la Ley de Mercados Digitales, que busca frenar el poder de las grandes tecnológicas. Tendrán que cumplir límites para no favorecer sus propios servicios, facilitar que los clientes muevan sus datos y otras obligaciones nuevas aún sin detallar. La decisión llegaría en las próximas semanas; AWS tiene el 28 % del mercado mundial de la nube, Azure el 21 % y Google Cloud el 14 %.",
+   "impacto": [
+    [
+     "AMZN · MSFT",
+     "neu",
+     "No hay multa, pero más obligaciones en Europa pueden subir costes y facilitar que sus clientes se vayan a la competencia."
+    ],
+    [
+     "GOOGL",
+     "neu",
+     "Google Cloud queda fuera por ahora, algo que Microsoft critica: podría ganar algo de terreno en Europa."
+    ]
+   ],
+   "clave": "Es un riesgo regulatorio de largo plazo, no un golpe inmediato: la clave será qué obligaciones nuevas fija Bruselas.",
+   "fuente": [
+    "MarketScreener (Reuters)",
+    "https://www.marketscreener.com/news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-ce7851ded188fe24"
    ]
   },
   {
@@ -2183,9 +2260,9 @@
  ],
  "agenda": [
   [
-   "2026-11-30",
-   "AWS re:Invent (Amazon)",
-   "Gran conferencia anual de la nube de Amazon: atentos a novedades de sus chips Trainium."
+   "2026-12-01",
+   "Discurso principal de AWS re:Invent (Amazon)",
+   "Matt Garman, Peter DeSantis y Sam Altman a las 11:30 a. m. de Nueva York: chips Trainium y nuevos servicios de IA."
   ],
   [
    "2026-12-01",
