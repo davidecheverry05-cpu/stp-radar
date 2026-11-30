@@ -1,64 +1,112 @@
 {
- "actualizado": "29 nov 2026, 9:45 p. m.",
+ "actualizado": "30 nov 2026, 6:48 a. m.",
  "cinta": [
   [
    "FUT NASDAQ 100",
-   "+0,7 %",
-   "apertura de Asia; S&P 500 +0,5 %",
+   "+0,8 %",
+   "lunes temprano; S&P 500 +0,5 %",
    "u"
   ],
   [
    "DXY",
-   "104,08",
-   "cerca de máximos de 20 meses; +2 % en noviembre",
+   "104,15",
+   "+0,2 %; cerca del máximo de 20 meses (104,57)",
    "u"
   ],
   [
    "EURUSD",
-   "1,0925",
-   "−0,1 %; poca reacción a las elecciones de España",
+   "1,0914",
+   "desde 1,0938; Francia entra en recesión",
    "d"
   ],
   [
    "USDJPY",
-   "159,44",
-   "−0,1 % tras el tono duro de Ueda",
-   "d"
+   "159,69",
+   "sigue justo por debajo de 160",
+   "u"
   ],
   [
    "BONO 10A",
    "4,93 %",
-   "subió 0,08 puntos el viernes",
+   "cierre del viernes",
    "u"
   ],
   [
    "ORO",
-   "3.687,83 $",
-   "+0,9 %; máximo de una semana",
+   "3.658,55 $",
+   "desde 3.622,48 $ el viernes",
    "u"
   ],
   [
-   "PMI CHINA",
-   "49,4",
-   "manufactura en contracción por segundo mes",
-   "n"
+   "BRENT",
+   "92,00 $",
+   "desde 94,37 $; la OPEP+ no aclaró cuotas",
+   "d"
   ],
   [
    "FED 9 DIC",
-   "98,6 %",
-   "probabilidad de subida de 0,25 % (CME FedWatch)",
+   "99 %",
+   "probabilidad de subida de tasas que da el mercado",
    "u"
   ]
  ],
  "noticias": [
   {
+   "dia": "2026-11-29",
+   "cat": "M7",
+   "score": 8,
+   "principal": true,
+   "titulo": "Tesla y SpaceX, cerca de acordar su fusión: podría cerrarse antes de fin de año",
+   "cifra": "+20 %",
+   "cifraTxt": "la prima mínima que, según inversores y asesores, necesitarían los accionistas de Tesla para apoyar el canje",
+   "paso": "Según The Wall Street Journal, SpaceX y Tesla están acercando posiciones para una fusión pagada solo con acciones, que podría acordarse antes de fin de año o poco después, aunque los desacuerdos pueden alargar la negociación. Algunos negociadores esperaban tener un acuerdo antes del jueves 3 de diciembre, día de la junta anual de Tesla. La gran duda es cuántas acciones de SpaceX recibiría cada acción de Tesla: inversores y asesores creen que hará falta una prima de más del 20 %. Evercore asesora a Tesla, y Goldman Sachs y Morgan Stanley a SpaceX; la operación necesitaría además permisos en EE. UU., la Unión Europea y China.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Si se ofrece una prima de más del 20 %, sus accionistas recibirían en el canje más valor del que hoy vale su acción."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Sería la mayor fusión de la historia y cambiaría el peso de Tesla en los índices, pero aún faltan votos y permisos."
+    ]
+   ],
+   "clave": "La fusión pasa de idea a negociación seria: la junta del jueves y la cifra del canje pueden mover mucho a TSLA, en ambas direcciones.",
+   "fuente": [
+    "The Herald Business (WSJ)",
+    "https://mbiz.heraldcorp.com/article/10954072"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Francia entra en recesión y el euro vuelve a perder terreno",
+   "paso": "El instituto de estadística francés (INSEE) revisó la caída del PIB del tercer trimestre al 0,2 %, desde el 0,1 % que había calculado al principio. Como el segundo trimestre también tuvo un ligero descenso y el primero cayó un 0,2 %, Francia lleva tres trimestres seguidos encogiéndose: está en recesión técnica. Pesaron la caída de las exportaciones (−1,6 %) y de la inversión (−0,9 %), mientras la zona euro creció un 0,4 % en el mismo periodo.",
+   "impacto": [
+    [
+     "EURUSD",
+     "down",
+     "Francia es la segunda economía de la zona euro: si se enfría, el euro pierde atractivo frente a un dólar que paga más."
+    ],
+    [
+     "DXY",
+     "up",
+     "El euro es la moneda que más pesa en el índice del dólar: un euro débil empuja al DXY hacia arriba."
+    ]
+   ],
+   "clave": "Una Fed que sube tasas y una Francia en recesión empujan en la misma dirección: el EURUSD lo tiene difícil para volver a 1,10.",
+   "fuente": [
+    "Brussels Signal",
+    "https://brusselssignal.eu/2026/11/france-slips-into-technical-recession-as-sp-lowers-credit-outlook-to-negative/"
+   ]
+  },
+  {
    "dia": "2026-11-30",
    "cat": "USD",
    "score": 7,
-   "principal": true,
    "titulo": "Ueda deja casi lista la subida de tasas de Japón en diciembre y el yen se recupera",
-   "cifra": "1,5 %",
-   "cifraTxt": "la tasa a la que se espera que el Banco de Japón suba el 18 de diciembre, desde el 1,25 % actual",
    "paso": "En un discurso ante empresarios en Nagoya, el gobernador del Banco de Japón, Kazuo Ueda, dijo que tomará la decisión «apropiada» en cada reunión, incluida la de diciembre, con la vista puesta en el riesgo de que los precios suban más de lo previsto. El mercado lo leyó como una señal clara de subida del 1,25 % al 1,5 % en la reunión del 17 y 18 de diciembre. El USDJPY, que había tocado su nivel más alto en más de una semana, volvió por debajo de 159,50 y bajó un 0,1 %, hasta 159,44. Según el exdirectivo del banco Eiji Maeda, la tasa podría llegar al 2 % o al 2,25 % en 2027.",
    "impacto": [
     [
