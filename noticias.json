@@ -1,47 +1,47 @@
 {
- "actualizado": "29 nov 2026, 6:50 p. m.",
+ "actualizado": "29 nov 2026, 9:45 p. m.",
  "cinta": [
   [
    "FUT NASDAQ 100",
-   "+0,3 %",
-   "apertura del domingo; S&P 500 +0,1 %",
+   "+0,7 %",
+   "apertura de Asia; S&P 500 +0,5 %",
    "u"
   ],
   [
    "DXY",
-   "104,04",
-   "+0,36 % el viernes; cierra la semana en positivo",
+   "104,08",
+   "cerca de máximos de 20 meses; +2 % en noviembre",
    "u"
   ],
   [
    "EURUSD",
-   "1,0939",
-   "−0,36 % el viernes",
+   "1,0925",
+   "−0,1 %; poca reacción a las elecciones de España",
    "d"
   ],
   [
    "USDJPY",
-   "159,55",
-   "+0,26 %; cerca de la zona de 160",
-   "u"
+   "159,44",
+   "−0,1 % tras el tono duro de Ueda",
+   "d"
   ],
   [
    "BONO 10A",
-   "4,94 %",
-   "sube 0,09 puntos el viernes",
+   "4,93 %",
+   "subió 0,08 puntos el viernes",
    "u"
   ],
   [
    "ORO",
-   "3.672 $",
-   "casi +3 %; mínimo de 3.427 $ el miércoles",
+   "3.687,83 $",
+   "+0,9 %; máximo de una semana",
    "u"
   ],
   [
-   "BRENT",
-   "95,44 $",
-   "−1,2 % el viernes; +3 % en la semana",
-   "d"
+   "PMI CHINA",
+   "49,4",
+   "manufactura en contracción por segundo mes",
+   "n"
   ],
   [
    "FED 9 DIC",
@@ -51,6 +51,96 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-11-30",
+   "cat": "USD",
+   "score": 7,
+   "principal": true,
+   "titulo": "Ueda deja casi lista la subida de tasas de Japón en diciembre y el yen se recupera",
+   "cifra": "1,5 %",
+   "cifraTxt": "la tasa a la que se espera que el Banco de Japón suba el 18 de diciembre, desde el 1,25 % actual",
+   "paso": "En un discurso ante empresarios en Nagoya, el gobernador del Banco de Japón, Kazuo Ueda, dijo que tomará la decisión «apropiada» en cada reunión, incluida la de diciembre, con la vista puesta en el riesgo de que los precios suban más de lo previsto. El mercado lo leyó como una señal clara de subida del 1,25 % al 1,5 % en la reunión del 17 y 18 de diciembre. El USDJPY, que había tocado su nivel más alto en más de una semana, volvió por debajo de 159,50 y bajó un 0,1 %, hasta 159,44. Según el exdirectivo del banco Eiji Maeda, la tasa podría llegar al 2 % o al 2,25 % en 2027.",
+   "impacto": [
+    [
+     "USDJPY",
+     "down",
+     "Si Japón sube tasas, tener yenes paga más y el par tiende a bajar, sobre todo cerca de 160, donde además pesa el riesgo de intervención."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El yen pesa en el índice del dólar, pero la Fed también sube el 9 de diciembre: la ventaja del dólar se recorta poco."
+    ]
+   ],
+   "clave": "Japón también sube tasas: mientras el Banco de Japón mantenga este tono, al USDJPY le costará superar los 160.",
+   "fuente": [
+    "KFGO (Reuters)",
+    "https://kfgo.com/2026/11/29/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El dólar roza máximos de 20 meses y los futuros del Nasdaq suben un 0,7 % al abrir Asia",
+   "paso": "En la madrugada del lunes en Asia, el índice del dólar (DXY) subía a 104,08 y va camino de ganar más de un 2 % en noviembre, empujado por el rebote de las acciones de IA y por la apuesta a una Fed más dura: el mercado ve casi segura una subida de 0,25 % el 9 de diciembre, cuando hace una semana le daba un 89 %. El euro bajaba un 0,1 %, hasta 1,0925, y apenas reaccionó a las elecciones de España. Según Bloomberg, los futuros del Nasdaq 100 subían un 0,7 %, los del S&P 500 un 0,5 % y el oro un 0,9 %, hasta 3.687,83 $.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Con la Fed casi segura de subir tasas, tener dólares paga más y el índice se mantiene cerca de sus máximos desde marzo de 2025."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Con un dólar tan firme, el euro no logra salir de la zona de 1,09."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "El rebote de la IA gana fuerza: los futuros suben más que en la reapertura del domingo (+0,3 %)."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "El oro sigue alejándose de su mínimo de 15 meses, aunque las tasas altas le ponen techo."
+    ]
+   ],
+   "clave": "El dólar y la bolsa suben a la vez: el mercado apuesta por una economía de EE. UU. fuerte, y el empleo del viernes dirá si tiene razón.",
+   "fuente": [
+    "Investing.com (Reuters)",
+    "https://au.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-4800191"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Las fábricas de China siguen en contracción y sus precios caen con fuerza",
+   "paso": "El PMI manufacturero oficial de China subió en noviembre a 49,4 desde 49,3, en línea con lo esperado, pero sigue por debajo de 50, la línea que separa el crecimiento de la contracción, por segundo mes seguido. El índice de servicios y construcción se quedó en 49,7. Lo más llamativo fueron los precios: el de las materias primas que compran las fábricas cayó de 56,8 a 49,5 y el de lo que venden, de 51,7 a 46,3, por el petróleo y los metales más baratos.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Una China floja no cambia los planes de la Fed, pero si sus fábricas venden más barato, exporta menos inflación al resto del mundo."
+    ],
+    [
+     "AAPL · TSLA",
+     "neu",
+     "Venden mucho en China: una economía que no termina de crecer frena la demanda de sus productos allí."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Dato sin sorpresas: el mercado mira más el rebote de la IA y el empleo de EE. UU. del viernes."
+    ]
+   ],
+   "clave": "China no acelera pero tampoco se hunde: la caída de precios en sus fábricas es una buena señal para la inflación mundial.",
+   "fuente": [
+    "MLQ.ai (NBS)",
+    "https://mlq.ai/news/chinas-factory-pmi-edges-up-to-494-as-price-gauges-fall-below-50/"
+   ]
+  },
   {
    "dia": "2026-11-29",
    "cat": "USD",
@@ -127,10 +217,7 @@
    "dia": "2026-11-29",
    "cat": "USD",
    "score": 7,
-   "principal": true,
    "titulo": "La OPEP+ mantiene su producción a principios de 2027, pero no logra fijar cuotas para todo el año",
-   "cifra": "5 M",
-   "cifraTxt": "barriles diarios que sobrarían en 2027, según Rystad Energy: cerca del 5 % de la demanda mundial",
    "paso": "En su reunión del domingo, la OPEP+ decidió dejar sin cambios sus objetivos de producción para el primer trimestre de 2027, aunque el comunicado oficial no incluyó cuotas. No pudo fijar las del resto del año porque Irak y Kazajistán rechazaron, por considerarlo demasiado bajo, el estudio que mide cuánto petróleo pueden producir; la próxima reunión para cerrarlas será en junio de 2027. Rystad Energy calcula que en 2027 sobrarán unos 5 millones de barriles al día, cerca del 5 % de la demanda mundial.",
    "impacto": [
     [
@@ -1958,112 +2045,6 @@
     "Investing.com",
     "https://www.investing.com/analysis/us-futures-rebound-after-10-slump-gold-climbs-as-dollar-eases-200692127"
    ]
-  },
-  {
-   "dia": "2026-11-22",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El mercado descarta una subida de 0,50 % de la Fed y el dólar se toma un respiro",
-   "paso": "Con el regreso de la calma, los operadores rebajaron sus apuestas a subidas de tasas agresivas. Según CME FedWatch, la probabilidad de una subida de 0,25 % el 9 de diciembre es del 88,6 %, y la opción de subir 0,50 % (que hace una semana tenía un 11,5 %) ya no se descuenta. El índice del dólar (DXY) quedó plano en 103,80, algo por debajo de su máximo de 19 meses; el EURUSD subió un 0,1 %, hasta 1,0974, y el USDJPY un 0,2 %, hasta 158,63.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "La subida de diciembre sigue casi segura, pero sin el «extra» de 0,50 % el dólar pierde un poco de impulso."
-    ],
-    [
-     "EURUSD",
-     "up",
-     "Si el dólar se frena, el euro respira: el par sube un poco desde la zona de 1,09."
-    ],
-    [
-     "USDJPY",
-     "up",
-     "Con menos miedo en el mercado, se vende el yen como refugio y el par sube hacia 159."
-    ]
-   ],
-   "clave": "La Fed subirá 0,25 % en diciembre casi seguro; lo que ya no se espera es un golpe más fuerte, y eso enfría un poco al dólar.",
-   "fuente": [
-    "Investing.com (Reuters)",
-    "https://investing.com/news/economy-news/dollar-edges-off-19month-high-after-market-rout-yen-softens-5044182"
-   ]
-  },
-  {
-   "dia": "2026-11-22",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El oro rebota casi un 2 % después de su peor semana en años",
-   "paso": "Al abrir la semana, los futuros del oro subían un 1,99 %, hasta unos 3.585 $, tras desplomarse cerca de un 9 % la semana pasada. Ayuda que el mercado ya no espere una subida de tasas de 0,50 % en diciembre y que la rentabilidad del bono a 10 años de EE. UU. haya bajado al 4,91 %.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "up",
-     "Si se esperan menos subidas de tasas y los bonos pagan algo menos, el oro (que no paga intereses) recupera atractivo."
-    ],
-    [
-     "DXY",
-     "neu",
-     "El dólar casi no se mueve: el rebote del oro viene más por los bonos que por un dólar débil."
-    ]
-   ],
-   "clave": "Es un rebote tras una caída enorme, no un cambio de tendencia: con la Fed aún subiendo tasas, opera el oro con stops ajustados.",
-   "fuente": [
-    "Yahoo Finance (Reuters)",
-    "https://finance.yahoo.com/markets/stocks/articles/us-futures-bounce-while-asia-234419517.html"
-   ]
-  },
-  {
-   "dia": "2026-11-22",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Bessent sigue sin respuestas de Nvidia y Jensen Huang declarará ante el Senado",
-   "paso": "El secretario del Tesoro, Scott Bessent, dijo este domingo en televisión (Face the Nation, CBS) que el Gobierno todavía no ha recibido las respuestas que pidió a Nvidia sobre si cumplió las reglas de exportación de chips a China; el plazo que dio fue de 10 días. Según Bessent, lo importante es saber quién controlaba el cumplimiento dentro de la empresa, no la vida privada del exCEO. Jensen Huang aceptó declarar ante el Comité Bancario del Senado y ante comisiones de la Cámara a principios de diciembre.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Mientras el Gobierno siga pidiendo explicaciones y no haya respuestas, la acción seguirá cargando con la duda."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Nvidia es la empresa con más peso del índice: cada titular sobre este caso mueve al Nasdaq entero."
-    ]
-   ],
-   "clave": "El caso Nvidia no se cierra pronto: las respuestas al Tesoro y la declaración de Huang en diciembre son los próximos momentos de riesgo.",
-   "fuente": [
-    "CBS News",
-    "https://www.cbsnews.com/news/bessent-nvidia-china-ai-chips-alice-huang-canard/"
-   ]
-  },
-  {
-   "dia": "2026-11-22",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Los futuros rebotan casi un 3 % tras la peor semana de la bolsa desde 2020",
-   "paso": "Al abrir Asia el lunes, los futuros del Nasdaq 100 subían cerca de un 3 % y los del S&P 500 un 2 %, por compras de quienes ven oportunidad tras la caída. Vienen de una semana muy dura: el Nasdaq cayó un 10 %, su peor semana desde marzo de 2020, y Nvidia lleva siete semanas seguidas a la baja. Asia no acompaña: el índice coreano KOSPI caía más de un 3 % y la bolsa de Taiwán viene de perder un 17 % en la semana, lo peor desde 1990.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Después de caídas tan fuertes suele haber rebotes de alivio, pero un rebote no confirma que la caída terminó."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Es la acción más castigada: si el rebote se sostiene, puede ser de las que más suban, pero sus problemas legales siguen abiertos."
-    ],
-    [
-     "SECTOR IA",
-     "down",
-     "Corea y Taiwán, llenos de empresas de chips, siguen cayendo: la duda sobre si el gasto en IA dará beneficios no se ha ido."
-    ]
-   ],
-   "clave": "Semana corta por Acción de Gracias y con poco volumen: los movimientos pueden ser exagerados en ambas direcciones.",
-   "fuente": [
-    "Yahoo Finance (Reuters)",
-    "https://finance.yahoo.com/markets/stocks/articles/us-futures-bounce-while-asia-234419517.html"
-   ]
   }
  ],
  "mag": [
@@ -2110,11 +2091,6 @@
   "https://247wallst.com/investing/2026/11/18/apple-is-the-only-magnificent-seven-stock-near-a-record/"
  ],
  "agenda": [
-  [
-   "2026-11-30",
-   "Discurso de Ueda (Banco de Japón)",
-   "El gobernador habla ante empresarios en Nagoya: pistas sobre la subida de diciembre y el USDJPY."
-  ],
   [
    "2026-11-30",
    "AWS re:Invent (Amazon)",
