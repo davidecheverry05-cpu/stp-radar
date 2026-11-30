@@ -1,16 +1,16 @@
 {
- "actualizado": "30 nov 2026, 6:48 a. m.",
+ "actualizado": "30 nov 2026, 9:50 a. m.",
  "cinta": [
   [
-   "FUT NASDAQ 100",
-   "+0,8 %",
-   "lunes temprano; S&P 500 +0,5 %",
+   "NASDAQ",
+   "+0,7 %",
+   "apertura del lunes; S&P 500 +0,5 %",
    "u"
   ],
   [
    "DXY",
    "104,15",
-   "+0,2 %; cerca del máximo de 20 meses (104,57)",
+   "cerca de su nivel más alto desde marzo de 2025",
    "u"
   ],
   [
@@ -28,25 +28,25 @@
   [
    "BONO 10A",
    "4,93 %",
-   "cierre del viernes",
-   "u"
+   "lunes; el de 30 años en 5,31 %",
+   "n"
   ],
   [
    "ORO",
-   "3.658,55 $",
-   "desde 3.622,48 $ el viernes",
-   "u"
-  ],
-  [
-   "BRENT",
-   "92,00 $",
-   "desde 94,37 $; la OPEP+ no aclaró cuotas",
+   "3.650 $",
+   "futuros −0,5 % antes de la apertura",
    "d"
   ],
   [
+   "WTI",
+   "84,39 $",
+   "+1,6 %; la OPEP+ no fijó cuotas para 2027",
+   "u"
+  ],
+  [
    "FED 9 DIC",
-   "99 %",
-   "probabilidad de subida de tasas que da el mercado",
+   "100 %",
+   "subida de 0,25 % ya descontada por el mercado",
    "u"
   ]
  ],
@@ -76,6 +76,49 @@
    "fuente": [
     "The Herald Business (WSJ)",
     "https://mbiz.heraldcorp.com/article/10954072"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Nvidia refuerza sus controles de exportación a un día de que Huang declare ante el Congreso",
+   "paso": "Nvidia anunció que amplía sus programas de cumplimiento de seguridad nacional y control de exportaciones. Exigirá a los proveedores de nube fuera de EE. UU. usar Fleet Intelligence, una herramienta que verifica dónde están sus chips (ya cubre más de 100.000 chips de centros de datos), aplicará en todo el mundo las nuevas reglas de acceso remoto de EE. UU. y crea un cargo de jefe de cumplimiento que responde al CEO y a la junta. Llega antes de las citas de Jensen Huang con la Cámara (martes 1) y el Senado (jueves 3); antes de la apertura, la acción bajaba cerca de un 1 %, hasta 149,03 $.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Busca calmar al Congreso tras los casos de chips desviados a China, pero más controles pueden frenar algunas ventas en Asia."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Nvidia es la empresa con más peso del índice: lo que pase en Washington esta semana puede mover a todo el sector de chips."
+    ]
+   ],
+   "clave": "Nvidia se adelanta a las preguntas del Congreso: la reacción de los legisladores el martes y el jueves dirá si el tema se calma o crece.",
+   "fuente": [
+    "NVIDIA Newsroom",
+    "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Meta evita una multa de la UE al facilitar las denuncias de contenido ilegal",
+   "paso": "La Comisión Europea aceptó y volvió obligatorios los compromisos de Meta para Facebook e Instagram: denunciar contenido ilegal costará 2 clics en lugar de 11 a 20, y quien recurra una decisión podrá explicarse y adjuntar hasta 3 archivos. Meta tiene cuatro meses para aplicarlo y, con esto, la UE cierra esa parte de la investigación. Bajo la Ley de Servicios Digitales, la multa podía llegar al 6 % de sus ingresos mundiales; siguen abiertas otras investigaciones, como la de anuncios engañosos.",
+   "impacto": [
+    [
+     "META",
+     "up",
+     "Se quita de encima una posible multa de hasta el 6 % de sus ingresos a cambio de cambios pequeños en sus aplicaciones."
+    ]
+   ],
+   "clave": "Riesgo menos para Meta en Europa, aunque no el último: aún tiene casos abiertos por anuncios engañosos y por el diseño adictivo de sus apps.",
+   "fuente": [
+    "Comisión Europea",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616"
    ]
   },
   {
