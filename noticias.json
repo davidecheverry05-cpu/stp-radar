@@ -1,52 +1,52 @@
 {
- "actualizado": "30 nov 2026, 3:45 p. m.",
+ "actualizado": "30 nov 2026, 6:45 p. m.",
  "cinta": [
   [
    "NASDAQ",
-   "+1,0 %",
-   "media sesión del lunes; S&P 500 +0,47 %",
+   "24.479",
+   "+1,45 % al cierre; −3,8 % en noviembre",
+   "u"
+  ],
+  [
+   "S&P 500",
+   "7.344,73",
+   "+0,65 %; −3,1 % en el mes, el peor desde marzo",
+   "u"
+  ],
+  [
+   "NVDA",
+   "152,55 $",
+   "+1,37 %; −25 % en noviembre",
    "u"
   ],
   [
    "TSLA",
-   "+4,9 %",
-   "avanzan las charlas de fusión con SpaceX",
-   "u"
-  ],
-  [
-   "AMZN",
-   "+4,3 %",
-   "arranca re:Invent con apps de oficina y chips",
+   "413,73 $",
+   "cierre; avanzan las charlas de fusión con SpaceX",
    "u"
   ],
   [
    "DXY",
    "104,19",
-   "+0,14 %; va camino de ganar un 2,2 % en noviembre",
+   "+0,17 %; +2,4 % en noviembre",
    "u"
   ],
   [
    "EURUSD",
-   "1,0918",
-   "−0,15 %; cerca de su mínimo de 20 meses",
+   "1,0886",
+   "−0,48 %; cerca de su mínimo de 19 meses",
    "d"
   ],
   [
-   "USDJPY",
-   "159,68",
-   "+0,1 %; justo por debajo de 160",
-   "u"
-  ],
-  [
-   "BONO 10A",
-   "4,968 %",
-   "+0,03 puntos; el de 30 años en 5,344 %",
+   "BONO 2A",
+   "4,78 %",
+   "máximo de una semana; la Fed sube el 9 de dic.",
    "u"
   ],
   [
    "ORO",
    "3.629 $",
-   "−0,65 % al contado; las tasas altas le pesan",
+   "−0,41 %; tercera caída mensual seguida",
    "d"
   ]
  ],
@@ -76,6 +76,112 @@
    "fuente": [
     "The Herald Business (WSJ)",
     "https://mbiz.heraldcorp.com/article/10954072"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street cierra noviembre en verde, pero el S&P 500 pierde un 3,1 % en el mes, su peor mes desde marzo",
+   "paso": "En la última sesión de noviembre, el Nasdaq subió un 1,45 %, hasta 24.479,21 puntos; el S&P 500 un 0,65 %, hasta 7.344,73, y el Dow Jones un 0,1 %, hasta 50.823,73. Aun así, el S&P 500 cierra el mes con una caída del 3,1 %, la peor desde marzo, y el Nasdaq con una del 3,8 %. Las acciones de IA volvieron a subir: Anthropic ganó cerca de un 16 % y Nvidia un 1,37 %, hasta 152,55 $, aunque pierde un 25 % en noviembre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "El rebote de la IA sigue, pero el índice termina noviembre con una caída del 3,8 %."
+    ],
+    [
+     "NVDA",
+     "up",
+     "Sube con el sector, pero el mes deja una caída del 25 %: el mercado espera las citas de Huang con el Congreso del martes y el jueves."
+    ],
+    [
+     "AMZN · GOOGL",
+     "up",
+     "Son grandes accionistas de Anthropic: con su acción subiendo cerca de un 16 %, esas participaciones valen más."
+    ]
+   ],
+   "clave": "Diciembre arranca con la bolsa recuperándose, pero con tres pruebas en pocos días: Huang en el Congreso, el empleo del viernes y la Fed del 9.",
+   "fuente": [
+    "U.S. News (Reuters)",
+    "https://money.usnews.com/investing/news/articles/2026-11-29/asia-shares-extend-rally-nvidia-remains-a-risk"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Alphabet llega a subir un 6 % después de que Morgan Stanley diga que la corrección terminó",
+   "paso": "Michael Wilson, el estratega jefe de bolsa de EE. UU. de Morgan Stanley, añadió a Alphabet a su lista de 10 acciones para invertir dinero nuevo, y escribió que la corrección que empezó en junio ya terminó, porque la última caída a mínimos llegó con menos volumen y menos fuerza. La acción llegó a subir un 6 % el lunes. Los analistas esperan que su beneficio por acción crezca cerca de un 20 % en 2027, aunque su flujo de caja libre lleva dos trimestres en negativo por el gasto en IA.",
+   "impacto": [
+    [
+     "GOOGL",
+     "up",
+     "Un estratega influyente la recomienda justo después de una caída fuerte: atrae compras de fondos que esperaban una señal para volver."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Si más bancos dan por terminada la corrección, el dinero puede volver a las grandes tecnológicas."
+    ]
+   ],
+   "clave": "Es una opinión, no un dato, pero de mucho peso: la duda sigue siendo cuándo el gasto en IA de Alphabet vuelve a dejar caja positiva.",
+   "fuente": [
+    "Yahoo Finance (TIKR)",
+    "https://finance.yahoo.com/markets/stocks/articles/alphabet-soars-6-morgan-stanley-184243504.html"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El dólar gana un 2,4 % en noviembre y el oro va camino de su tercer mes seguido de caídas",
+   "paso": "El índice del dólar (DXY) subió un 0,17 % el lunes, hasta 104,19, y cierra noviembre con una ganancia de cerca del 2,4 %, cerca de sus máximos desde marzo de 2025. Los bonos de EE. UU. cayeron y sus rentabilidades subieron a su nivel más alto en una semana: la del bono a 2 años, la más ligada a la Fed, llegó al 4,78 %. El oro al contado bajaba un 0,6 %, hasta 3.632,89 $, y va camino de su tercera caída mensual seguida.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "El mercado da por hecha una subida de 0,25 % de la Fed en diciembre y ve probable otra en enero: tener dólares paga más."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el dólar fuerte y los bonos pagando más, pierde atractivo."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Con el dólar subiendo, el euro cerró el día en 1,0886, de nuevo cerca de su mínimo de 19 meses."
+    ]
+   ],
+   "clave": "El dólar termina el mes fuerte y el oro débil: el empleo del viernes decidirá si siguen igual hasta la Fed del 9 de diciembre.",
+   "fuente": [
+    "Reuters",
+    "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30"
+   ]
+  },
+  {
+   "dia": "2026-11-29",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "La Casa Blanca avisa: endurecerá los controles de chips si los más avanzados llegaron a China",
+   "paso": "Kevin Hassett, director del Consejo Económico Nacional de Trump, dijo en CNN que los controles de exportación de chips «se endurecerán» si se confirma que los más avanzados acabaron en manos chinas, y que la venta de la próxima generación tendrá reglas más estrictas. Aun así, le quitó importancia: dijo que esos chips pronto quedarán anticuados. Trump afirmó que China no debería tener chips Blackwell, y el senador Pete Ricketts, del comité que escuchará a Huang el 3 de diciembre, dijo que Huang «no tiene credibilidad».",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Reglas más duras para sus próximos chips pueden frenar ventas en Asia, justo antes de que Huang responda al Congreso."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Por ahora es una advertencia sin detalles: el mercado esperará a lo que digan Huang y el Departamento de Comercio."
+    ]
+   ],
+   "clave": "El Gobierno apoya a Huang, pero no a cualquier precio: lo que pase en el Congreso esta semana puede traer reglas nuevas para Nvidia.",
+   "fuente": [
+    "The Straits Times (Bloomberg)",
+    "https://www.straitstimes.com/world/united-states/us-to-tighten-controls-if-chips-reached-china-trumps-economic-adviser-hassett-says"
    ]
   },
   {
