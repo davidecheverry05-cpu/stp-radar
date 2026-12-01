@@ -1,64 +1,199 @@
 {
- "actualizado": "1 dic 2026, 9:46 a. m.",
+ "actualizado": "1 dic 2026, 3:50 p. m.",
  "cinta": [
   [
-   "DXY",
-   "104,45",
-   "cerca de su máximo de 20 meses (104,59) antes del empleo",
-   "n"
-  ],
-  [
-   "EURUSD",
-   "1,0923",
-   "+0,4 % pese a la inflación más baja en la zona euro",
+   "JOLTS",
+   "7,74 M",
+   "ofertas de empleo de octubre; se esperaban 7,46 M",
    "u"
   ],
   [
-   "IPC ZONA EURO",
-   "3,7 %",
-   "noviembre; se esperaba 3,9 % (antes 4,0 %)",
-   "d"
+   "ISM FÁBRICAS",
+   "55,4",
+   "noviembre; se esperaba 55,0 (antes 55,5)",
+   "u"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "5,04 %",
+   "máximo en casi dos semanas",
+   "u"
   ],
   [
    "USDJPY",
-   "159,71",
-   "cerca de 160, zona de riesgo de intervención",
-   "n"
-  ],
-  [
-   "ORO",
-   "3.646,59 $",
-   "+0,54 %; aún cerca de mínimos de más de un año",
+   "160+",
+   "supera 160 tras los datos de empleo",
    "u"
   ],
   [
-   "BRENT",
-   "91,67 $",
-   "+1,4 % por las minas en Ormuz que denuncia Irán",
+   "EURUSD",
+   "1,0857",
+   "−0,23 %; pierde lo ganado por la mañana",
+   "d"
+  ],
+  [
+   "ORO",
+   "~3.600 $",
+   "vuelve a bajar por la tarde con los bonos al alza",
+   "d"
+  ],
+  [
+   "NVDA",
+   "+2,5 %",
+   "por la tarde, tras el apoyo de Trump a Huang",
    "u"
   ],
   [
    "NASDAQ 100",
-   "+0,8 %",
-   "futuros antes de abrir, empujados por Nvidia",
-   "u"
-  ],
-  [
-   "NVDA",
-   "159,20 $",
-   "+4,3 % antes de abrir por la posible entrada del Gobierno",
+   "+1,3 %",
+   "QQQ a media mañana: tercer día de rebote",
    "u"
   ]
  ],
  "noticias": [
   {
    "dia": "2026-12-01",
-   "cat": "M7",
+   "cat": "USD",
    "score": 8,
    "principal": true,
+   "titulo": "Las ofertas de empleo de EE. UU. suben a su nivel más alto desde 2024 y el dólar vuelve a buscar máximos",
+   "cifra": "7,74 M",
+   "cifraTxt": "ofertas de empleo en octubre, el nivel más alto desde 2024; se esperaban 7,46 millones",
+   "paso": "Las ofertas de empleo (informe JOLTS) subieron en octubre a 7,74 millones, desde 7,53 millones en septiembre, cuando se esperaban 7,46 millones. A la misma hora, el índice ISM de las fábricas marcó 55,4 en noviembre, apenas por debajo del 55,5 de octubre pero por encima del 55,0 previsto: el sector lleva 11 meses creciendo. Tras los datos, el dólar recuperó lo que había perdido por la mañana, el USDJPY superó los 160 y el euro bajaba un 0,23 %, hasta 1,0857.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Un mercado laboral fuerte le da a la Fed motivos para subir tasas el 9 de diciembre y quizá en enero: tener dólares paga más."
+    ],
+    [
+     "USDJPY",
+     "up",
+     "Pasa de 160 por las tasas más altas en EE. UU., justo la zona en la que Japón ha intervenido antes para defender el yen."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "El euro pierde lo ganado por la mañana: frente a una Fed que sube, el dato flojo de inflación europea pesa más."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: si el dólar y los bonos pagan más, pierde atractivo."
+    ]
+   ],
+   "clave": "La economía de EE. UU. sigue sin enfriarse: si el empleo del viernes también sale fuerte, el mercado empezará a apostar por más subidas de la Fed en 2027.",
+   "fuente": [
+    "FXEmpire",
+    "https://www.fxempire.com/forecasts/article/u-s-dollar-tests-new-highs-as-jolts-report-beats-estimates-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1648924"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Trump sale en defensa de Huang y pide al Congreso que lo deje volver a trabajar; Nvidia sube cerca de un 2,5 %",
+   "paso": "Desde la Casa Blanca, Trump dijo que la declaración de Jensen Huang ante la Cámara le pareció «muy sincera» y que, tras unos días de preguntas, si todo está en orden, hay que dejarlo «volver a trabajar». También aseguró que su apoyo al regreso de Huang como CEO evitó un «colapso del mercado» y lo comparó con Babe Ruth. Huang dijo a los legisladores que no cree haber dado información sensible a Alice Huang, sospechosa de espiar para China, y el jueves declara en público ante el Senado. La acción de Nvidia subía cerca de un 2,5 % el martes.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "El respaldo del presidente reduce el miedo a castigos duros contra la empresa justo en la semana de las audiencias."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Nvidia es la empresa con más peso del índice: su subida sostiene el rebote de la tecnología por tercer día."
+    ]
+   ],
+   "clave": "Con Trump de su lado, el riesgo para Nvidia está en el Congreso: la audiencia pública del jueves en el Senado sigue siendo la prueba clave.",
+   "fuente": [
+    "Stocktwits",
+    "https://stocktwits.com/news-articles/markets/equity/trump-backs-jensen-huang-amid-capitol-hill-scrutiny-says-the-nvidia-chief-is-the-babe-ruth-of-that-world/cNP6ZK0R9Y3"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Amazon amplía su alianza con OpenAI en re:Invent: su IA de ciberseguridad llega a la nube de AWS",
+   "paso": "En el discurso principal de re:Invent, con Sam Altman entre los invitados, AWS y OpenAI ampliaron su alianza. Los clientes que cumplan los requisitos podrán usar GPT-6 Cyber, el modelo de OpenAI para encontrar fallos de seguridad, dentro de Amazon Bedrock, con hasta 25 millones de dólares en créditos de AWS. Además, ingenieros de las dos empresas trabajarán juntos dentro de los sistemas de los clientes. Según Amazon, en menos de seis meses en Bedrock los modelos de OpenAI han crecido más rápido que los de cualquier otro proveedor.",
+   "impacto": [
+    [
+     "AMZN",
+     "up",
+     "Más empresas usando los modelos de OpenAI en su nube significa más ingresos para AWS, su negocio más rentable."
+    ],
+    [
+     "MSFT",
+     "neu",
+     "OpenAI, su socio histórico, sigue acercándose a su gran rival en la nube: más competencia para Azure."
+    ]
+   ],
+   "clave": "Amazon convierte su apuesta por OpenAI en negocio de nube: la prueba será cuánto crece AWS en sus próximos resultados.",
+   "fuente": [
+    "About Amazon",
+    "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El bono a 10 años de EE. UU. vuelve a pagar más del 5 % con el petróleo en alza",
+   "paso": "La rentabilidad del bono del Tesoro a 10 años subió cerca de 0,08 %, hasta el 5,04 %, su nivel más alto en casi dos semanas, en el primer día de diciembre. La empujaron los datos de empleo y de las fábricas, mejores de lo esperado, y un salto de casi un 5 % del petróleo. El mercado da cerca de un 94 % de probabilidad a una subida de tasas de 0,25 % en la reunión de la Fed de la semana que viene.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Bonos que pagan más atraen dinero a EE. UU. y sostienen al dólar cerca de sus máximos de 20 meses."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "Con los bonos pagando más del 5 %, el oro, que no paga intereses, pierde atractivo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Tasas más altas restan valor a los beneficios futuros de las tecnológicas, aunque hoy pesa más el rebote de la IA."
+    ]
+   ],
+   "clave": "El 5 % en el bono a 10 años es una línea que vigila todo el mercado: si se mantiene ahí, el dólar sigue fuerte y el oro débil.",
+   "fuente": [
+    "Trading Economics",
+    "https://tradingeconomics.com/united-states/government-bond-yield"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Huang dice al Congreso que Nvidia cumplió las reglas de exportación y la acción sube cerca de un 4 %",
+   "paso": "En su declaración inicial ante los jefes de varios comités de la Cámara de Representantes, a puerta cerrada, Jensen Huang dijo que cree que Nvidia cumplió todas las leyes de control de exportaciones y de seguridad nacional, que no vendió chips restringidos a clientes que creyera que los desviaban a China y que, hasta donde sabe, Megaspeed no los desvió. También dijo que no cree haber compartido información confidencial con Alice Huang, ejecutiva de Megaspeed acusada de ser espía china, ni que lo fuera. La acción de Nvidia subía un 4,2 % a media mañana y el Nasdaq 100 un 1,3 %.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Sin sorpresas negativas en la declaración y con la idea de que el Gobierno entre en su capital, el mercado sigue comprando."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Nvidia es la empresa con más peso del índice: su subida empuja el rebote de la tecnología por tercer día."
+    ]
+   ],
+   "clave": "Huang niega todo, pero el examen no ha terminado: la audiencia pública del jueves en el Senado puede volver a mover a NVDA.",
+   "fuente": [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 8,
    "titulo": "Nvidia sube un 4 % antes de abrir: Trump estudia en serio que el Gobierno compre parte de la empresa",
-   "cifra": "+4,3 %",
-   "cifraTxt": "lo que subía Nvidia antes de la apertura del martes, hasta 159,20 $",
    "paso": "Según Semafor, varios altos cargos de la Casa Blanca dicen que la idea de Trump de que el Gobierno de EE. UU. compre una parte de Nvidia «debe tomarse en serio», aunque todavía no se la ha planteado a la empresa. Sería parecido al cerca del 10 % de Intel que el Gobierno se quedó en 2025, aunque no está claro cómo se haría, porque Nvidia no ha recibido ayudas públicas que se puedan cambiar por acciones. La acción subía un 4,3 % antes de la apertura, también por una ola de anuncios en su conferencia GTC de Washington, como una plataforma de computación en el espacio con SpaceX y un plan para fabricar más en EE. UU. Además, según Politico, Nvidia ya no intenta frenar los límites a la venta de chips que el Congreso quiere incluir en la ley de defensa.",
    "impacto": [
     [
@@ -2471,21 +2606,6 @@
   "https://247wallst.com/investing/2026/11/18/apple-is-the-only-magnificent-seven-stock-near-a-record/"
  ],
  "agenda": [
-  [
-   "2026-12-01",
-   "Discurso principal de AWS re:Invent (Amazon)",
-   "Matt Garman, Peter DeSantis y Sam Altman a las 11:30 a. m. de Nueva York: chips Trainium y nuevos servicios de IA."
-  ],
-  [
-   "2026-12-01",
-   "Nvidia GTC en Washington y Huang ante la Cámara",
-   "Conferencia de Nvidia y entrevista a puerta cerrada de Huang con tres comités de la Cámara."
-  ],
-  [
-   "2026-12-01",
-   "ISM manufacturero y ofertas de empleo (JOLTS)",
-   "Primeros datos de la semana del empleo: pueden mover el dólar y los bonos."
-  ],
   [
    "2026-12-02",
    "Empleo privado ADP de noviembre",
