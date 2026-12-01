@@ -1,11 +1,11 @@
 {
- "actualizado": "1 dic 2026, 6:46 a. m.",
+ "actualizado": "1 dic 2026, 9:46 a. m.",
  "cinta": [
   [
    "DXY",
-   "104,21",
-   "−0,2 % tras tocar 104,59, máximo de 20 meses",
-   "d"
+   "104,45",
+   "cerca de su máximo de 20 meses (104,59) antes del empleo",
+   "n"
   ],
   [
    "EURUSD",
@@ -27,30 +27,115 @@
   ],
   [
    "ORO",
-   "3.648 $",
-   "+0,6 %; cerca de sus mínimos de más de un año",
+   "3.646,59 $",
+   "+0,54 %; aún cerca de mínimos de más de un año",
    "u"
   ],
   [
-   "BONO 10A",
-   "4,92 %",
-   "−0,01 puntos antes del JOLTS y el ISM",
-   "d"
+   "BRENT",
+   "91,67 $",
+   "+1,4 % por las minas en Ormuz que denuncia Irán",
+   "u"
   ],
   [
    "NASDAQ 100",
-   "+0,2 %",
-   "futuros antes de la cita de Huang con la Cámara",
+   "+0,8 %",
+   "futuros antes de abrir, empujados por Nvidia",
    "u"
   ],
   [
-   "TSLA",
-   "413,73 $",
-   "+3,43 % el lunes; junta de accionistas el jueves",
+   "NVDA",
+   "159,20 $",
+   "+4,3 % antes de abrir por la posible entrada del Gobierno",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 8,
+   "principal": true,
+   "titulo": "Nvidia sube un 4 % antes de abrir: Trump estudia en serio que el Gobierno compre parte de la empresa",
+   "cifra": "+4,3 %",
+   "cifraTxt": "lo que subía Nvidia antes de la apertura del martes, hasta 159,20 $",
+   "paso": "Según Semafor, varios altos cargos de la Casa Blanca dicen que la idea de Trump de que el Gobierno de EE. UU. compre una parte de Nvidia «debe tomarse en serio», aunque todavía no se la ha planteado a la empresa. Sería parecido al cerca del 10 % de Intel que el Gobierno se quedó en 2025, aunque no está claro cómo se haría, porque Nvidia no ha recibido ayudas públicas que se puedan cambiar por acciones. La acción subía un 4,3 % antes de la apertura, también por una ola de anuncios en su conferencia GTC de Washington, como una plataforma de computación en el espacio con SpaceX y un plan para fabricar más en EE. UU. Además, según Politico, Nvidia ya no intenta frenar los límites a la venta de chips que el Congreso quiere incluir en la ley de defensa.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Tener al Gobierno como socio se ve como un escudo político justo cuando el Congreso la investiga, aunque también podría traer más control de Washington sobre sus ventas."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Nvidia es la empresa con más peso del índice: su subida empujaba los futuros del Nasdaq 100 cerca de un 0,8 %."
+    ],
+    [
+     "TSLA",
+     "neu",
+     "SpaceX, que negocia fusionarse con Tesla, se une a Nvidia para centros de datos en el espacio: suma interés a la historia de la fusión antes de la junta del jueves."
+    ]
+   ],
+   "clave": "Es una idea, no un plan: hasta que la Casa Blanca hable con Nvidia, la subida depende de titulares, y las preguntas del Congreso de hoy y del jueves pueden moverla en ambas direcciones.",
+   "fuente": [
+    "Forbes",
+    "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Documentos de Megaspeed muestran 13.300 millones de dólares en contratos de chips Nvidia ligados a China",
+   "paso": "Según documentos internos revisados por Reuters, Megaspeed, la empresa de Singapur que dirigía Alice Huang, registró en 2024 y 2025 contratos por 13.300 millones de dólares en equipos de IA de Nvidia sujetos a los controles de exportación a China. Entre los mayores clientes está una filial de Alibaba en Singapur, con un depósito de 2.120 millones y un pedido de 1.520 millones en sistemas con chips Blackwell. Los papeles no prueban que los equipos llegaran a China ni quién usó esa capacidad; Megaspeed niega haber hecho nada mal y Nvidia dice que cumple las reglas y colabora con el Congreso.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Llega el mismo día en que Huang responde al Congreso: da a los legisladores más argumentos para endurecer las reglas de venta en Asia."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Por ahora pesa menos que la noticia de la posible entrada del Gobierno, que hace subir a Nvidia."
+    ]
+   ],
+   "clave": "El tamaño del negocio de Megaspeed hace difícil que el caso se cierre pronto: el riesgo para Nvidia es de reglas, no de falta de demanda.",
+   "fuente": [
+    "Euronext (Reuters)",
+    "https://live.euronext.com/en/financial-news/exclusive-megaspeed-records-reveal-13-billion-nvidia-deals-alibaba-unit-inspur"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Irán dice que tres petroleros chocaron con minas en Ormuz y el Brent sube un 1,4 %",
+   "paso": "La Guardia Revolucionaria de Irán afirmó que tres petroleros chocaron con minas marinas al intentar salir del estrecho de Ormuz por una ruta que Irán no autoriza, cerca de la península omaní de Musandam, con explosiones e incendios. No dio nombres de los barcos ni datos de sus tripulaciones, y nadie fuera de Irán lo ha confirmado. El Brent subía 1,23 $ (un 1,4 %), hasta 91,67 $ el barril, y el petróleo de EE. UU. (WTI) cerca de un 1,2 %, hasta 83,37 $.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un petróleo más caro mantiene alta la inflación de EE. UU. y le da a la Fed motivos para seguir subiendo tasas, un apoyo para el dólar."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Más tensión en el Golfo suele llevar algo de dinero al oro como refugio, aunque las tasas altas le ponen techo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Si el crudo sigue subiendo, encarece costes e inflación: un freno para las tecnológicas."
+    ]
+   ],
+   "clave": "Son afirmaciones de Irán sin confirmar: el mercado pone precio al riesgo, no a una caída real del suministro. Vigila si alguna agencia marítima lo confirma.",
+   "fuente": [
+    "The Straits Times (Reuters)",
+    "https://www.straitstimes.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-the-strait-of-hormuz"
+   ]
+  },
   {
    "dia": "2026-12-01",
    "cat": "USD",
@@ -161,10 +246,7 @@
    "dia": "2026-11-29",
    "cat": "M7",
    "score": 8,
-   "principal": true,
    "titulo": "Tesla y SpaceX, cerca de acordar su fusión: podría cerrarse antes de fin de año",
-   "cifra": "+20 %",
-   "cifraTxt": "la prima mínima que, según inversores y asesores, necesitarían los accionistas de Tesla para apoyar el canje",
    "paso": "Según The Wall Street Journal, SpaceX y Tesla están acercando posiciones para una fusión pagada solo con acciones, que podría acordarse antes de fin de año o poco después, aunque los desacuerdos pueden alargar la negociación. Algunos negociadores esperaban tener un acuerdo antes del jueves 3 de diciembre, día de la junta anual de Tesla. La gran duda es cuántas acciones de SpaceX recibiría cada acción de Tesla: inversores y asesores creen que hará falta una prima de más del 20 %. Evercore asesora a Tesla, y Goldman Sachs y Morgan Stanley a SpaceX; la operación necesitaría además permisos en EE. UU., la Unión Europea y China.",
    "impacto": [
     [
@@ -2408,6 +2490,11 @@
    "2026-12-02",
    "Empleo privado ADP de noviembre",
    "Se esperan 80.000 nuevos empleos (antes 86.000): primera pista del informe del viernes."
+  ],
+  [
+   "2026-12-02",
+   "Tim Teter (Nvidia) ante la Cámara",
+   "El consejero general de Nvidia responde a puerta cerrada sobre controles de exportación y Megaspeed."
   ],
   [
    "2026-12-03",
