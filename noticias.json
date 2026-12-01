@@ -1,56 +1,162 @@
 {
- "actualizado": "30 nov 2026, 9:44 p. m.",
+ "actualizado": "1 dic 2026, 6:46 a. m.",
  "cinta": [
   [
-   "NASDAQ",
-   "24.479",
-   "+1,45 % al cierre; −3,8 % en noviembre",
+   "DXY",
+   "104,21",
+   "−0,2 % tras tocar 104,59, máximo de 20 meses",
+   "d"
+  ],
+  [
+   "EURUSD",
+   "1,0923",
+   "+0,4 % pese a la inflación más baja en la zona euro",
    "u"
   ],
   [
-   "S&P 500",
-   "7.344,73",
-   "+0,65 %; −3,1 % en el mes, el peor desde marzo",
+   "IPC ZONA EURO",
+   "3,7 %",
+   "noviembre; se esperaba 3,9 % (antes 4,0 %)",
+   "d"
+  ],
+  [
+   "USDJPY",
+   "159,71",
+   "cerca de 160, zona de riesgo de intervención",
+   "n"
+  ],
+  [
+   "ORO",
+   "3.648 $",
+   "+0,6 %; cerca de sus mínimos de más de un año",
    "u"
   ],
   [
-   "NVDA",
-   "152,55 $",
-   "+1,37 %; −25 % en noviembre",
+   "BONO 10A",
+   "4,92 %",
+   "−0,01 puntos antes del JOLTS y el ISM",
+   "d"
+  ],
+  [
+   "NASDAQ 100",
+   "+0,2 %",
+   "futuros antes de la cita de Huang con la Cámara",
    "u"
   ],
   [
    "TSLA",
    "413,73 $",
-   "cierre; avanzan las charlas de fusión con SpaceX",
+   "+3,43 % el lunes; junta de accionistas el jueves",
    "u"
-  ],
-  [
-   "DXY",
-   "104,19",
-   "+2,4 % en noviembre; dólar en máximos desde abril de 2025",
-   "u"
-  ],
-  [
-   "EURUSD",
-   "1,0886",
-   "−0,48 %; cerca de su mínimo de 19 meses",
-   "d"
-  ],
-  [
-   "BONO 2A",
-   "4,78 %",
-   "máximo de una semana; la Fed sube el 9 de dic.",
-   "u"
-  ],
-  [
-   "ORO",
-   "3.631 $",
-   "+0,1 % en Asia; tercera caída mensual seguida",
-   "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-01",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "La inflación de la zona euro baja al 3,7 %, menos de lo esperado, y el euro rebota",
+   "paso": "Según la primera estimación de Eurostat, los precios en la zona euro subieron un 3,7 % anual en noviembre, frente al 4,0 % de octubre y al 3,9 % que esperaban los analistas. Es la primera bajada desde junio, sobre todo por el carburante más barato: la energía pasó de subir un 21 % a un 18,1 %. La inflación subyacente, sin energía ni alimentos, bajó al 2,4 % (se esperaba 2,6 %) y la de servicios al 3,1 %. Aun así, según Reuters, el BCE sigue en camino de subir tasas por tercera vez este año el 17 de diciembre.",
+   "impacto": [
+    [
+     "EURUSD",
+     "up",
+     "Aun con el dato flojo, el euro subió cerca de un 0,4 %, hasta 1,0923, ayudado por un dólar que se toma un respiro."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El euro es la moneda que más pesa en el índice del dólar: si el BCE frena sus subidas después de diciembre, el dólar recupera ventaja."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Menos inflación en Europa no cambia el plan de la Fed, que es lo que más pesa sobre el oro."
+    ]
+   ],
+   "clave": "Europa se enfría más rápido de lo previsto: el BCE subirá el 17 de diciembre, pero quizá sea la última, y eso pone techo al euro.",
+   "fuente": [
+    "Global Banking & Finance Review (Reuters)",
+    "https://www.globalbankingandfinance.com/euro-zone-inflation-eases-december-rate-hike-still-likely/"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El dólar se aleja de su máximo de 20 meses tras su mejor mes desde julio de 2025",
+   "paso": "Según Reuters, el índice del dólar (DXY) bajaba un 0,2 % el martes, hasta 104,21, después de tocar el lunes 104,59, su nivel más alto en 20 meses. En noviembre ganó un 2,4 %, su mayor subida mensual desde julio de 2025. El yen se mantenía en 159,71 por dólar, muy cerca de 160, la zona en la que Japón podría intervenir. El mercado da por hecha una subida de tasas de la Fed de al menos 0,25 % el 9 de diciembre y ahora mira el empleo: ofertas JOLTS hoy, ADP el miércoles e informe oficial el viernes.",
+   "impacto": [
+    [
+     "DXY",
+     "down",
+     "Tras un mes tan fuerte, algunos inversores recogen ganancias antes de los datos de empleo, aunque la Fed sigue apoyando al dólar."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Sigue pegado a 160: la subida que se espera del Banco de Japón y el riesgo de intervención le ponen techo."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Con el dólar algo más flojo, el oro subía cerca de un 0,6 %, hacia 3.650 $, aunque sigue cerca de sus mínimos de más de un año."
+    ]
+   ],
+   "clave": "Es una pausa del dólar, no un cambio de rumbo: el empleo del viernes decidirá si vuelve a buscar máximos antes de la Fed.",
+   "fuente": [
+    "Zawya (Reuters)",
+    "https://www.zawya.com/en/business/dollar-retreats-from-20-month-high-before-us-labour-data-2661043"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Apple acusa a OpenAI de robarle 481 secretos comerciales, casi cinco veces más que antes",
+   "paso": "En una demanda ampliada presentada el lunes en un tribunal federal de San José (California), Apple dice haber identificado al menos 481 secretos comerciales que OpenAI y exempleados suyos se habrían llevado, frente a los 104 que señaló en agosto, y lo llama «la punta del iceberg». Gran parte de las acusaciones apuntan a Tang Tan, exdirectivo de Apple y hoy jefe de hardware de OpenAI, que según Apple copió decenas de miles de archivos confidenciales a un ordenador personal. Apple pide frenar productos hechos con esa información; OpenAI lo niega y el juicio está fijado para julio de 2027.",
+   "impacto": [
+    [
+     "AAPL",
+     "neu",
+     "No cambia sus cuentas hoy, pero puede frenar a OpenAI justo cuando prepara aparatos que competirían con los de Apple."
+    ],
+    [
+     "AMZN · GOOGL · META",
+     "neu",
+     "También venden aparatos con IA: un retraso en los dispositivos de OpenAI les quitaría un rival más."
+    ]
+   ],
+   "clave": "La pelea con OpenAI escala, pero se resolverá en los tribunales en 2027: es más ruido legal que un riesgo inmediato para la acción.",
+   "fuente": [
+    "Business Standard (Bloomberg)",
+    "https://www.business-standard.com/technology/tech-news/apple-alleges-openai-stole-481-trade-secrets-flags-hardware-chief-s-role-126120100126_1.html"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Huang declara hoy bajo juramento mientras el Congreso quiere meter límites a los chips en la ley de defensa",
+   "paso": "Jensen Huang responde este martes a puerta cerrada y bajo juramento a miembros de la Cámara de Representantes, y el jueves irá al Senado en una audiencia pública. Al mismo tiempo, según The Hill, republicanos duros con China quieren añadir tres leyes a la ley anual de defensa (NDAA): una que obliga a verificar dónde están los chips exportados, otra que deja al Congreso bloquear ventas de chips a países como China y otra que limita la venta de máquinas para fabricar chips. Ya están en la versión del Senado; la de la Cámara no las incluye, y podrían chocar con Trump y con el secretario de Comercio, Howard Lutnick.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Si estas reglas pasan, vender chips a China y a otros países sensibles será más lento y estará más vigilado por el Congreso."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Nvidia es la empresa con más peso del índice: lo que diga Huang esta semana puede mover a todo el sector de chips."
+    ]
+   ],
+   "clave": "El riesgo para Nvidia ya no es solo Huang, sino leyes nuevas: quedan unas tres semanas de sesiones para aprobar la ley de defensa.",
+   "fuente": [
+    "The Hill",
+    "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/"
+   ]
+  },
   {
    "dia": "2026-11-29",
    "cat": "M7",
@@ -2215,30 +2321,6 @@
    ]
   },
   {
-   "dia": "2026-11-23",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Amazon compra la tecnología de Decart por unos 7.500 millones para competir con Nvidia",
-   "paso": "Amazon firmó un acuerdo para comprar la tecnología de optimización de Decart (un programa que hace que los modelos de IA funcionen más rápido y más barato en los chips) y contratar a sus tres fundadores y su equipo. Amazon no dio el precio, pero según Bloomberg pagará unos 7.500 millones de dólares, casi el doble de lo que valía Decart en mayo. El objetivo es mejorar sus chips Trainium, que Amazon quiere empezar a vender a otras empresas.",
-   "impacto": [
-    [
-     "AMZN",
-     "up",
-     "Refuerza su negocio de chips y nube: si Trainium rinde más, puede ganar clientes que hoy usan Nvidia."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "No le quita ventas hoy, pero suma un rival más en los chips para IA."
-    ]
-   ],
-   "clave": "Amazon va en serio con sus propios chips de IA: es una apuesta a largo plazo, todavía pendiente de la aprobación de los reguladores.",
-   "fuente": [
-    "TechCrunch",
-    "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips"
-   ]
-  },
-  {
    "dia": "2026-11-24",
    "cat": "USD",
    "score": 6,
@@ -2260,175 +2342,6 @@
    "fuente": [
     "FXStreet",
     "https://fxstreet.com/news/japanese-yen-strengthens-amid-intervention-fears-traders-await-us-pce-inflation-data-202611240135"
-   ]
-  },
-  {
-   "dia": "2026-11-23",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Williams (Fed de Nueva York): la inflación sigue alta y todavía queda trabajo por hacer",
-   "paso": "John Williams, presidente de la Fed de Nueva York y miembro con voto, dijo que la inflación es «demasiado alta» y que la Fed debe actuar para devolverla al 2 %. Espera cerrar el año con una inflación del 3,5 % y que no llegue al objetivo hasta 2028, con riesgos todavía al alza. Decidirá con los próximos datos qué hacer en la reunión del 8 y 9 de diciembre, donde el mercado espera una subida de 0,25 % desde el rango actual de 3,75 %–4,00 %. Ese mismo día, el índice del dólar (DXY) cerró en 104,31, su cierre más alto desde marzo de 2025.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "La Fed no se ablanda pese al susto en la bolsa: con más subidas de tasas a la vista, el dólar sigue siendo atractivo."
-    ],
-    [
-     "EURUSD",
-     "down",
-     "Si el dólar se fortalece, el euro pierde terreno y el par tiende a bajar."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "El oro rebotó con la calma del mercado, pero tasas más altas siguen siendo un freno para él."
-    ]
-   ],
-   "clave": "La Fed sigue en modo subida: el rebote de la bolsa no cambia el plan, y el PCE del miércoles será la siguiente prueba.",
-   "fuente": [
-    "Yahoo Finance (Reuters)",
-    "https://finance.yahoo.com/economy/policy/articles/fed-lower-inflation-williams-says-210546185.html"
-   ]
-  },
-  {
-   "dia": "2026-11-23",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Tesla sube un 13 % arrastrada por el rebote de la IA",
-   "paso": "Tesla llegó a cotizar en 390,62 $, un 13 % más, en el gran rebote del lunes tras la vuelta de Jensen Huang a Nvidia. El viernes había caído un 7,6 %. Aun con esta subida, la acción sigue un 13 % por debajo de donde empezó el año. Otras eléctricas también subieron: Rivian un 9 % y Lucid un 8 %.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "El mercado trata a Tesla como una apuesta de IA (conducción autónoma, robotaxis, robots): cuando vuelve la confianza en la IA, Tesla sube con fuerza."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Tesla es una de las grandes del índice: su subida suma al rebote de la tecnología."
-    ]
-   ],
-   "clave": "Tesla se mueve cada vez más al ritmo de Nvidia y la IA que al de los fabricantes de coches: si la IA vuelve a caer, Tesla también lo sentirá.",
-   "fuente": [
-    "24/7 Wall St.",
-    "https://247wallst.com/investing/2026/11/23/tesla-jumps-13-as-jensen-huangs-return-to-nvidia-sparks-broad-market-rally-rivian-rallies-9-lucid-surges-8/"
-   ]
-  },
-  {
-   "dia": "2026-11-23",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Wall Street vive su mejor día desde abril de 2025: el Nasdaq cierra con +6,5 % y el S&P 500 con +4,7 %",
-   "paso": "Al cierre del lunes, el S&P 500 subió un 4,73 %, hasta 7.237 puntos, y cortó siete días seguidos de caídas. El Nasdaq ganó un 6,51 % y el Dow Jones un 3,01 % (más de 1.400 puntos). Nvidia, motor del rebote, cerró con un 31 % más tras la vuelta de Jensen Huang. El índice del miedo (VIX) se hundió un 25,8 %, hasta 26,62, y el petróleo bajó un 3,8 %.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Vuelve la compra de tecnología: el índice recupera en un solo día buena parte de la caída de la semana pasada."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Es el motor del rebote: con su CEO de vuelta, el mercado deja de castigarla por la duda sobre quién la dirige."
-    ],
-    [
-     "VIX",
-     "down",
-     "Con menos miedo, la volatilidad baja, aunque cerca de 27 sigue siendo un nivel alto."
-    ]
-   ],
-   "clave": "Es un rebote de alivio muy fuerte, pero en semana corta y con la Fed aún subiendo tasas: no confundas un gran día con el fin de la corrección.",
-   "fuente": [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-surge-after-nvidia-reinstates-jensen-huang-182039397.html"
-   ]
-  },
-  {
-   "dia": "2026-11-23",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La actividad de las empresas de EE. UU. se frena en noviembre",
-   "paso": "El índice PMI de servicios de S&P Global bajó a 54,7 (antes 56,1), por debajo de lo que esperaba el mercado (cerca de 55,7). El de manufactura quedó en 54,5, en línea con lo previsto, y el índice compuesto cayó a 54,6, su nivel más bajo en cuatro meses. Los precios suben algo más despacio, pero la inflación sigue por encima del objetivo del 2 % de la Fed.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "La economía crece menos rápido, pero no lo bastante lento para frenar a la Fed: el mercado aún da un 97,6 % de probabilidad a una subida de 0,25 % en diciembre."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Datos más flojos ayudan al oro, que no paga intereses: le dan algo de aire a su rebote."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "El mercado ignoró el dato: hoy manda el rebote de la tecnología por la vuelta de Huang a Nvidia."
-    ]
-   ],
-   "clave": "La economía se enfría un poco, pero la subida de tasas de diciembre sigue casi segura: el próximo examen es el PCE del miércoles.",
-   "fuente": [
-    "FXEmpire",
-    "https://www.fxempire.com/forecasts/article/us-pmi-services-miss-forecast-as-price-pressures-ease-in-november-1646578"
-   ]
-  },
-  {
-   "dia": "2026-11-23",
-   "cat": "M7",
-   "score": 10,
-   "titulo": "Nvidia vuelve a nombrar CEO a Jensen Huang y la acción se dispara un 31 %",
-   "paso": "La junta de Nvidia votó por unanimidad devolverle a Jensen Huang los cargos de CEO, presidente y presidente del consejo, con efecto inmediato. Huang había renunciado el 12 de noviembre. El domingo, Trump pidió públicamente su regreso, y la junta dijo que consultó con altos niveles del Gobierno y que su vuelta no supone un riesgo para la seguridad nacional. La investigación interna seguirá hasta el final y se creó un comité de seguridad nacional y control de exportaciones.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Se despeja la gran duda de quién dirige la empresa: la acción recupera en un día buena parte de lo que perdió la semana pasada."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Nvidia es la empresa con más peso del índice: su subida tira de todo el Nasdaq en la apertura."
-    ],
-    [
-     "SECTOR IA",
-     "up",
-     "Vuelven las compras a los chips: AMD, Broadcom, Arm y Micron también suben con fuerza."
-    ]
-   ],
-   "clave": "El cambio de dirección se resolvió, pero la investigación de la SEC sigue abierta: tras un rebote tan fuerte, espera movimientos bruscos en ambas direcciones.",
-   "fuente": [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/markets/article/nvidia-soars-25-as-board-reinstates-jensen-huang-as-ceo-chip-stocks-jump-142353537.html"
-   ]
-  },
-  {
-   "dia": "2026-11-23",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El oro rebota más de un 4 % y el dólar sigue firme cerca de 104",
-   "paso": "Los futuros del oro subían un 4,36 %, hasta unos 3.668 $, y recuperan los 3.600 $ después de quedarse cerca de los 3.500 $ el viernes. Al mismo tiempo, el índice del dólar (DXY) subía un 0,27 %, hasta 104,03, y el USDJPY llegaba a 159,13. El mercado ya no espera una subida de tasas de 0,50 % en diciembre, aunque sigue descontando una de 0,25 %.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "up",
-     "Al volver la calma, el oro deja de venderse para cubrir pérdidas en bolsa y rebota con fuerza."
-    ],
-    [
-     "DXY",
-     "up",
-     "El dólar sigue fuerte porque la Fed sigue camino de subir tasas: se mantiene en la zona de máximos de 19 meses."
-    ],
-    [
-     "USDJPY",
-     "up",
-     "Con menos miedo en el mercado, el yen pierde su papel de refugio y el par sube hacia 159."
-    ]
-   ],
-   "clave": "Oro y dólar suben a la vez: el rebote del oro es de alivio tras el pánico, no una señal de que la Fed vaya a frenar.",
-   "fuente": [
-    "Investing.com",
-    "https://www.investing.com/analysis/us-futures-rebound-after-10-slump-gold-climbs-as-dollar-eases-200692127"
    ]
   }
  ],
@@ -2529,7 +2442,7 @@
   [
    "2026-12-17",
    "Decisión de tasas del BCE",
-   "Las actas de octubre apuntan a una subida: puede mover el EURUSD."
+   "Se espera la tercera subida del año aunque la inflación bajó al 3,7 %: puede mover el EURUSD."
   ],
   [
    "2026-12-18",
