@@ -1,5 +1,5 @@
 {
- "actualizado": "30 nov 2026, 6:45 p. m.",
+ "actualizado": "30 nov 2026, 9:44 p. m.",
  "cinta": [
   [
    "NASDAQ",
@@ -28,7 +28,7 @@
   [
    "DXY",
    "104,19",
-   "+0,17 %; +2,4 % en noviembre",
+   "+2,4 % en noviembre; dólar en máximos desde abril de 2025",
    "u"
   ],
   [
@@ -45,9 +45,9 @@
   ],
   [
    "ORO",
-   "3.629 $",
-   "−0,41 %; tercera caída mensual seguida",
-   "d"
+   "3.631 $",
+   "+0,1 % en Asia; tercera caída mensual seguida",
+   "n"
   ]
  ],
  "noticias": [
@@ -76,6 +76,64 @@
    "fuente": [
     "The Herald Business (WSJ)",
     "https://mbiz.heraldcorp.com/article/10954072"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "EE. UU. avisa a sus empresas: hacer negocios en China es ahora más arriesgado",
+   "paso": "Los departamentos de Estado y de Seguridad Nacional y la oficina comercial de la Casa Blanca publicaron una alerta conjunta: seis decretos chinos aprobados desde abril marcan un «deterioro significativo» del clima de inversión en China. Según el aviso, las empresas de EE. UU. pueden ser castigadas allí por cumplir las sanciones y los controles de exportación de su país o por intentar sacar su producción de China, y sus directivos se arriesgan a investigaciones, congelación de bienes y prohibiciones de salida. No incluye sanciones nuevas y llega dos semanas antes de que Trump reciba a Xi Jinping en Miami; según Bloomberg, el índice de empresas chinas que cotizan en EE. UU. bajó un 1,5 %.",
+   "impacto": [
+    [
+     "AAPL · TSLA",
+     "down",
+     "Fabrican y venden mucho en China: si Pekín castiga a quien mueva su producción fuera, cambiar de proveedores se vuelve más caro y lento."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Llega en plena polémica por sus chips en China: suma presión en Washington antes de que Huang declare esta semana."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un aviso, no una sanción: el riesgo es que China responda y vuelva la tensión comercial."
+    ]
+   ],
+   "clave": "Washington sube el tono con China justo antes de la cumbre de Miami: vigila si Pekín responde, porque Apple y Tesla serían de las primeras en notarlo.",
+   "fuente": [
+    "Yahoo Finance (Reuters)",
+    "https://finance.yahoo.com/news/us-issues-advisory-saying-china-200817100.html"
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El dólar toca su nivel más alto desde abril de 2025 y Asia abre el martes sin rumbo claro",
+   "paso": "Según Bloomberg, el dólar subió el lunes a su nivel más alto desde abril de 2025, mientras las rentabilidades de los bonos de EE. UU. tocaban máximos de una semana. En la apertura del martes en Asia, el yen estaba en 159,63 por dólar, el euro en 1,0885 y el oro al contado subía un 0,1 %, hasta 3.631,11 $. El Nikkei japonés bajaba un 0,7 % y cortaba tres días de subidas, mientras el Kospi coreano ganaba un 0,85 % tras unas exportaciones récord de 121.600 millones de dólares en noviembre, el doble que hace un año. Los futuros del S&P 500 subían un 0,3 %.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "El mercado ve casi segura la subida de la Fed del 9 de diciembre y apuesta por más en 2027: tener dólares paga más."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "El par sigue pegado a 160: la subida que prepara el Banco de Japón frena al dólar, pero no lo hace bajar."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Los futuros siguen en verde y las exportaciones récord de Corea, ligadas a los chips, apoyan la idea de que la demanda de IA sigue fuerte."
+    ]
+   ],
+   "clave": "El dólar sigue mandando antes del empleo del viernes: un buen dato podría llevar al mercado a apostar por una subida de 0,50 % de la Fed.",
+   "fuente": [
+    "Swissinfo (Bloomberg)",
+    "https://www.swissinfo.ch/eng/asian-stocks-set-to-advance%2C-treasuries-decline%3A-markets-wrap/92464882"
    ]
   },
   {
