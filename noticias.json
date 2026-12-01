@@ -1,56 +1,119 @@
 {
- "actualizado": "1 dic 2026, 3:50 p. m.",
+ "actualizado": "1 dic 2026, 6:50 p. m.",
  "cinta": [
+  [
+   "DXY",
+   "104,75",
+   "máximo del año; nivel más alto desde marzo de 2025",
+   "u"
+  ],
+  [
+   "USDJPY",
+   "160,90",
+   "máximo del día; el yen, en su nivel más débil desde julio",
+   "u"
+  ],
+  [
+   "EURUSD",
+   "1,0852",
+   "mínimo del año tras los datos de EE. UU.",
+   "d"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "5,05 %",
+   "sube 0,13 % en el día",
+   "u"
+  ],
+  [
+   "S&P 500",
+   "7.402,42",
+   "+0,79 % al cierre del martes",
+   "u"
+  ],
+  [
+   "NASDAQ 100",
+   "+1,7 %",
+   "tercer día seguido de rebote",
+   "u"
+  ],
+  [
+   "NVDA",
+   "+2,8 %",
+   "sube con Huang ante el Congreso",
+   "u"
+  ],
   [
    "JOLTS",
    "7,74 M",
    "ofertas de empleo de octubre; se esperaban 7,46 M",
    "u"
-  ],
-  [
-   "ISM FÁBRICAS",
-   "55,4",
-   "noviembre; se esperaba 55,0 (antes 55,5)",
-   "u"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "5,04 %",
-   "máximo en casi dos semanas",
-   "u"
-  ],
-  [
-   "USDJPY",
-   "160+",
-   "supera 160 tras los datos de empleo",
-   "u"
-  ],
-  [
-   "EURUSD",
-   "1,0857",
-   "−0,23 %; pierde lo ganado por la mañana",
-   "d"
-  ],
-  [
-   "ORO",
-   "~3.600 $",
-   "vuelve a bajar por la tarde con los bonos al alza",
-   "d"
-  ],
-  [
-   "NVDA",
-   "+2,5 %",
-   "por la tarde, tras el apoyo de Trump a Huang",
-   "u"
-  ],
-  [
-   "NASDAQ 100",
-   "+1,3 %",
-   "QQQ a media mañana: tercer día de rebote",
-   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-01",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El dólar marca su máximo del año y el yen cae a su nivel más débil desde julio: vuelve el riesgo de intervención",
+   "paso": "Tras los datos de empleo y de las fábricas, mejores de lo esperado, el índice del dólar (DXY) llegó a 104,75, su nivel más alto del año. El USDJPY superó los 160 y tocó 160,90, algo que no se veía desde finales de julio, cuando EE. UU. y Japón actuaron juntos para sostener el yen. El euro marcó su mínimo del año en 1,0852. Según Bloomberg, en el Banco de Japón ven muy probable subir tasas en diciembre, pero por ahora eso no basta para frenar al dólar.",
+   "impacto": [
+    [
+     "USDJPY",
+     "up",
+     "La diferencia de tasas entre EE. UU. y Japón sigue siendo enorme: tener dólares paga mucho más que tener yenes."
+    ],
+    [
+     "DXY",
+     "up",
+     "Con la subida de la Fed del 9 de diciembre casi segura, el dinero sigue entrando en dólares."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Con el dólar en máximos y una inflación europea más baja, el euro pierde la zona de 1,09."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el dólar y los bonos al alza, pierde atractivo."
+    ]
+   ],
+   "clave": "Por encima de 160 el USDJPY entra en zona de peligro: si Japón interviene, el par puede caer varios yenes de golpe. No persigas la subida.",
+   "fuente": [
+    "Newsquawk",
+    "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street arranca diciembre en verde: el Nasdaq 100 sube un 1,7 % y Nvidia un 2,8 %",
+   "paso": "En la primera sesión de diciembre, el S&P 500 subió un 0,79 %, hasta 7.402,42 puntos; el Nasdaq un 1,4 % y el Dow Jones un 0,2 %. Según Bloomberg, el Nasdaq 100 ganó un 1,7 % en su tercer día seguido de rebote y Nvidia un 2,8 %, mientras Huang respondía a los legisladores. Meta llegó a subir cerca de un 2,9 % tras una mejora de recomendación de Scotiabank. La bolsa subió pese a que el bono a 10 años volvió al 5,05 % y el petróleo de EE. UU. saltó cerca de un 4,7 %, hasta unos 86 $.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "El dinero vuelve a la tecnología: el Nasdaq subió siete veces más que el Dow."
+    ],
+    [
+     "NVDA",
+     "up",
+     "Sube con la declaración de Huang y la idea de que el Gobierno entre en su capital, aunque sigue lejos de sus máximos."
+    ],
+    [
+     "META",
+     "up",
+     "Fue de las que más subieron entre las 7 Magníficas, con apoyo de los analistas a su negocio de IA y publicidad."
+    ]
+   ],
+   "clave": "El rebote sigue, pero con bonos al 5 % y petróleo en alza: el empleo del viernes dirá si aguanta hasta la Fed del 9 de diciembre.",
+   "fuente": [
+    "24/7 Wall St.",
+    "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
+   ]
+  },
   {
    "dia": "2026-12-01",
    "cat": "USD",
