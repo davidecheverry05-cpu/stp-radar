@@ -2735,5 +2735,35 @@
    "Los nuevos aranceles de hasta el 20 % no entrarían en vigor antes de enero."
   ]
  ],
- "cola": []
+ "cola": [
+  {
+   "dia": "2026-12-01",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "La directora financiera de Nvidia confirma su previsión de crecer un 75 % y dice que el gasto en IA no ha tocado techo",
+   "paso": "Colette Kress, directora financiera de Nvidia, habló por primera vez desde la vuelta de Jensen Huang en una conferencia de UBS. Mantuvo la previsión de que los ingresos crezcan un 75 % en su próximo año fiscal, dijo que la demanda sigue superando a la oferta y que no ve señales de que el gasto en IA de las grandes tecnológicas vaya a tocar techo en 2027 o 2028. También aseguró que los nuevos controles de exportación no cambian esa previsión y que el informe trimestral (10-Q), retrasado por una revisión de riesgos, está casi listo; el plazo vence el 4 de diciembre. La acción cerró con una subida de cerca de un 3,4 %, aunque pierde alrededor de un 16 % en el año.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Confirmar la previsión de crecimiento en plena polémica calma el miedo a que los problemas de Huang y las reglas de exportación frenen las ventas."
+    ],
+    [
+     "MSFT · AMZN · GOOGL · META",
+     "neu",
+     "Si el gasto en IA no toca techo, siguen comprando chips en masa: bueno para Nvidia, pero sus propias cuentas cargan con ese gasto."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Nvidia es la empresa con más peso del índice: su mensaje ayudó al tercer día seguido de rebote de la tecnología."
+    ]
+   ],
+   "clave": "El negocio de Nvidia sigue intacto según la empresa: el riesgo está en Washington, con la audiencia del Senado del jueves y el 10-Q que debe llegar antes del 4 de diciembre.",
+   "fuente": [
+    "Business Insurance (Reuters)",
+    "https://www.businessinsurance.com/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans/"
+   ]
+  }
+ ]
 }
