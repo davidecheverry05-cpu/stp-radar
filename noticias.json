@@ -1,5 +1,5 @@
 {
- "actualizado": "2 dic 2026, 3:46 p. m.",
+ "actualizado": "2 dic 2026, 9:45 p. m.",
  "cinta": [
   [
    "DXY",
@@ -38,19 +38,72 @@
    "u"
   ],
   [
-   "GOOGL",
-   "−2,6 %",
-   "nuevo centro de datos de 17.000 M$ y acuerdo de chips con Meta",
+   "NVDA",
+   "−3,2 %",
+   "cierre; su abogado contradice a Huang, según el Congreso",
    "d"
   ],
   [
    "DOW",
-   "+500 pts",
-   "el dinero sale de los chips hacia bancos y farmacéuticas",
+   "51.257",
+   "+0,63 %; siete subidas seguidas mientras el Nasdaq cae un 0,45 %",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-02",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "El abogado de Nvidia contradijo a Huang ante el Congreso, según el jefe del comité",
+   "paso": "Tim Teter, consejero general de Nvidia, declaró el miércoles a puerta cerrada ante los comités de Asuntos Exteriores y de China de la Cámara. Al salir, el republicano Brian Mast, que preside Asuntos Exteriores, dijo que su testimonio contradijo lo que Jensen Huang les contó el día anterior, aunque no explicó en qué puntos. Según el demócrata Gregory Meeks, Teter contó además que Alice Huang, sospechosa de espiar para China, le pidió trabajo a Huang. Mast y John Moolenaar describieron a Teter como «extremadamente franco»; Nvidia dijo que su declaración amplía la de Huang y que está reforzando sus controles de seguridad nacional. La acción cerró el día con una caída del 3,2 %.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Si el abogado y el CEO dan versiones distintas, el Congreso tiene motivos para pedir más declaraciones y reglas más duras: más incertidumbre para la acción."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: cada titular negativo sobre ella frena a todo el sector de chips."
+    ]
+   ],
+   "clave": "Llega horas antes de la audiencia pública de Huang en el Senado: si le preguntan por las contradicciones, NVDA puede moverse con fuerza el jueves.",
+   "fuente": [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+   ]
+  },
+  {
+   "dia": "2026-12-02",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street cierra mixto: el Dow suma siete subidas seguidas y Nvidia cae un 3,2 %",
+   "paso": "El Dow Jones subió un 0,63 %, hasta 51.257,32 puntos, y encadena siete sesiones al alza, empujado por farmacéuticas y bancos. El S&P 500 terminó casi plano (−0,04 %, en 7.401,26) y el Nasdaq bajó un 0,45 %, hasta 24.689,01. Nvidia fue la que más cayó entre las 7 Magníficas, con un 3,2 %, y Alphabet perdió un 2,8 % por su plan de invertir 17.000 millones de dólares en un nuevo campus de centros de datos en Georgia.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "El mercado vende antes de la audiencia pública de Huang en el Senado del jueves: mientras siga la polémica, pesa sobre la acción."
+    ],
+    [
+     "GOOGL",
+     "down",
+     "Cada nuevo gasto grande en centros de datos reaviva el miedo a que la IA tarde en dar dinero."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "El dinero sale de los chips y entra en sectores defensivos: la tecnología pierde el liderazgo por un día."
+    ]
+   ],
+   "clave": "Es una rotación, no una huida: el mercado sigue comprando, pero fuera de la tecnología hasta ver a Huang en el Senado y el empleo del viernes.",
+   "fuente": [
+    "Invezz",
+    "https://invezz.com/news/2026/12/02/nasdaq-falls-as-nvidia-drops-3-dow-extends-winning-streak-to-seven-days/"
+   ]
+  },
   {
    "dia": "2026-12-02",
    "cat": "M7",
@@ -2652,35 +2705,5 @@
    "Los nuevos aranceles de hasta el 20 % no entrarían en vigor antes de enero."
   ]
  ],
- "cola": [
-  {
-   "dia": "2026-12-02",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street cierra mixto: el Dow suma siete subidas seguidas y Nvidia cae un 3,2 %",
-   "paso": "El Dow Jones subió un 0,63 %, hasta 51.257,32 puntos, y encadena siete sesiones al alza, empujado por farmacéuticas y bancos. El S&P 500 terminó casi plano (−0,04 %, en 7.401,26) y el Nasdaq bajó un 0,45 %, hasta 24.689,01. Nvidia fue la que más cayó entre las 7 Magníficas, con un 3,2 %, y Alphabet perdió un 2,8 % por su plan de invertir 17.000 millones de dólares en un nuevo campus de centros de datos en Georgia.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "El mercado vende antes de la audiencia pública de Huang en el Senado del jueves: mientras siga la polémica, pesa sobre la acción."
-    ],
-    [
-     "GOOGL",
-     "down",
-     "Cada nuevo gasto grande en centros de datos reaviva el miedo a que la IA tarde en dar dinero."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "El dinero sale de los chips y entra en sectores defensivos: la tecnología pierde el liderazgo por un día."
-    ]
-   ],
-   "clave": "Es una rotación, no una huida: el mercado sigue comprando, pero fuera de la tecnología hasta ver a Huang en el Senado y el empleo del viernes.",
-   "fuente": [
-    "Invezz",
-    "https://invezz.com/news/2026/12/02/nasdaq-falls-as-nvidia-drops-3-dow-extends-winning-streak-to-seven-days/"
-   ]
-  }
- ]
+ "cola": []
 }
