@@ -1,40 +1,34 @@
 {
- "actualizado": "3 dic 2026, 12:50 p. m.",
+ "actualizado": "3 dic 2026, 6:55 p. m.",
  "cinta": [
   [
    "BITCOIN",
-   "51.275 $",
-   "−14,5 % en un día; mínimo en más de dos años",
+   "53.537 $",
+   "−9,5 % en el día; llegó a bajar de 52.000 $",
    "d"
   ],
   [
    "ORO",
-   "3.788 $",
-   "+2,9 %; el dinero busca refugio",
+   "3.766 $",
+   "+2,4 % al cierre; el dinero busca refugio",
    "u"
   ],
   [
-   "ISM SERVICIOS",
-   "55,8",
-   "noviembre; se esperaba 54,5",
-   "u"
-  ],
-  [
-   "SUBSIDIOS",
-   "181.000",
-   "peticiones semanales, mínimo en 58 años",
+   "NASDAQ",
+   "24.773",
+   "+0,34 %; remontó una caída inicial del 0,7 %",
    "u"
   ],
   [
    "BONO 10 AÑOS",
-   "5,06 %",
+   "5,08 %",
    "sigue por encima del 5 %",
    "n"
   ],
   [
    "DXY",
-   "104,90",
-   "tocó 105,10, máximo en 21 meses",
+   "105,08",
+   "tocó 105,09, máximo en 21 meses",
    "u"
   ],
   [
@@ -44,13 +38,96 @@
    "d"
   ],
   [
+   "SUBSIDIOS",
+   "181.000",
+   "peticiones semanales, mínimo en 58 años",
+   "u"
+  ],
+  [
    "NVDA",
-   "151,36 $",
-   "casi plana durante la audiencia de Huang en el Senado",
+   "150,57 $",
+   "−0,8 % tras la audiencia de Huang en el Senado",
    "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-03",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Tesla: los accionistas reeligen a Musk y a Denholm, pero todavía no hay acuerdo con SpaceX",
+   "paso": "En la junta anual de Tesla en Texas, los accionistas reeligieron a Elon Musk, a la presidenta del consejo, Robyn Denholm, y a JB Straubel, a pesar de que los asesores de voto ISS y Glass Lewis pedían votar contra Denholm. También aprobaron, en un voto consultivo, el paquete de pago de Musk. Denholm, que dirige el comité que estudia la fusión con SpaceX, dijo que hay avances, pero que aún no hay acuerdo y que no puede garantizar que lo haya. La acción cerró casi plana, en 424,76 $.",
+   "impacto": [
+    [
+     "TSLA",
+     "neu",
+     "El consejo sigue igual y la fusión sigue en el aire: la acción, que ha subido cerca de un 14 % desde que Musk confirmó las conversaciones, depende de que se anuncie un acuerdo y de sus condiciones."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Una fusión crearía una empresa de unos 3,5 billones de dólares, pero mientras no haya acuerdo no cambia nada para el índice."
+    ]
+   ],
+   "clave": "La junta no trajo sorpresas: el próximo gran movimiento de TSLA llegará cuando se conozcan los términos de la fusión con SpaceX, si llegan.",
+   "fuente": [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+   ]
+  },
+  {
+   "dia": "2026-12-03",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "La UE acusa a Meta de no frenar los anuncios de estafas en Facebook e Instagram; la multa podría llegar al 6 % de sus ventas",
+   "paso": "La Comisión Europea concluyó de forma preliminar que Meta incumple la Ley de Servicios Digitales porque no evaluó ni redujo bien el riesgo de anuncios fraudulentos, como los que usan vídeos hechos con IA de famosos que supuestamente se hicieron ricos invirtiendo. Según Bruselas, millones de estos anuncios sumaron miles de millones de visualizaciones en la UE. Si la decisión se confirma, la multa podría llegar al 6 % de la facturación mundial anual de Meta. La empresa rechaza las conclusiones y dice que en el último año retiró más de 159 millones de anuncios de estafas. La acción de Meta cerró con una caída del 2,91 %, la peor entre las 7 Magníficas.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "Además del riesgo de multa, Meta podría tener que verificar mejor a los anunciantes, lo que encarece su negocio de publicidad en Europa."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una decisión preliminar y Meta puede negociar compromisos para evitar la multa: por ahora pesa sobre la acción, no sobre el índice."
+    ]
+   ],
+   "clave": "Todavía no hay multa, pero Europa vuelve a poner la lupa sobre la publicidad de Meta, su fuente casi única de ingresos.",
+   "fuente": [
+    "Comisión Europea",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
+   ]
+  },
+  {
+   "dia": "2026-12-03",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street cierra mixto: el Nasdaq sube un 0,34 % pese a la caída de Bitcoin, y Meta y Microsoft lideran las bajadas",
+   "paso": "El Nasdaq subió un 0,34 %, hasta 24.773,02 puntos, después de borrar una caída inicial del 0,7 %; el S&P 500 ganó un 0,06 % y el Dow Jones bajó un 0,20 %. Entre las 7 Magníficas, Meta cayó un 2,91 %, Microsoft un 1,98 %, Amazon un 1,41 %, Apple un 1,17 % y Nvidia un 0,76 %, mientras Alphabet y Tesla cerraron casi planas. Las empresas de ciberseguridad se dispararon (Palo Alto Networks, +14 %) y las ligadas a las criptomonedas se hundieron (Strategy, −15,5 %), tras el aviso de la NSA sobre el cifrado.",
+   "impacto": [
+    [
+     "META · MSFT · AMZN · AAPL",
+     "down",
+     "El dinero salió de las grandes tecnológicas hacia ciberseguridad y chips como AMD, que subió un 7 %."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Llegó a caer un 3,7 % durante la audiencia de Huang, pero recuperó casi todo y cerró en 150,57 $."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "El índice terminó en verde gracias a la tecnología fuera de las 7 Magníficas: el sector tecnológico del S&P 500 subió un 1,8 %."
+    ]
+   ],
+   "clave": "El mercado aguantó el golpe de Bitcoin y la audiencia de Huang, pero rotó fuera de las 7 Magníficas: el empleo de mañana decide el tono de cara a la Fed.",
+   "fuente": [
+    "TechFlow (Yahoo Finance)",
+    "https://www.techflowpost.com/en-US/newsletter/148158/us-stocks-close-dow-down-0-2-nasdaq-up-0-34-strategy-down-15"
+   ]
+  },
   {
    "dia": "2026-12-03",
    "cat": "USD",
@@ -2281,11 +2358,6 @@
   "https://247wallst.com/investing/2026/11/18/apple-is-the-only-magnificent-seven-stock-near-a-record/"
  ],
  "agenda": [
-  [
-   "2026-12-03",
-   "Junta anual de accionistas de Tesla",
-   "No incluye votación sobre la fusión con SpaceX; ISS y Glass Lewis piden votar contra la reelección de Denholm."
-  ],
   [
    "2026-12-04",
    "Informe de empleo de noviembre",
