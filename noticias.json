@@ -1,56 +1,122 @@
 {
- "actualizado": "3 dic 2026, 6:55 a. m.",
+ "actualizado": "3 dic 2026, 9:45 a. m.",
  "cinta": [
   [
+   "BITCOIN",
+   "51.275 $",
+   "−14,5 % en un día; mínimo en más de dos años",
+   "d"
+  ],
+  [
+   "ORO",
+   "3.780 $",
+   "+2,7 %; el dinero busca refugio",
+   "u"
+  ],
+  [
+   "S&P 500 FUT",
+   "−1,27 %",
+   "antes de abrir; Nasdaq −1,42 %",
+   "d"
+  ],
+  [
+   "SUBSIDIOS",
+   "181.000",
+   "peticiones semanales, mínimo en 58 años",
+   "u"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "5,01 %",
+   "mínimo del día: compras de refugio tras la caída de Bitcoin",
+   "d"
+  ],
+  [
    "DXY",
-   "104,88",
-   "nivel más alto desde marzo de 2025",
+   "104,90",
+   "tocó 105,10, máximo en 21 meses",
    "u"
   ],
   [
    "USDJPY",
-   "160,70",
-   "baja desde más de 161 antes de la llamada Katayama–Bessent",
+   "160,42",
+   "el yen sube antes de la llamada Katayama–Bessent",
    "d"
-  ],
-  [
-   "EURUSD",
-   "1,0832",
-   "nuevo mínimo del año",
-   "d"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "5,096 %",
-   "máximo de dos semanas",
-   "u"
-  ],
-  [
-   "ORO",
-   "3.663 $",
-   "+0,1 % en Asia; la apuesta por la Fed le pone techo",
-   "n"
-  ],
-  [
-   "BOJ",
-   "75 %",
-   "probabilidad de subida de tasas en Japón el 18 de diciembre",
-   "u"
   ],
   [
    "NVDA",
    "151,72 $",
    "−3,0 % el miércoles; Huang declara hoy en el Senado",
    "d"
-  ],
-  [
-   "DOW",
-   "51.257",
-   "+0,63 %; siete subidas seguidas",
-   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-03",
+   "cat": "USD",
+   "score": 8,
+   "principal": true,
+   "titulo": "Bitcoin se hunde un 14 % por el miedo a la computación cuántica y el dinero huye hacia el oro, los bonos y el yen",
+   "cifra": "−14,5 %",
+   "cifraTxt": "caída de Bitcoin en un día, hasta unos 51.275 $, su nivel más bajo en más de dos años",
+   "paso": "Bitcoin llegó a perder un 14,5 % el jueves, hasta unos 51.275 $, después de que la Agencia de Seguridad Nacional de EE. UU. (NSA) y grandes tecnológicas pidieran acelerar el cambio a sistemas de cifrado preparados para los ordenadores cuánticos. Los inversores reaccionaron saliendo del riesgo: los futuros del S&P 500 bajaban un 1,27 % y los del Nasdaq un 1,42 % antes de abrir, mientras el oro subía un 2,7 %, hasta unos 3.780 $. Según Bloomberg, el bono a 10 años de EE. UU. llegó a bajar hasta el 5,01 % y el yen y el franco suizo fueron las monedas más fuertes.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Cuando el miedo sube, el dinero busca refugio: el oro subía más de un 2 %, aunque sigue más de un 14 % abajo en el año."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "La misma preocupación por la seguridad y la IA golpea a la tecnología, justo el día en que Huang declara en el Senado."
+    ],
+    [
+     "USDJPY",
+     "down",
+     "El yen es moneda refugio: con miedo en los mercados y la llamada Katayama–Bessent, el par bajó a la zona de 160,4."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El dólar tocó 105,10, su máximo en 21 meses, pero la bajada de los bonos le quita algo de fuerza."
+    ]
+   ],
+   "clave": "Es una huida del riesgo, no un problema de la economía: si el miedo se calma tras la audiencia de Huang, el oro puede devolver parte de la subida; si sigue, la tecnología sufre más.",
+   "fuente": [
+    "Yahoo Finance (Investing.com)",
+    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-selloff-drives-haven-demand-124715312.html"
+   ]
+  },
+  {
+   "dia": "2026-12-03",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Las peticiones de subsidio por desempleo bajan a 181.000, su nivel más bajo en 58 años",
+   "paso": "Las nuevas peticiones de subsidio por desempleo en EE. UU. bajaron en 10.000, hasta 181.000, en la semana de Acción de Gracias, frente a las 195.000 que se esperaban. Es la cifra más baja en 58 años. Las personas que siguen cobrando el subsidio subieron en 44.000, hasta 1,73 millones, y la media de cuatro semanas bajó a 194.000. El dato llega un día antes del informe oficial de empleo de noviembre.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Casi nadie pierde su trabajo: la Fed tiene vía libre para subir tasas el 9 de diciembre, y eso sostiene al dólar."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Un mercado laboral fuerte le pone techo al oro, pero hoy pesa más el miedo por la caída de Bitcoin."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "El dato empuja al dólar, pero la llamada Japón–EE. UU. y la búsqueda de refugio frenan al par."
+    ]
+   ],
+   "clave": "Las semanas festivas dan datos ruidosos, pero el mensaje es claro: el empleo en EE. UU. sigue fuerte y la subida de la Fed la semana que viene está casi asegurada.",
+   "fuente": [
+    "Trading Economics",
+    "https://tradingeconomics.com/united-states/jobless-claims"
+   ]
+  },
   {
    "dia": "2026-12-03",
    "cat": "M7",
@@ -363,10 +429,7 @@
    "dia": "2026-12-02",
    "cat": "M7",
    "score": 8,
-   "principal": true,
    "titulo": "Huang admite ante el Congreso que algunos chips de Nvidia acabaron en China y la acción cae antes de abrir",
-   "cifra": "−2,5 %",
-   "cifraTxt": "caída de Nvidia antes de la apertura del miércoles, tras casi 12 horas de preguntas en la Cámara",
    "paso": "Jensen Huang pasó casi 12 horas respondiendo bajo juramento y a puerta cerrada a dos comités de la Cámara de Representantes. Según Gregory Meeks, el demócrata de mayor rango del Comité de Asuntos Exteriores, Huang reconoció por primera vez que algunos chips de Nvidia sí se desviaron a China, después de meses negándolo. Los legisladores se quejaron de que respondió muchas veces «no lo recuerdo», por ejemplo sobre cuántos chips vendió a Megaspeed. Según Bloomberg, Nvidia bajaba un 2,5 % antes de la apertura del miércoles.",
    "impacto": [
     [
