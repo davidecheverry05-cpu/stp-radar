@@ -1,5 +1,5 @@
 {
- "actualizado": "3 dic 2026, 9:45 a. m.",
+ "actualizado": "3 dic 2026, 12:50 p. m.",
  "cinta": [
   [
    "BITCOIN",
@@ -9,15 +9,15 @@
   ],
   [
    "ORO",
-   "3.780 $",
-   "+2,7 %; el dinero busca refugio",
+   "3.788 $",
+   "+2,9 %; el dinero busca refugio",
    "u"
   ],
   [
-   "S&P 500 FUT",
-   "−1,27 %",
-   "antes de abrir; Nasdaq −1,42 %",
-   "d"
+   "ISM SERVICIOS",
+   "55,8",
+   "noviembre; se esperaba 54,5",
+   "u"
   ],
   [
    "SUBSIDIOS",
@@ -27,9 +27,9 @@
   ],
   [
    "BONO 10 AÑOS",
-   "5,01 %",
-   "mínimo del día: compras de refugio tras la caída de Bitcoin",
-   "d"
+   "5,06 %",
+   "sigue por encima del 5 %",
+   "n"
   ],
   [
    "DXY",
@@ -40,17 +40,99 @@
   [
    "USDJPY",
    "160,42",
-   "el yen sube antes de la llamada Katayama–Bessent",
+   "Japón y EE. UU. acuerdan coordinarse «con urgencia»",
    "d"
   ],
   [
    "NVDA",
-   "151,72 $",
-   "−3,0 % el miércoles; Huang declara hoy en el Senado",
-   "d"
+   "151,36 $",
+   "casi plana durante la audiencia de Huang en el Senado",
+   "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-03",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Japón y EE. UU. acuerdan coordinarse «con urgencia» para frenar la caída del yen",
+   "paso": "Tras su reunión en línea de este jueves, la ministra de Finanzas de Japón, Satsuki Katayama, dijo que acordó con el secretario del Tesoro de EE. UU., Scott Bessent, coordinarse de cerca y con sentido de urgencia en el mercado de divisas, y que los dos países coinciden en su visión sobre los movimientos del yen. Avisó que Japón tomará medidas contundentes contra movimientos rápidos y de un solo lado que no reflejen la economía. No anunció ninguna compra de yenes. Antes de la reunión, el dólar ya había bajado a la zona de 160,4 yenes, desde el máximo de 161,48 del miércoles.",
+   "impacto": [
+    [
+     "USDJPY",
+     "down",
+     "Con el respaldo explícito de EE. UU., cada nueva subida del par hacia 161–163 corre más riesgo de chocar con una compra conjunta de yenes."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El dólar sigue fuerte frente al euro y la libra; el freno es solo frente al yen."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Si Japón y EE. UU. llegan a intervenir y el dólar cae, el oro podría ganar algo más de aire."
+    ]
+   ],
+   "clave": "Es una advertencia, no una intervención: mientras la Fed suba tasas el par seguirá presionado al alza, pero ya no conviene perseguirlo por encima de 161.",
+   "fuente": [
+    "FXStreet",
+    "https://www.fxstreet.es/news/japon-katayama-apunta-a-medidas-contundentes-en-el-mercado-de-divisas-tras-conversaciones-con-bessent-202612031457"
+   ]
+  },
+  {
+   "dia": "2026-12-03",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El sector servicios de EE. UU. crece más de lo esperado y los pedidos nuevos se disparan",
+   "paso": "El índice ISM de servicios subió en noviembre a 55,8, desde 54,5 en octubre, cuando se esperaba que se quedara igual. Los pedidos nuevos saltaron a 61,9 desde 55,9. El índice de precios pagados bajó a 68,5 desde 73,0: sigue alto, pero es la primera vez en cinco meses que queda por debajo de 70. El empleo en servicios, en cambio, cayó a 48,9 y entra en contracción por primera vez en tres meses.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Una economía que acelera le da a la Fed motivos para subir tasas el 9 de diciembre y quizá en enero: apoyo para el dólar."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Más crecimiento le pone techo al oro, pero que los precios pagados bajen de 70 calma algo el miedo a la inflación."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Buenas ventas para las empresas, pero tasas más altas por más tiempo pesan sobre las tecnológicas."
+    ]
+   ],
+   "clave": "Los servicios van fuertes y los precios se enfrían un poco, pero el empleo flojea: el informe oficial de empleo del viernes decide el tono.",
+   "fuente": [
+    "CME Group (Econoday)",
+    "https://www.cmegroup.com/education/events/econoday/682820"
+   ]
+  },
+  {
+   "dia": "2026-12-03",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Huang admite en el Senado que hay contrabando de chips de Nvidia y Warren le acusa de mentir",
+   "paso": "En su audiencia pública ante el Comité Bancario del Senado, Jensen Huang dijo que, lamentablemente, cree que se están contrabandeando ordenadores con chips de Nvidia, y lo atribuyó a «fugas» en la cadena de suministro. Negó haber mentido antes, cuando dijo que los chips no se desviaban a China, y aseguró que la investigación interna de la empresa no encontró pruebas de desvío. La senadora Elizabeth Warren le acusó de mentir al público y a los inversores. Huang explicó que Nvidia ya tiene un equipo de inteligencia interno con exagentes del Gobierno. La acción, que caía un 3,3 % antes de abrir, cotizaba cerca de 151,36 $ a media sesión, casi igual que el cierre del miércoles.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "La audiencia no trajo sorpresas peores de lo esperado y la acción recuperó la caída previa, pero las acusaciones dan argumentos para reglas de exportación más duras."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Nvidia es la empresa con más peso del índice: que se estabilice ayuda a que la tecnología no caiga más en un día de miedo por Bitcoin."
+    ]
+   ],
+   "clave": "Lo peor de la semana de audiencias ya pasó sin un golpe nuevo: el próximo riesgo para NVDA es su informe trimestral (10-Q), que debe presentar antes del 4 de diciembre.",
+   "fuente": [
+    "USA Today",
+    "https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-nvidia-senate-hearing-appearance-updates--live/93015935007/"
+   ]
+  },
   {
    "dia": "2026-12-03",
    "cat": "USD",
@@ -2201,28 +2283,18 @@
  "agenda": [
   [
    "2026-12-03",
-   "Reunión Katayama–Bessent",
-   "Japón y EE. UU. hablan en línea sobre la caída del yen (9 a. m. de Nueva York). Riesgo de intervención en el USDJPY."
-  ],
-  [
-   "2026-12-03",
-   "Índice ISM de servicios",
-   "Dato de noviembre del sector servicios de EE. UU.: puede mover las apuestas sobre la Fed."
-  ],
-  [
-   "2026-12-03",
    "Junta anual de accionistas de Tesla",
    "No incluye votación sobre la fusión con SpaceX; ISS y Glass Lewis piden votar contra la reelección de Denholm."
-  ],
-  [
-   "2026-12-03",
-   "Jensen Huang declara ante el Senado",
-   "Comité Bancario, audiencia pública y en directo: control de exportaciones de chips a China. Puede mover a NVDA."
   ],
   [
    "2026-12-04",
    "Informe de empleo de noviembre",
    "Se esperan unos 90.000 empleos y paro en el 4,1 %. Un dato fuerte apoyaría otra subida de la Fed en enero; uno flojo ayudaría al oro."
+  ],
+  [
+   "2026-12-04",
+   "Plazo del informe trimestral de Nvidia",
+   "Último día para presentar su 10-Q ante la SEC, retrasado por una revisión de riesgos."
   ],
   [
    "2026-12-08",
@@ -2232,7 +2304,7 @@
   [
    "2026-12-09",
    "Decisión de tasas de la Fed",
-   "Reunión 8–9 de diciembre. El mercado da un 98,6 % de probabilidad a una subida de 0,25 %."
+   "Reunión 8–9 de diciembre. El mercado da cerca de un 91 % a una subida de 0,25 % y el resto a una de 0,50 %."
   ],
   [
    "2026-12-10",
