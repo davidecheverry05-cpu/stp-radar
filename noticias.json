@@ -2467,5 +2467,30 @@
    "Los nuevos aranceles de hasta el 20 % no entrarían en vigor antes de enero."
   ]
  ],
- "cola": []
+ "cola": [
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Tesla y SpaceX quieren anunciar su fusión antes de Navidad, según CNBC",
+   "paso": "Según David Faber, de CNBC, Tesla y SpaceX están en negociaciones «intensas» y buscan anunciar antes de Navidad una fusión pagada solo con acciones. Todavía no hay nada firmado. CNBC calcula que SpaceX vale unos 1,9 billones de dólares y Tesla unos 1,7 billones, así que la empresa combinada valdría unos 3,6 billones: sería la mayor fusión de la historia. El jueves, Tesla cerró en 424,76 $ (+0,04 %) y SpaceX en 138,74 $ (−0,81 %).",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Una fecha cercana para el anuncio mantiene viva la apuesta por una prima en el canje, que es lo que ha empujado a la acción en las últimas semanas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Una fusión de este tamaño cambiaría el peso de Tesla en los índices, pero mientras no haya acuerdo firmado no cambia nada."
+    ]
+   ],
+   "clave": "Ya hay fecha que vigilar: si el anuncio llega antes de Navidad, la cifra del canje decidirá si TSLA sube más o devuelve lo ganado.",
+   "fuente": [
+    "Unusual Whales (CNBC)",
+    "https://unusualwhales.com/news/tesla-spacex-merger-christmas-announcement-cnbc"
+   ]
+  }
+ ]
 }
