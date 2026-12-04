@@ -1,56 +1,175 @@
 {
- "actualizado": "3 dic 2026, 9:47 p. m.",
+ "actualizado": "4 dic 2026, 9:45 a. m.",
  "cinta": [
   [
+   "EMPLEO",
+   "−6.000",
+   "noviembre; se esperaban unos 90.000",
+   "d"
+  ],
+  [
+   "PARO",
+   "4,0 %",
+   "baja desde 4,1 % porque menos gente busca trabajo",
+   "n"
+  ],
+  [
    "DXY",
-   "105,11",
-   "máximo desde marzo de 2025; +1,1 % en la semana",
-   "u"
+   "104,70",
+   "−0,33 % tras el dato de empleo",
+   "d"
+  ],
+  [
+   "BONO 2 AÑOS",
+   "4,80 %",
+   "baja desde 4,88 %: menos apuestas por más subidas",
+   "d"
   ],
   [
    "BONO 10 AÑOS",
-   "5,10 %",
-   "casi +0,17 % en la semana",
-   "u"
-  ],
-  [
-   "GBPUSD",
-   "1,2950",
-   "mínimo en 20 meses; pierde el nivel de 1,30",
+   "5,04 %",
+   "baja desde 5,07 % antes del dato",
    "d"
-  ],
-  [
-   "BITCOIN",
-   "52.358 $",
-   "−2,5 % más en Asia; mínimo en dos años",
-   "d"
-  ],
-  [
-   "USDJPY",
-   "161,00",
-   "sigue en zona de intervención antes del empleo",
-   "u"
   ],
   [
    "ORO",
-   "3.766 $",
-   "+2,4 % al cierre del jueves; el dinero busca refugio",
+   "3.700 $",
+   "recupera desde 3.637 $ tras el empleo",
    "u"
   ],
   [
-   "NASDAQ",
-   "24.773",
-   "+0,34 %; remontó una caída inicial del 0,7 %",
-   "u"
+   "NASDAQ 100",
+   "−1,4 %",
+   "futuros tras el dato; llegaron a caer un 2,6 %",
+   "d"
   ],
   [
-   "SUBSIDIOS",
-   "181.000",
-   "peticiones semanales, mínimo en 58 años",
-   "u"
+   "NVDA",
+   "−6,8 %",
+   "antes de abrir, por el posible retraso de su 10-Q",
+   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Tesla y SpaceX quieren anunciar su fusión antes de Navidad, según CNBC",
+   "paso": "Según David Faber, de CNBC, Tesla y SpaceX están en negociaciones «intensas» y buscan anunciar antes de Navidad una fusión pagada solo con acciones. Todavía no hay nada firmado. CNBC calcula que SpaceX vale unos 1,9 billones de dólares y Tesla unos 1,7 billones, así que la empresa combinada valdría unos 3,6 billones: sería la mayor fusión de la historia. El jueves, Tesla cerró en 424,76 $ (+0,04 %) y SpaceX en 138,74 $ (−0,81 %).",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Una fecha cercana para el anuncio mantiene viva la apuesta por una prima en el canje, que es lo que ha empujado a la acción en las últimas semanas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Una fusión de este tamaño cambiaría el peso de Tesla en los índices, pero mientras no haya acuerdo firmado no cambia nada."
+    ]
+   ],
+   "clave": "Ya hay fecha que vigilar: si el anuncio llega antes de Navidad, la cifra del canje decidirá si TSLA sube más o devuelve lo ganado.",
+   "fuente": [
+    "Unusual Whales (CNBC)",
+    "https://unusualwhales.com/news/tesla-spacex-merger-christmas-announcement-cnbc"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "USD",
+   "score": 9,
+   "principal": true,
+   "titulo": "EE. UU. pierde 6.000 empleos en noviembre cuando se esperaba que ganara 90.000, y el dólar cae",
+   "cifra": "−6.000",
+   "cifraTxt": "empleos perdidos en noviembre, frente a unos 90.000 nuevos que esperaba el mercado",
+   "paso": "Según la oficina de estadísticas laborales (BLS), la economía de EE. UU. perdió 6.000 empleos en noviembre, muy por debajo de los 86.000–90.000 que se esperaban. Además, septiembre y octubre se revisaron a la baja en 78.000 empleos en total: octubre queda en 144.000 y septiembre en solo 3.000. El paro bajó al 4,0 % desde el 4,1 %, pero sobre todo porque 178.000 personas dejaron de buscar trabajo. Los sueldos subieron un 0,2 % en el mes, menos del 0,3 % previsto, y un 3,0 % en el año.",
+   "impacto": [
+    [
+     "DXY",
+     "down",
+     "Menos empleo quita motivos a la Fed para seguir subiendo tasas en 2027: el índice bajó de 105,17 a 104,70 justo después del dato."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Con el dólar y los bonos pagando menos, el oro recuperó terreno: pasó de unos 3.637 $ a 3.700 $ tras el dato."
+    ],
+    [
+     "USDJPY",
+     "down",
+     "La rentabilidad del bono a 2 años bajó de 4,88 % a cerca de 4,80 %: si los bonos de EE. UU. pagan menos, el yen tiene algo de aire."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Tasas algo más bajas ayudan a la tecnología, pero hoy pesa más la venta de acciones de IA: los futuros del Nasdaq 100 seguían cayendo un 1,4 %."
+    ]
+   ],
+   "clave": "La subida de la Fed del 9 de diciembre sigue casi segura (cerca de un 95 % para 0,25 %), pero el mercado ya duda de que haya más subidas en 2027: menos fuerza para el dólar.",
+   "fuente": [
+    "FXStreet",
+    "https://www.fxstreet.com/news/us-nonfarm-payrolls-expected-to-rise-in-november-202612040930"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Las ventas de OpenAI se frenan y arrastran a Nvidia, Microsoft y Amazon antes de abrir",
+   "paso": "Según The Wall Street Journal, OpenAI cerró noviembre con unos ingresos anualizados de 50.000 millones de dólares, casi lo mismo que hace dos meses y cerca de un 20 % por debajo de su objetivo interno para el trimestre. La causa principal sería la débil acogida de su último modelo, GPT-6.2. Como OpenAI es uno de los mayores compradores de computación para IA, sus proveedores cayeron antes de abrir: CoreWeave un 7,5 %, AMD un 5,7 % y Nvidia un 4 %; Microsoft y Amazon, socios e inversores de OpenAI, bajaban cerca de un 1,6 %. Los futuros del Nasdaq 100 llegaron a caer un 2,6 %.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Si su gran cliente vende menos de lo previsto, el mercado duda de que pueda pagar todos los chips que ha comprometido (unos 750.000 millones de dólares hasta 2030)."
+    ],
+    [
+     "MSFT",
+     "down",
+     "Es el socio más expuesto: según el informe, ingresa 24.100 millones de dólares al año por sus acuerdos con OpenAI."
+    ],
+    [
+     "AMZN",
+     "down",
+     "OpenAI se comprometió a comprar mucha computación en AWS: un OpenAI más débil pone en duda parte de esos ingresos."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "La duda vuelve a ser si el gasto gigante en IA se convertirá en ventas: los chips y la nube lideran las caídas."
+    ]
+   ],
+   "clave": "Es el primer aviso serio de que la demanda de IA puede frenarse: mientras no haya datos que lo desmientan, Nvidia y los socios de OpenAI seguirán bajo presión.",
+   "fuente": [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Nvidia cae cerca de un 7 % antes de abrir por un posible retraso de su informe trimestral",
+   "paso": "Un periodista de Semafor publicó, citando fuentes, que Nvidia retrasará su informe trimestral (10-Q) a la SEC, que vence justo hoy, 4 de diciembre. No se conoce el motivo y la empresa no lo ha explicado. Con un aviso de presentación tardía, Nvidia tendría cinco días más, hasta el 9 de diciembre. Normalmente presenta el 10-Q el mismo día de sus resultados. La acción llegó a caer un 6,8 % antes de la apertura, sumando el golpe a las dudas por OpenAI y a la audiencia de Huang en el Senado.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Un retraso sin explicación hace temer que haya algo pendiente de revisar en sus cuentas o en sus riesgos legales, en plena polémica por los chips en China."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: su caída es la mayor razón de que el Nasdaq abra en rojo."
+    ]
+   ],
+   "clave": "Un retraso no significa que haya un problema, pero hasta que Nvidia explique el motivo o presente el 10-Q (plazo extra hasta el 9 de diciembre), la acción seguirá frágil.",
+   "fuente": [
+    "MarketScreener (Reuters)",
+    "https://www.marketscreener.com/news/nasdaq-set-for-lower-open-as-nvidia-falls-on-report-of-delayed-quarterly-filing-ce7851d2dd8dff20"
+   ]
+  },
   {
    "dia": "2026-12-03",
    "cat": "USD",
@@ -267,10 +386,7 @@
    "dia": "2026-12-03",
    "cat": "USD",
    "score": 8,
-   "principal": true,
    "titulo": "Bitcoin se hunde un 14 % por el miedo a la computación cuántica y el dinero huye hacia el oro, los bonos y el yen",
-   "cifra": "−14,5 %",
-   "cifraTxt": "caída de Bitcoin en un día, hasta unos 51.275 $, su nivel más bajo en más de dos años",
    "paso": "Bitcoin llegó a perder un 14,5 % el jueves, hasta unos 51.275 $, después de que la Agencia de Seguridad Nacional de EE. UU. (NSA) y grandes tecnológicas pidieran acelerar el cambio a sistemas de cifrado preparados para los ordenadores cuánticos. Los inversores reaccionaron saliendo del riesgo: los futuros del S&P 500 bajaban un 1,27 % y los del Nasdaq un 1,42 % antes de abrir, mientras el oro subía un 2,7 %, hasta unos 3.780 $. Según Bloomberg, el bono a 10 años de EE. UU. llegó a bajar hasta el 5,01 % y el yen y el franco suizo fueron las monedas más fuertes.",
    "impacto": [
     [
@@ -1987,25 +2103,6 @@
    ]
   },
   {
-   "dia": "2026-11-26",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Trump insiste en que Jensen Huang no es un riesgo y no descarta que EE. UU. compre parte de Nvidia",
-   "paso": "En Mar-a-Lago, Trump dijo que tiene «mucha información» de que Jensen Huang no es una amenaza para la seguridad, aunque el Departamento de Justicia no confirma haber hecho una investigación completa. Contó que su Gobierno presionó en privado para que la junta lo restituyera y que Huang llama a su regreso su «segundo mandato». En una entrevista con el New York Post, también dijo que pensó en que el Estado tome una participación en Nvidia, como hizo con cerca del 10 % de Intel, y que «probablemente no es tarde».",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "El apoyo de la Casa Blanca protege a Huang, pero la idea de que el Estado entre en su capital y las críticas del Congreso suman incertidumbre política a la acción."
-    ]
-   ],
-   "clave": "Nvidia depende cada vez más de la política: la participación estatal no es un plan oficial, pero vigílala junto a las citas de Huang con el Congreso del 1 y el 3 de diciembre.",
-   "fuente": [
-    "Decrypt",
-    "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake"
-   ]
-  },
-  {
    "dia": "2026-11-27",
    "cat": "M7",
    "score": 8,
@@ -2080,49 +2177,6 @@
    "fuente": [
     "Yahoo Finance (Reuters)",
     "https://finance.yahoo.com/economy/articles/us-goods-trade-deficit-widens-134408602.html"
-   ]
-  },
-  {
-   "dia": "2026-11-26",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Apple ya envía el 57 % de los móviles de EE. UU. mientras el mercado cae un 9 %",
-   "paso": "Según Counterpoint Research, los envíos de teléfonos en EE. UU. bajaron un 9 % en el tercer trimestre de 2026 frente a hace un año, porque la memoria más cara golpeó a los Android baratos. Apple fue la única gran marca que no redujo sus envíos y su cuota subió del 50 % al 57 %. Samsung quedó en el 25 %, Motorola cayó al 8 % y Google bajó al 6 % pese al lanzamiento del Pixel 11.",
-   "impacto": [
-    [
-     "AAPL",
-     "up",
-     "Gana cuota mientras sus rivales sufren: muestra que puede cobrar más sin perder clientes."
-    ],
-    [
-     "GOOGL",
-     "neu",
-     "Sus Pixel pierden algo de terreno, pero los móviles son una parte pequeña de su negocio."
-    ]
-   ],
-   "clave": "La crisis de la memoria castiga a los móviles baratos y refuerza a Apple, aunque Counterpoint espera un cuarto trimestre flojo para todo el sector.",
-   "fuente": [
-    "Counterpoint Research",
-    "https://counterpointresearch.com/en/insights/us-smartphone-shipments-fell-9-percent-yoy-as-memory-costs-squeeze-android"
-   ]
-  },
-  {
-   "dia": "2026-11-26",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "El Pentágono habría estudiado usar una ley de tiempos de guerra para presionar a Nvidia",
-   "paso": "Según The Washington Post, que cita a tres fuentes anónimas, altos cargos del Pentágono, entre ellos Pete Hegseth y su número dos Steve Feinberg, hablaron de usar la Ley de Producción para la Defensa de 1950 para presionar a la junta de Nvidia y que devolviera el cargo de CEO a Jensen Huang. El Pentágono niega que esa propuesta existiera y Nvidia no quiso comentar. Huang dejó el cargo el 12 de noviembre y la junta lo restituyó el 23.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "No cambia el negocio, pero refuerza las dudas sobre la independencia de su junta, justo lo que preocupa a S&P en su revisión de la nota de crédito."
-    ]
-   ],
-   "clave": "Es una información negada por el Pentágono: pesa más como ruido de gobierno corporativo que como cambio real para la empresa.",
-   "fuente": [
-    "Pollar (The Washington Post)",
-    "https://pollar.news/en/event/nvidia-pentagons-cold-war-law"
    ]
   },
   {
@@ -2206,165 +2260,6 @@
     "FXStreet",
     "https://www.fxstreet.com/news/forex-today-us-dollar-struggles-to-find-demand-after-thanksgiving-gold-extends-rebound-202611270737"
    ]
-  },
-  {
-   "dia": "2026-11-26",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La inflación de Tokio sale más baja de lo esperado y el yen apenas se mueve",
-   "paso": "En noviembre, la inflación subyacente de Tokio (sin alimentos frescos) subió al 2,9 % anual desde el 2,6 %, pero quedó por debajo del 3,0 % previsto. La medida que además quita la energía bajó al 2,3 % (2,4 % en octubre), lejos del 3,0 % esperado. Horas antes, Naoki Tamura, del Banco de Japón, había pedido acelerar las subidas de tasas si la inflación se desvía al alza. El USDJPY casi no reaccionó: quedó en 159,28.",
-   "impacto": [
-    [
-     "USDJPY",
-     "neu",
-     "Una inflación menor de lo previsto le quita algo de urgencia a la subida del Banco de Japón del 18 de diciembre, y eso no ayuda al yen."
-    ],
-    [
-     "DXY",
-     "neu",
-     "El yen pesa en el índice del dólar: mientras Japón no suba tasas con más fuerza, el dólar mantiene su ventaja frente al yen."
-    ]
-   ],
-   "clave": "La subida del Banco de Japón en diciembre sigue siendo lo esperado, pero este dato no la refuerza: el USDJPY sigue cerca de 160, la zona de riesgo de intervención.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/breaking-japans-tokyo-cpi-inflation-climbs-28-in-november-202611262331"
-   ]
-  },
-  {
-   "dia": "2026-11-26",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "China rechaza los nuevos aranceles de EE. UU. y se guarda el derecho a responder",
-   "paso": "El Ministerio de Comercio de China dijo que se opone con firmeza a los aranceles propuestos por EE. UU.: hasta 20 % para China, que podrían llegar al 40 % si fallan las negociaciones. Avisó que se reserva el derecho a tomar «medidas necesarias», pero no anunció ninguna represalia concreta. Al mismo tiempo, pidió acelerar el acuerdo de rebajas mutuas de aranceles y mantener la tregua comercial, y dijo que los equipos de ambos países siguen en contacto.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "neu",
-     "Sin represalias concretas por ahora, el golpe es limitado; si China responde con medidas, las tecnológicas que fabrican o venden allí sufrirían."
-    ],
-    [
-     "AAPL · TSLA",
-     "neu",
-     "Fabrican y venden mucho en China: son de las más expuestas si la disputa crece."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Una guerra comercial más dura puede subir la inflación en EE. UU. (apoyo al dólar), pero también frenar el crecimiento."
-    ]
-   ],
-   "clave": "China protesta, pero sin romper la tregua: el riesgo real llega si las negociaciones fallan y el arancel sube al 40 %. Vigila el 5 de enero.",
-   "fuente": [
-    "MLQ.ai (Xinhua)",
-    "https://mlq.ai/news/china-rejects-new-20-us-tariff-plan-reserves-right-to-respond/"
-   ]
-  },
-  {
-   "dia": "2026-11-26",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Las actas del BCE apuntan a otra subida de tasas en Europa y el euro sube un poco",
-   "paso": "Las actas de la reunión de octubre del Banco Central Europeo muestran que muchos de sus miembros podrían haber apoyado ya entonces una subida de tasas, y que ven probable subir de nuevo salvo que la inflación mejore mucho. Eso refuerza la apuesta por una subida en diciembre. Con poco volumen por Acción de Gracias, el EURUSD subía un 0,10 %, hasta 1,0986, y el índice del dólar (DXY) rondaba 103,68, por debajo del máximo de 20 meses (104,59) que tocó esta semana.",
-   "impacto": [
-    [
-     "EURUSD",
-     "up",
-     "Si el BCE también sube tasas, el euro paga más y frena su caída frente al dólar."
-    ],
-    [
-     "DXY",
-     "neu",
-     "La Fed sigue casi segura de subir en diciembre: el dólar mantiene su ventaja, pero la diferencia con Europa ya no crece tanto."
-    ]
-   ],
-   "clave": "No solo la Fed sube tasas: si el BCE la acompaña el 17 de diciembre, el euro tiene un apoyo para no seguir cayendo.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/euro-ticks-higher-as-ecb-minutes-reveal-appetite-for-further-tightening-202611261440"
-   ]
-  },
-  {
-   "dia": "2026-11-26",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Nvidia frena la venta de sus servidores a cuatro países del sudeste asiático",
-   "paso": "Según el Financial Times, Nvidia ordenó a los fabricantes que montan sus servidores, como Dell y Supermicro, que no envíen pedidos a Malasia, Singapur, Tailandia e Indonesia. Responde a una nueva regla de EE. UU., vigente desde el 19 de noviembre, que exige licencia para vender chips avanzados de IA a esos países, usados por empresas chinas para saltarse las restricciones. No se sabe si el freno es temporal. La filial de Nvidia en Singapur facturó 104.000 millones de dólares en 2025, un 72 % más que en 2024.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Si los envíos a la región siguen frenados, parte de sus ventas puede retrasarse; la acción reaccionará el viernes, con media sesión."
-    ],
-    [
-     "MSFT · AMZN · GOOGL",
-     "neu",
-     "Las empresas con sede en EE. UU. quedan exentas si el vendedor informa de la venta: sus centros de datos en la región corren menos riesgo."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Es otra duda para los chips justo cuando el sector intenta rebotar."
-    ]
-   ],
-   "clave": "El problema no es la demanda sino los permisos: vigila si Nvidia aclara cuándo vuelve a enviar y cómo abre la acción el viernes.",
-   "fuente": [
-    "Stock Analysis (Financial Times)",
-    "https://stockanalysis.com/news/nvidia-halts-server-shipments-southeast-asia/"
-   ]
-  },
-  {
-   "dia": "2026-11-26",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El dólar se toma un respiro en Acción de Gracias, cerca de sus máximos del año",
-   "paso": "Con Wall Street cerrado, el índice del dólar (DXY) tocó un mínimo de una semana durante la noche y el jueves por la mañana rondaba 103,45. El euro se mantenía cerca de 1,0970 y el USDJPY en torno a 159,15, justo por debajo de 160, la zona donde Japón podría intervenir. Tras el PCE, el mercado sigue dando por hecha una subida de 0,25 % de la Fed el 9 de diciembre y otra en enero, pero las rentabilidades de los bonos bajaron y la probabilidad de una tercera subida cayó a cerca de una de cada tres (era 50 % el martes).",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "La inflación alta sostiene al dólar, pero no subió con el dato: puede ser señal de que su subida se cansa. El soporte clave está en 103,23."
-    ],
-    [
-     "EURUSD",
-     "neu",
-     "El euro se estabiliza cerca de 1,097 tras su mínimo de 1,0881: parece una pausa, no un cambio de tendencia."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "El riesgo de que Japón intervenga y un Banco de Japón más duro frenan al par cerca de 160."
-    ]
-   ],
-   "clave": "Con poco volumen por el festivo, cualquier titular puede mover mucho al dólar: vigila el soporte de 103,23 en el DXY.",
-   "fuente": [
-    "DailyForex",
-    "https://www.dailyforex.com/forex-news/2026/11/forex-today-26-november-2026/252208"
-   ]
-  },
-  {
-   "dia": "2026-11-26",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Asia rebota tras el susto: el Nikkei sube un 1,6 % y Corea un 1,9 %",
-   "paso": "En la mañana del jueves en Asia, el Nikkei japonés subía un 1,6 % y el principal índice de Corea del Sur un 1,9 %, tras las fuertes caídas del miércoles, según Reuters. Los futuros del S&P 500 ganaban un 0,5 % y los del Nasdaq un 0,4 %, aunque Wall Street estará cerrado el jueves por Acción de Gracias. Aun así, en noviembre la bolsa de Corea pierde un 16 % y la de Taiwán un 15 %.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Los futuros en verde apuntan a que el rebote de la tarde del miércoles podría seguir el viernes."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Sus proveedores en Corea y Taiwán respiran, pero el aviso de S&P sobre su nota de crédito sigue pesando."
-    ]
-   ],
-   "clave": "Es un respiro en un mes muy malo para los chips de Asia: el viernes, con media sesión y poco volumen, cualquier movimiento puede exagerarse.",
-   "fuente": [
-    "PiQ Markets (Reuters)",
-    "https://piqmarkets.com/story/asian-shares-rise-nvidia-rating-watch-and-new-us-tariffs-weigh"
-   ]
   }
  ],
  "mag": [
@@ -2412,16 +2307,6 @@
  ],
  "agenda": [
   [
-   "2026-12-04",
-   "Informe de empleo de noviembre",
-   "Se esperan unos 90.000 empleos y paro en el 4,1 %. Un dato fuerte apoyaría otra subida de la Fed en enero; uno flojo ayudaría al oro."
-  ],
-  [
-   "2026-12-04",
-   "Plazo del informe trimestral de Nvidia",
-   "Último día para presentar su 10-Q ante la SEC, retrasado por una revisión de riesgos."
-  ],
-  [
    "2026-12-08",
    "Junta anual de Microsoft",
    "11:30 a. m. de Nueva York, un día antes de la decisión de la Fed."
@@ -2429,7 +2314,12 @@
   [
    "2026-12-09",
    "Decisión de tasas de la Fed",
-   "Reunión 8–9 de diciembre. El mercado da cerca de un 91 % a una subida de 0,25 % y el resto a una de 0,50 %."
+   "Reunión 8–9 de diciembre. Tras el empleo, el mercado da cerca de un 95 % a una subida de 0,25 % y un 5 % a una de 0,50 %."
+  ],
+  [
+   "2026-12-09",
+   "Plazo extra del informe trimestral de Nvidia",
+   "Si presenta el aviso de retraso, tiene hasta este día para entregar su 10-Q a la SEC."
   ],
   [
    "2026-12-10",
@@ -2467,30 +2357,5 @@
    "Los nuevos aranceles de hasta el 20 % no entrarían en vigor antes de enero."
   ]
  ],
- "cola": [
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Tesla y SpaceX quieren anunciar su fusión antes de Navidad, según CNBC",
-   "paso": "Según David Faber, de CNBC, Tesla y SpaceX están en negociaciones «intensas» y buscan anunciar antes de Navidad una fusión pagada solo con acciones. Todavía no hay nada firmado. CNBC calcula que SpaceX vale unos 1,9 billones de dólares y Tesla unos 1,7 billones, así que la empresa combinada valdría unos 3,6 billones: sería la mayor fusión de la historia. El jueves, Tesla cerró en 424,76 $ (+0,04 %) y SpaceX en 138,74 $ (−0,81 %).",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Una fecha cercana para el anuncio mantiene viva la apuesta por una prima en el canje, que es lo que ha empujado a la acción en las últimas semanas."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Una fusión de este tamaño cambiaría el peso de Tesla en los índices, pero mientras no haya acuerdo firmado no cambia nada."
-    ]
-   ],
-   "clave": "Ya hay fecha que vigilar: si el anuncio llega antes de Navidad, la cifra del canje decidirá si TSLA sube más o devuelve lo ganado.",
-   "fuente": [
-    "Unusual Whales (CNBC)",
-    "https://unusualwhales.com/news/tesla-spacex-merger-christmas-announcement-cnbc"
-   ]
-  }
- ]
+ "cola": []
 }
