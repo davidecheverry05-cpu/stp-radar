@@ -1,5 +1,5 @@
 {
- "actualizado": "4 dic 2026, 9:45 a. m.",
+ "actualizado": "4 dic 2026, 3:50 p. m.",
  "cinta": [
   [
    "EMPLEO",
@@ -15,42 +15,143 @@
   ],
   [
    "DXY",
-   "104,70",
-   "−0,33 % tras el dato de empleo",
+   "104,86",
+   "−0,22 %; por la mañana tocó 105,16, máximo en 21 meses",
    "d"
   ],
   [
-   "BONO 2 AÑOS",
-   "4,80 %",
-   "baja desde 4,88 %: menos apuestas por más subidas",
+   "EURUSD",
+   "1,0834",
+   "+0,16 %; corta siete días seguidos de caídas",
+   "u"
+  ],
+  [
+   "USDJPY",
+   "160,64",
+   "−0,14 % con bonos y petróleo a la baja",
    "d"
   ],
   [
    "BONO 10 AÑOS",
-   "5,04 %",
-   "baja desde 5,07 % antes del dato",
+   "5,01 %",
+   "baja desde 5,08 % tras el empleo",
    "d"
   ],
   [
-   "ORO",
-   "3.700 $",
-   "recupera desde 3.637 $ tras el empleo",
+   "FED 9 DIC",
+   "100 %",
+   "probabilidad de subida de 0,25 % según los futuros",
    "u"
   ],
   [
-   "NASDAQ 100",
-   "−1,4 %",
-   "futuros tras el dato; llegaron a caer un 2,6 %",
-   "d"
-  ],
-  [
-   "NVDA",
-   "−6,8 %",
-   "antes de abrir, por el posible retraso de su 10-Q",
+   "NASDAQ",
+   "−2,19 %",
+   "a las 3:42 p. m. de Nueva York; la IA lidera la caída",
    "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-04",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Pese al mal dato de empleo, el mercado sigue esperando unas tres subidas de la Fed hasta junio de 2027",
+   "paso": "Tras conocerse que EE. UU. perdió 6.000 empleos en noviembre, la rentabilidad del bono a 10 años bajó a cerca del 5,01 %, desde el 5,08 % del jueves, y la del bono a 2 años al 4,82 %, desde el 4,86 %. Aun así, los futuros siguen dando un 100 % a una subida de 0,25 % el 9 de diciembre. Según esos mismos contratos, la tasa media llegaría al 4,63 % en junio de 2027, frente al 3,89 % actual: unas tres subidas de 0,25 %, la primera el miércoles. Lo que el mercado recortó fueron las apuestas por una subida grande, de 0,50 %, y por más subidas en 2027.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "El dólar bajó un 0,22 %, hasta 104,86, tras tocar 105,16 por la mañana: el empleo flojo le quita algo de fuerza, pero la Fed sigue subiendo y eso lo sostiene."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Con el bono a 10 años todavía cerca del 5 %, el oro sigue teniendo techo aunque los bonos hoy paguen algo menos."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Tasas un poco más bajas ayudan a la tecnología, pero hoy pesa mucho más la venta de chips por OpenAI y Nvidia."
+    ]
+   ],
+   "clave": "Un mal dato de empleo no cambia el plan: la Fed sube el 9 de diciembre y el mercado aún ve más subidas en 2027; el CPI del 10 de diciembre dirá si se mantienen.",
+   "fuente": [
+    "The Private Banker",
+    "https://leprivatebanker.com/2026/12/04/treasury-rate-regime-after-the-payroll-miss-overheating-reading-holds-as-futures-still-price-three-fed-hikes/"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Anthropic entrará en el Nasdaq 100 este mes y los fondos indexados tendrán que comprar unos 12.700 millones de dólares",
+   "paso": "Anthropic, que cotiza con el símbolo ANT, entrará en el Nasdaq 100 en la revisión anual del índice. Nasdaq anunciaría los cambios tras el cierre del viernes 11 de diciembre, y entrarían en vigor el 18 o el 21 de diciembre. JPMorgan calcula que los fondos que copian el índice tendrán que comprar unos 12.700 millones de dólares en acciones de Anthropic, dentro de una reorganización de unos 83.000 millones, y cree que CoreWeave saldrá del índice. Nvidia, Microsoft y Alphabet están entre las siete empresas que compraron 26.000 millones de dólares en acciones de Anthropic que no se venden en bolsa.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "neu",
+     "Para hacer hueco a una empresa nueva, los fondos venden un poco de todas las demás: es un ajuste de pesos, no un cambio de tendencia."
+    ],
+    [
+     "NVDA · MSFT · GOOGL",
+     "neu",
+     "Pierden algo de peso en el índice, pero también son accionistas de Anthropic: si su acción sube con las compras de los fondos, esa inversión vale más."
+    ]
+   ],
+   "clave": "Es un movimiento técnico de dinero, no una noticia de negocio: vigila el anuncio del 11 de diciembre, que puede mover a Anthropic y a las que salgan del índice.",
+   "fuente": [
+    "The Private Banker",
+    "https://leprivatebanker.com/2026/12/04/anthropic-is-set-to-enter-the-nasdaq-100-this-month-with-jpmorgan-estimating-12-7-billion-of-index-fund-buying/"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Nvidia se hunde un 8 % y arrastra al Nasdaq, que cae casi un 2 % a media sesión",
+   "paso": "A las 11:31 a. m. de Nueva York, el Nasdaq perdía un 1,97 %, hasta 24.284 puntos, y el S&P 500 un 1,04 %, hasta 7.329; el Dow Jones apenas se movía (−0,06 %). Nvidia caía un 8,16 % y AMD un 8,37 %, por las dudas sobre los ingresos de OpenAI y el posible retraso del informe trimestral de Nvidia. El dinero se iba hacia la salud, el sector que más subía, y la rentabilidad del bono a 10 años seguía cerca del 5,08 %.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Suma dos golpes a la vez: dudas sobre si su gran cliente, OpenAI, podrá pagar todos los chips, y ninguna explicación todavía sobre su 10-Q."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: su caída explica buena parte del rojo del Nasdaq, mientras el Dow, con menos tecnología, aguanta."
+    ]
+   ],
+   "clave": "La venta se concentra en chips e IA, no en todo el mercado: mientras Nvidia no aclare su 10-Q (plazo extra hasta el 9 de diciembre), el Nasdaq seguirá frágil.",
+   "fuente": [
+    "The Motley Fool",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La confianza del consumidor de EE. UU. sube a su nivel más alto en 10 meses y bajan las expectativas de inflación",
+   "paso": "El índice de confianza del consumidor de la Universidad de Michigan subió en su lectura preliminar de diciembre a 55,7, desde 51,5 en noviembre, por encima del 53 que se esperaba y en su nivel más alto desde febrero. La inflación que los hogares esperan para el próximo año bajó al 3,5 %, desde el 3,7 %, y la de largo plazo al 3,2 %, desde el 3,3 %. Aun así, por cuarto mes seguido al menos un 60 % de los consumidores espera que las tasas de interés suban en el próximo año.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Más confianza apoya al dólar, pero menos inflación esperada le quita a la Fed motivos para seguir subiendo en 2027: los dos efectos se compensan."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "El oro cotizaba cerca de 3.720 $ tras el dato, un 0,37 % abajo en el día: el dato no cambió su rumbo."
+    ]
+   ],
+   "clave": "Es un dato blando que pesa menos que el empleo, pero va en la misma dirección: menos presión de inflación y menos razones para más subidas de la Fed después del 9 de diciembre.",
+   "fuente": [
+    "Kitco",
+    "https://www.kitco.com/news/article/2026-12-04/gold-price-trades-near-3720oz-after-preliminary-consumer-sentiment-rises"
+   ]
+  },
   {
    "dia": "2026-12-04",
    "cat": "M7",
@@ -2307,6 +2408,11 @@
  ],
  "agenda": [
   [
+   "2026-12-07",
+   "Límite del aviso de retraso de Nvidia",
+   "Último día para presentar el aviso (NT 10-Q) que explica por qué no entregó a tiempo su informe trimestral."
+  ],
+  [
    "2026-12-08",
    "Junta anual de Microsoft",
    "11:30 a. m. de Nueva York, un día antes de la decisión de la Fed."
@@ -2314,7 +2420,7 @@
   [
    "2026-12-09",
    "Decisión de tasas de la Fed",
-   "Reunión 8–9 de diciembre. Tras el empleo, el mercado da cerca de un 95 % a una subida de 0,25 % y un 5 % a una de 0,50 %."
+   "Reunión 8–9 de diciembre. Pese al mal dato de empleo, los futuros dan un 100 % a una subida de 0,25 %."
   ],
   [
    "2026-12-09",
@@ -2325,6 +2431,11 @@
    "2026-12-10",
    "Inflación CPI de noviembre",
    "Llega el día después de la decisión de la Fed: marcará las apuestas para enero."
+  ],
+  [
+   "2026-12-11",
+   "Cambios del Nasdaq 100",
+   "Nasdaq anunciaría tras el cierre su revisión anual: se espera la entrada de Anthropic."
   ],
   [
    "2026-12-15",
