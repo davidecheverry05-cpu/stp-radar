@@ -1,16 +1,40 @@
 {
- "actualizado": "3 dic 2026, 6:55 p. m.",
+ "actualizado": "3 dic 2026, 9:47 p. m.",
  "cinta": [
   [
-   "BITCOIN",
-   "53.537 $",
-   "−9,5 % en el día; llegó a bajar de 52.000 $",
+   "DXY",
+   "105,11",
+   "máximo desde marzo de 2025; +1,1 % en la semana",
+   "u"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "5,10 %",
+   "casi +0,17 % en la semana",
+   "u"
+  ],
+  [
+   "GBPUSD",
+   "1,2950",
+   "mínimo en 20 meses; pierde el nivel de 1,30",
    "d"
+  ],
+  [
+   "BITCOIN",
+   "52.358 $",
+   "−2,5 % más en Asia; mínimo en dos años",
+   "d"
+  ],
+  [
+   "USDJPY",
+   "161,00",
+   "sigue en zona de intervención antes del empleo",
+   "u"
   ],
   [
    "ORO",
    "3.766 $",
-   "+2,4 % al cierre; el dinero busca refugio",
+   "+2,4 % al cierre del jueves; el dinero busca refugio",
    "u"
   ],
   [
@@ -20,37 +44,66 @@
    "u"
   ],
   [
-   "BONO 10 AÑOS",
-   "5,08 %",
-   "sigue por encima del 5 %",
-   "n"
-  ],
-  [
-   "DXY",
-   "105,08",
-   "tocó 105,09, máximo en 21 meses",
-   "u"
-  ],
-  [
-   "USDJPY",
-   "160,42",
-   "Japón y EE. UU. acuerdan coordinarse «con urgencia»",
-   "d"
-  ],
-  [
    "SUBSIDIOS",
    "181.000",
    "peticiones semanales, mínimo en 58 años",
    "u"
-  ],
-  [
-   "NVDA",
-   "150,57 $",
-   "−0,8 % tras la audiencia de Huang en el Senado",
-   "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-03",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El dólar toca su nivel más alto desde marzo de 2025 y los bonos suben antes del informe de empleo",
+   "paso": "En la sesión de Asia del viernes, el índice del dólar subía un 0,1 %, hasta 105,11, su nivel más alto desde marzo de 2025, y gana un 1,1 % en la semana. La rentabilidad del bono a 2 años subía al 4,88 % y la del bono a 10 años al 5,10 %: en la semana suben 0,18 % y casi 0,17 %. Los futuros dan por hecha una subida de 0,25 % de la Fed el 9 de diciembre. Para el informe de empleo de noviembre se esperan unos 90.000 empleos y un paro estable en el 4,1 %.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Cada dato fuerte refuerza la idea de una Fed más dura: tener dólares paga más y el índice sigue en máximos."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el bono a 10 años por encima del 5 %, le cuesta seguir subiendo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Los futuros del Nasdaq estaban planos y los del S&P 500 bajaban un 0,1 %: el mercado espera el dato antes de moverse."
+    ]
+   ],
+   "clave": "Si el empleo de hoy sale fuerte, el mercado apostará por más subidas de la Fed en 2027: más dólar y bonos, y presión para el oro y la tecnología.",
+   "fuente": [
+    "Devdiscourse (Reuters)",
+    "https://www.devdiscourse.com/article/international/4016271-global-markets-asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+   ]
+  },
+  {
+   "dia": "2026-12-03",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La libra cae por debajo de 1,30 dólares por primera vez desde abril de 2025",
+   "paso": "El GBPUSD perdió el jueves el nivel de 1,30, que había aguantado ocho sesiones, y bajó hasta 1,2950, su punto más bajo en 20 meses. La caída vino de la fuerza del dólar, no de noticias del Reino Unido. Ese mismo día, Megan Greene, del comité que fija las tasas en el Banco de Inglaterra, dijo que el banco va por detrás de la inflación y necesita una política más dura. La libra empezó a caer desde 1,35 el 4 de noviembre.",
+   "impacto": [
+    [
+     "GBPUSD",
+     "down",
+     "Mientras la Fed siga subiendo tasas, tener dólares paga más y la libra pierde frente a ellos, aunque el Banco de Inglaterra hable duro."
+    ],
+    [
+     "DXY",
+     "up",
+     "La libra pesa en el índice del dólar: su caída ayuda a que el DXY siga en máximos."
+    ]
+   ],
+   "clave": "Romper 1,30 es una señal de debilidad: si el empleo de EE. UU. sale fuerte, la libra puede seguir cayendo.",
+   "fuente": [
+    "FXStreet",
+    "https://www.fxstreet.com/news/british-pound-sterling-heads-into-nfp-friday-at-a-new-20-month-low-202612032218"
+   ]
+  },
   {
    "dia": "2026-12-03",
    "cat": "M7",
