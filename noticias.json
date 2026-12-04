@@ -1,6 +1,24 @@
 {
- "actualizado": "4 dic 2026, 3:50 p. m.",
+ "actualizado": "4 dic 2026, 6:55 p. m.",
  "cinta": [
+  [
+   "NVDA",
+   "138,81 $",
+   "−7,81 % al cierre; admite fallos en su control contable",
+   "d"
+  ],
+  [
+   "NASDAQ",
+   "24.186,78",
+   "−2,37 % al cierre; la IA lidera la caída",
+   "d"
+  ],
+  [
+   "S&P 500",
+   "7.297,07",
+   "−1,47 % al cierre del viernes",
+   "d"
+  ],
   [
    "EMPLEO",
    "−6.000",
@@ -8,49 +26,92 @@
    "d"
   ],
   [
-   "PARO",
-   "4,0 %",
-   "baja desde 4,1 % porque menos gente busca trabajo",
-   "n"
-  ],
-  [
    "DXY",
-   "104,86",
-   "−0,22 %; por la mañana tocó 105,16, máximo en 21 meses",
-   "d"
-  ],
-  [
-   "EURUSD",
-   "1,0834",
-   "+0,16 %; corta siete días seguidos de caídas",
-   "u"
-  ],
-  [
-   "USDJPY",
-   "160,64",
-   "−0,14 % con bonos y petróleo a la baja",
+   "104,94",
+   "−0,09 % al cierre; +0,9 % en la semana",
    "d"
   ],
   [
    "BONO 10 AÑOS",
-   "5,01 %",
-   "baja desde 5,08 % tras el empleo",
+   "5,02 %",
+   "baja 0,05 % tras el mal dato de empleo",
    "d"
   ],
   [
-   "FED 9 DIC",
-   "100 %",
-   "probabilidad de subida de 0,25 % según los futuros",
+   "ORO",
+   "3.785 $",
+   "+1,38 % con dólar y bonos a la baja",
    "u"
   ],
   [
-   "NASDAQ",
-   "−2,19 %",
-   "a las 3:42 p. m. de Nueva York; la IA lidera la caída",
+   "USDJPY",
+   "160,66",
+   "−0,14 % el viernes",
    "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 9,
+   "principal": true,
+   "titulo": "Nvidia confirma que no entregará a tiempo su informe trimestral y admite fallos graves en su control contable",
+   "cifra": "−7,81 %",
+   "cifraTxt": "caída de Nvidia el viernes, hasta 138,81 $, tras confirmar el retraso de su 10-Q",
+   "paso": "Nvidia avisó a la SEC (el regulador de la bolsa de EE. UU.) de que no presentará a tiempo su informe trimestral (10-Q). Explicó que encontró «debilidades materiales» en su control interno de las cuentas, es decir, fallos importantes en cómo vigila sus propios números, y que lo habló con su auditor. Está revisando algunos envíos de productos con control de exportación en Taiwán para ver si cumplen las reglas de EE. UU. y cómo afectan a sus cuentas, y dijo que la declaración de Jensen Huang en Washington también influyó. La acción cerró con una caída del 7,81 %, en 138,81 $, cerca de un 42 % por debajo de su récord de octubre.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Admitir fallos en el control de sus cuentas abre la puerta a correcciones, más investigaciones y desconfianza de los fondos: es más grave que un simple retraso."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: su caída fue la principal razón de que el Nasdaq perdiera un 2,37 % el viernes."
+    ],
+    [
+     "MSFT · AMZN · GOOGL · META",
+     "neu",
+     "Son sus grandes clientes: si las ventas de chips a Asia quedan bajo revisión, todo el negocio de la IA vuelve a estar en duda."
+    ]
+   ],
+   "clave": "El problema ya no es solo político: Nvidia reconoce fallos en sus propios controles, y hasta que presente el 10-Q (plazo extra hasta el 9 de diciembre) la acción seguirá bajo presión.",
+   "fuente": [
+    "The National",
+    "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street cierra con fuertes caídas: el Nasdaq pierde un 2,37 % por Nvidia, OpenAI y el mal dato de empleo",
+   "paso": "El Nasdaq cerró el viernes con una caída del 2,37 %, hasta 24.186,78 puntos; el S&P 500 bajó un 1,47 %, hasta 7.297,07, y el Dow Jones un 0,77 %, hasta 50.760,79. Pesaron el retraso del informe de Nvidia, que cayó un 7,81 %, las ventas de OpenAI por debajo de lo previsto y la pérdida de 6.000 empleos en noviembre. Microsoft llegó a perder un 3,3 % durante la sesión y Tesla cerró en 410,65 $, un 3,3 % menos, porque la junta no trajo novedades sobre la fusión con SpaceX. La rentabilidad del bono a 10 años bajó al 5,02 %.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "El dinero sale de la IA y la tecnología, que son la mayor parte del índice, y busca sectores defensivos como la salud."
+    ],
+    [
+     "MSFT · NVDA",
+     "down",
+     "Son los más ligados a OpenAI y a la venta de chips: los dos golpes del día les tocan de lleno."
+    ],
+    [
+     "TSLA",
+     "down",
+     "Sin noticias de la fusión con SpaceX en la junta, parte de la prima que el mercado había puesto en la acción se deshace."
+    ]
+   ],
+   "clave": "La semana termina con la IA otra vez en duda: la Fed del 9 de diciembre y el 10-Q de Nvidia marcarán si la caída sigue la próxima semana.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
+   ]
+  },
   {
    "dia": "2026-12-04",
    "cat": "USD",
@@ -180,10 +241,7 @@
    "dia": "2026-12-04",
    "cat": "USD",
    "score": 9,
-   "principal": true,
    "titulo": "EE. UU. pierde 6.000 empleos en noviembre cuando se esperaba que ganara 90.000, y el dólar cae",
-   "cifra": "−6.000",
-   "cifraTxt": "empleos perdidos en noviembre, frente a unos 90.000 nuevos que esperaba el mercado",
    "paso": "Según la oficina de estadísticas laborales (BLS), la economía de EE. UU. perdió 6.000 empleos en noviembre, muy por debajo de los 86.000–90.000 que se esperaban. Además, septiembre y octubre se revisaron a la baja en 78.000 empleos en total: octubre queda en 144.000 y septiembre en solo 3.000. El paro bajó al 4,0 % desde el 4,1 %, pero sobre todo porque 178.000 personas dejaron de buscar trabajo. Los sueldos subieron un 0,2 % en el mes, menos del 0,3 % previsto, y un 3,0 % en el año.",
    "impacto": [
     [
@@ -2408,11 +2466,6 @@
  ],
  "agenda": [
   [
-   "2026-12-07",
-   "Límite del aviso de retraso de Nvidia",
-   "Último día para presentar el aviso (NT 10-Q) que explica por qué no entregó a tiempo su informe trimestral."
-  ],
-  [
    "2026-12-08",
    "Junta anual de Microsoft",
    "11:30 a. m. de Nueva York, un día antes de la decisión de la Fed."
@@ -2425,7 +2478,7 @@
   [
    "2026-12-09",
    "Plazo extra del informe trimestral de Nvidia",
-   "Si presenta el aviso de retraso, tiene hasta este día para entregar su 10-Q a la SEC."
+   "Ya avisó del retraso por fallos en su control contable: tiene hasta este día para entregar su 10-Q a la SEC."
   ],
   [
    "2026-12-10",
