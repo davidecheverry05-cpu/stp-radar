@@ -1,5 +1,5 @@
 {
- "actualizado": "5 dic 2026, 12:45 p. m.",
+ "actualizado": "5 dic 2026, 6:45 p. m.",
  "cinta": [
   [
    "NVDA",
@@ -51,6 +51,59 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-04",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "EE. UU. tiene hasta el viernes 11 para evitar otro cierre del Gobierno, con la guerra de Irán en medio",
+   "paso": "La financiación del Gobierno de EE. UU. vence el viernes 11 de diciembre; sin una nueva ley, el cierre empezaría el sábado 12. Ninguna de las 12 leyes de gasto del año fiscal 2027 está aprobada, así que la salida más probable es otra prórroga temporal hasta principios de 2027. Las peleas son por 350.000 millones de dólares extra que Trump pide para el Pentágono y por los límites al gasto en la guerra de Irán que piden algunos demócratas. El viernes por la mañana, los mercados de apuestas Kalshi y Polymarket daban cerca de un 15 % de probabilidad a un cierre el 12 de diciembre.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un cierre corto suele mover poco al dólar, pero si se alarga retrasa datos oficiales y añade dudas sobre la economía justo después de la subida de la Fed."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Si el cierre se confirma, algo de dinero podría buscar refugio en el oro; con un 15 % de probabilidad, el mercado aún no lo descuenta."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un riesgo de fondo, no el tema principal: la Fed del 9, el CPI del 10 y el 10-Q de Nvidia pesan más esta semana."
+    ]
+   ],
+   "clave": "Lo más probable es una prórroga de última hora, pero si el jueves 10 no hay acuerdo, el riesgo de cierre se suma a una semana ya cargada para el dólar y la bolsa.",
+   "fuente": [
+    "USA Today (Delaware Online)",
+    "https://www.delawareonline.com/story/news/2026/12/04/government-shutdown-december-2026-latest-news-odds-predictions-polymarket-kalshi-when-is-deadline/93072630007/"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Trump dice que no vio «nada criminal» en Huang, pero las apuestas de que deje Nvidia antes de marzo suben a 1 de cada 3",
+   "paso": "Trump dijo el viernes que, tras ver la audiencia del Senado, no vio nada que obligue a Jensen Huang a dejar Nvidia ni «nada criminal», y pidió que terminen las audiencias para que vuelva a trabajar. Aun así, dejó en manos de los senadores si debe seguir como CEO. El Comité Bancario del Senado acordó citar por la fuerza al secretario de Comercio, Howard Lutnick, si no declara el 17 de diciembre, y dijo que planea citar a todo el consejo de Nvidia para saber por qué devolvió a Huang el cargo. Según CNBC, en Kalshi la probabilidad de que Huang deje de ser CEO antes de marzo subió a cerca de 1 de cada 3, desde un 20 % antes de la audiencia.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "El apoyo de Trump no frenó la caída del viernes: el riesgo de un nuevo cambio de CEO y de más citaciones al consejo mantiene la incertidumbre sobre la empresa."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Nvidia es la empresa con más peso del índice, pero estas apuestas son especulación, no una decisión: pesa más lo que diga el 10-Q del miércoles 9."
+    ]
+   ],
+   "clave": "El caso Huang pasa del CEO al consejo y al Gobierno: con Lutnick el 17 de diciembre y el consejo en la mira, los titulares sobre NVDA seguirán hasta fin de año.",
+   "fuente": [
+    "BBC News",
+    "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+   ]
+  },
   {
    "dia": "2026-12-05",
    "cat": "M7",
@@ -2179,6 +2232,11 @@
   ],
   [
    "2026-12-11",
+   "Vence la financiación del Gobierno de EE. UU.",
+   "Sin una ley nueva, el cierre empezaría el sábado 12; los mercados de apuestas le daban cerca de un 15 %."
+  ],
+  [
+   "2026-12-11",
    "Cambios del Nasdaq 100",
    "Nasdaq anunciaría tras el cierre su revisión anual: se espera la entrada de Anthropic."
   ],
@@ -2186,6 +2244,11 @@
    "2026-12-15",
    "Voto de la UE sobre la conducción asistida de Tesla",
    "El comité técnico decide si aprueba el sistema en toda la UE: puede mover a TSLA."
+  ],
+  [
+   "2026-12-17",
+   "Lutnick declara ante el Senado",
+   "El secretario de Comercio responde sobre los controles de exportación de chips de Nvidia."
   ],
   [
    "2026-12-17",
