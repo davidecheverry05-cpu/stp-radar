@@ -1,10 +1,10 @@
 {
- "actualizado": "5 dic 2026, 9:44 a. m.",
+ "actualizado": "5 dic 2026, 12:45 p. m.",
  "cinta": [
   [
    "NVDA",
    "138,81 $",
-   "−7,81 % al cierre; admite fallos en su control contable",
+   "−7,81 % al cierre; otro −3,6 % fuera de hora",
    "d"
   ],
   [
@@ -51,6 +51,54 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-05",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "La Cámara publica la declaración de Huang: dijo «no lo recuerdo» 138 veces y ya no tiene acceso de seguridad",
+   "paso": "Los presidentes de los comités de Asuntos Exteriores y de China de la Cámara, Brian Mast y John Moolenaar, publicaron la transcripción completa de la entrevista bajo juramento a Jensen Huang del 1 de diciembre. Según su recuento, Huang respondió «no lo recuerdo» 138 veces y «no lo sé» 122 veces, por ejemplo sobre si tenía una autorización de seguridad del Gobierno. El secretario de Energía, Chris Wright, dijo a NBC que esa autorización se le retiró cuando dejó Nvidia en noviembre y que es muy poco probable que se le devuelva. Mast y Moolenaar piden aprobar una ley de controles de exportación antes de fin de año, y Huang tiene una audiencia a puerta cerrada con el Comité de Inteligencia el jueves 10 de diciembre.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Más titulares negativos sobre su CEO y la presión para una ley de exportaciones antes de fin de año: la acción ya caía otro 3,6 % fuera de hora el viernes."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: si la caída fuera de hora se confirma el lunes, la tecnología abre la semana de la Fed en rojo."
+    ]
+   ],
+   "clave": "La semana que viene es decisiva para NVDA: el 10-Q vence el miércoles 9 y Huang vuelve al Congreso el jueves 10; hasta entonces, la volatilidad seguirá alta.",
+   "fuente": [
+    "Stock Analysis",
+    "https://stockanalysis.com/news/huang-transcript-did-not-recall-200-times/"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "CBS revela que un distribuidor clave de Nvidia en el sudeste asiático tiene como socio a una empresa estatal china",
+   "paso": "Según una investigación de CBS News, VSTECS, la empresa de Hong Kong dueña de los distribuidores de Nvidia en Singapur, Tailandia, Indonesia y Filipinas, tiene entre sus accionistas a Eternal Asia, una empresa de logística controlada por el Estado chino, con puestos en su consejo. VSTECS pagó 11.900 millones de dólares a sus proveedores el año pasado, entre ellos Nvidia, y también distribuye productos de Huawei. VSTECS no está acusada de saltarse ninguna regla, y ni ella ni Nvidia respondieron a CBS.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Llega justo después de que Huang admitiera el contrabando de chips: da más argumentos al Congreso para vigilar a sus distribuidores en Asia y endurecer las reglas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa y no hay acusación formal: pesa sobre Nvidia, no sobre el índice."
+    ]
+   ],
+   "clave": "El foco pasa de Megaspeed a toda la red de distribución de Nvidia en Asia: cuantos más casos salgan, más difícil será evitar reglas de exportación más duras.",
+   "fuente": [
+    "CBS News",
+    "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/"
+   ]
+  },
   {
    "dia": "2026-12-04",
    "cat": "M7",
@@ -2123,6 +2171,11 @@
    "2026-12-10",
    "Inflación CPI de noviembre",
    "Llega el día después de la decisión de la Fed: marcará las apuestas para enero."
+  ],
+  [
+   "2026-12-10",
+   "Huang ante el Comité de Inteligencia de la Cámara",
+   "Audiencia a puerta cerrada sobre la seguridad de Nvidia frente al espionaje extranjero."
   ],
   [
    "2026-12-11",
