@@ -1,5 +1,5 @@
 {
- "actualizado": "4 dic 2026, 6:55 p. m.",
+ "actualizado": "5 dic 2026, 9:44 a. m.",
  "cinta": [
   [
    "NVDA",
@@ -51,6 +51,54 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Tesla empieza a activar en China su conducción asistida avanzada tras una aprobación parcial",
+   "paso": "Tesla comenzó el viernes a enviar a sus clientes en China una actualización de «Tesla Assisted Driving», el nombre que allí lleva su FSD. Con supervisión del conductor y las manos siempre en el volante, el sistema puede cambiar de carril, cruzar intersecciones, girar y esquivar obstáculos también en ciudad; hasta ahora en China se limitaba casi solo a autopistas. Se vende en un pago único de 64.000 yuanes (unos 9.600 $), solo para 10 versiones de coche con el ordenador AI4, y la activación tarda de 2 a 6 semanas. Un representante de Tesla en China habló de una «aprobación parcial»: la aprobación completa sigue pendiente.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Abre a la venta de su software el mayor mercado de coches del mundo, algo que Musk prometía desde 2024; pero el viernes pesó más la caída de la IA y la acción cerró un 3,3 % abajo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: no cambia el rumbo del índice."
+    ]
+   ],
+   "clave": "Es un paso real tras años de retrasos: si llega la aprobación completa en China y la de la UE el 15 de diciembre, TSLA tendrá un argumento de negocio además de la fusión con SpaceX.",
+   "fuente": [
+    "Reuters (vía AOL)",
+    "https://www.aol.com/articles/tesla-deliver-assisted-driving-upgrade-105103000.html"
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Nvidia retira su aval a sus propios controles contables y revela que sus directivos ocultaron conflictos de interés; la acción cae otro 2,7 % fuera de hora",
+   "paso": "Tras el cierre del viernes, Nvidia presentó a la SEC el aviso formal de retraso de su informe trimestral (10-Q), que ahora espera entregar como tarde el miércoles 9 de diciembre. En el aviso explica que la alta dirección no declaró, como exige su política de conflictos de interés, ciertas relaciones personales: la de Jensen Huang con un exdirectivo de Megaspeed, de Singapur, y la del exjefe de ventas Ajay Puri con un exresponsable de ventas de Super Micro. Además, el jueves decidió que ya no se puede confiar en su conclusión, ni en la de su auditor PwC, de que sus controles contables funcionaban bien. Nvidia dice que, por ahora, esto no ha causado errores en sus cuentas publicadas. Es su primer informe trimestral tardío desde 2006, y la acción bajaba otro 2,7 % en la sesión fuera de hora, después de caer un 7,8 % en el día.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Que la propia empresa y su auditor retiren su aval a los controles es un golpe a la confianza: muchos fondos esperan a ver el 10-Q antes de volver a comprar."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: si la caída fuera de hora se confirma el lunes, el Nasdaq empieza la semana de la Fed bajo presión."
+    ]
+   ],
+   "clave": "El problema ya toca a la dirección, no solo a las cuentas: hasta que Nvidia entregue el 10-Q el 9 de diciembre, cualquier detalle nuevo puede mover la acción con fuerza.",
+   "fuente": [
+    "StockAnalysis (CNBC)",
+    "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+   ]
+  },
   {
    "dia": "2026-12-04",
    "cat": "M7",
@@ -1930,25 +1978,6 @@
    ]
   },
   {
-   "dia": "2026-11-27",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Hackean Cloud One, la nube de la Fuerza Aérea de EE. UU. que funciona con Microsoft, Amazon y Alphabet",
-   "paso": "Según Reuters, que cita a cinco fuentes, unos atacantes entraron en Cloud One, una de las mayores nubes del ejército de EE. UU., que combina servicios de Microsoft, Amazon, Oracle y Alphabet. El ataque se descubrió en el último mes durante una mejora del sistema y aprovechó un fallo de software que todavía no se ha identificado; no se sabe quién lo hizo ni si se robaron datos. Se frenaron las migraciones de programas, se bloquearon actualizaciones y el Mando Cibernético está evaluando los daños.",
-   "impacto": [
-    [
-     "MSFT · AMZN · GOOGL",
-     "neu",
-     "No se ha culpado a ninguna de ellas, pero sus contratos con el Gobierno dependen de que su nube se vea segura: cualquier detalle nuevo que las señale puede pesar en sus acciones."
-    ]
-   ],
-   "clave": "Por ahora es un riesgo de imagen más que de cuentas: vigila si la investigación apunta a alguno de los proveedores de nube.",
-   "fuente": [
-    "Yahoo News (Reuters)",
-    "https://www.yahoo.com/news/us/articles/exclusive-hackers-breach-us-air-110252874.html"
-   ]
-  },
-  {
    "dia": "2026-11-29",
    "cat": "USD",
    "score": 7,
@@ -1970,30 +1999,6 @@
    "fuente": [
     "Globe TV (Reuters)",
     "https://globetv.app/news/opec-holds-q1-2027-oil-targets-steady-as-iran-war-and-capacity-disputes-stall-new-quotas-6b0c5267ec065"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Tesla cierra en 400 $ y gana un 15,7 % en la semana mientras avanzan las charlas de fusión con SpaceX",
-   "paso": "Tesla subió un 5,22 % en la media sesión del viernes y cerró en 400 $, cerca de un 15,7 % por encima de los 345,82 $ del 20 de noviembre; la acción de SpaceX subió un 4,83 %, hasta 133,59 $. Según el Financial Times, cinco consejeros de ambas empresas negocian una posible fusión pagada con acciones, valorada en unos 3,5 billones de dólares, aunque una persona cercana dice que aún no están cerca de un acuerdo. Tesla celebra su junta anual el 3 de diciembre, y los asesores de voto ISS y Glass Lewis recomiendan votar contra la reelección de su presidenta, Robyn Denholm.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "El mercado apuesta a que la fusión con SpaceX le dé más valor, aunque sus beneficios siguen débiles: su margen operativo fue de solo el 2,6 % en el tercer trimestre."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Tesla es de las empresas que más pesan en el índice: su subida ayudó al rebote de la semana."
-    ]
-   ],
-   "clave": "La subida descansa en la fusión, no en las ventas: la junta del 3 de diciembre y cualquier cifra del canje pueden mover mucho la acción.",
-   "fuente": [
-    "CEO Economy",
-    "https://ceoeconomy.com/article/tesla-spacex-merger-special-committees-tesla-400"
    ]
   },
   {
@@ -2052,372 +2057,6 @@
    "fuente": [
     "Seoul Economic Daily",
     "https://en.sedaily.com/world/2026/11/28/tariffs-blocked-by-us-supreme-court-return-through-section"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "S&P pone en perspectiva negativa la nota de Francia por su déficit",
-   "paso": "S&P Global Ratings mantuvo la nota de Francia en A+, pero cambió su perspectiva de estable a negativa, un aviso de que podría bajarla más adelante. Calcula que el déficit público fue del 5,5 % del PIB en 2026 y será del 5,3 % en 2027, con un crecimiento de solo 0,6 %, y que la deuda neta llegará al 118 % del PIB en 2029. Fitch y Moody's ya tenían a Francia en perspectiva negativa, así que ahora las tres grandes agencias avisan.",
-   "impacto": [
-    [
-     "EURUSD",
-     "down",
-     "Francia es la segunda economía de la zona euro: más dudas sobre su deuda le quitan algo de atractivo al euro."
-    ],
-    [
-     "DXY",
-     "neu",
-     "El euro pesa mucho en el índice del dólar, pero el aviso ya se esperaba y su efecto debería ser pequeño."
-    ]
-   ],
-   "clave": "No es una rebaja todavía, pero la política francesa y su deuda son un freno más para el euro de cara a 2027.",
-   "fuente": [
-    "S&P Global Ratings",
-    "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3668694"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Cierra United Fidelity, la mayor quiebra de un banco en EE. UU. en más de dos años",
-   "paso": "El viernes por la noche, los reguladores cerraron United Fidelity Bank, de Evansville (Indiana), porque probablemente no podía pagar sus obligaciones. Tenía 5.900 millones de dólares en activos y 5.400 millones en depósitos, y es la mayor quiebra bancaria desde la de Republic Bank en abril de 2024 y la séptima de 2026. First Citizens se queda con 4.500 millones en depósitos y 3.100 millones en préstamos, con un descuento de unos 2.600 millones sobre los activos; los clientes conservan su dinero y su seguro, y al fondo de garantía (FDIC) le costará unos 1.830 millones.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Es un banco pequeño y los clientes están protegidos, pero si aparecen más quiebras la Fed podría pensarse dos veces seguir subiendo tasas, y eso le quitaría apoyo al dólar."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Los sustos en los bancos suelen llevar dinero hacia el oro como refugio."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "No afecta a las tecnológicas de forma directa, pero un miedo bancario el lunes puede frenar el rebote de la bolsa."
-    ]
-   ],
-   "clave": "Por ahora es un caso aislado y bien resuelto, pero con tasas tan altas vigila si aparecen más bancos con problemas: eso cambiaría los planes de la Fed.",
-   "fuente": [
-    "MarketScreener (Reuters)",
-    "https://ae.marketscreener.com/news/united-fidelity-bank-shut-in-biggest-us-bank-failure-in-2-years-first-citizens-buys-assets-ce7851d9d08bff20"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La OPEP+ decide el domingo su producción para 2027 entre presiones de EE. UU. e Irak",
-   "paso": "La OPEP+ se reúne el domingo 29 para fijar sus cuotas de 2027, y tres fuentes dicen a Reuters que sus miembros ya acordaron en principio mantenerlas sin cambios en el primer trimestre. Irak, cuya cuota es de 4,431 millones de barriles al día, pide que su capacidad se calcule en 6 millones, pero el estudio externo la deja en 4,9 millones. Además, según Reuters, el Gobierno de EE. UU. animó este año a Irak y a Venezuela a plantearse salir de la OPEP, que ya perdió a Emiratos Árabes Unidos en mayo.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Si la OPEP+ mantiene la producción baja y el petróleo sigue caro, la inflación de EE. UU. aguanta y la Fed tiene motivos para subir tasas, lo que apoya al dólar."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Un petróleo cerca de 95 $ encarece costes y presiona las tasas: un freno para las tecnológicas si el crudo sube tras la reunión."
-    ]
-   ],
-   "clave": "Lo más probable es que no cambie nada el domingo; la sorpresa sería que Irak amenace con irse, porque una OPEP más débil podría abaratar el petróleo a medio plazo.",
-   "fuente": [
-    "OilPrice.com (Reuters)",
-    "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El dólar se da la vuelta y cierra la semana por encima de 104",
-   "paso": "Tras ceder por la mañana, el índice del dólar (DXY) terminó el viernes con una subida del 0,36 %, en 104,04, y cerró la semana en positivo. El EURUSD bajó un 0,36 %, hasta 1,0939, y el USDJPY subió un 0,26 %, hasta 159,55. Lo empujaron los bonos: la rentabilidad del bono a 10 años subió 0,09 puntos, hasta el 4,94 %, porque con la bolsa al alza menos inversores buscaron refugio en ellos. Desde el sábado, los miembros de la Fed entran en su periodo de silencio antes de la reunión del 8 y 9 de diciembre.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Si los bonos de EE. UU. pagan más, tener dólares rinde más y el dólar recupera fuerza."
-    ],
-    [
-     "EURUSD",
-     "down",
-     "Con el dólar más firme, el euro vuelve a alejarse de 1,10 y se acerca a la zona de 1,09."
-    ],
-    [
-     "USDJPY",
-     "up",
-     "El par vuelve a acercarse a 160, la zona donde Japón podría intervenir para defender el yen."
-    ]
-   ],
-   "clave": "El dólar sigue firme cerca de sus máximos del año: sin discursos de la Fed hasta su reunión, el dato de empleo del 4 de diciembre será lo que más lo mueva.",
-   "fuente": [
-    "CappNotes",
-    "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El gasto online del Black Friday en EE. UU. sube un 12,8 % pese a la inflación",
-   "paso": "Según Adobe Analytics, los estadounidenses gastaron 9.700 millones de dólares en compras online el Black Friday hasta las 6:30 p. m. de Nueva York, un 12,8 % más que hace un año, y el total del día quedaría entre 13.000 y 13.400 millones. Adobe espera que, de Acción de Gracias a Cyber Monday, el gasto online suba un 7,4 %, hasta 47.500 millones, con el Cyber Monday como el día más fuerte (15.100 millones, +6,2 %). Salesforce, que mide de otra forma, prevé 18.700 millones para el Black Friday en EE. UU. (+4 %).",
-   "impacto": [
-    [
-     "AMZN",
-     "up",
-     "Más compras online significan más ventas en su tienda y más ingresos por publicidad en la temporada más fuerte del año."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Un consumidor que sigue gastando pese a la inflación y la gasolina cara le da a la Fed margen para seguir subiendo tasas."
-    ]
-   ],
-   "clave": "El consumidor de EE. UU. aguanta: buena noticia para Amazon, pero también un motivo más para que la Fed no frene sus subidas.",
-   "fuente": [
-    "The Star (Reuters)",
-    "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Wall Street cierra la media sesión en verde: el Nasdaq sube un 2,3 % y el Dow logra su mejor semana desde 2022",
-   "paso": "En la sesión corta del viernes, que terminó a la 1:00 p. m. de Nueva York, el Nasdaq subió un 2,31 %, hasta 24.129,50 puntos; el S&P 500 un 1,6 %, hasta 7.297,49, y el Dow Jones un 1,18 %, hasta 50.774,94, con lo que cierra su mejor semana desde 2022. El fondo del Nasdaq 100 (QQQ) ganó un 2,69 % y recuperó casi toda la caída del martes y el miércoles. Nvidia, que llegó a caer por la mañana, cerró con +0,80 %, y Anthropic subió un 10,98 %, hasta 91,88 $.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "El rebote aguantó hasta el cierre: los compradores aprovecharon las caídas de la semana, aunque con poco volumen por el festivo."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Cerró en verde, pero subió mucho menos que el sector: las dudas sobre su junta y sobre China siguen frenándola."
-    ],
-    [
-     "AMZN · GOOGL",
-     "up",
-     "Son grandes accionistas de Anthropic: si su acción sube, esas participaciones valen más."
-    ]
-   ],
-   "clave": "Buena semana para la bolsa, pero con volumen de festivo: la sesión completa del lunes y el empleo del 4 de diciembre dirán si el rebote aguanta.",
-   "fuente": [
-    "CNBC",
-    "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Los bonos de EE. UU. vuelven a pagar más y el petróleo apunta a su primera semana al alza en noviembre",
-   "paso": "El viernes, la rentabilidad del bono a 10 años de EE. UU. subió más de 0,08 puntos, hasta el 4,93 %, y la del bono a 2 años, que sigue de cerca a la Fed, más de 0,06 puntos, hasta el 4,70 %. Pesaron el petróleo más caro y la espera del dato de empleo. El Brent subía un 0,8 %, hasta 97,30 $ el barril, y el WTI un 2,6 %, hasta 85,85 $, tras nuevos ataques a petroleros en el estrecho de Ormuz y a refinerías saudíes: la de Jazan paró parte de su actividad tras ser alcanzada el jueves.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Si los bonos de EE. UU. pagan más, tener dólares rinde más y el dólar tiene apoyo."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: cuando los bonos suben su rentabilidad, el oro pierde atractivo y le cuesta más seguir rebotando."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Tasas y petróleo más altos encarecen el dinero y los costes, un freno para las tecnológicas aunque hoy subieron."
-    ]
-   ],
-   "clave": "Petróleo cerca de 100 $ significa más presión sobre la inflación: eso deja a la Fed con motivos para seguir subiendo tasas después de diciembre.",
-   "fuente": [
-    "CNBC",
-    "https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "OpenAI contraataca y demanda a Apple por robo de secretos comerciales",
-   "paso": "OpenAI presentó el viernes una demanda en un tribunal de California contra Apple: la acusa de robar secretos comerciales y de presionar y amenazar a los proveedores que trabajan en sus futuros dispositivos. Es la respuesta a la demanda que Apple puso en julio, en la que acusa a OpenAI y a dos exempleados de llevarse información de ingeniería. El juicio del caso de Apple está fijado para el 19 de julio de 2027.",
-   "impacto": [
-    [
-     "AAPL",
-     "neu",
-     "No cambia las cuentas de Apple hoy, pero abre un frente legal más largo con su gran rival en dispositivos con IA."
-    ]
-   ],
-   "clave": "Es una pelea legal de largo plazo: pesa más como ruido que como riesgo inmediato para la acción de Apple.",
-   "fuente": [
-    "9to5Mac (Financial Times)",
-    "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Aparecen chips Blackwell de Nvidia en un centro de datos de Shanghái ligado a Alice Huang",
-   "paso": "Según Bloomberg, documentos de préstamos muestran equipos de Nvidia de última generación en un gran proyecto de centros de datos de Shanghái vinculado a Alice Huang y a su empresa Megaspeed. Una firma local ofreció un rack GB300 NVL72, con 72 chips Blackwell Ultra, como garantía de un préstamo de 96 millones de yuanes (unos 14 millones de dólares), y otra describió un servidor GB200 en otro préstamo. Megaspeed fue incluida este mes en la lista negra comercial de EE. UU. y niega haber hecho nada mal; Nvidia no respondió.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Si sus chips más avanzados llegan a China pese a la prohibición, crece la presión del Gobierno y del Congreso sobre sus controles de venta."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un riesgo para Nvidia, la empresa de más peso del índice, justo en un día de rebote de los chips."
-    ]
-   ],
-   "clave": "El caso de las exportaciones a China sigue creciendo: las declaraciones de Huang ante la Cámara (1 de diciembre) y el Senado (3 de diciembre) son ahora aún más importantes para la acción.",
-   "fuente": [
-    "ThePrint (Bloomberg)",
-    "https://theprint.in/world/nvidia-blackwell-chips-turn-up-at-shanghai-data-centre-linked-to-alice-huang/3111228/"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Nvidia se da la vuelta y cae un 2 % mientras el Nasdaq 100 sube cerca de un 2 %",
-   "paso": "En la media sesión del viernes, el Nasdaq 100 se acercaba a una subida del 2 %, el S&P 500 ganaba cerca de un 1,2 % y el Dow Jones casi un 1 %. Nvidia, en cambio, perdió el avance de casi un 4 % que tenía antes de abrir y a media mañana caía alrededor de un 2 %; sigue cerca de un 40 % por debajo de su récord de octubre. Entre las 7 Magníficas, Amazon subía más de un 3 %, Tesla cerca de un 3 % y Meta más de un 2 %, mientras Apple y Microsoft subían menos.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Los compradores vuelven a las tecnológicas tras la caída de la semana, aunque con poco volumen por la media sesión."
-    ],
-    [
-     "NVDA",
-     "down",
-     "Las dudas sobre su junta y sobre sus ventas a China pesan más que el rebote del sector: el mercado aún no quiere comprarla."
-    ],
-    [
-     "AMZN · TSLA · META",
-     "up",
-     "Lideran el rebote dentro de las 7 Magníficas: el dinero vuelve primero a las que más cayeron en noviembre."
-    ]
-   ],
-   "clave": "El sector rebota pero Nvidia se queda atrás: mientras no aclare sus problemas, puede seguir rezagada aunque el Nasdaq suba.",
-   "fuente": [
-    "Crypto Briefing",
-    "https://cryptobriefing.com/nasdaq-100-gains-2-percent-session-high/"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El déficit comercial de EE. UU. sube a 149.500 millones de dólares por las compras para la IA",
-   "paso": "El déficit en el comercio de bienes de EE. UU. creció un 10,7 % en octubre, hasta 149.500 millones de dólares, cuando los economistas esperaban 133.000 millones. Las importaciones subieron 21.100 millones, hasta 365.300 millones, empujadas por los equipos para centros de datos de IA; las exportaciones crecieron menos, hasta 215.800 millones. En el tercer trimestre, el comercio ya le restó 3,21 puntos al crecimiento del PIB.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un déficit mayor resta crecimiento al final del año, pero no cambia la subida de tasas de la Fed de diciembre, que es lo que sostiene al dólar."
-    ],
-    [
-     "NVDA · MSFT",
-     "neu",
-     "Las compras récord de equipos muestran que la construcción de centros de datos de IA no se frena."
-    ]
-   ],
-   "clave": "La IA sigue tirando de las compras al exterior: el comercio restará crecimiento a EE. UU., pero la Fed mira más la inflación que este dato.",
-   "fuente": [
-    "Yahoo Finance (Reuters)",
-    "https://finance.yahoo.com/economy/articles/us-goods-trade-deficit-widens-134408602.html"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Las tecnológicas rebotan antes de abrir: los futuros del Nasdaq 100 suben hasta un 2,9 % y Nvidia un 4 %",
-   "paso": "Tras el festivo de Acción de Gracias, los inversores vuelven a comprar las acciones de IA que vendieron con fuerza a principio de semana. Antes de la apertura del viernes, los futuros del Nasdaq 100 subían entre un 2,3 % y un 2,9 %, Nvidia entre un 4 % y un 4,7 %, y Alphabet, Amazon, Microsoft y Meta entre un 2,3 % y un 5,3 %. Aun así, el Nasdaq 100 pierde cerca de un 8 % en noviembre y va camino de su peor mes desde diciembre de 2022. Hoy la bolsa cierra antes de lo normal.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Tras rozar el mercado bajista el miércoles, aparecen compradores que ven las caídas como oportunidad."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Rebota, pero sigue más de un 37 % por debajo de su récord de octubre: las dudas sobre la empresa no se han ido."
-    ],
-    [
-     "MSFT · AMZN · GOOGL · META",
-     "up",
-     "Las grandes que más gastan en IA suben con los chips cuando vuelve la confianza en el sector."
-    ]
-   ],
-   "clave": "Es un rebote con poco volumen y media sesión: las dudas sobre si la IA dará beneficios siguen abiertas, así que espera a ver si aguanta la próxima semana.",
-   "fuente": [
-    "Le Private Banker",
-    "https://leprivatebanker.com/2026/11/27/nasdaq-futures-jump-over-2-as-battered-ai-stocks-rebound-but-nasdaq-100-is-still-heading-for-its-worst-month-since-2022/"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El oro sube más de un 2 % y supera los 3.650 $ mientras el dólar cede",
-   "paso": "Con mejor ánimo en las bolsas tras Acción de Gracias, el oro subía el viernes más de un 2 % y superaba los 3.650 $ la onza, lejos del mínimo de 15 meses (cerca de 3.427 $) que tocó el miércoles. El índice del dólar (DXY) bajaba por debajo de 103,70, el EURUSD se movía cerca de 1,0970 y el USDJPY algo por encima de 159,00. Aun así, el dólar va camino de su tercer mes seguido de subidas.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "up",
-     "Un dólar algo más débil y menos ventas forzadas para cubrir pérdidas en bolsa le dan aire al oro."
-    ],
-    [
-     "DXY",
-     "down",
-     "Cuando el miedo baja, menos dinero busca refugio en el dólar y el índice retrocede."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "La subida del Banco de Japón de diciembre sigue en juego: el par se mantiene en la zona de 159–160."
-    ]
-   ],
-   "clave": "El oro rebota, pero con la Fed camino de subir tasas la tendencia de fondo sigue débil: vigila si se mantiene por encima de 3.600 $.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/forex-today-us-dollar-struggles-to-find-demand-after-thanksgiving-gold-extends-rebound-202611270737"
-   ]
-  },
-  {
-   "dia": "2026-11-27",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El español Pablo Hernández de Cos será el próximo presidente del BCE",
-   "paso": "El Consejo Europeo eligió al exgobernador del Banco de España, Pablo Hernández de Cos, como próximo presidente del Banco Central Europeo. Una vez confirmado, sustituirá a Christine Lagarde cuando deje el cargo el 7 de febrero de 2027. También fueron propuestos Markus Brunnermeier como economista jefe y Laurence Boone para el área de mercados. El EURUSD apenas reaccionó y se movía cerca de 1,0970.",
-   "impacto": [
-    [
-     "EURUSD",
-     "neu",
-     "En diciembre aún decide el BCE de Lagarde; en 2027, si el nuevo presidente es menos partidario de subir tasas, el euro tendría menos apoyo."
-    ],
-    [
-     "DXY",
-     "neu",
-     "El euro es la moneda con más peso en el índice del dólar: un BCE más suave a futuro favorecería al dólar."
-    ]
-   ],
-   "clave": "No cambia nada para la reunión del 17 de diciembre, pero sí puede cambiar el rumbo del euro a partir de 2027.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/forex-today-us-dollar-struggles-to-find-demand-after-thanksgiving-gold-extends-rebound-202611270737"
    ]
   }
  ],
