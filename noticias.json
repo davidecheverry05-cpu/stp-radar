@@ -1,11 +1,11 @@
 {
- "actualizado": "6 dic 2026, 12:55 p. m.",
+ "actualizado": "6 dic 2026, 6:45 p. m.",
  "cinta": [
   [
    "NVDA",
-   "138,81 $",
-   "−7,81 % al cierre; otro −3,6 % fuera de hora",
-   "d"
+   "+5,5 %",
+   "mercado gris del domingo tras Blanche; cerró el viernes en 138,81 $",
+   "u"
   ],
   [
    "NASDAQ",
@@ -15,9 +15,9 @@
   ],
   [
    "BITCOIN",
-   "44.000 $",
-   "domingo; tocó cerca de 40.900 $ el sábado",
-   "d"
+   "45.910 $",
+   "domingo; rebota desde cerca de 40.900 $ del sábado",
+   "u"
   ],
   [
    "EMPLEO",
@@ -51,6 +51,67 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-06",
+   "cat": "M7",
+   "score": 8,
+   "principal": true,
+   "titulo": "El fiscal general de EE. UU. dice que no tiene pruebas de delitos de Nvidia ni de Huang, y la acción sube un 5,5 % en el mercado gris",
+   "cifra": "+5,5 %",
+   "cifraTxt": "subida de Nvidia en el mercado gris del domingo tras las palabras del fiscal general",
+   "paso": "El fiscal general Todd Blanche dijo el domingo en ABC y en NBC que el Departamento de Justicia no tiene pruebas de que Nvidia o su CEO, Jensen Huang, hayan cometido un delito, y volvió a llamar a Nvidia «buen ciudadano corporativo». Aclaró que siguen abiertas varias investigaciones, pero sobre los intermediarios que habrían falsificado papeles para llevar servidores de Nvidia a China, y que Nvidia colabora en ellas. Tras sus palabras, Nvidia subía más de un 5,5 % en el mercado gris del domingo, después de caer un 7,8 % el viernes y otro 3,7 % fuera de hora. En el mismo programa, el congresista John Moolenaar dijo que el testimonio de Huang «no es creíble».",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Baja el miedo al peor escenario, una acusación penal contra la empresa o su CEO: por eso recupera parte de la caída del viernes."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Nvidia es la empresa con más peso del índice: en contratos que cotizan el fin de semana, el Nasdaq 100 pasó a estar un 0,64 % por encima del cierre del viernes."
+    ],
+    [
+     "MSFT · AMZN · GOOGL · META",
+     "neu",
+     "Son sus grandes clientes de chips: el alivio calma algo las dudas sobre la IA, pero el 10-Q del miércoles 9 sigue pendiente."
+    ]
+   ],
+   "clave": "Se aleja el riesgo penal, pero no los demás: el 10-Q del 9 de diciembre, la audiencia de Huang del 10 y la investigación del propio consejo siguen abiertos.",
+   "fuente": [
+    "StockAnalysis (ABC, Reuters)",
+    "https://stockanalysis.com/news/blanche-no-evidence-huang-nvidia-crimes/"
+   ]
+  },
+  {
+   "dia": "2026-12-06",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Un proyectil alcanza a un petrolero fondeado frente a Emiratos, fuera del estrecho de Ormuz",
+   "paso": "La agencia marítima británica UKMTO informó de que un petrolero fue alcanzado el domingo por un proyectil de origen desconocido mientras estaba fondeado a 13 millas náuticas al este de Khor Fakkan, en Emiratos Árabes Unidos. La tripulación está a salvo, no hubo vertido y nadie se ha atribuido el ataque. Es una zona de espera para barcos fuera del estrecho, cerca de Fujairah, el puerto por el que Emiratos exporta parte de su crudo sin pasar por Ormuz. El mismo día, el ejército de Irán dijo que otro petrolero se incendió tras chocar con una mina al este del estrecho.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Cada ataque nuevo en la zona suma demanda de refugio: el oro empieza la semana cerca de 3.795 $."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Si el crudo sube con fuerza, la inflación de EE. UU. aguanta y la Fed tiene más motivos para subir tasas: apoyo para el dólar."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Esta semana pesan más Nvidia y la Fed, pero un petróleo más caro es un freno para la tecnología."
+    ]
+   ],
+   "clave": "Los ataques ya llegan a barcos fondeados fuera del estrecho: si siguen, el petróleo mantendrá un piso alto en la semana de la Fed.",
+   "fuente": [
+    "Assahifa (UKMTO)",
+    "https://en.assahifa.com/middle-east/tanker-hit-uae/"
+   ]
+  },
   {
    "dia": "2026-12-05",
    "cat": "USD",
@@ -320,10 +381,7 @@
    "dia": "2026-12-04",
    "cat": "M7",
    "score": 9,
-   "principal": true,
    "titulo": "Nvidia confirma que no entregará a tiempo su informe trimestral y admite fallos graves en su control contable",
-   "cifra": "−7,81 %",
-   "cifraTxt": "caída de Nvidia el viernes, hasta 138,81 $, tras confirmar el retraso de su 10-Q",
    "paso": "Nvidia avisó a la SEC (el regulador de la bolsa de EE. UU.) de que no presentará a tiempo su informe trimestral (10-Q). Explicó que encontró «debilidades materiales» en su control interno de las cuentas, es decir, fallos importantes en cómo vigila sus propios números, y que lo habló con su auditor. Está revisando algunos envíos de productos con control de exportación en Taiwán para ver si cumplen las reglas de EE. UU. y cómo afectan a sus cuentas, y dijo que la declaración de Jensen Huang en Washington también influyó. La acción cerró con una caída del 7,81 %, en 138,81 $, cerca de un 42 % por debajo de su récord de octubre.",
    "impacto": [
     [
