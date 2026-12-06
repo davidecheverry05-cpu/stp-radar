@@ -1,5 +1,5 @@
 {
- "actualizado": "6 dic 2026, 6:55 a. m.",
+ "actualizado": "6 dic 2026, 12:55 p. m.",
  "cinta": [
   [
    "NVDA",
@@ -44,13 +44,71 @@
    "u"
   ],
   [
-   "USDJPY",
-   "160,66",
-   "−0,14 % el viernes",
+   "BRENT",
+   "93,46 $",
+   "−1,57 % en 24 h; Irán dice que ardieron 5 petroleros",
    "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-05",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Irán dice que ardieron otros 5 petroleros cerca de Ormuz y la CIA prevé que se quede sin ingresos por petróleo este mes",
+   "paso": "La Guardia Revolucionaria de Irán dijo el sábado por la noche que cinco petroleros sufrieron explosiones e incendios al este del estrecho de Ormuz, mientras pasaban su crudo a barcos más grandes por una ruta que Teherán no autoriza. No dio nombres de los barcos ni la causa, y nadie lo ha confirmado de forma independiente. Ese mismo día, el director de la CIA, John Ratcliffe, dijo que los últimos cargamentos de petróleo de Irán fuera del bloqueo naval de EE. UU. se acabarán a finales de diciembre, y que Trump prefiere tener «paciencia estratégica» antes que buscar un acuerdo. Las dos noticias llegaron con los mercados cerrados; el Brent estaba en 93,46 $, un 1,57 % menos en 24 horas.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Más ataques en el Golfo suelen llevar dinero al oro como refugio: si se confirman los daños, puede abrir el lunes con subida."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Un petróleo más caro mantiene alta la inflación de EE. UU. y le da a la Fed motivos para subir tasas: apoyo para el dólar, pero solo si el crudo sube de verdad."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Si el crudo se dispara, sube la inflación y presiona a las tecnológicas justo en la semana de la Fed; si el dato no se confirma, el efecto será pequeño."
+    ]
+   ],
+   "clave": "Si se confirman los daños a los petroleros, el petróleo y el oro pueden abrir el lunes con subidas; si no, el mercado lo tratará como otro aviso más de Irán.",
+   "fuente": [
+    "TNFX",
+    "https://tnfx.co/hormuz-five-tankers-fire-cia-iran-oil-income-december-2026/"
+   ]
+  },
+  {
+   "dia": "2026-12-05",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "OpenAI recorta su ronda de financiación a 20.000 millones de dólares y pide a su plantilla priorizar las ventas",
+   "paso": "Según Bloomberg, OpenAI busca ahora reunir hasta 20.000 millones de dólares con una valoración de 1,25 billones, cuando antes apuntaba a 30.000 millones o más con una valoración de 1,4 billones. La empresa va camino de gastar unos 45.000 millones de dólares en efectivo este año. Su presidente, Greg Brockman, dijo a los empleados en un memo que, de cara a su salida a bolsa prevista para el próximo año, la métrica más importante serán los ingresos y no el número de usuarios. OpenAI espera ingresar unos 105.000 millones el próximo año, frente a unos 35.000 millones este año.",
+   "impacto": [
+    [
+     "MSFT",
+     "down",
+     "Es su mayor socio e inversor: una OpenAI que vale menos y quema mucho dinero pesa sobre el valor de esa apuesta."
+    ],
+    [
+     "NVDA · AMZN",
+     "down",
+     "Venden chips y nube a OpenAI: si le cuesta más conseguir dinero, puede tardar más en pagar o recortar sus compras de computación."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Confirma las dudas del viernes sobre el negocio de la IA, pero no es un dato nuevo de ventas: pesa menos que la Fed y el 10-Q de Nvidia."
+    ]
+   ],
+   "clave": "OpenAI pasa de crecer a cualquier precio a tener que demostrar ventas: mientras no lo logre, sus socios en bolsa seguirán sensibles a cada titular.",
+   "fuente": [
+    "Bloomberg (vía The Hindu BusinessLine)",
+    "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece"
+   ]
+  },
   {
    "dia": "2026-12-05",
    "cat": "USD",
