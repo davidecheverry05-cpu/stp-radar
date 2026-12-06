@@ -1,5 +1,5 @@
 {
- "actualizado": "5 dic 2026, 6:45 p. m.",
+ "actualizado": "6 dic 2026, 6:55 a. m.",
  "cinta": [
   [
    "NVDA",
@@ -14,9 +14,9 @@
    "d"
   ],
   [
-   "S&P 500",
-   "7.297,07",
-   "−1,47 % al cierre del viernes",
+   "BITCOIN",
+   "44.000 $",
+   "domingo; tocó cerca de 40.900 $ el sábado",
    "d"
   ],
   [
@@ -39,8 +39,8 @@
   ],
   [
    "ORO",
-   "3.785 $",
-   "+1,38 % con dólar y bonos a la baja",
+   "3.795 $",
+   "+3,9 % en la semana, al cierre del viernes",
    "u"
   ],
   [
@@ -51,6 +51,64 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-05",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Bitcoin toca casi 40.900 $ y rebota tras un comunicado de OpenAI y Anthropic sobre el cifrado",
+   "paso": "Bitcoin bajó el sábado por la mañana hasta cerca de 40.900 $, su punto más bajo de la semana y más de un 25 % por debajo del cierre del martes, cerca de 59.600 $. Al mediodía, OpenAI y Anthropic publicaron un comunicado conjunto: sus modelos de IA en pruebas encontraron debilidades en parte del cifrado que protege internet, pero aseguran que no son una amenaza inmediata y que no afectan a los nuevos estándares preparados para ordenadores cuánticos. En minutos, bitcoin rebotó hasta cerca de 44.900 $, aunque por la tarde volvió a la zona de 43.200 $. El viernes, Standard Chartered había bajado su objetivo para bitcoin a fin de año a 60.000 $.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "neu",
+     "El miedo al cifrado ya golpeó a la tecnología esta semana: que las propias empresas de IA digan que no hay amenaza inmediata calma algo el ánimo antes del lunes."
+    ],
+    [
+     "MSFT · AMZN · GOOGL",
+     "neu",
+     "Son socios e inversores de OpenAI y Anthropic: el comunicado baja el ruido, pero no dice qué cifrados están afectados, así que la duda sigue."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "En días de miedo, el dinero busca refugio fuera de las criptomonedas: el oro cerró la semana con una subida de cerca del 3,9 %."
+    ]
+   ],
+   "clave": "El pánico se frena, pero no se cierra: mientras no se sepa qué cifrado está afectado, bitcoin seguirá muy volátil y puede contagiar el ánimo de la tecnología.",
+   "fuente": [
+    "Bitcoin Magazine",
+    "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"
+   ]
+  },
+  {
+   "dia": "2026-12-05",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Cae un caza F-16 de EE. UU. en el estrecho de Ormuz y al menos 4 petroleros son atacados cerca",
+   "paso": "Un caza F-16 de la Fuerza Aérea de EE. UU. cayó el viernes en el estrecho de Ormuz; el piloto se eyectó y fue rescatado por un barco no tripulado. Al principio, un funcionario dijo al Washington Post que el Pentágono veía probable un misil iraní, pero según fuentes citadas por ABC News, las primeras pistas apuntan a fuego amigo, quizá de otro caza estadounidense. El sábado, la agencia marítima británica UKMTO informó de que al menos 4 petroleros fueron atacados al sur del estrecho, y el ministro de Exteriores de Irán dijo que su país está «preparado para la guerra y para la paz».",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Más tensión en el Golfo suele llevar algo de dinero al oro como refugio, sobre todo si los ataques a petroleros continúan."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Si el petróleo sube, la inflación de EE. UU. aguanta y la Fed tiene más motivos para subir tasas: apoyo para el dólar."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Un crudo más caro sube costes e inflación: otro freno para las tecnológicas en la semana de la Fed."
+    ]
+   ],
+   "clave": "Si se confirma el fuego amigo, el riesgo de una escalada con Irán baja; los ataques a petroleros, en cambio, mantienen el petróleo como riesgo para la apertura del lunes.",
+   "fuente": [
+    "ABC News",
+    "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying?id=138525913"
+   ]
+  },
   {
    "dia": "2026-12-04",
    "cat": "USD",
@@ -2101,64 +2159,6 @@
     "Globe TV (Reuters)",
     "https://globetv.app/news/opec-holds-q1-2027-oil-targets-steady-as-iran-war-and-capacity-disputes-stall-new-quotas-6b0c5267ec065"
    ]
-  },
-  {
-   "dia": "2026-11-28",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La Fed entra en silencio con la subida de diciembre ya descontada y el bono a 30 años en 5,33 %",
-   "paso": "Desde este sábado y hasta el 10 de diciembre, los miembros de la Fed no pueden hablar de tasas ni de economía. Los futuros dan un 100 % de probabilidad a una subida de 0,25 % el 9 de diciembre y un 64 % a que, tras la reunión de enero, las tasas estén al menos 0,50 % más arriba que hoy (3,75 %–4,00 %). En la última sesión antes del silencio, el bono a 30 años subió al 5,33 % (desde 5,24 %) y el de 10 años tuvo su mayor subida desde el 12 de noviembre.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Si el mercado espera dos subidas de tasas seguidas, tener dólares paga más y el dólar mantiene su apoyo."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con bonos que pagan más del 5 %, pierde atractivo frente a ellos."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Tasas largas altas encarecen el dinero para las tecnológicas, aunque esta semana la bolsa subió igual."
-    ]
-   ],
-   "clave": "Sin discursos de la Fed, el empleo del 4 de diciembre es el único dato que puede cambiar el guion antes de la subida.",
-   "fuente": [
-    "24/7 Wall St.",
-    "https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/"
-   ]
-  },
-  {
-   "dia": "2026-11-28",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Los nuevos aranceles subirían la tasa media de EE. UU. al 13,9 %, según Yale",
-   "paso": "El Yale Budget Lab calcula que, si entran en vigor los aranceles propuestos el miércoles, el arancel medio efectivo de EE. UU. subiría del 11,4 % al 13,9 %, casi igual al 13,8 % que había antes de que el Tribunal Supremo anulara los aranceles recíprocos en febrero. Japón, la Unión Europea y Singapur rechazaron el argumento de exceso de capacidad, y Vietnam, que se enfrenta a hasta un 35 %, quiere negociar. CME FedWatch da un 98,6 % a una subida de 0,25 % en diciembre y un 67,9 % a otra en enero.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Más aranceles suben los precios en EE. UU. y le dan a la Fed motivos para seguir subiendo tasas, lo que apoya al dólar."
-    ],
-    [
-     "AAPL · AMZN",
-     "neu",
-     "Venden muchos productos fabricados en Asia: si la lista final se mantiene, sus costes pueden subir."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un riesgo más para las empresas que importan, aunque aún no hay fecha de entrada en vigor."
-    ]
-   ],
-   "clave": "Los aranceles vuelven al nivel de antes del fallo del Supremo: más presión sobre la inflación justo cuando la Fed está subiendo tasas.",
-   "fuente": [
-    "Seoul Economic Daily",
-    "https://en.sedaily.com/world/2026/11/28/tariffs-blocked-by-us-supreme-court-return-through-section"
-   ]
   }
  ],
  "mag": [
@@ -2213,7 +2213,7 @@
   [
    "2026-12-09",
    "Decisión de tasas de la Fed",
-   "Reunión 8–9 de diciembre. Pese al mal dato de empleo, los futuros dan un 100 % a una subida de 0,25 %."
+   "Reunión 8–9 de diciembre. Pese al mal dato de empleo, CME FedWatch da un 95,6 % a una subida de 0,25 %, hasta 4,00 %–4,25 %."
   ],
   [
    "2026-12-09",
