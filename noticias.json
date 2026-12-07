@@ -1,56 +1,109 @@
 {
- "actualizado": "6 dic 2026, 9:50 p. m.",
+ "actualizado": "7 dic 2026, 6:50 a. m.",
  "cinta": [
   [
    "NVDA",
-   "+5,5 %",
-   "mercado gris del domingo tras Blanche; cerró el viernes en 138,81 $",
-   "u"
+   "136,20 $",
+   "en la primera sesión nocturna en Asia; el viernes cerró en 138,81 $",
+   "d"
+  ],
+  [
+   "TAIEX",
+   "−5,1 %",
+   "Taiwán cierra con fuerte caída por la investigación de envíos de servidores de IA a China",
+   "d"
   ],
   [
    "NASDAQ 100",
-   "+0,5 %",
-   "futuros al reabrir el domingo; el viernes el Nasdaq cayó un 2,37 %",
-   "u"
+   "−0,7 %",
+   "futuros del lunes tras subir al reabrir el domingo",
+   "d"
   ],
   [
    "NIKKEI",
-   "60.586,68",
-   "+1,07 % en la apertura del lunes",
-   "u"
+   "59.645,76",
+   "−0,5 % al cierre del lunes",
+   "d"
   ],
   [
    "FED",
-   "94,6 %",
+   "95 %",
    "probabilidad de subida de 0,25 % el 9 dic (CME FedWatch)",
    "n"
   ],
   [
-   "DXY",
-   "104,95",
-   "+0,04 % tras el mensaje de Trump contra la Fed",
-   "n"
-  ],
-  [
-   "USDJPY",
-   "160,68",
-   "sin cambios al abrir Asia",
+   "BONO 10A",
+   "5,039 %",
+   "estable el lunes tras bajar el viernes",
    "n"
   ],
   [
    "ORO",
-   "3.801 $",
-   "contado, +0,2 % al abrir Asia",
+   "3.823 $",
+   "máximo del lunes en Asia antes de corregir",
    "u"
   ],
   [
    "BITCOIN",
-   "46.138 $",
-   "−0,8 % el lunes temprano en Asia",
-   "d"
+   "46.564 $",
+   "+8 % el lunes temprano en Asia",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-07",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Taiwán investiga con EE. UU. el envío de servidores de IA a China y su bolsa se hunde un 5,1 %",
+   "paso": "El Ministerio de Economía de Taiwán dijo el domingo por la noche que colabora con las autoridades de EE. UU. para investigar posibles envíos ilegales de servidores de IA avanzados a China a través de otros países. Varios casos ya están en manos de la justicia, aunque no dio nombres, y estudia ampliar sus controles de exportación. Nvidia ya había dicho el viernes que revisa algunos envíos de productos controlados en Taiwán. El lunes, la bolsa de Taiwán cerró con una caída del 5,1 %, según Reuters. En la primera sesión nocturna de la bolsa de EE. UU., Nvidia cotizaba cerca de 136,20 $, por debajo de su cierre del viernes (138,81 $), y los futuros del Nasdaq pasaron de subir a caer un 0,7 %.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Si sus envíos desde Taiwán quedan bajo la lupa, algunas ventas pueden retrasarse; un analista taiwanés dijo que nadie sabe aún cuánto afectará."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "La subida del domingo por las palabras del fiscal general se borró: el miedo vuelve a los chips dos días antes de la Fed."
+    ],
+    [
+     "MSFT · AMZN · GOOGL · META",
+     "neu",
+     "Compran servidores de IA a los ensambladores de Taiwán, pero según ese analista el impacto en Foxconn y Quanta, que les venden directo, sería pequeño."
+    ]
+   ],
+   "clave": "El alivio del domingo duró poco: con Taiwán investigando y el 10-Q pendiente hasta el miércoles 9, NVDA seguirá muy volátil.",
+   "fuente": [
+    "Investing.com (Reuters)",
+    "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
+   ]
+  },
+  {
+   "dia": "2026-12-06",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "La Justicia de EE. UU. investiga a Alice Huang, exdirectiva de Megaspeed, como posible agente extranjero",
+   "paso": "Según CBS News, el Departamento de Justicia y el FBI investigan si Alice Huang, ciudadana china y exdirectiva de Megaspeed, la empresa de Singapur que compró chips de Nvidia, actuó como agente no declarado de un gobierno extranjero. Es una investigación aparte de la de exportaciones y ella no ha sido acusada de ningún delito. No es familiar de Jensen Huang, aunque él reconoció en el Senado que tuvo una relación con ella. El fiscal general Todd Blanche dijo el domingo que no hay pruebas para acusar a Huang ni a nadie de Nvidia, y el sábado el director de la CIA dijo que su agencia vio riesgos de seguridad con ella y pasó el caso a la policía.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Nvidia no está acusada, pero cada paso de este caso mantiene el foco sobre su CEO justo antes de su audiencia del jueves 10."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un riesgo de titulares, no de ventas: esta semana pesan más el 10-Q de Nvidia y la Fed del miércoles."
+    ]
+   ],
+   "clave": "La sospecha sobre Alice Huang pasa a investigación formal: no toca a Nvidia directamente, pero alarga la polémica sobre Huang.",
+   "fuente": [
+    "HNGN (CBS News)",
+    "https://www.hngn.com/articles/274069/20261207/doj-probes-alice-huang-taiwan-joins-nvidia-chip-inquiry.htm"
+   ]
+  },
   {
    "dia": "2026-12-06",
    "cat": "M7",
@@ -1786,30 +1839,6 @@
    ]
   },
   {
-   "dia": "2026-11-29",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Tesla y SpaceX, cerca de acordar su fusión: podría cerrarse antes de fin de año",
-   "paso": "Según The Wall Street Journal, SpaceX y Tesla están acercando posiciones para una fusión pagada solo con acciones, que podría acordarse antes de fin de año o poco después, aunque los desacuerdos pueden alargar la negociación. Algunos negociadores esperaban tener un acuerdo antes del jueves 3 de diciembre, día de la junta anual de Tesla. La gran duda es cuántas acciones de SpaceX recibiría cada acción de Tesla: inversores y asesores creen que hará falta una prima de más del 20 %. Evercore asesora a Tesla, y Goldman Sachs y Morgan Stanley a SpaceX; la operación necesitaría además permisos en EE. UU., la Unión Europea y China.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Si se ofrece una prima de más del 20 %, sus accionistas recibirían en el canje más valor del que hoy vale su acción."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Sería la mayor fusión de la historia y cambiaría el peso de Tesla en los índices, pero aún faltan votos y permisos."
-    ]
-   ],
-   "clave": "La fusión pasa de idea a negociación seria: la junta del jueves y la cifra del canje pueden mover mucho a TSLA, en ambas direcciones.",
-   "fuente": [
-    "The Herald Business (WSJ)",
-    "https://mbiz.heraldcorp.com/article/10954072"
-   ]
-  },
-  {
    "dia": "2026-11-30",
    "cat": "M7",
    "score": 7,
@@ -1947,30 +1976,6 @@
    "fuente": [
     "Reuters",
     "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30"
-   ]
-  },
-  {
-   "dia": "2026-11-29",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "La Casa Blanca avisa: endurecerá los controles de chips si los más avanzados llegaron a China",
-   "paso": "Kevin Hassett, director del Consejo Económico Nacional de Trump, dijo en CNN que los controles de exportación de chips «se endurecerán» si se confirma que los más avanzados acabaron en manos chinas, y que la venta de la próxima generación tendrá reglas más estrictas. Aun así, le quitó importancia: dijo que esos chips pronto quedarán anticuados. Trump afirmó que China no debería tener chips Blackwell, y el senador Pete Ricketts, del comité que escuchará a Huang el 3 de diciembre, dijo que Huang «no tiene credibilidad».",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Reglas más duras para sus próximos chips pueden frenar ventas en Asia, justo antes de que Huang responda al Congreso."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Por ahora es una advertencia sin detalles: el mercado esperará a lo que digan Huang y el Departamento de Comercio."
-    ]
-   ],
-   "clave": "El Gobierno apoya a Huang, pero no a cualquier precio: lo que pase en el Congreso esta semana puede traer reglas nuevas para Nvidia.",
-   "fuente": [
-    "The Straits Times (Bloomberg)",
-    "https://www.straitstimes.com/world/united-states/us-to-tighten-controls-if-chips-reached-china-trumps-economic-adviser-hassett-says"
    ]
   },
   {
@@ -2256,83 +2261,6 @@
     "MLQ.ai (NBS)",
     "https://mlq.ai/news/chinas-factory-pmi-edges-up-to-494-as-price-gauges-fall-below-50/"
    ]
-  },
-  {
-   "dia": "2026-11-29",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Arabia Saudí ataca a los hutíes y estos amenazan con golpear sus puertos del mar Rojo",
-   "paso": "El domingo, la coalición que lidera Arabia Saudí bombardeó objetivos hutíes en Yemen después de interceptar misiles balísticos lanzados contra el país, uno de ellos dirigido a Riad. También destruyó en Saada una plataforma de lanzamiento usada para atacar Jazán. Los hutíes respondieron con la amenaza de atacar los puertos saudíes del mar Rojo, y Pakistán anunció el envío de tropas a Arabia Saudí bajo el pacto de defensa firmado en agosto.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Si el conflicto encarece el petróleo, la inflación de EE. UU. aguanta y la Fed tiene más motivos para seguir subiendo tasas, lo que apoya al dólar."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Más tensión en el Golfo suele llevar algo de dinero al oro como refugio."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Un petróleo más caro sube costes e inflación: un freno para las tecnológicas si los ataques llegan a cortar exportaciones."
-    ]
-   ],
-   "clave": "El petróleo acaba de salir de la OPEP+ sin sorpresas, pero cualquier ataque a un puerto saudí puede subirlo de golpe: vigila el Brent esta semana.",
-   "fuente": [
-    "CNBC",
-    "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
-   ]
-  },
-  {
-   "dia": "2026-11-29",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Los futuros abren la semana con leves subidas antes de un examen clave: el empleo del viernes",
-   "paso": "En la reapertura del domingo por la noche, los futuros del Nasdaq 100 subían un 0,3 %, los del S&P 500 un 0,1 % y los del Dow Jones estaban planos. El contrato del Nasdaq 100 ganó un 6,5 % la semana pasada, pero sigue un 15 % por debajo de su máximo del 6 de octubre. La semana trae el ISM manufacturero (se espera 55) y las ofertas de empleo JOLTS el martes, el empleo privado ADP el miércoles (80.000 previstos) y el informe oficial de empleo el viernes.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "El rebote intenta seguir, aunque con poco volumen: la apertura del domingo es el momento más flojo de la semana."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Datos de empleo fuertes darían a la Fed motivos para subir más en 2027 y apoyarían al dólar; datos flojos le quitarían fuerza."
-    ]
-   ],
-   "clave": "El arranque es tranquilo, pero el empleo del viernes es el último gran dato antes de la Fed del 9 de diciembre: ahí se decide si el rebote aguanta.",
-   "fuente": [
-    "CNBC",
-    "https://cnbc.com/2026/11/29/stock-market-today-live-updates.html"
-   ]
-  },
-  {
-   "dia": "2026-11-29",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "La OPEP+ mantiene su producción a principios de 2027, pero no logra fijar cuotas para todo el año",
-   "paso": "En su reunión del domingo, la OPEP+ decidió dejar sin cambios sus objetivos de producción para el primer trimestre de 2027, aunque el comunicado oficial no incluyó cuotas. No pudo fijar las del resto del año porque Irak y Kazajistán rechazaron, por considerarlo demasiado bajo, el estudio que mide cuánto petróleo pueden producir; la próxima reunión para cerrarlas será en junio de 2027. Rystad Energy calcula que en 2027 sobrarán unos 5 millones de barriles al día, cerca del 5 % de la demanda mundial.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Sin recortes nuevos, el petróleo no recibe un empujón extra: la inflación por energía no empeora por esta decisión y la Fed seguirá mirando el empleo y los precios."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Si las peleas dentro de la OPEP+ y el exceso de oferta abaratan el crudo en 2027, bajarían costes e inflación, algo bueno para las tecnológicas."
-    ]
-   ],
-   "clave": "La OPEP+ compra tiempo, pero está dividida: si Irak cumple su amenaza de irse, el grupo pierde fuerza y el petróleo podría abaratarse en 2027.",
-   "fuente": [
-    "Globe TV (Reuters)",
-    "https://globetv.app/news/opec-holds-q1-2027-oil-targets-steady-as-iran-war-and-capacity-disputes-stall-new-quotas-6b0c5267ec065"
-   ]
   }
  ],
  "mag": [
@@ -2387,7 +2315,7 @@
   [
    "2026-12-09",
    "Decisión de tasas de la Fed",
-   "Reunión 8–9 de diciembre. CME FedWatch da cerca de un 94,6 % a una subida de 0,25 %, hasta 4,00 %–4,25 %, aunque Trump pidió un recorte «gigante»."
+   "Reunión 8–9 de diciembre. CME FedWatch da cerca de un 95 % a una subida de 0,25 %, hasta 4,00 %–4,25 %, y un 5 % a una de 0,50 %."
   ],
   [
    "2026-12-09",
