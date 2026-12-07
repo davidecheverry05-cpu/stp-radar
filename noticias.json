@@ -2465,5 +2465,30 @@
    "Los nuevos aranceles de hasta el 20 % no entrarían en vigor antes de enero."
   ]
  ],
- "cola": []
+ "cola": [
+  {
+   "dia": "2026-12-07",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Sale a la luz un acuerdo oculto de Nvidia con Pekín y un accionista demanda al consejo por devolverle el cargo a Huang",
+   "paso": "Según una investigación de CBS News publicada el lunes, en 2020 China aprobó la compra de la israelí Mellanox por Nvidia (6.900 millones de dólares) con siete condiciones, dos de ellas secretas. El abogado jefe de Nvidia, Tim Teter, reconoció ante la Cámara que una era el compromiso de no traer a EE. UU. tecnología clave de Mellanox. Documentos chinos muestran que empresas ligadas al Estado montaron grupos de chips H800 conectados con equipos de Mellanox, uno de unos 1.000 chips en mayo de 2024; Nvidia dice que siempre cumplió las reglas de exportación. Además, el accionista Rob Jennis demandó al consejo en un tribunal de Delaware por devolver el cargo a Huang antes de terminar la investigación interna. El lunes por la tarde Nvidia caía un 6,46 %, hasta 129,84 $, cerca de un 46 % por debajo de su máximo de octubre.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Un acuerdo con China que no se contó entero a los inversores suma otra duda sobre lo que revela la empresa, justo antes de entregar el 10-Q el miércoles 9."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: cada nuevo frente legal suyo pesa sobre todo el índice en la semana de la Fed."
+    ]
+   ],
+   "clave": "Los frentes de Nvidia ya no son solo Huang y sus cuentas: también qué prometió a China. Hasta el 10-Q del miércoles 9, la acción seguirá muy volátil.",
+   "fuente": [
+    "CBS News",
+    "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
+   ]
+  }
+ ]
 }
