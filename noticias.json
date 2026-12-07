@@ -1,5 +1,5 @@
 {
- "actualizado": "6 dic 2026, 6:45 p. m.",
+ "actualizado": "6 dic 2026, 9:50 p. m.",
  "cinta": [
   [
    "NVDA",
@@ -8,45 +8,45 @@
    "u"
   ],
   [
-   "NASDAQ",
-   "24.186,78",
-   "−2,37 % al cierre; la IA lidera la caída",
-   "d"
-  ],
-  [
-   "BITCOIN",
-   "45.910 $",
-   "domingo; rebota desde cerca de 40.900 $ del sábado",
+   "NASDAQ 100",
+   "+0,5 %",
+   "futuros al reabrir el domingo; el viernes el Nasdaq cayó un 2,37 %",
    "u"
   ],
   [
-   "EMPLEO",
-   "−6.000",
-   "noviembre; se esperaban unos 90.000",
-   "d"
+   "NIKKEI",
+   "60.586,68",
+   "+1,07 % en la apertura del lunes",
+   "u"
+  ],
+  [
+   "FED",
+   "94,6 %",
+   "probabilidad de subida de 0,25 % el 9 dic (CME FedWatch)",
+   "n"
   ],
   [
    "DXY",
-   "104,94",
-   "−0,09 % al cierre; +0,9 % en la semana",
-   "d"
+   "104,95",
+   "+0,04 % tras el mensaje de Trump contra la Fed",
+   "n"
   ],
   [
-   "BONO 10 AÑOS",
-   "5,02 %",
-   "baja 0,05 % tras el mal dato de empleo",
-   "d"
+   "USDJPY",
+   "160,68",
+   "sin cambios al abrir Asia",
+   "n"
   ],
   [
    "ORO",
-   "3.795 $",
-   "+3,9 % en la semana, al cierre del viernes",
+   "3.801 $",
+   "contado, +0,2 % al abrir Asia",
    "u"
   ],
   [
-   "BRENT",
-   "93,46 $",
-   "−1,57 % en 24 h; Irán dice que ardieron 5 petroleros",
+   "BITCOIN",
+   "46.138 $",
+   "−0,8 % el lunes temprano en Asia",
    "d"
   ]
  ],
@@ -81,6 +81,64 @@
    "fuente": [
     "StockAnalysis (ABC, Reuters)",
     "https://stockanalysis.com/news/blanche-no-evidence-huang-nvidia-crimes/"
+   ]
+  },
+  {
+   "dia": "2026-12-06",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Trump pide a la Fed un recorte de tasas «gigante» a tres días de la reunión en la que se espera una subida",
+   "paso": "El domingo por la mañana, Trump escribió en su red social que las tasas de EE. UU. son «demasiado altas», que la culpa es de la Fed y que no hace falta un recorte pequeño, sino uno «gigante». También dijo que no hay inflación sino deflación y que la vivienda está «muerta» por culpa de la Fed. Los datos no lo respaldan: la inflación PCE de octubre fue del 3,8 %, la más alta en tres años. La Fed decide el miércoles 9 y, según CME FedWatch, el mercado da cerca de un 94,6 % a una subida de 0,25 %, hasta 4,00 %–4,25 %.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "El mercado no cambia su apuesta: el índice del dólar apenas se movía (+0,04 %, en 104,95) tras el mensaje, porque la subida del miércoles sigue casi segura."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Si el mercado empezara a dudar de la independencia de la Fed, el oro ganaría como refugio; por ahora pesa más la subida de tasas, que le pone techo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Un recorte ayudaría a la tecnología, pero no llegará el miércoles: lo que importa es si la Fed deja la puerta abierta a más subidas en 2027."
+    ]
+   ],
+   "clave": "Es presión política, no un cambio de plan: la Fed debería subir igual el miércoles, y la clave será cómo responde Warsh en su rueda de prensa.",
+   "fuente": [
+    "Bloomberg (vía Yahoo Finance)",
+    "https://finance.yahoo.com/economy/policy/articles/trump-demands-fed-giant-rate-161451463.html"
+   ]
+  },
+  {
+   "dia": "2026-12-06",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "La bolsa de EE. UU. ya abre casi 24 horas: los futuros del Nasdaq suben y Asia arranca en verde",
+   "paso": "Desde el domingo a las 9 p. m. de Nueva York, Nasdaq, NYSE Arca y otras tres bolsas de EE. UU. abren 23 horas al día, cinco días a la semana, con una nueva sesión nocturna de 9 p. m. a 4 a. m.; en ese horario no se aceptan órdenes a mercado, solo órdenes con precio límite. En la reapertura, los futuros del Nasdaq 100 llegaron a subir un 0,5 % y los del S&P 500 un 0,2 %, tras las palabras del fiscal general sobre Nvidia. En Asia, el Nikkei japonés abrió con una subida del 1,07 %, hasta 60.586,68 puntos.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Se podrá comprar y vender de noche en la bolsa: la reacción a noticias como el 10-Q del miércoles 9 llegará antes, pero con menos volumen y saltos de precio más bruscos."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Los futuros apuntan a una apertura más tranquila tras la caída del 2,37 % del viernes."
+    ],
+    [
+     "AAPL · MSFT · GOOGL · AMZN · META · TSLA",
+     "neu",
+     "De noche el volumen se concentra en las acciones más negociadas (las 10 primeras sumaron el 43 % en agosto): con pocos compradores y vendedores, el precio puede saltar más."
+    ]
+   ],
+   "clave": "Hay más horas para operar, pero con menos liquidez: si operas de noche, usa siempre órdenes límite y espera movimientos más bruscos.",
+   "fuente": [
+    "Bloomberg (vía SWI swissinfo)",
+    "https://www.swissinfo.ch/eng/us-stock-futures-edge-higher%2c-bitcoin-fluctuates%3a-markets-wrap/92497430"
    ]
   },
   {
@@ -2329,7 +2387,7 @@
   [
    "2026-12-09",
    "Decisión de tasas de la Fed",
-   "Reunión 8–9 de diciembre. Pese al mal dato de empleo, CME FedWatch da un 95,6 % a una subida de 0,25 %, hasta 4,00 %–4,25 %."
+   "Reunión 8–9 de diciembre. CME FedWatch da cerca de un 94,6 % a una subida de 0,25 %, hasta 4,00 %–4,25 %, aunque Trump pidió un recorte «gigante»."
   ],
   [
    "2026-12-09",
