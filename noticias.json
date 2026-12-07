@@ -1,35 +1,41 @@
 {
- "actualizado": "7 dic 2026, 12:45 p. m.",
+ "actualizado": "7 dic 2026, 6:50 p. m.",
  "cinta": [
   [
    "NVDA",
-   "−8,22 %",
-   "al abrir el lunes, tras caer un 7,8 % el viernes",
+   "−5,7 %",
+   "cierre del lunes en 130,87 $, tras caer un 7,8 % el viernes",
    "d"
   ],
   [
    "TSLA",
-   "−11 %",
-   "al abrir, tras romper las negociaciones de fusión con SpaceX",
+   "−10,4 %",
+   "cierre del lunes en 368,12 $, tras romper la fusión con SpaceX",
    "d"
   ],
   [
    "NASDAQ",
-   "−1,5 %",
-   "a media sesión del lunes (CNBC)",
+   "−1,49 %",
+   "cierre del lunes en 23.826 puntos",
    "d"
   ],
   [
    "S&P 500",
-   "−1 %",
-   "a media sesión del lunes (CNBC)",
+   "−1,02 %",
+   "cierre del lunes en 7.222,54 puntos",
    "d"
   ],
   [
-   "INFLACIÓN ESPERADA",
-   "3,5 %",
-   "a un año, encuesta de la Fed de Nueva York (antes 3,9 %)",
+   "DXY",
+   "−0,18 %",
+   "el lunes por la mañana, con los bonos pagando algo menos",
    "d"
+  ],
+  [
+   "EURUSD",
+   "+0,30 %",
+   "el lunes, pese a los malos datos alemanes",
+   "u"
   ],
   [
    "FED",
@@ -38,19 +44,95 @@
    "n"
   ],
   [
-   "BONO 10A",
-   "5,02 %",
-   "el lunes en Asia, tras bajar el viernes por el mal dato de empleo",
-   "n"
-  ],
-  [
-   "EURUSD",
-   "1,0870",
-   "+0,37 % el lunes",
-   "u"
+   "INFLACIÓN ESPERADA",
+   "3,5 %",
+   "a un año, encuesta de la Fed de Nueva York (antes 3,9 %)",
+   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-07",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street cierra el lunes en rojo: el Nasdaq pierde un 1,49 %, Tesla un 10,4 % y Nvidia un 5,7 %",
+   "paso": "Al cierre del lunes, el Nasdaq bajó un 1,49 %, hasta 23.826,04 puntos; el S&P 500 un 1,02 %, hasta 7.222,54, y el Dow Jones un 0,67 %, hasta 50.420,61. Tesla terminó con una caída del 10,4 %, en 368,12 $, tras romper sus negociaciones de fusión con SpaceX, y Nvidia perdió un 5,7 %, hasta 130,87 $: otra vez fue la peor acción del Dow. El Nasdaq 100 cayó un 1,64 % y en lo que va de diciembre ya pierde un 2,26 %.",
+   "impacto": [
+    [
+     "TSLA",
+     "down",
+     "Sin la prima de la fusión, la acción devuelve en un solo día buena parte de lo que había subido por esa apuesta."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Dos sesiones seguidas de fuertes caídas: el mercado no volverá a confiar hasta ver el 10-Q, que vence el miércoles 9."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Tesla y Nvidia pesan mucho en el índice: su caída arrastra a toda la tecnología justo antes de la Fed."
+    ]
+   ],
+   "clave": "La caída tiene dos nombres, pero arrastra al índice: el miércoles 9 llegan a la vez el 10-Q de Nvidia y la decisión de la Fed.",
+   "fuente": [
+    "Kiplinger",
+    "https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today"
+   ]
+  },
+  {
+   "dia": "2026-12-07",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El dólar y los bonos bajan a dos días de la Fed, mientras Alemania da otra señal de frenazo",
+   "paso": "El índice del dólar (DXY) bajaba un 0,18 % el lunes por la mañana, según datos de Barchart, porque los bonos del Tesoro pagaban algo menos; el euro subía un 0,30 % y el yen un 0,23 % frente al dólar. En Europa, los pedidos de las fábricas alemanas cayeron un 3,1 % en octubre, cuando se esperaba una subida del 1,0 %, y la confianza de los inversores (índice Sentix) bajó a 0,7, su nivel más bajo en cinco meses. Aun así, el mercado da un 99 % a una subida de 0,25 % del BCE el 17 de diciembre y un 96 % a otra del Banco de Japón el 18.",
+   "impacto": [
+    [
+     "DXY",
+     "down",
+     "Bonos que pagan un poco menos le quitan algo de atractivo al dólar, aunque la subida de la Fed del miércoles sigue casi segura."
+    ],
+    [
+     "EURUSD",
+     "up",
+     "El euro sube por la debilidad del dólar, no por Europa: los malos datos alemanes le ponen techo."
+    ],
+    [
+     "USDJPY",
+     "down",
+     "Con el Banco de Japón casi seguro de subir tasas el 18 de diciembre, tener yenes paga algo más y el yen recupera terreno."
+    ]
+   ],
+   "clave": "La Fed, el BCE y el Banco de Japón suben tasas este mes: el dólar pierde algo de ventaja, y lo que diga la Fed el miércoles sobre 2027 marcará el rumbo.",
+   "fuente": [
+    "Wisevoter (Barchart)",
+    "https://wisevoter.com/world/2026/12/07/dollar-index-falls-treasury-yields"
+   ]
+  },
+  {
+   "dia": "2026-12-07",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Sale a la luz un acuerdo oculto de Nvidia con Pekín y un accionista demanda al consejo por devolverle el cargo a Huang",
+   "paso": "Según una investigación de CBS News publicada el lunes, en 2020 China aprobó la compra de la israelí Mellanox por Nvidia (6.900 millones de dólares) con siete condiciones, dos de ellas secretas. El abogado jefe de Nvidia, Tim Teter, reconoció ante la Cámara que una era el compromiso de no traer a EE. UU. tecnología clave de Mellanox. Documentos chinos muestran que empresas ligadas al Estado montaron grupos de chips H800 conectados con equipos de Mellanox, uno de unos 1.000 chips en mayo de 2024; Nvidia dice que siempre cumplió las reglas de exportación. Además, el accionista Rob Jennis demandó al consejo en un tribunal de Delaware por devolver el cargo a Huang antes de terminar la investigación interna. El lunes por la tarde Nvidia caía un 6,46 %, hasta 129,84 $, cerca de un 46 % por debajo de su máximo de octubre.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Un acuerdo con China que no se contó entero a los inversores suma otra duda sobre lo que revela la empresa, justo antes de entregar el 10-Q el miércoles 9."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: cada nuevo frente legal suyo pesa sobre todo el índice en la semana de la Fed."
+    ]
+   ],
+   "clave": "Los frentes de Nvidia ya no son solo Huang y sus cuentas: también qué prometió a China. Hasta el 10-Q del miércoles 9, la acción seguirá muy volátil.",
+   "fuente": [
+    "CBS News",
+    "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
+   ]
+  },
   {
    "dia": "2026-12-07",
    "cat": "M7",
@@ -2465,30 +2547,5 @@
    "Los nuevos aranceles de hasta el 20 % no entrarían en vigor antes de enero."
   ]
  ],
- "cola": [
-  {
-   "dia": "2026-12-07",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Sale a la luz un acuerdo oculto de Nvidia con Pekín y un accionista demanda al consejo por devolverle el cargo a Huang",
-   "paso": "Según una investigación de CBS News publicada el lunes, en 2020 China aprobó la compra de la israelí Mellanox por Nvidia (6.900 millones de dólares) con siete condiciones, dos de ellas secretas. El abogado jefe de Nvidia, Tim Teter, reconoció ante la Cámara que una era el compromiso de no traer a EE. UU. tecnología clave de Mellanox. Documentos chinos muestran que empresas ligadas al Estado montaron grupos de chips H800 conectados con equipos de Mellanox, uno de unos 1.000 chips en mayo de 2024; Nvidia dice que siempre cumplió las reglas de exportación. Además, el accionista Rob Jennis demandó al consejo en un tribunal de Delaware por devolver el cargo a Huang antes de terminar la investigación interna. El lunes por la tarde Nvidia caía un 6,46 %, hasta 129,84 $, cerca de un 46 % por debajo de su máximo de octubre.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Un acuerdo con China que no se contó entero a los inversores suma otra duda sobre lo que revela la empresa, justo antes de entregar el 10-Q el miércoles 9."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia es la empresa con más peso del índice: cada nuevo frente legal suyo pesa sobre todo el índice en la semana de la Fed."
-    ]
-   ],
-   "clave": "Los frentes de Nvidia ya no son solo Huang y sus cuentas: también qué prometió a China. Hasta el 10-Q del miércoles 9, la acción seguirá muy volátil.",
-   "fuente": [
-    "CBS News",
-    "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
-   ]
-  }
- ]
+ "cola": []
 }
