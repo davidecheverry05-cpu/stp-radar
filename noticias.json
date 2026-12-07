@@ -1,34 +1,34 @@
 {
- "actualizado": "7 dic 2026, 9:50 a. m.",
+ "actualizado": "7 dic 2026, 12:45 p. m.",
  "cinta": [
   [
+   "NVDA",
+   "−8,22 %",
+   "al abrir el lunes, tras caer un 7,8 % el viernes",
+   "d"
+  ],
+  [
    "TSLA",
-   "−10 %",
-   "antes de abrir, tras romper las negociaciones de fusión con SpaceX",
+   "−11 %",
+   "al abrir, tras romper las negociaciones de fusión con SpaceX",
    "d"
   ],
   [
-   "SPACEX",
-   "+3 %",
-   "antes de abrir, tras el fin de las negociaciones con Tesla",
-   "u"
-  ],
-  [
-   "NASDAQ 100",
-   "−0,42 %",
-   "futuros a las 7:00 a. m. de Nueva York",
+   "NASDAQ",
+   "−1,5 %",
+   "a media sesión del lunes (CNBC)",
    "d"
   ],
   [
-   "DOW",
-   "+0,26 %",
-   "futuros a las 7:00 a. m. de Nueva York",
-   "u"
+   "S&P 500",
+   "−1 %",
+   "a media sesión del lunes (CNBC)",
+   "d"
   ],
   [
-   "TAIEX",
-   "−5,1 %",
-   "Taiwán cierra con fuerte caída por la investigación de envíos de servidores de IA a China",
+   "INFLACIÓN ESPERADA",
+   "3,5 %",
+   "a un año, encuesta de la Fed de Nueva York (antes 3,9 %)",
    "d"
   ],
   [
@@ -40,17 +40,80 @@
   [
    "BONO 10A",
    "5,02 %",
-   "cierre del viernes tras el mal dato de empleo",
+   "el lunes en Asia, tras bajar el viernes por el mal dato de empleo",
    "n"
   ],
   [
-   "BRENT",
-   "92,2 $",
-   "+0,74 % el lunes por los ataques a petroleros en Ormuz",
+   "EURUSD",
+   "1,0870",
+   "+0,37 % el lunes",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-07",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Nvidia cae otro 8 % y Tesla un 11 %: el Nasdaq pierde un 1,5 % a dos días de la Fed",
+   "paso": "La bolsa de EE. UU. abrió el lunes en rojo por culpa de la tecnología. Nvidia caía un 8,22 % al inicio, después de perder un 7,8 % el viernes, por el retraso de su informe trimestral (10-Q) y los fallos en sus controles contables; además, Citi, UBS y Baird bajaron su precio objetivo, y Baird lo dejó en 154 $ desde 200 $. Tesla se hundía un 11 % tras romper sus negociaciones con SpaceX. Según CNBC, a media sesión el Nasdaq perdía un 1,5 %, el S&P 500 un 1 % y el Dow Jones un 0,5 %. Alphabet, en cambio, subía cerca de un 1,2 % a mediodía.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Dos caídas fuertes seguidas y bancos que bajan su precio objetivo: hasta que entregue el 10-Q el miércoles 9, cada noticia la moverá con fuerza."
+    ],
+    [
+     "TSLA",
+     "down",
+     "Sin la prima de la fusión, la acción vuelve a valorarse solo por su propio negocio de coches, software y robots."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia y Tesla pesan mucho en el índice: el dinero sale de la IA justo antes de la decisión de la Fed."
+    ],
+    [
+     "GOOGL",
+     "up",
+     "Aguanta en verde: la venta se concentra en chips y en Tesla, no en toda la tecnología."
+    ]
+   ],
+   "clave": "La caída tiene nombres propios, Nvidia y Tesla: el 10-Q y la Fed, los dos el miércoles 9, decidirán si el Nasdaq sigue bajando.",
+   "fuente": [
+    "Invezz",
+    "https://invezz.com/news/2026/12/07/nasdaq-falls-1-5-as-tesla-and-nvidia-extend-losses-ahead-of-fed-decision/"
+   ]
+  },
+  {
+   "dia": "2026-12-07",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Los hogares de EE. UU. esperan menos inflación: la previsión a un año baja al 3,5 %",
+   "paso": "Según la encuesta mensual de la Reserva Federal de Nueva York, publicada el lunes, la inflación que los hogares esperan para dentro de un año bajó en noviembre al 3,5 %, desde el 3,9 % de octubre. A tres años bajó al 3,2 % y a cinco años se quedó en el 3,0 %. Esperan subidas menores en la gasolina (2,6 %) y la comida (4,9 %). En cambio, la probabilidad que ven de perder su empleo en el próximo año subió al 15,4 %, la más alta desde marzo de 2025.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Menos inflación esperada quita motivos a la Fed para seguir subiendo en 2027, pero no cambia la subida casi segura del miércoles 9."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Si el mercado empieza a ver menos subidas de tasas, el oro gana algo de aire; el lunes seguía plano, cerca de 3.788 $."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Menos miedo a la inflación ayuda a la tecnología, pero hoy pesan mucho más Nvidia y Tesla."
+    ]
+   ],
+   "clave": "Va en la misma línea que la encuesta de Michigan del viernes: la inflación esperada baja, y el CPI del jueves 10 dirá si los precios reales acompañan.",
+   "fuente": [
+    "MLQ.ai (Fed de Nueva York)",
+    "https://mlq.ai/news/ny-fed-survey-year-ahead-inflation-expectations-fall-to-35-in-november/"
+   ]
+  },
   {
    "dia": "2026-12-07",
    "cat": "M7",
