@@ -1,5 +1,5 @@
 {
- "actualizado": "8 dic 2026, 6:45 a. m.",
+ "actualizado": "8 dic 2026, 9:50 a. m.",
  "cinta": [
   [
    "NVDA",
@@ -44,13 +44,66 @@
    "n"
   ],
   [
-   "INFLACIÓN ESPERADA",
-   "3,5 %",
-   "a un año, encuesta de la Fed de Nueva York (antes 3,9 %)",
+   "NFIB",
+   "95,2",
+   "optimismo de las pequeñas empresas en noviembre, mínimo desde octubre de 2024",
    "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-08",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El optimismo de las pequeñas empresas de EE. UU. cae a su nivel más bajo en dos años",
+   "paso": "El índice de optimismo de las pequeñas empresas (NFIB) bajó en noviembre a 95,2 puntos, desde 97,8 en octubre, cuando se esperaba cerca de 98,5. Es su nivel más bajo desde octubre de 2024 y su cuarta bajada seguida. Lo que más cayó fueron las expectativas: un 9 % neto de los dueños cree que el negocio irá peor en los próximos seis meses, 17 puntos menos que en octubre. La incertidumbre subió a 89 y, en precios, un 30 % neto subió lo que cobra y un 34 % planea subirlo, algo menos que el mes anterior.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un frenazo en el ánimo de las empresas quita motivos a la Fed para seguir subiendo en 2027, pero no cambia la subida casi segura del miércoles 9."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Si el mercado empieza a ver menos subidas de tasas el año que viene, el oro, que no paga intereses, gana algo de aire."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un dato de pequeñas empresas: pesa poco frente a Nvidia y la Fed, que deciden el rumbo de la tecnología esta semana."
+    ]
+   ],
+   "clave": "Las pequeñas empresas se enfrían, pero siguen subiendo precios: la Fed subirá el miércoles y lo importante será lo que diga sobre 2027.",
+   "fuente": [
+    "Floor Daily (NFIB)",
+    "https://www.floordaily.net/flooring-news/small-business-optimism-down-2-6-points-to-95-2-in-november/"
+   ]
+  },
+  {
+   "dia": "2026-12-07",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Un senador acusa a Nvidia de un posible «pago por favores» con su donación de 25 millones al salón de baile de Trump",
+   "paso": "El senador demócrata Richard Blumenthal envió el lunes una carta a Jensen Huang. Según los registros que cita, Nvidia prometió 5 millones de dólares para el salón de baile de la Casa Blanca el 7 de octubre de 2025 y añadió otros 20 millones hacia el 1 de noviembre; cinco semanas después, Trump anunció que Nvidia podría vender sus chips H200 a China a cambio de dar al Tesoro un 25 % de esas ventas. Blumenthal pide saber quién pidió el dinero y si hubo trato de favor, con plazo hasta el 4 de enero, y avisa de posibles citaciones cuando presida un subcomité de investigación del Senado en enero. También pide documentos a Apple, Meta, Google, Amazon y Microsoft, que también donaron. Nvidia no respondió.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Abre otro frente en el Congreso, ahora sobre sus ventas a China, justo en la semana del 10-Q y de la nueva audiencia de Huang."
+    ],
+    [
+     "AAPL · MSFT · GOOGL · AMZN · META",
+     "neu",
+     "También donaron al salón de baile: por ahora solo se les piden documentos, pero el tema puede traer titulares en 2027."
+    ]
+   ],
+   "clave": "Es presión política, no una acusación formal: suma ruido a NVDA en una semana ya cargada, pero lo que más moverá la acción es el 10-Q del miércoles 9.",
+   "fuente": [
+    "The Straits Times (Reuters)",
+    "https://www.straitstimes.com/world/united-states/us-senator-blasts-nvidia-donation-for-trump-ballroom-as-pay-to-play-scheme"
+   ]
+  },
   {
    "dia": "2026-12-08",
    "cat": "M7",
