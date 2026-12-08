@@ -1,41 +1,41 @@
 {
- "actualizado": "7 dic 2026, 6:50 p. m.",
+ "actualizado": "8 dic 2026, 6:45 a. m.",
  "cinta": [
   [
    "NVDA",
-   "−5,7 %",
-   "cierre del lunes en 130,87 $, tras caer un 7,8 % el viernes",
-   "d"
+   "+1,4 %",
+   "antes de abrir el martes, tras perder más de un 16 % en cuatro sesiones",
+   "u"
   ],
   [
    "TSLA",
-   "−10,4 %",
-   "cierre del lunes en 368,12 $, tras romper la fusión con SpaceX",
+   "−1,8 %",
+   "antes de abrir el martes, tras caer un 10,4 % el lunes",
    "d"
   ],
   [
-   "NASDAQ",
-   "−1,49 %",
-   "cierre del lunes en 23.826 puntos",
-   "d"
-  ],
-  [
-   "S&P 500",
-   "−1,02 %",
-   "cierre del lunes en 7.222,54 puntos",
-   "d"
-  ],
-  [
-   "DXY",
-   "−0,18 %",
-   "el lunes por la mañana, con los bonos pagando algo menos",
-   "d"
-  ],
-  [
-   "EURUSD",
-   "+0,30 %",
-   "el lunes, pese a los malos datos alemanes",
+   "NASDAQ 100",
+   "+0,44 %",
+   "futuros el martes a las 5:06 a. m. de Nueva York",
    "u"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "4,987 %",
+   "rentabilidad el martes en Asia, por debajo del 5 %",
+   "d"
+  ],
+  [
+   "USDJPY",
+   "160,34",
+   "el martes en Asia, cerca de la zona de intervención",
+   "n"
+  ],
+  [
+   "BRENT",
+   "89,21 $",
+   "−0,76 % el martes, pese a más minas en Ormuz",
+   "d"
   ],
   [
    "FED",
@@ -51,6 +51,69 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-08",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Nvidia rebota un 1,4 % antes de abrir y los futuros del Nasdaq suben, mientras Tesla sigue cayendo",
+   "paso": "El martes a las 5:06 a. m. de Nueva York, los futuros del Nasdaq 100 subían un 0,44 %, los del S&P 500 un 0,30 % y los del Dow Jones un 0,12 %, según Reuters. Nvidia ganaba un 1,4 % antes de abrir, tras perder más de un 16 % en las cuatro sesiones anteriores, y otros fabricantes de chips también se recuperaban: AMD subía un 2,6 % e Intel un 2,2 %. Tesla, en cambio, bajaba otro 1,8 % después de hundirse un 10,4 % el lunes por la ruptura de la fusión con SpaceX. La Fed empieza hoy su reunión de dos días y el mercado espera una subida de 0,25 % el miércoles.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Tras perder más de un 16 % en cuatro días, aparecen compradores; pero el 10-Q que vence el miércoles 9 sigue siendo la gran prueba."
+    ],
+    [
+     "TSLA",
+     "down",
+     "El mercado sigue quitándole la prima que le había puesto por la fusión con SpaceX."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Si los chips rebotan, el índice respira; aun así, el lunes cerró en su nivel más bajo desde finales de noviembre."
+    ]
+   ],
+   "clave": "Es un rebote de alivio, no un cambio de rumbo: el miércoles 9 llegan a la vez el 10-Q de Nvidia y la decisión de la Fed.",
+   "fuente": [
+    "Reuters",
+    "https://d2233.cms.socastsrm.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Asia abre el martes en rojo, el bono a 10 años baja del 5 % y el petróleo cae pese a más minas en Ormuz",
+   "paso": "El martes por la mañana en Asia, el Nikkei japonés caía un 1,37 % y las bolsas de Asia-Pacífico fuera de Japón un 0,5 %, siguiendo la caída de Wall Street. El índice del dólar estaba plano tras bajar un 0,26 % el lunes; el euro seguía en 1,0871 y el dólar en 160,34 yenes. La rentabilidad del bono del Tesoro a 10 años bajaba al 4,987 %, por debajo del 5 %. El Brent bajaba un 0,76 %, hasta 89,21 $, porque la Agencia Internacional de la Energía prevé que sobre petróleo este trimestre, aunque Irán dijo que cuatro petroleros chocaron con minas y se incendiaron en Ormuz. La Fed empieza hoy su reunión de dos días y Trump dijo que no le gustaría una subida.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "El dólar se frena tras tocar la semana pasada su máximo en 21 meses: el mercado espera a la Fed del miércoles."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Sigue cerca de 160, donde pesa el riesgo de que Japón intervenga y la subida del Banco de Japón del 17 y 18 de diciembre."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Bonos que pagan algo menos le quitan presión al oro, que no paga intereses, pero la subida de la Fed le sigue poniendo techo."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los futuros del S&P 500 bajaban un 0,18 %: el miedo sobre la IA sigue antes de la Fed."
+    ]
+   ],
+   "clave": "El mercado entra en el primer día de la Fed con la tecnología débil y el bono por debajo del 5 %: el miércoles a las 2 p. m. de Nueva York se decide el rumbo.",
+   "fuente": [
+    "The Star (Reuters)",
+    "https://www.thestar.com.my/business/business-news/2026/12/08/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall"
+   ]
+  },
   {
    "dia": "2026-12-07",
    "cat": "M7",
@@ -2005,430 +2068,6 @@
    "fuente": [
     "The Hill",
     "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "EE. UU. avisa a sus empresas: hacer negocios en China es ahora más arriesgado",
-   "paso": "Los departamentos de Estado y de Seguridad Nacional y la oficina comercial de la Casa Blanca publicaron una alerta conjunta: seis decretos chinos aprobados desde abril marcan un «deterioro significativo» del clima de inversión en China. Según el aviso, las empresas de EE. UU. pueden ser castigadas allí por cumplir las sanciones y los controles de exportación de su país o por intentar sacar su producción de China, y sus directivos se arriesgan a investigaciones, congelación de bienes y prohibiciones de salida. No incluye sanciones nuevas y llega dos semanas antes de que Trump reciba a Xi Jinping en Miami; según Bloomberg, el índice de empresas chinas que cotizan en EE. UU. bajó un 1,5 %.",
-   "impacto": [
-    [
-     "AAPL · TSLA",
-     "down",
-     "Fabrican y venden mucho en China: si Pekín castiga a quien mueva su producción fuera, cambiar de proveedores se vuelve más caro y lento."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Llega en plena polémica por sus chips en China: suma presión en Washington antes de que Huang declare esta semana."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un aviso, no una sanción: el riesgo es que China responda y vuelva la tensión comercial."
-    ]
-   ],
-   "clave": "Washington sube el tono con China justo antes de la cumbre de Miami: vigila si Pekín responde, porque Apple y Tesla serían de las primeras en notarlo.",
-   "fuente": [
-    "Yahoo Finance (Reuters)",
-    "https://finance.yahoo.com/news/us-issues-advisory-saying-china-200817100.html"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El dólar toca su nivel más alto desde abril de 2025 y Asia abre el martes sin rumbo claro",
-   "paso": "Según Bloomberg, el dólar subió el lunes a su nivel más alto desde abril de 2025, mientras las rentabilidades de los bonos de EE. UU. tocaban máximos de una semana. En la apertura del martes en Asia, el yen estaba en 159,63 por dólar, el euro en 1,0885 y el oro al contado subía un 0,1 %, hasta 3.631,11 $. El Nikkei japonés bajaba un 0,7 % y cortaba tres días de subidas, mientras el Kospi coreano ganaba un 0,85 % tras unas exportaciones récord de 121.600 millones de dólares en noviembre, el doble que hace un año. Los futuros del S&P 500 subían un 0,3 %.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "El mercado ve casi segura la subida de la Fed del 9 de diciembre y apuesta por más en 2027: tener dólares paga más."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "El par sigue pegado a 160: la subida que prepara el Banco de Japón frena al dólar, pero no lo hace bajar."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Los futuros siguen en verde y las exportaciones récord de Corea, ligadas a los chips, apoyan la idea de que la demanda de IA sigue fuerte."
-    ]
-   ],
-   "clave": "El dólar sigue mandando antes del empleo del viernes: un buen dato podría llevar al mercado a apostar por una subida de 0,50 % de la Fed.",
-   "fuente": [
-    "Swissinfo (Bloomberg)",
-    "https://www.swissinfo.ch/eng/asian-stocks-set-to-advance%2C-treasuries-decline%3A-markets-wrap/92464882"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Wall Street cierra noviembre en verde, pero el S&P 500 pierde un 3,1 % en el mes, su peor mes desde marzo",
-   "paso": "En la última sesión de noviembre, el Nasdaq subió un 1,45 %, hasta 24.479,21 puntos; el S&P 500 un 0,65 %, hasta 7.344,73, y el Dow Jones un 0,1 %, hasta 50.823,73. Aun así, el S&P 500 cierra el mes con una caída del 3,1 %, la peor desde marzo, y el Nasdaq con una del 3,8 %. Las acciones de IA volvieron a subir: Anthropic ganó cerca de un 16 % y Nvidia un 1,37 %, hasta 152,55 $, aunque pierde un 25 % en noviembre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "El rebote de la IA sigue, pero el índice termina noviembre con una caída del 3,8 %."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Sube con el sector, pero el mes deja una caída del 25 %: el mercado espera las citas de Huang con el Congreso del martes y el jueves."
-    ],
-    [
-     "AMZN · GOOGL",
-     "up",
-     "Son grandes accionistas de Anthropic: con su acción subiendo cerca de un 16 %, esas participaciones valen más."
-    ]
-   ],
-   "clave": "Diciembre arranca con la bolsa recuperándose, pero con tres pruebas en pocos días: Huang en el Congreso, el empleo del viernes y la Fed del 9.",
-   "fuente": [
-    "U.S. News (Reuters)",
-    "https://money.usnews.com/investing/news/articles/2026-11-29/asia-shares-extend-rally-nvidia-remains-a-risk"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Alphabet llega a subir un 6 % después de que Morgan Stanley diga que la corrección terminó",
-   "paso": "Michael Wilson, el estratega jefe de bolsa de EE. UU. de Morgan Stanley, añadió a Alphabet a su lista de 10 acciones para invertir dinero nuevo, y escribió que la corrección que empezó en junio ya terminó, porque la última caída a mínimos llegó con menos volumen y menos fuerza. La acción llegó a subir un 6 % el lunes. Los analistas esperan que su beneficio por acción crezca cerca de un 20 % en 2027, aunque su flujo de caja libre lleva dos trimestres en negativo por el gasto en IA.",
-   "impacto": [
-    [
-     "GOOGL",
-     "up",
-     "Un estratega influyente la recomienda justo después de una caída fuerte: atrae compras de fondos que esperaban una señal para volver."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Si más bancos dan por terminada la corrección, el dinero puede volver a las grandes tecnológicas."
-    ]
-   ],
-   "clave": "Es una opinión, no un dato, pero de mucho peso: la duda sigue siendo cuándo el gasto en IA de Alphabet vuelve a dejar caja positiva.",
-   "fuente": [
-    "Yahoo Finance (TIKR)",
-    "https://finance.yahoo.com/markets/stocks/articles/alphabet-soars-6-morgan-stanley-184243504.html"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El dólar gana un 2,4 % en noviembre y el oro va camino de su tercer mes seguido de caídas",
-   "paso": "El índice del dólar (DXY) subió un 0,17 % el lunes, hasta 104,19, y cierra noviembre con una ganancia de cerca del 2,4 %, cerca de sus máximos desde marzo de 2025. Los bonos de EE. UU. cayeron y sus rentabilidades subieron a su nivel más alto en una semana: la del bono a 2 años, la más ligada a la Fed, llegó al 4,78 %. El oro al contado bajaba un 0,6 %, hasta 3.632,89 $, y va camino de su tercera caída mensual seguida.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "El mercado da por hecha una subida de 0,25 % de la Fed en diciembre y ve probable otra en enero: tener dólares paga más."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con el dólar fuerte y los bonos pagando más, pierde atractivo."
-    ],
-    [
-     "EURUSD",
-     "down",
-     "Con el dólar subiendo, el euro cerró el día en 1,0886, de nuevo cerca de su mínimo de 19 meses."
-    ]
-   ],
-   "clave": "El dólar termina el mes fuerte y el oro débil: el empleo del viernes decidirá si siguen igual hasta la Fed del 9 de diciembre.",
-   "fuente": [
-    "Reuters",
-    "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La actividad de las empresas de Chicago sube más de lo esperado y apoya a una Fed dura",
-   "paso": "El índice de actividad empresarial de Chicago (Chicago PMI) subió 2,1 puntos en noviembre, hasta 57,4, cuando se esperaba 55,0; lleva tres meses por encima de 50, la línea que separa el crecimiento de la contracción. Lo empujaron los pedidos pendientes, que tocaron su nivel más alto desde mayo de 2022, y la producción. Los nuevos pedidos y el empleo bajaron, y el índice de precios pagados cedió 4,6 puntos, aunque sigue alto por el coste de las materias primas y el conflicto en Oriente Medio.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Una economía que sigue creciendo le da a la Fed motivos para subir tasas el 9 de diciembre y quizá en enero: apoyo para el dólar."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "Si las tasas se mantienen altas más tiempo, el oro, que no paga intereses, pierde atractivo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un dato regional y muy volátil: el mercado esperará al ISM nacional del martes antes de reaccionar con fuerza."
-    ]
-   ],
-   "clave": "Otra señal de que la economía de EE. UU. no se enfría: el ISM del martes y el empleo del viernes dirán si se confirma.",
-   "fuente": [
-    "Morningstar (Dow Jones)",
-    "https://www.morningstar.com/news/dow-jones/202611305145/chicago-business-activity-increased-in-november"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Un jefe de comité de la Cámara acusa a Jensen Huang de saltarse los controles de exportación",
-   "paso": "Brian Mast, presidente del Comité de Asuntos Exteriores de la Cámara de Representantes, acusó a Jensen Huang de intentar esquivar los controles de exportación de chips a China, según Fox News, un día antes de que Huang responda a puerta cerrada a tres comités de la Cámara. El comité ya había publicado el 19 de noviembre que las solicitudes de licencia de Nvidia y AMD sumaban 3,4 millones de chips de IA para China, con más de 879.000 aprobados por el Departamento de Comercio. Son acusaciones del comité, no una decisión judicial.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Si el Congreso endurece las reglas o abre una investigación formal, Nvidia podría vender menos en China y en Asia."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Por ahora son palabras, no sanciones: el índice mira más el rebote de la IA, pero Nvidia es la empresa con más peso."
-    ]
-   ],
-   "clave": "El ambiente en el Congreso es hostil: la cita de mañana y la audiencia pública del jueves pueden mover mucho a NVDA.",
-   "fuente": [
-    "Business Upturn (Fox News)",
-    "https://businessupturn.com/usa/news/nvidia-under-fire-us-lawmaker-accuses-jensen-huang-of-trying-to-bypass-china-chip-curbs/"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Tesla sube cerca de un 5 % porque la fusión con SpaceX avanza y CLSA eleva su precio objetivo a 520 $",
-   "paso": "La acción de Tesla subía un 4,92 % el lunes, mientras la de SpaceX caía en las primeras operaciones, después de que el Wall Street Journal informara de que la fusión entre las dos empresas avanza hacia un posible acuerdo antes de fin de año. Ese mismo día, el banco CLSA mejoró su recomendación a «comprar más que el mercado» y subió su precio objetivo de 400 $ a 520 $, calculando una prima del 35 % para los accionistas de Tesla. El analista Dan Ives cree que el canje debería valorar a Tesla en unos 500 $ por acción, un 25 % por encima del cierre del viernes.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Cuanto mayor sea la prima del canje, más valor reciben sus accionistas: el mercado empieza a ponerle precio a la fusión."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Tesla es de las que más pesan en el índice: su subida ayuda al rebote de la tecnología."
-    ]
-   ],
-   "clave": "La acción ya descuenta parte de la prima: si el acuerdo llega con menos del 20 % o se retrasa tras la junta del jueves, la subida puede deshacerse rápido.",
-   "fuente": [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Amazon sube un 4,3 %: lanza apps de oficina contra Microsoft y Google y prepara la venta de sus chips de IA",
-   "paso": "Al arrancar su conferencia de la nube re:Invent en Las Vegas, Amazon presentó Quick Docs, Quick Sheets y Quick Slides, apps de documentos, hojas de cálculo y presentaciones con IA para competir con Microsoft y Google. Además, su jefe de chips, Peter DeSantis, dijo a Bloomberg que empezará a vender a otras empresas sistemas listos para usar con sus chips Trainium; desde finales de 2027 podrán instalarlos en sus propios centros de datos. La acción subía un 4,34 % y el discurso principal será el martes a las 11:30 a. m. de Nueva York, con Sam Altman (OpenAI) como invitado.",
-   "impacto": [
-    [
-     "AMZN",
-     "up",
-     "Abre dos negocios nuevos: software para empleados y venta de chips fuera de su nube, que suman ingresos a largo plazo."
-    ],
-    [
-     "MSFT · GOOGL",
-     "neu",
-     "Les sale un rival más en sus apps de oficina, aunque Microsoft ya tiene a millones de empresas usando sus programas."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Vender Trainium fuera de su nube pone a Amazon a competir con Nvidia, pero no antes de finales de 2027."
-    ]
-   ],
-   "clave": "Amazon quiere cobrar por toda la cadena de la IA, del chip al programa: el discurso del martes dirá cuánto de esto se convierte en ventas.",
-   "fuente": [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/technology/article/amazon-takes-aim-at-microsoft-and-nvidia-as-its-cloud-conference-kicks-off-151806551.html"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "La UE pondrá bajo sus reglas más duras a las nubes de Amazon y Microsoft",
-   "paso": "Según dos fuentes citadas por Reuters, la Comisión Europea se prepara para declarar «guardianes de acceso» a Amazon Web Services y Microsoft Azure bajo la Ley de Mercados Digitales, que busca frenar el poder de las grandes tecnológicas. Tendrán que cumplir límites para no favorecer sus propios servicios, facilitar que los clientes muevan sus datos y otras obligaciones nuevas aún sin detallar. La decisión llegaría en las próximas semanas; AWS tiene el 28 % del mercado mundial de la nube, Azure el 21 % y Google Cloud el 14 %.",
-   "impacto": [
-    [
-     "AMZN · MSFT",
-     "neu",
-     "No hay multa, pero más obligaciones en Europa pueden subir costes y facilitar que sus clientes se vayan a la competencia."
-    ],
-    [
-     "GOOGL",
-     "neu",
-     "Google Cloud queda fuera por ahora, algo que Microsoft critica: podría ganar algo de terreno en Europa."
-    ]
-   ],
-   "clave": "Es un riesgo regulatorio de largo plazo, no un golpe inmediato: la clave será qué obligaciones nuevas fija Bruselas.",
-   "fuente": [
-    "MarketScreener (Reuters)",
-    "https://www.marketscreener.com/news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-ce7851ded188fe24"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Nvidia refuerza sus controles de exportación a un día de que Huang declare ante el Congreso",
-   "paso": "Nvidia anunció que amplía sus programas de cumplimiento de seguridad nacional y control de exportaciones. Exigirá a los proveedores de nube fuera de EE. UU. usar Fleet Intelligence, una herramienta que verifica dónde están sus chips (ya cubre más de 100.000 chips de centros de datos), aplicará en todo el mundo las nuevas reglas de acceso remoto de EE. UU. y crea un cargo de jefe de cumplimiento que responde al CEO y a la junta. Llega antes de las citas de Jensen Huang con la Cámara (martes 1) y el Senado (jueves 3); antes de la apertura, la acción bajaba cerca de un 1 %, hasta 149,03 $.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "Busca calmar al Congreso tras los casos de chips desviados a China, pero más controles pueden frenar algunas ventas en Asia."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Nvidia es la empresa con más peso del índice: lo que pase en Washington esta semana puede mover a todo el sector de chips."
-    ]
-   ],
-   "clave": "Nvidia se adelanta a las preguntas del Congreso: la reacción de los legisladores el martes y el jueves dirá si el tema se calma o crece.",
-   "fuente": [
-    "NVIDIA Newsroom",
-    "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Meta evita una multa de la UE al facilitar las denuncias de contenido ilegal",
-   "paso": "La Comisión Europea aceptó y volvió obligatorios los compromisos de Meta para Facebook e Instagram: denunciar contenido ilegal costará 2 clics en lugar de 11 a 20, y quien recurra una decisión podrá explicarse y adjuntar hasta 3 archivos. Meta tiene cuatro meses para aplicarlo y, con esto, la UE cierra esa parte de la investigación. Bajo la Ley de Servicios Digitales, la multa podía llegar al 6 % de sus ingresos mundiales; siguen abiertas otras investigaciones, como la de anuncios engañosos.",
-   "impacto": [
-    [
-     "META",
-     "up",
-     "Se quita de encima una posible multa de hasta el 6 % de sus ingresos a cambio de cambios pequeños en sus aplicaciones."
-    ]
-   ],
-   "clave": "Riesgo menos para Meta en Europa, aunque no el último: aún tiene casos abiertos por anuncios engañosos y por el diseño adictivo de sus apps.",
-   "fuente": [
-    "Comisión Europea",
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Francia entra en recesión y el euro vuelve a perder terreno",
-   "paso": "El instituto de estadística francés (INSEE) revisó la caída del PIB del tercer trimestre al 0,2 %, desde el 0,1 % que había calculado al principio. Como el segundo trimestre también tuvo un ligero descenso y el primero cayó un 0,2 %, Francia lleva tres trimestres seguidos encogiéndose: está en recesión técnica. Pesaron la caída de las exportaciones (−1,6 %) y de la inversión (−0,9 %), mientras la zona euro creció un 0,4 % en el mismo periodo.",
-   "impacto": [
-    [
-     "EURUSD",
-     "down",
-     "Francia es la segunda economía de la zona euro: si se enfría, el euro pierde atractivo frente a un dólar que paga más."
-    ],
-    [
-     "DXY",
-     "up",
-     "El euro es la moneda que más pesa en el índice del dólar: un euro débil empuja al DXY hacia arriba."
-    ]
-   ],
-   "clave": "Una Fed que sube tasas y una Francia en recesión empujan en la misma dirección: el EURUSD lo tiene difícil para volver a 1,10.",
-   "fuente": [
-    "Brussels Signal",
-    "https://brusselssignal.eu/2026/11/france-slips-into-technical-recession-as-sp-lowers-credit-outlook-to-negative/"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Ueda deja casi lista la subida de tasas de Japón en diciembre y el yen se recupera",
-   "paso": "En un discurso ante empresarios en Nagoya, el gobernador del Banco de Japón, Kazuo Ueda, dijo que tomará la decisión «apropiada» en cada reunión, incluida la de diciembre, con la vista puesta en el riesgo de que los precios suban más de lo previsto. El mercado lo leyó como una señal clara de subida del 1,25 % al 1,5 % en la reunión del 17 y 18 de diciembre. El USDJPY, que había tocado su nivel más alto en más de una semana, volvió por debajo de 159,50 y bajó un 0,1 %, hasta 159,44. Según el exdirectivo del banco Eiji Maeda, la tasa podría llegar al 2 % o al 2,25 % en 2027.",
-   "impacto": [
-    [
-     "USDJPY",
-     "down",
-     "Si Japón sube tasas, tener yenes paga más y el par tiende a bajar, sobre todo cerca de 160, donde además pesa el riesgo de intervención."
-    ],
-    [
-     "DXY",
-     "neu",
-     "El yen pesa en el índice del dólar, pero la Fed también sube el 9 de diciembre: la ventaja del dólar se recorta poco."
-    ]
-   ],
-   "clave": "Japón también sube tasas: mientras el Banco de Japón mantenga este tono, al USDJPY le costará superar los 160.",
-   "fuente": [
-    "KFGO (Reuters)",
-    "https://kfgo.com/2026/11/29/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El dólar roza máximos de 20 meses y los futuros del Nasdaq suben un 0,7 % al abrir Asia",
-   "paso": "En la madrugada del lunes en Asia, el índice del dólar (DXY) subía a 104,08 y va camino de ganar más de un 2 % en noviembre, empujado por el rebote de las acciones de IA y por la apuesta a una Fed más dura: el mercado ve casi segura una subida de 0,25 % el 9 de diciembre, cuando hace una semana le daba un 89 %. El euro bajaba un 0,1 %, hasta 1,0925, y apenas reaccionó a las elecciones de España. Según Bloomberg, los futuros del Nasdaq 100 subían un 0,7 %, los del S&P 500 un 0,5 % y el oro un 0,9 %, hasta 3.687,83 $.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Con la Fed casi segura de subir tasas, tener dólares paga más y el índice se mantiene cerca de sus máximos desde marzo de 2025."
-    ],
-    [
-     "EURUSD",
-     "down",
-     "Con un dólar tan firme, el euro no logra salir de la zona de 1,09."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "El rebote de la IA gana fuerza: los futuros suben más que en la reapertura del domingo (+0,3 %)."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "El oro sigue alejándose de su mínimo de 15 meses, aunque las tasas altas le ponen techo."
-    ]
-   ],
-   "clave": "El dólar y la bolsa suben a la vez: el mercado apuesta por una economía de EE. UU. fuerte, y el empleo del viernes dirá si tiene razón.",
-   "fuente": [
-    "Investing.com (Reuters)",
-    "https://au.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-4800191"
-   ]
-  },
-  {
-   "dia": "2026-11-30",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Las fábricas de China siguen en contracción y sus precios caen con fuerza",
-   "paso": "El PMI manufacturero oficial de China subió en noviembre a 49,4 desde 49,3, en línea con lo esperado, pero sigue por debajo de 50, la línea que separa el crecimiento de la contracción, por segundo mes seguido. El índice de servicios y construcción se quedó en 49,7. Lo más llamativo fueron los precios: el de las materias primas que compran las fábricas cayó de 56,8 a 49,5 y el de lo que venden, de 51,7 a 46,3, por el petróleo y los metales más baratos.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Una China floja no cambia los planes de la Fed, pero si sus fábricas venden más barato, exporta menos inflación al resto del mundo."
-    ],
-    [
-     "AAPL · TSLA",
-     "neu",
-     "Venden mucho en China: una economía que no termina de crecer frena la demanda de sus productos allí."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Dato sin sorpresas: el mercado mira más el rebote de la IA y el empleo de EE. UU. del viernes."
-    ]
-   ],
-   "clave": "China no acelera pero tampoco se hunde: la caída de precios en sus fábricas es una buena señal para la inflación mundial.",
-   "fuente": [
-    "MLQ.ai (NBS)",
-    "https://mlq.ai/news/chinas-factory-pmi-edges-up-to-494-as-price-gauges-fall-below-50/"
    ]
   }
  ],
