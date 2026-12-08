@@ -1,12 +1,6 @@
 {
- "actualizado": "8 dic 2026, 12:47 p. m.",
+ "actualizado": "8 dic 2026, 3:52 p. m.",
  "cinta": [
-  [
-   "MSFT",
-   "+2,4 %",
-   "martes por la mañana, lidera el rebote de la tecnología",
-   "u"
-  ],
   [
    "TSLA",
    "−3,3 %",
@@ -20,27 +14,33 @@
    "u"
   ],
   [
+   "DÉFICIT COMERCIAL",
+   "120.300 M$",
+   "octubre, el mayor desde marzo de 2025 (+15 %)",
+   "d"
+  ],
+  [
+   "PRODUCTIVIDAD",
+   "+4,9 %",
+   "ritmo anual en el 3.er trimestre, la mayor desde 2020",
+   "u"
+  ],
+  [
    "DXY",
-   "104,69",
-   "+0,04 %, cerca de su máximo en 21 meses (105,31 el viernes)",
+   "104,82",
+   "+0,16 % el martes, cerca de su máximo en casi dos años",
    "n"
   ],
   [
-   "USDJPY",
-   "160,6",
-   "el yen cede un 0,18 % tras un PIB de Japón peor de lo previsto",
-   "u"
-  ],
-  [
    "ORO",
-   "3.801,80 $",
-   "+0,45 % el martes por la mañana",
-   "u"
+   "3.782 $",
+   "estable el martes, tras tocar 3.822 $ el lunes",
+   "n"
   ],
   [
    "BONO 10 AÑOS",
-   "4,996 %",
-   "el martes, justo por debajo del 5 %",
+   "5,013 %",
+   "el martes, de nuevo por encima del 5 %",
    "n"
   ],
   [
@@ -51,6 +51,59 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-08",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El déficit comercial de EE. UU. sube a 120.300 millones, su nivel más alto en 19 meses, por las compras de equipos de IA",
+   "paso": "El déficit comercial de EE. UU. creció un 15 % en octubre, hasta 120.300 millones de dólares, el más alto desde marzo de 2025 y algo peor de lo esperado (unos 119.300 millones). Las importaciones marcaron un récord de 451.600 millones (+5,8 %), empujadas por ordenadores, chips y equipos para centros de datos de IA, mientras las exportaciones subieron un 2,8 %. En otro informe del mismo día, la productividad de los trabajadores creció a un ritmo anual del 4,9 % en el tercer trimestre, la mayor desde 2020, y el coste laboral por unidad producida bajó un 2,0 %.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un déficit mayor significa que salen más dólares del país, pero hoy pesa más la Fed: la subida del miércoles 9 sigue casi segura."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Costes laborales que bajan quitan presión a la inflación: si la Fed suena menos dura sobre 2027, el oro, que no paga intereses, gana aire."
+    ],
+    [
+     "NVDA · MSFT · AMZN · GOOGL · META",
+     "neu",
+     "Confirma que la inversión en centros de datos de IA sigue fuerte, lo que apoya a quienes venden chips y nube; pero esta semana mandan el 10-Q de Nvidia y la Fed."
+    ]
+   ],
+   "clave": "La IA sigue tirando de la economía y la productividad frena los costes laborales: buena señal para la inflación, pero no cambia la subida de la Fed del miércoles.",
+   "fuente": [
+    "AJOT (Reuters)",
+    "https://www.ajot.com/news/us-trade-deficit-widens-as-imports-hit-record-high-in-october"
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Huang corrige ante la SEC quién controla parte de sus acciones de Nvidia, tras un reportaje sobre 26.000 millones",
+   "paso": "Jensen Huang presentó un formulario ante la SEC que corrige errores de registros anteriores sobre quién es dueño de cuatro sociedades (LLC) que guardan acciones de Nvidia: su único socio es un fideicomiso irrevocable en el que Huang o su esposa son fideicomisarios. Más del 91 % de sus unas 811 millones de acciones las tiene de forma indirecta. The New York Times informó que, desde principios de 2025, Huang ha pasado unos 26.000 millones de dólares en acciones de Nvidia a seis LLC como parte de su planificación de herencia, y que la corrección llegó tras sus preguntas. Su portavoz dijo que Huang ha pagado todos los impuestos que debe.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "No es una acusación, pero suma otro error en los papeles justo cuando Nvidia debe entregar el 10-Q el miércoles 9 y ya reconoció fallos en sus controles."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un tema de transparencia del CEO, no de ventas: por sí solo mueve poco al índice."
+    ]
+   ],
+   "clave": "Es un problema de transparencia, no de negocio: suma presión sobre Huang en la semana del 10-Q y de su audiencia del jueves 10.",
+   "fuente": [
+    "Joho no Todai (SEC, NYT)",
+    "https://joho-todai.com/en/nvidia-ceo-73-26-million-shares-four-investors-correction/"
+   ]
+  },
   {
    "dia": "2026-12-08",
    "cat": "M7",
