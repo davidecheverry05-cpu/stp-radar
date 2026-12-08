@@ -1,17 +1,23 @@
 {
- "actualizado": "8 dic 2026, 3:52 p. m.",
+ "actualizado": "8 dic 2026, 6:55 p. m.",
  "cinta": [
   [
-   "TSLA",
-   "−3,3 %",
-   "martes por la mañana, tras caer un 10,4 % el lunes",
-   "d"
+   "NASDAQ",
+   "24.026",
+   "+0,84 % el martes, con el software al frente",
+   "u"
   ],
   [
-   "META",
-   "650,60 $",
-   "+3,98 % el lunes, impulsada por su agente de IA Muse",
+   "MSFT",
+   "+4 %",
+   "martes, la que más empujó al S&P 500",
    "u"
+  ],
+  [
+   "TSLA",
+   "−3 %",
+   "martes; BNP Paribas la baja a «infraponderar» (objetivo 268 $)",
+   "d"
   ],
   [
    "DÉFICIT COMERCIAL",
@@ -20,28 +26,22 @@
    "d"
   ],
   [
-   "PRODUCTIVIDAD",
-   "+4,9 %",
-   "ritmo anual en el 3.er trimestre, la mayor desde 2020",
+   "DXY",
+   "104,74",
+   "+0,1 % al cierre del martes, cerca de su máximo en casi dos años",
+   "n"
+  ],
+  [
+   "USDJPY",
+   "160,80",
+   "cierre del martes, desde 160,31",
    "u"
   ],
   [
-   "DXY",
-   "104,82",
-   "+0,16 % el martes, cerca de su máximo en casi dos años",
-   "n"
-  ],
-  [
    "ORO",
-   "3.782 $",
-   "estable el martes, tras tocar 3.822 $ el lunes",
-   "n"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "5,013 %",
-   "el martes, de nuevo por encima del 5 %",
-   "n"
+   "3.782,60 $",
+   "−0,38 % el martes, a un día de la Fed",
+   "d"
   ],
   [
    "FED",
@@ -51,6 +51,64 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-08",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Nvidia corre para entregar su 10-Q este miércoles, pero parte de su consejo quiere más tiempo",
+   "paso": "Según Semafor, el equipo financiero de Nvidia y su directora financiera esperan terminar el miércoles 9 su informe trimestral (10-Q), el último día del plazo extra. Sin embargo, algunos miembros del consejo preferirían más tiempo para aclarar del todo las dudas sobre sus cuentas y sus controles, y la empresa dice que el proceso «sigue abierto». Los cambios podrían ir desde ampliar los avisos de riesgo hasta reclasificar ingresos ligados a Megaspeed. Si se retrasa aunque sea un día más, según un análisis de Business Model Analyst, Nvidia perdería hasta el 1 de enero de 2028 la vía rápida para vender acciones o deuda (formulario S-3) y recibiría un aviso de Nasdaq por incumplir sus reglas.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Entregarlo a tiempo y sin cambios grandes en las cuentas quitaría la mayor duda de la acción; un nuevo retraso o una reclasificación de ingresos sería otro golpe."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Nvidia es la empresa con más peso del índice: su 10-Q y la Fed llegan el mismo día y pueden mover a toda la tecnología."
+    ]
+   ],
+   "clave": "El miércoles 9 es el día clave para NVDA: si el 10-Q llega a tiempo y limpio, se quita un gran peso; si no, el castigo dura más de un año.",
+   "fuente": [
+    "Business Model Analyst (Semafor)",
+    "https://businessmodelanalyst.com/nvidia-10-q-deadline-one-day-late-costs-a-year/"
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street rebota antes de la Fed: Microsoft sube cerca de un 4 % y Tesla vuelve a caer",
+   "paso": "El martes, el Nasdaq cerró con una subida del 0,84 %, hasta 24.026,11 puntos; el S&P 500 ganó un 0,48 %, hasta 7.257,08, y el Dow Jones un 0,63 %, hasta 50.738,80. Las empresas de software tiraron del mercado: Microsoft subió cerca de un 4 %, y Amazon, Meta y Apple también estuvieron entre las que más ayudaron. Nvidia cerró casi plana, a la espera de su 10-Q. Tesla cayó cerca de un 3 % después de que BNP Paribas la bajara a «infraponderar» y recortara su precio objetivo de 420 $ a 268 $.",
+   "impacto": [
+    [
+     "MSFT",
+     "up",
+     "Vuelven los compradores a la acción más castigada del último mes, aunque no hubo una noticia concreta que explique la subida."
+    ],
+    [
+     "AMZN · META · AAPL",
+     "up",
+     "Acompañan el rebote del software y suman puntos al S&P 500 antes de la Fed."
+    ],
+    [
+     "TSLA",
+     "down",
+     "Tras perder la prima de la fusión con SpaceX, un banco grande ve todavía más caída: la presión sigue."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "No se suma al rebote: nadie quiere arriesgar antes de ver su 10-Q del miércoles 9."
+    ]
+   ],
+   "clave": "El mercado respira antes de la Fed, pero el rebote es de software, no de chips: el miércoles mandan Nvidia y Warsh.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   ]
+  },
   {
    "dia": "2026-12-08",
    "cat": "USD",
