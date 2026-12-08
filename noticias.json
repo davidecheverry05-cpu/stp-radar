@@ -1,56 +1,148 @@
 {
- "actualizado": "8 dic 2026, 9:50 a. m.",
+ "actualizado": "8 dic 2026, 12:47 p. m.",
  "cinta": [
   [
-   "NVDA",
-   "+1,4 %",
-   "antes de abrir el martes, tras perder más de un 16 % en cuatro sesiones",
+   "MSFT",
+   "+2,4 %",
+   "martes por la mañana, lidera el rebote de la tecnología",
    "u"
   ],
   [
    "TSLA",
-   "−1,8 %",
-   "antes de abrir el martes, tras caer un 10,4 % el lunes",
+   "−3,3 %",
+   "martes por la mañana, tras caer un 10,4 % el lunes",
    "d"
   ],
   [
-   "NASDAQ 100",
-   "+0,44 %",
-   "futuros el martes a las 5:06 a. m. de Nueva York",
+   "META",
+   "650,60 $",
+   "+3,98 % el lunes, impulsada por su agente de IA Muse",
+   "u"
+  ],
+  [
+   "DXY",
+   "104,69",
+   "+0,04 %, cerca de su máximo en 21 meses (105,31 el viernes)",
+   "n"
+  ],
+  [
+   "USDJPY",
+   "160,6",
+   "el yen cede un 0,18 % tras un PIB de Japón peor de lo previsto",
+   "u"
+  ],
+  [
+   "ORO",
+   "3.801,80 $",
+   "+0,45 % el martes por la mañana",
    "u"
   ],
   [
    "BONO 10 AÑOS",
-   "4,987 %",
-   "rentabilidad el martes en Asia, por debajo del 5 %",
-   "d"
-  ],
-  [
-   "USDJPY",
-   "160,34",
-   "el martes en Asia, cerca de la zona de intervención",
+   "4,996 %",
+   "el martes, justo por debajo del 5 %",
    "n"
-  ],
-  [
-   "BRENT",
-   "89,21 $",
-   "−0,76 % el martes, pese a más minas en Ormuz",
-   "d"
   ],
   [
    "FED",
    "95 %",
    "probabilidad de subida de 0,25 % el 9 dic (CME FedWatch)",
    "n"
-  ],
-  [
-   "NFIB",
-   "95,2",
-   "optimismo de las pequeñas empresas en noviembre, mínimo desde octubre de 2024",
-   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-08",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Microsoft sube un 2,4 % y la tecnología rebota antes de la Fed, pero Tesla cae otro 3,3 %",
+   "paso": "El S&P 500 y el Nasdaq subían el martes por la mañana, con la tecnología al frente un día antes de la decisión de la Fed. Microsoft ganaba un 2,4 % y Meta un 1,3 %. Nvidia, en cambio, estaba plana tras perder un 16 % en las cuatro sesiones anteriores, a un día de que venza el plazo para entregar su 10-Q. Tesla caía un 3,3 %, sumando a la bajada del 10,4 % del lunes tras romper la fusión con SpaceX, y las constructoras de viviendas bajaban tras los malos resultados de Toll Brothers (−4,7 %).",
+   "impacto": [
+    [
+     "MSFT · META",
+     "up",
+     "Aparecen compradores en las grandes tecnológicas que más habían caído: Microsoft había perdido un 14 % en el último mes."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "No se suma al rebote: el mercado espera a ver el 10-Q del miércoles 9 antes de volver a comprar."
+    ],
+    [
+     "TSLA",
+     "down",
+     "El mercado sigue quitándole la prima que le había puesto por la fusión con SpaceX."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Un rebote de la tecnología ayuda al índice, pero es pequeño: la Fed del miércoles decide el siguiente paso."
+    ]
+   ],
+   "clave": "El rebote es selectivo: suben las grandes tecnológicas castigadas, mientras Nvidia espera su 10-Q y Tesla sigue cayendo.",
+   "fuente": [
+    "IUX",
+    "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Meta sube casi un 4 % y gana a sus rivales gracias a su agente de IA Muse",
+   "paso": "Meta cerró el lunes con una subida del 3,98 %, en 650,60 $, y antes de abrir el martes ganaba otro 2,18 %; en el último mes sube un 6,8 %. Según Yahoo Finance, el motor es Muse, su agente de inteligencia artificial: con estimaciones de Sensor Tower, el analista Mark Mahaney (Evercore ISI) calcula que tenía unos 5,2 millones de usuarios diarios a finales de noviembre, frente a unos 2,1 millones a principios de octubre. Además, Walmart dejó a sus clientes comprar las ofertas del Black Friday a través de Muse.",
+   "impacto": [
+    [
+     "META",
+     "up",
+     "El mercado empieza a ver que su gasto en IA puede convertirse en un producto que la gente usa y que puede dar ingresos."
+    ],
+    [
+     "AAPL · AMZN · GOOGL",
+     "neu",
+     "Los inversores comparan quién saca dinero de la IA: hoy Meta gana esa comparación frente a sus rivales."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: ayuda a la tecnología, pero no cambia el rumbo del índice antes de la Fed."
+    ]
+   ],
+   "clave": "Meta pasa de gastar en IA a mostrar un producto que crece: si Muse sigue sumando usuarios, puede seguir liderando entre las 7 Magníficas.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html"
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El dólar se mantiene cerca de su máximo en 21 meses y el yen vuelve a 160,6 tras un peor PIB de Japón",
+   "paso": "El martes, el índice del dólar subía un 0,04 %, hasta 104,69, cerca de los 105,31 que tocó el viernes, su nivel más alto desde marzo de 2025. El yen perdía un 0,18 %, hasta 160,6 por dólar, después de que Japón revisara su PIB del tercer trimestre y mostrara una caída mayor de la que se creía. El dólar subía hasta 0,854 francos suizos, su nivel más alto desde abril de 2025, y el euro seguía plano en 1,087. El mercado da casi por segura una subida de 0,25 % de la Fed el miércoles.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "El dólar espera a la Fed: la subida ya está en el precio, y lo que mueva al índice será lo que diga sobre 2027."
+    ],
+    [
+     "USDJPY",
+     "up",
+     "Una economía japonesa más débil le pone más difícil al Banco de Japón subir tasas, y el yen cede; pero por encima de 160 sigue el riesgo de que Japón intervenga."
+    ],
+    [
+     "EURUSD",
+     "neu",
+     "El euro no se mueve antes de la Fed y del BCE del 17 de diciembre."
+    ]
+   ],
+   "clave": "El dólar aguanta fuerte antes de la Fed: con el USDJPY sobre 160, no persigas la subida porque Japón puede actuar.",
+   "fuente": [
+    "Euronext (Reuters)",
+    "https://live.euronext.com/en/financial-news/us-dollar-holds-near-21-month-high-markets-await-fed-decision"
+   ]
+  },
   {
    "dia": "2026-12-08",
    "cat": "USD",
@@ -2168,11 +2260,6 @@
   "https://247wallst.com/investing/2026/11/18/apple-is-the-only-magnificent-seven-stock-near-a-record/"
  ],
  "agenda": [
-  [
-   "2026-12-08",
-   "Junta anual de Microsoft",
-   "11:30 a. m. de Nueva York, un día antes de la decisión de la Fed."
-  ],
   [
    "2026-12-09",
    "Decisión de tasas de la Fed",
