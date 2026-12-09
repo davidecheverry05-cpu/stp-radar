@@ -1,52 +1,52 @@
 {
- "actualizado": "9 dic 2026, 9:50 a. m.",
+ "actualizado": "9 dic 2026, 12:50 p. m.",
  "cinta": [
   [
-   "FUT. NASDAQ 100",
-   "−1,0 %",
-   "en la mañana europea, a horas de la Fed y del 10-Q de Nvidia",
-   "d"
+   "NASDAQ 100",
+   "+0,2 %",
+   "a mediodía en Nueva York, a la espera de la Fed",
+   "u"
   ],
   [
    "NVDA",
-   "129,86 $",
-   "cierre del martes (−0,77 %); 10-Q aún pendiente",
+   "+2 %",
+   "rebota a mediodía; se espera hoy su 10-Q",
+   "u"
+  ],
+  [
+   "MSFT",
+   "−2,2 %",
+   "en la mañana, tras la decisión de la UE sobre Azure",
    "d"
   ],
   [
-   "DXY",
-   "104,67–104,87",
-   "plano antes de la Fed",
-   "n"
+   "EURUSD",
+   "1,0876",
+   "+0,1 % antes de la Fed",
+   "u"
   ],
   [
    "USDJPY",
-   "161,33",
-   "máximo del día pese a los avisos de Japón",
+   "161,16",
+   "el yen cede un 0,3 %",
    "u"
-  ],
-  [
-   "EURUSD",
-   "1,0863",
-   "plano; exportaciones alemanas −2,1 % en octubre",
-   "n"
   ],
   [
    "ORO",
-   "3.784 $",
-   "se recupera desde 3.737 $ antes de la Fed",
+   "3.785 $",
+   "+0,7 % a mediodía",
    "u"
   ],
   [
-   "BONO 2 AÑOS",
-   "4,78 %",
-   "por debajo del pico de 4,89 % del 4 dic",
+   "BONO 10 AÑOS",
+   "4,97 %",
+   "baja 0,05 puntos, por debajo del 5 %",
    "d"
   ],
   [
    "FED",
    "0,25 %",
-   "subida esperada hoy, hasta 4,00 %–4,25 %",
+   "subida esperada hoy a las 2 p. m. de Nueva York, hasta 4,00 %–4,25 %",
    "n"
   ]
  ],
@@ -56,9 +56,125 @@
    "cat": "M7",
    "score": 7,
    "principal": true,
+   "titulo": "Se rompe el acuerdo sobre la ley de defensa, pero los límites a los chips de Nvidia para China siguen en las dos versiones",
+   "cifra": "3 medidas",
+   "cifraTxt": "contra la venta de chips y equipos a China aparecen en los textos de la Cámara y del Senado",
+   "paso": "Según Politico, el pacto entre la Cámara y el Senado sobre la ley anual de defensa, de 1,15 billones de dólares, se vino abajo el martes: cada cámara presentó su propio texto con horas de diferencia. El Senado quiere unirla a la financiación del Gobierno y a una ley agrícola; la Cámara parece preferir votarla sola. Aun así, Yahoo Finance informa de que los dos textos incluyen medidas de las tres leyes que limitan la venta de chips avanzados a China, exigen formas de detectar si se desvían y frenan la venta de máquinas para fabricarlos. Todavía no es ley.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "El choque puede retrasar los límites a China, pero no los elimina: están en los dos textos. La acción subía cerca de un 2 % a mediodía, sobre todo porque se espera su 10-Q hoy."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un riesgo de fondo para los chips: hoy pesan más la Fed y el informe de Nvidia."
+    ]
+   ],
+   "clave": "Lo que está en duda es cuándo y cómo se aprueba la ley, no si el Congreso quiere límites: el riesgo de China para NVDA sigue vivo.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html"
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "La UE pone las nubes de Amazon y Microsoft bajo su ley más dura para gigantes digitales; Google se libra",
+   "paso": "La Comisión Europea nombró el martes a Amazon Web Services (AWS) y a Microsoft Azure «guardianes de acceso» según la Ley de Mercados Digitales: son los primeros servicios de nube en entrar en esa lista. Tienen seis meses para cumplir. No podrán usar datos de las empresas que alojan para competir con ellas ni poner trabas excesivas a los clientes que quieran irse, y tendrán que facilitar el traslado de datos. Las multas pueden llegar al 10 % de las ventas mundiales. Amazon recurrirá ante los tribunales de la UE y Microsoft se quejó de que Google Cloud quede fuera.",
+   "impacto": [
+    [
+     "MSFT",
+     "down",
+     "Azure es uno de sus motores de crecimiento: si los clientes europeos pueden irse más fácil, le costará más retenerlos. La acción caía un 2,2 % el miércoles por la mañana."
+    ],
+    [
+     "AMZN",
+     "down",
+     "AWS es la nube más grande del mundo, con cerca del 28 % del mercado: más reglas en Europa y un pleito que puede ser largo."
+    ],
+    [
+     "GOOGL",
+     "up",
+     "Google Cloud no está en la lista: compite por los mismos clientes sin estas obligaciones nuevas."
+    ]
+   ],
+   "clave": "No hay multa ni pérdida inmediata, pero Europa quiere que cambiar de nube sea más fácil: una presión lenta para MSFT y AMZN, y una ventaja para GOOGL.",
+   "fuente": [
+    "Comisión Europea",
+    "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Los chips rebotan y Nvidia sube un 2 % antes de la Fed, mientras Microsoft y Tesla caen más de un 2 %",
+   "paso": "A las 12:09 p. m. de Nueva York, el Nasdaq 100 subía un 0,2 % y el S&P 500 bajaba un 0,2 %, según Bloomberg. Nvidia ganaba un 2 % porque se espera que entregue su informe trimestral (10-Q) antes de que acabe el día; venía de cinco caídas seguidas. Micron subía más de un 10 % al terminar la norma que limitaba sus recompras de acciones. En cambio, Microsoft perdía un 2,2 % y Tesla un 2,1 % a primera hora de la sesión, según Reuters. Bitcoin subía un 7,3 %, hasta unos 50.850 $.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "El mercado apuesta por que el 10-Q llegue a tiempo; si no llega antes de las 5:30 p. m. de Nueva York, el rebote puede borrarse."
+    ],
+    [
+     "MSFT",
+     "down",
+     "Devuelve parte de la subida del 4 % del martes tras la decisión de la UE sobre Azure y las dudas sobre OpenAI."
+    ],
+    [
+     "TSLA",
+     "down",
+     "Sigue perdiendo valor tras romper la fusión con SpaceX: es su cuarta sesión a la baja."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Los chips compensan la caída de otras grandes: el índice apenas se mueve hasta que hable la Fed."
+    ]
+   ],
+   "clave": "Es una pausa antes de la Fed: el mercado espera la decisión a las 2 p. m. de Nueva York, a Warsh a las 2:30 y después el 10-Q de Nvidia.",
+   "fuente": [
+    "SWI swissinfo (Bloomberg)",
+    "https://www.swissinfo.ch/eng/s&p-500-falls-before-fed-despite-nvidias-rebound:-markets-wrap/92509541"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La venta de viviendas usadas en EE. UU. cae a su nivel más bajo desde 2010 por las hipotecas caras",
+   "paso": "Las ventas de viviendas usadas bajaron un 6,2 % en noviembre frente a octubre y un 14,7 % frente a hace un año, hasta un ritmo anual de 3,49 millones, el más bajo desde julio de 2010, según la asociación de agentes inmobiliarios (NAR). Cayeron en las cuatro regiones del país. El precio medio fue de 409.400 $, un 0,1 % menos que hace un año: segundo mes seguido de bajada. La hipoteca a 30 años costó de media un 7,20 % en noviembre, frente al 6,24 % de un año antes.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Una vivienda tan débil le da a la Fed razones para subir menos en 2027, pero no cambia la subida que se espera hoy."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Si el mercado empieza a ver menos subidas, el oro, que no paga intereses, gana aire: cotizaba cerca de 3.785 $ a mediodía."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Muestra que las tasas altas ya frenan la economía; para la tecnología importa más lo que diga Warsh."
+    ]
+   ],
+   "clave": "Las tasas altas ya golpean a la vivienda: es un argumento para que la Fed no se pase en 2027, aunque hoy suba igual.",
+   "fuente": [
+    "NAR",
+    "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 7,
    "titulo": "La ley de defensa de EE. UU. bloquearía la venta de chips Blackwell de Nvidia a China durante al menos 18 meses",
-   "cifra": "18 meses",
-   "cifraTxt": "tiempo mínimo sin poder vender chips de la clase Blackwell a China si se aprueba la ley",
    "paso": "Los republicanos de la Cámara publicaron el martes por la noche el texto de la ley anual de defensa (NDAA) de 2027: 4.110 páginas y unos 1,15 billones de dólares. Incluye tres leyes contra la venta de chips a China; según Bloomberg, impediría vender a China y a otros países de riesgo chips de IA tan potentes como los Blackwell de Nvidia durante al menos 18 meses. Además, limita los envíos de chips menos potentes a China y Macao al 50 % de lo que se vende a clientes de EE. UU., exige permiso para que empresas chinas usen estos chips a distancia desde la nube y obliga a verificar que no se desvíen. Aún no es ley: necesita el voto de las dos cámaras y la firma de Trump.",
    "impacto": [
     [
@@ -281,7 +397,7 @@
    "cat": "M7",
    "score": 6,
    "titulo": "Wall Street rebota antes de la Fed: Microsoft sube cerca de un 4 % y Tesla vuelve a caer",
-   "paso": "El martes, el Nasdaq cerró con una subida del 0,84 %, hasta 24.026,11 puntos; el S&P 500 ganó un 0,48 %, hasta 7.257,08, y el Dow Jones un 0,63 %, hasta 50.738,80. Las empresas de software tiraron del mercado: Microsoft subió cerca de un 4 %, y Amazon, Meta y Apple también estuvieron entre las que más ayudaron. Nvidia cerró casi plana, a la espera de su 10-Q. Tesla cayó cerca de un 3 % después de que BNP Paribas la bajara a «infraponderar» y recortara su precio objetivo de 420 $ a 268 $.",
+   "paso": "El martes, el Nasdaq cerró con una subida del 0,84 %, hasta 24.026,11 puntos; el S&P 500 ganó un 0,48 %, hasta 7.257,08, y el Dow Jones un 0,63 %, hasta 50.738,80. Las empresas de software tiraron del mercado: Microsoft subió cerca de un 4 %, y Amazon, Meta y Apple también estuvieron entre las que más ayudaron. Nvidia cerró casi plana, a la espera de su 10-Q. Tesla cerró en 364,70 $, un 0,9 % abajo, tras caer bastante más durante la sesión, después de que BNP Paribas la bajara a «infraponderar» y recortara su precio objetivo de 420 $ a 268 $.",
    "impacto": [
     [
      "MSFT",
