@@ -1,5 +1,5 @@
 {
- "actualizado": "8 dic 2026, 9:45 p. m.",
+ "actualizado": "9 dic 2026, 6:50 a. m.",
  "cinta": [
   [
    "NASDAQ",
@@ -9,48 +9,101 @@
   ],
   [
    "FUT. NASDAQ 100",
-   "−0,4 %",
-   "miércoles en Asia, a horas de la Fed y del 10-Q de Nvidia",
+   "−1,11 %",
+   "5:17 a. m. de Nueva York, a horas de la Fed",
    "d"
   ],
   [
-   "DÉFICIT COMERCIAL",
-   "120.300 M$",
-   "octubre, el mayor desde marzo de 2025 (+15 %)",
+   "NVDA",
+   "128,57 $",
+   "−1,0 % en la sesión nocturna; 10-Q aún sin entregar",
    "d"
   ],
   [
    "DXY",
-   "104,77",
-   "+0,1 % en Asia, cerca de su máximo en 21 meses",
+   "< 105",
+   "se consolida en Europa antes de la Fed",
    "n"
   ],
   [
    "USDJPY",
-   "160,85",
-   "miércoles en Asia, cerca de la zona de intervención",
+   "161,10",
+   "+0,21 % tras las palabras de Ueda",
    "u"
   ],
   [
    "ORO",
-   "3.741 $",
-   "−0,5 % en Asia antes de la Fed",
-   "d"
+   "3.750 $",
+   "estancado en la mañana europea",
+   "n"
   ],
   [
    "BONO 10 AÑOS",
-   "5,01 %",
-   "−0,01 % en Asia",
-   "n"
+   "4,98 %",
+   "bajo el 5 % antes de la Fed",
+   "d"
   ],
   [
    "FED",
    "0,25 %",
-   "subida casi descontada para el miércoles 9 (CME FedWatch)",
+   "subida esperada hoy, hasta 4,00 %–4,25 %",
    "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Los futuros del Nasdaq caen un 1,1 % y Nvidia aún no entrega su 10-Q en el último día del plazo",
+   "paso": "A las 5:17 a. m. de Nueva York, los futuros del Nasdaq 100 bajaban un 1,11 %, los del S&P 500 un 0,61 % y los del Dow Jones un 0,45 %, según Reuters, después del rebote del martes. Nvidia caía cerca de un 1 % en la sesión nocturna, hasta 128,57 $, y a las 11:00 UTC todavía no había presentado su 10-Q en la SEC: tiene hasta las 5:30 p. m. de Nueva York para que cuente como entregado a tiempo. En Asia, seis grandes acciones de chips e IA perdieron unos 67.000 millones de dólares de valor, con Tokyo Electron cayendo un 8 %. El bono a 10 años bajaba al 4,98 %.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Cae menos que AMD o Broadcom porque el mercado espera el 10-Q: si llega hoy y sin cambios grandes, se quita un gran peso; si no, puede marcar nuevos mínimos."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Vuelve la duda sobre la IA antes de la Fed: los chips arrastran al índice y borran parte del rebote del martes."
+    ],
+    [
+     "MSFT · AAPL · META",
+     "neu",
+     "Fueron de las que más subieron el martes (Microsoft cerró con +3,99 %): hoy el rebote se frena a la espera de la Fed."
+    ]
+   ],
+   "clave": "Hoy se juntan la Fed (2 p. m. de Nueva York) y el plazo del 10-Q de Nvidia (5:30 p. m.): espera movimientos fuertes en NVDA y en el Nasdaq.",
+   "fuente": [
+    "Investing.com (Reuters)",
+    "https://investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Ueda prepara el terreno para subir tasas en Japón, pero el dólar sigue sobre 161 yenes antes de la Fed",
+   "paso": "El gobernador del Banco de Japón, Kazuo Ueda, dijo el miércoles que la inflación de fondo ya está en línea con su meta del 2 %, que hay varios riesgos de que los precios suban más y que subir tasas ayudará a mantener la inflación estable. También calculó que una subida de 0,25 % aumentaría en 1 billón de yenes al año lo que el banco paga por las reservas de los bancos. Sus palabras refuerzan la idea de una subida en la reunión del 17 y 18 de diciembre, pero el dólar subía un 0,21 %, hasta 161,10 yenes.",
+   "impacto": [
+    [
+     "USDJPY",
+     "up",
+     "Las tasas de EE. UU. siguen muy por encima de las de Japón y la Fed sube hoy: el par sigue arriba, aunque por encima de 161 crece el riesgo de que Japón intervenga."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El dólar se mantiene por debajo de 105 a la espera de la Fed: una subida en Japón la semana que viene le quitaría algo de ventaja frente al yen."
+    ]
+   ],
+   "clave": "Japón prepara su subida, pero hoy manda la Fed: con el USDJPY sobre 161, no persigas la subida antes de las 2 p. m. de Nueva York.",
+   "fuente": [
+    "FXStreet",
+    "https://www.fxstreet.com/news/bojs-ueda-25-bps-hike-will-increase-interest-costs-on-bank-reserves-by-1-trillion-yen-per-year-202612090648"
+   ]
+  },
   {
    "dia": "2026-12-08",
    "cat": "M7",
@@ -1869,30 +1922,6 @@
    ]
   },
   {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Microsoft dice que la caída de Outlook podría costarle casi 500 millones de dólares en ingresos",
-   "paso": "Judson Althoff, jefe del negocio comercial de Microsoft, dijo que la caída de Outlook de noviembre podría restar casi 500 millones de dólares a los ingresos de la nube de Microsoft 365, porque la empresa tendrá que compensar a los clientes según sus contratos de servicio. Según CNBC, eso podría bajar entre 1 y 2 puntos el crecimiento anual de esos ingresos. La acción cerró el martes con una caída del 2,41 %, hasta 475,46 $, el mismo día en que AWS presentó sus propias apps de oficina con IA.",
-   "impacto": [
-    [
-     "MSFT",
-     "down",
-     "Menos ingresos en su negocio de oficina justo cuando Amazon lanza rivales de Word, Excel y PowerPoint: dos golpes a la vez en su negocio más rentable."
-    ],
-    [
-     "AMZN",
-     "neu",
-     "Los fallos de Microsoft dan argumentos a AWS para atraer clientes a sus nuevas apps de oficina."
-    ]
-   ],
-   "clave": "Es un golpe puntual, pero llega en mal momento: Microsoft ya está más de un 15 % por debajo de su máximo de noviembre.",
-   "fuente": [
-    "CNBC",
-    "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
-   ]
-  },
-  {
    "dia": "2026-12-02",
    "cat": "M7",
    "score": 8,
@@ -1968,421 +1997,6 @@
     "Free Malaysia Today (Reuters)",
     "https://www.freemalaysiatoday.com/category/business/2026/12/02/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets"
    ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "La directora financiera de Nvidia confirma su previsión de crecer un 75 % y dice que el gasto en IA no ha tocado techo",
-   "paso": "Colette Kress, directora financiera de Nvidia, habló por primera vez desde la vuelta de Jensen Huang en una conferencia de UBS. Mantuvo la previsión de que los ingresos crezcan un 75 % en su próximo año fiscal, dijo que la demanda sigue superando a la oferta y que no ve señales de que el gasto en IA de las grandes tecnológicas vaya a tocar techo en 2027 o 2028. También aseguró que los nuevos controles de exportación no cambian esa previsión y que el informe trimestral (10-Q), retrasado por una revisión de riesgos, está casi listo; el plazo vence el 4 de diciembre. La acción cerró con una subida de cerca de un 3,4 %, aunque pierde alrededor de un 16 % en el año.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Confirmar la previsión de crecimiento en plena polémica calma el miedo a que los problemas de Huang y las reglas de exportación frenen las ventas."
-    ],
-    [
-     "MSFT · AMZN · GOOGL · META",
-     "neu",
-     "Si el gasto en IA no toca techo, siguen comprando chips en masa: bueno para Nvidia, pero sus propias cuentas cargan con ese gasto."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Nvidia es la empresa con más peso del índice: su mensaje ayudó al tercer día seguido de rebote de la tecnología."
-    ]
-   ],
-   "clave": "El negocio de Nvidia sigue intacto según la empresa: el riesgo está en Washington, con la audiencia del Senado del jueves y el 10-Q que debe llegar antes del 4 de diciembre.",
-   "fuente": [
-    "Business Insurance (Reuters)",
-    "https://www.businessinsurance.com/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans/"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El dólar marca su máximo del año y el yen cae a su nivel más débil desde julio: vuelve el riesgo de intervención",
-   "paso": "Tras los datos de empleo y de las fábricas, mejores de lo esperado, el índice del dólar (DXY) llegó a 104,75, su nivel más alto del año. El USDJPY superó los 160 y tocó 160,90, algo que no se veía desde finales de julio, cuando EE. UU. y Japón actuaron juntos para sostener el yen. El euro marcó su mínimo del año en 1,0852. Según Bloomberg, en el Banco de Japón ven muy probable subir tasas en diciembre, pero por ahora eso no basta para frenar al dólar.",
-   "impacto": [
-    [
-     "USDJPY",
-     "up",
-     "La diferencia de tasas entre EE. UU. y Japón sigue siendo enorme: tener dólares paga mucho más que tener yenes."
-    ],
-    [
-     "DXY",
-     "up",
-     "Con la subida de la Fed del 9 de diciembre casi segura, el dinero sigue entrando en dólares."
-    ],
-    [
-     "EURUSD",
-     "down",
-     "Con el dólar en máximos y una inflación europea más baja, el euro pierde la zona de 1,09."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con el dólar y los bonos al alza, pierde atractivo."
-    ]
-   ],
-   "clave": "Por encima de 160 el USDJPY entra en zona de peligro: si Japón interviene, el par puede caer varios yenes de golpe. No persigas la subida.",
-   "fuente": [
-    "Newsquawk",
-    "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street arranca diciembre en verde: el Nasdaq 100 sube un 1,7 % y Nvidia un 2,8 %",
-   "paso": "En la primera sesión de diciembre, el S&P 500 subió un 0,79 %, hasta 7.402,42 puntos; el Nasdaq un 1,4 % y el Dow Jones un 0,2 %. Según Bloomberg, el Nasdaq 100 ganó un 1,7 % en su tercer día seguido de rebote y Nvidia un 2,8 %, mientras Huang respondía a los legisladores. Meta llegó a subir cerca de un 2,9 % tras una mejora de recomendación de Scotiabank. La bolsa subió pese a que el bono a 10 años volvió al 5,05 % y el petróleo de EE. UU. saltó cerca de un 4,7 %, hasta unos 86 $.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "El dinero vuelve a la tecnología: el Nasdaq subió siete veces más que el Dow."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Sube con la declaración de Huang y la idea de que el Gobierno entre en su capital, aunque sigue lejos de sus máximos."
-    ],
-    [
-     "META",
-     "up",
-     "Fue de las que más subieron entre las 7 Magníficas, con apoyo de los analistas a su negocio de IA y publicidad."
-    ]
-   ],
-   "clave": "El rebote sigue, pero con bonos al 5 % y petróleo en alza: el empleo del viernes dirá si aguanta hasta la Fed del 9 de diciembre.",
-   "fuente": [
-    "24/7 Wall St.",
-    "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "Las ofertas de empleo de EE. UU. suben a su nivel más alto desde 2024 y el dólar vuelve a buscar máximos",
-   "paso": "Las ofertas de empleo (informe JOLTS) subieron en octubre a 7,74 millones, desde 7,53 millones en septiembre, cuando se esperaban 7,46 millones. A la misma hora, el índice ISM de las fábricas marcó 55,4 en noviembre, apenas por debajo del 55,5 de octubre pero por encima del 55,0 previsto: el sector lleva 11 meses creciendo. Tras los datos, el dólar recuperó lo que había perdido por la mañana, el USDJPY superó los 160 y el euro bajaba un 0,23 %, hasta 1,0857.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Un mercado laboral fuerte le da a la Fed motivos para subir tasas el 9 de diciembre y quizá en enero: tener dólares paga más."
-    ],
-    [
-     "USDJPY",
-     "up",
-     "Pasa de 160 por las tasas más altas en EE. UU., justo la zona en la que Japón ha intervenido antes para defender el yen."
-    ],
-    [
-     "EURUSD",
-     "down",
-     "El euro pierde lo ganado por la mañana: frente a una Fed que sube, el dato flojo de inflación europea pesa más."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: si el dólar y los bonos pagan más, pierde atractivo."
-    ]
-   ],
-   "clave": "La economía de EE. UU. sigue sin enfriarse: si el empleo del viernes también sale fuerte, el mercado empezará a apostar por más subidas de la Fed en 2027.",
-   "fuente": [
-    "FXEmpire",
-    "https://www.fxempire.com/forecasts/article/u-s-dollar-tests-new-highs-as-jolts-report-beats-estimates-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1648924"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Trump sale en defensa de Huang y pide al Congreso que lo deje volver a trabajar; Nvidia sube cerca de un 2,5 %",
-   "paso": "Desde la Casa Blanca, Trump dijo que la declaración de Jensen Huang ante la Cámara le pareció «muy sincera» y que, tras unos días de preguntas, si todo está en orden, hay que dejarlo «volver a trabajar». También aseguró que su apoyo al regreso de Huang como CEO evitó un «colapso del mercado» y lo comparó con Babe Ruth. Huang dijo a los legisladores que no cree haber dado información sensible a Alice Huang, sospechosa de espiar para China, y el jueves declara en público ante el Senado. La acción de Nvidia subía cerca de un 2,5 % el martes.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "El respaldo del presidente reduce el miedo a castigos duros contra la empresa justo en la semana de las audiencias."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Nvidia es la empresa con más peso del índice: su subida sostiene el rebote de la tecnología por tercer día."
-    ]
-   ],
-   "clave": "Con Trump de su lado, el riesgo para Nvidia está en el Congreso: la audiencia pública del jueves en el Senado sigue siendo la prueba clave.",
-   "fuente": [
-    "Stocktwits",
-    "https://stocktwits.com/news-articles/markets/equity/trump-backs-jensen-huang-amid-capitol-hill-scrutiny-says-the-nvidia-chief-is-the-babe-ruth-of-that-world/cNP6ZK0R9Y3"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Amazon amplía su alianza con OpenAI en re:Invent: su IA de ciberseguridad llega a la nube de AWS",
-   "paso": "En el discurso principal de re:Invent, con Sam Altman entre los invitados, AWS y OpenAI ampliaron su alianza. Los clientes que cumplan los requisitos podrán usar GPT-6 Cyber, el modelo de OpenAI para encontrar fallos de seguridad, dentro de Amazon Bedrock, con hasta 25 millones de dólares en créditos de AWS. Además, ingenieros de las dos empresas trabajarán juntos dentro de los sistemas de los clientes. Según Amazon, en menos de seis meses en Bedrock los modelos de OpenAI han crecido más rápido que los de cualquier otro proveedor.",
-   "impacto": [
-    [
-     "AMZN",
-     "up",
-     "Más empresas usando los modelos de OpenAI en su nube significa más ingresos para AWS, su negocio más rentable."
-    ],
-    [
-     "MSFT",
-     "neu",
-     "OpenAI, su socio histórico, sigue acercándose a su gran rival en la nube: más competencia para Azure."
-    ]
-   ],
-   "clave": "Amazon convierte su apuesta por OpenAI en negocio de nube: la prueba será cuánto crece AWS en sus próximos resultados.",
-   "fuente": [
-    "About Amazon",
-    "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El bono a 10 años de EE. UU. vuelve a pagar más del 5 % con el petróleo en alza",
-   "paso": "La rentabilidad del bono del Tesoro a 10 años subió cerca de 0,08 %, hasta el 5,04 %, su nivel más alto en casi dos semanas, en el primer día de diciembre. La empujaron los datos de empleo y de las fábricas, mejores de lo esperado, y un salto de casi un 5 % del petróleo. El mercado da cerca de un 94 % de probabilidad a una subida de tasas de 0,25 % en la reunión de la Fed de la semana que viene.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Bonos que pagan más atraen dinero a EE. UU. y sostienen al dólar cerca de sus máximos de 20 meses."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "Con los bonos pagando más del 5 %, el oro, que no paga intereses, pierde atractivo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Tasas más altas restan valor a los beneficios futuros de las tecnológicas, aunque hoy pesa más el rebote de la IA."
-    ]
-   ],
-   "clave": "El 5 % en el bono a 10 años es una línea que vigila todo el mercado: si se mantiene ahí, el dólar sigue fuerte y el oro débil.",
-   "fuente": [
-    "Trading Economics",
-    "https://tradingeconomics.com/united-states/government-bond-yield"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Huang dice al Congreso que Nvidia cumplió las reglas de exportación y la acción sube cerca de un 4 %",
-   "paso": "En su declaración inicial ante los jefes de varios comités de la Cámara de Representantes, a puerta cerrada, Jensen Huang dijo que cree que Nvidia cumplió todas las leyes de control de exportaciones y de seguridad nacional, que no vendió chips restringidos a clientes que creyera que los desviaban a China y que, hasta donde sabe, Megaspeed no los desvió. También dijo que no cree haber compartido información confidencial con Alice Huang, ejecutiva de Megaspeed acusada de ser espía china, ni que lo fuera. La acción de Nvidia subía un 4,2 % a media mañana y el Nasdaq 100 un 1,3 %.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Sin sorpresas negativas en la declaración y con la idea de que el Gobierno entre en su capital, el mercado sigue comprando."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Nvidia es la empresa con más peso del índice: su subida empuja el rebote de la tecnología por tercer día."
-    ]
-   ],
-   "clave": "Huang niega todo, pero el examen no ha terminado: la audiencia pública del jueves en el Senado puede volver a mover a NVDA.",
-   "fuente": [
-    "CNBC",
-    "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Nvidia sube un 4 % antes de abrir: Trump estudia en serio que el Gobierno compre parte de la empresa",
-   "paso": "Según Semafor, varios altos cargos de la Casa Blanca dicen que la idea de Trump de que el Gobierno de EE. UU. compre una parte de Nvidia «debe tomarse en serio», aunque todavía no se la ha planteado a la empresa. Sería parecido al cerca del 10 % de Intel que el Gobierno se quedó en 2025, aunque no está claro cómo se haría, porque Nvidia no ha recibido ayudas públicas que se puedan cambiar por acciones. La acción subía un 4,3 % antes de la apertura, también por una ola de anuncios en su conferencia GTC de Washington, como una plataforma de computación en el espacio con SpaceX y un plan para fabricar más en EE. UU. Además, según Politico, Nvidia ya no intenta frenar los límites a la venta de chips que el Congreso quiere incluir en la ley de defensa.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Tener al Gobierno como socio se ve como un escudo político justo cuando el Congreso la investiga, aunque también podría traer más control de Washington sobre sus ventas."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Nvidia es la empresa con más peso del índice: su subida empujaba los futuros del Nasdaq 100 cerca de un 0,8 %."
-    ],
-    [
-     "TSLA",
-     "neu",
-     "SpaceX, que negocia fusionarse con Tesla, se une a Nvidia para centros de datos en el espacio: suma interés a la historia de la fusión antes de la junta del jueves."
-    ]
-   ],
-   "clave": "Es una idea, no un plan: hasta que la Casa Blanca hable con Nvidia, la subida depende de titulares, y las preguntas del Congreso de hoy y del jueves pueden moverla en ambas direcciones.",
-   "fuente": [
-    "Forbes",
-    "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Documentos de Megaspeed muestran 13.300 millones de dólares en contratos de chips Nvidia ligados a China",
-   "paso": "Según documentos internos revisados por Reuters, Megaspeed, la empresa de Singapur que dirigía Alice Huang, registró en 2024 y 2025 contratos por 13.300 millones de dólares en equipos de IA de Nvidia sujetos a los controles de exportación a China. Entre los mayores clientes está una filial de Alibaba en Singapur, con un depósito de 2.120 millones y un pedido de 1.520 millones en sistemas con chips Blackwell. Los papeles no prueban que los equipos llegaran a China ni quién usó esa capacidad; Megaspeed niega haber hecho nada mal y Nvidia dice que cumple las reglas y colabora con el Congreso.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Llega el mismo día en que Huang responde al Congreso: da a los legisladores más argumentos para endurecer las reglas de venta en Asia."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Por ahora pesa menos que la noticia de la posible entrada del Gobierno, que hace subir a Nvidia."
-    ]
-   ],
-   "clave": "El tamaño del negocio de Megaspeed hace difícil que el caso se cierre pronto: el riesgo para Nvidia es de reglas, no de falta de demanda.",
-   "fuente": [
-    "Euronext (Reuters)",
-    "https://live.euronext.com/en/financial-news/exclusive-megaspeed-records-reveal-13-billion-nvidia-deals-alibaba-unit-inspur"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Irán dice que tres petroleros chocaron con minas en Ormuz y el Brent sube un 1,4 %",
-   "paso": "La Guardia Revolucionaria de Irán afirmó que tres petroleros chocaron con minas marinas al intentar salir del estrecho de Ormuz por una ruta que Irán no autoriza, cerca de la península omaní de Musandam, con explosiones e incendios. No dio nombres de los barcos ni datos de sus tripulaciones, y nadie fuera de Irán lo ha confirmado. El Brent subía 1,23 $ (un 1,4 %), hasta 91,67 $ el barril, y el petróleo de EE. UU. (WTI) cerca de un 1,2 %, hasta 83,37 $.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un petróleo más caro mantiene alta la inflación de EE. UU. y le da a la Fed motivos para seguir subiendo tasas, un apoyo para el dólar."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Más tensión en el Golfo suele llevar algo de dinero al oro como refugio, aunque las tasas altas le ponen techo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Si el crudo sigue subiendo, encarece costes e inflación: un freno para las tecnológicas."
-    ]
-   ],
-   "clave": "Son afirmaciones de Irán sin confirmar: el mercado pone precio al riesgo, no a una caída real del suministro. Vigila si alguna agencia marítima lo confirma.",
-   "fuente": [
-    "The Straits Times (Reuters)",
-    "https://www.straitstimes.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-the-strait-of-hormuz"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "La inflación de la zona euro baja al 3,7 %, menos de lo esperado, y el euro rebota",
-   "paso": "Según la primera estimación de Eurostat, los precios en la zona euro subieron un 3,7 % anual en noviembre, frente al 4,0 % de octubre y al 3,9 % que esperaban los analistas. Es la primera bajada desde junio, sobre todo por el carburante más barato: la energía pasó de subir un 21 % a un 18,1 %. La inflación subyacente, sin energía ni alimentos, bajó al 2,4 % (se esperaba 2,6 %) y la de servicios al 3,1 %. Aun así, según Reuters, el BCE sigue en camino de subir tasas por tercera vez este año el 17 de diciembre.",
-   "impacto": [
-    [
-     "EURUSD",
-     "up",
-     "Aun con el dato flojo, el euro subió cerca de un 0,4 %, hasta 1,0923, ayudado por un dólar que se toma un respiro."
-    ],
-    [
-     "DXY",
-     "neu",
-     "El euro es la moneda que más pesa en el índice del dólar: si el BCE frena sus subidas después de diciembre, el dólar recupera ventaja."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Menos inflación en Europa no cambia el plan de la Fed, que es lo que más pesa sobre el oro."
-    ]
-   ],
-   "clave": "Europa se enfría más rápido de lo previsto: el BCE subirá el 17 de diciembre, pero quizá sea la última, y eso pone techo al euro.",
-   "fuente": [
-    "Global Banking & Finance Review (Reuters)",
-    "https://www.globalbankingandfinance.com/euro-zone-inflation-eases-december-rate-hike-still-likely/"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El dólar se aleja de su máximo de 20 meses tras su mejor mes desde julio de 2025",
-   "paso": "Según Reuters, el índice del dólar (DXY) bajaba un 0,2 % el martes, hasta 104,21, después de tocar el lunes 104,59, su nivel más alto en 20 meses. En noviembre ganó un 2,4 %, su mayor subida mensual desde julio de 2025. El yen se mantenía en 159,71 por dólar, muy cerca de 160, la zona en la que Japón podría intervenir. El mercado da por hecha una subida de tasas de la Fed de al menos 0,25 % el 9 de diciembre y ahora mira el empleo: ofertas JOLTS hoy, ADP el miércoles e informe oficial el viernes.",
-   "impacto": [
-    [
-     "DXY",
-     "down",
-     "Tras un mes tan fuerte, algunos inversores recogen ganancias antes de los datos de empleo, aunque la Fed sigue apoyando al dólar."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "Sigue pegado a 160: la subida que se espera del Banco de Japón y el riesgo de intervención le ponen techo."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Con el dólar algo más flojo, el oro subía cerca de un 0,6 %, hacia 3.650 $, aunque sigue cerca de sus mínimos de más de un año."
-    ]
-   ],
-   "clave": "Es una pausa del dólar, no un cambio de rumbo: el empleo del viernes decidirá si vuelve a buscar máximos antes de la Fed.",
-   "fuente": [
-    "Zawya (Reuters)",
-    "https://www.zawya.com/en/business/dollar-retreats-from-20-month-high-before-us-labour-data-2661043"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Apple acusa a OpenAI de robarle 481 secretos comerciales, casi cinco veces más que antes",
-   "paso": "En una demanda ampliada presentada el lunes en un tribunal federal de San José (California), Apple dice haber identificado al menos 481 secretos comerciales que OpenAI y exempleados suyos se habrían llevado, frente a los 104 que señaló en agosto, y lo llama «la punta del iceberg». Gran parte de las acusaciones apuntan a Tang Tan, exdirectivo de Apple y hoy jefe de hardware de OpenAI, que según Apple copió decenas de miles de archivos confidenciales a un ordenador personal. Apple pide frenar productos hechos con esa información; OpenAI lo niega y el juicio está fijado para julio de 2027.",
-   "impacto": [
-    [
-     "AAPL",
-     "neu",
-     "No cambia sus cuentas hoy, pero puede frenar a OpenAI justo cuando prepara aparatos que competirían con los de Apple."
-    ],
-    [
-     "AMZN · GOOGL · META",
-     "neu",
-     "También venden aparatos con IA: un retraso en los dispositivos de OpenAI les quitaría un rival más."
-    ]
-   ],
-   "clave": "La pelea con OpenAI escala, pero se resolverá en los tribunales en 2027: es más ruido legal que un riesgo inmediato para la acción.",
-   "fuente": [
-    "Business Standard (Bloomberg)",
-    "https://www.business-standard.com/technology/tech-news/apple-alleges-openai-stole-481-trade-secrets-flags-hardware-chief-s-role-126120100126_1.html"
-   ]
-  },
-  {
-   "dia": "2026-12-01",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Huang declara hoy bajo juramento mientras el Congreso quiere meter límites a los chips en la ley de defensa",
-   "paso": "Jensen Huang responde este martes a puerta cerrada y bajo juramento a miembros de la Cámara de Representantes, y el jueves irá al Senado en una audiencia pública. Al mismo tiempo, según The Hill, republicanos duros con China quieren añadir tres leyes a la ley anual de defensa (NDAA): una que obliga a verificar dónde están los chips exportados, otra que deja al Congreso bloquear ventas de chips a países como China y otra que limita la venta de máquinas para fabricar chips. Ya están en la versión del Senado; la de la Cámara no las incluye, y podrían chocar con Trump y con el secretario de Comercio, Howard Lutnick.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Si estas reglas pasan, vender chips a China y a otros países sensibles será más lento y estará más vigilado por el Congreso."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Nvidia es la empresa con más peso del índice: lo que diga Huang esta semana puede mover a todo el sector de chips."
-    ]
-   ],
-   "clave": "El riesgo para Nvidia ya no es solo Huang, sino leyes nuevas: quedan unas tres semanas de sesiones para aprobar la ley de defensa.",
-   "fuente": [
-    "The Hill",
-    "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/"
-   ]
   }
  ],
  "mag": [
@@ -2437,7 +2051,12 @@
   [
    "2026-12-09",
    "Plazo extra del informe trimestral de Nvidia",
-   "Ya avisó del retraso por fallos en su control contable: tiene hasta este día para entregar su 10-Q a la SEC."
+   "Ya avisó del retraso por fallos en su control contable: tiene hasta las 5:30 p. m. de Nueva York para entregar su 10-Q a la SEC."
+  ],
+  [
+   "2026-12-09",
+   "Resultados de Broadcom",
+   "Tras el cierre: una nueva lectura de la demanda de chips de IA mientras se espera el 10-Q de Nvidia."
   ],
   [
    "2026-12-10",
