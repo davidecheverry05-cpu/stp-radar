@@ -1,46 +1,46 @@
 {
- "actualizado": "9 dic 2026, 6:50 a. m.",
+ "actualizado": "9 dic 2026, 9:50 a. m.",
  "cinta": [
   [
-   "NASDAQ",
-   "24.026",
-   "+0,84 % el martes, con el software al frente",
-   "u"
-  ],
-  [
    "FUT. NASDAQ 100",
-   "−1,11 %",
-   "5:17 a. m. de Nueva York, a horas de la Fed",
+   "−1,0 %",
+   "en la mañana europea, a horas de la Fed y del 10-Q de Nvidia",
    "d"
   ],
   [
    "NVDA",
-   "128,57 $",
-   "−1,0 % en la sesión nocturna; 10-Q aún sin entregar",
+   "129,86 $",
+   "cierre del martes (−0,77 %); 10-Q aún pendiente",
    "d"
   ],
   [
    "DXY",
-   "< 105",
-   "se consolida en Europa antes de la Fed",
+   "104,67–104,87",
+   "plano antes de la Fed",
    "n"
   ],
   [
    "USDJPY",
-   "161,10",
-   "+0,21 % tras las palabras de Ueda",
+   "161,33",
+   "máximo del día pese a los avisos de Japón",
    "u"
   ],
   [
-   "ORO",
-   "3.750 $",
-   "estancado en la mañana europea",
+   "EURUSD",
+   "1,0863",
+   "plano; exportaciones alemanas −2,1 % en octubre",
    "n"
   ],
   [
-   "BONO 10 AÑOS",
-   "4,98 %",
-   "bajo el 5 % antes de la Fed",
+   "ORO",
+   "3.784 $",
+   "se recupera desde 3.737 $ antes de la Fed",
+   "u"
+  ],
+  [
+   "BONO 2 AÑOS",
+   "4,78 %",
+   "por debajo del pico de 4,89 % del 4 dic",
    "d"
   ],
   [
@@ -51,6 +51,96 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 7,
+   "principal": true,
+   "titulo": "La ley de defensa de EE. UU. bloquearía la venta de chips Blackwell de Nvidia a China durante al menos 18 meses",
+   "cifra": "18 meses",
+   "cifraTxt": "tiempo mínimo sin poder vender chips de la clase Blackwell a China si se aprueba la ley",
+   "paso": "Los republicanos de la Cámara publicaron el martes por la noche el texto de la ley anual de defensa (NDAA) de 2027: 4.110 páginas y unos 1,15 billones de dólares. Incluye tres leyes contra la venta de chips a China; según Bloomberg, impediría vender a China y a otros países de riesgo chips de IA tan potentes como los Blackwell de Nvidia durante al menos 18 meses. Además, limita los envíos de chips menos potentes a China y Macao al 50 % de lo que se vende a clientes de EE. UU., exige permiso para que empresas chinas usen estos chips a distancia desde la nube y obliga a verificar que no se desvíen. Aún no es ley: necesita el voto de las dos cámaras y la firma de Trump.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Cierra por ley la puerta a vender sus mejores chips en China durante año y medio, y suma más controles justo el día en que vence su 10-Q."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los futuros del Nasdaq 100 caían un 1 % el miércoles por la mañana: los chips vuelven a pesar antes de la Fed."
+    ],
+    [
+     "MSFT · AMZN · GOOGL · META",
+     "neu",
+     "Con el permiso obligatorio para el uso remoto de chips, las nubes tendrán que vigilar más a qué clientes chinos alquilan potencia de IA."
+    ]
+   ],
+   "clave": "La ley de defensa casi siempre se aprueba: si sale así, China deja de ser un mercado para los mejores chips de Nvidia durante al menos año y medio.",
+   "fuente": [
+    "Maeil Business Newspaper (Bloomberg)",
+    "https://www.mk.co.kr/en/world/12230243"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Una asistente de Trump escribió a los gobernadores de la Fed para exigir bajar tasas, horas antes de la subida esperada",
+   "paso": "Según CNBC y The New York Times, Natalie Harp, asistente de Trump, envió el fin de semana un correo a los miembros de la Junta de Gobernadores de la Fed para exigir que bajen las tasas. El martes por la noche, Trump publicó el mismo mensaje en su red social: dijo que EE. UU. debería pagar las tasas más bajas del mundo y que «no hay inflación». Los datos no lo respaldan: la inflación PCE fue del 3,8 % en octubre, casi el doble de la meta. La Fed no quiso comentar y el mercado sigue dando un 95 % a una subida de 0,25 % este miércoles, hasta 4,00 %–4,25 %.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Si la Fed sube igual, demuestra que decide sola y eso sostiene al dólar; si sonara más blanda por la presión, el dólar perdería fuerza."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Las dudas sobre la independencia de la Fed suelen llevar dinero al oro como refugio: se recuperaba hasta 3.784 $ en la mañana europea."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Lo que mueve hoy a la tecnología es cuántas subidas más ve la Fed para 2027, no la presión de la Casa Blanca."
+    ]
+   ],
+   "clave": "La presión política sube de tono, pero las tasas las vota un comité de 12: espera la subida hoy y fíjate en si alguien vota distinto.",
+   "fuente": [
+    "CNN (vía KRDO)",
+    "https://krdo.com/news/2026/12/08/trump-aide-emailed-feds-board-urging-lower-rates/"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Cámara y Senado presentan sus leyes para evitar el cierre del Gobierno y financiarlo hasta el 19 de marzo",
+   "paso": "La financiación del Gobierno de EE. UU. vence al final del viernes 11 y, sin una ley nueva, el cierre empezaría el sábado 12. El martes, la Cámara presentó una ley que mantiene el gasto actual hasta el 19 de marzo de 2027 y añade los presupuestos de todo el año para el Congreso, los veteranos y las obras militares; el presidente de la Cámara, Mike Johnson, dijo que la votarán el miércoles. El Senado publicó esa misma noche su propio texto, también hasta el 19 de marzo, pero quiere un paquete más amplio. Los demócratas siguen intentando limitar el gasto en la guerra de Irán.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un acuerdo evitaría retrasos en los datos oficiales justo después de la Fed: menos incertidumbre para el dólar."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Si el cierre se confirmara, algo de dinero podría buscar refugio en el oro; con textos ya sobre la mesa, ese riesgo baja."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un riesgo de fondo: hoy pesan mucho más la Fed y el 10-Q de Nvidia."
+    ]
+   ],
+   "clave": "Lo más probable es una prórroga hasta marzo, pero las dos cámaras aún tienen que aprobar el mismo texto antes del viernes.",
+   "fuente": [
+    "CBS News",
+    "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal"
+   ]
+  },
   {
    "dia": "2026-12-09",
    "cat": "M7",
@@ -630,10 +720,7 @@
    "dia": "2026-12-07",
    "cat": "M7",
    "score": 9,
-   "principal": true,
    "titulo": "Tesla y SpaceX rompen sus negociaciones de fusión y la acción de Tesla cae cerca de un 10 % antes de abrir",
-   "cifra": "−10 %",
-   "cifraTxt": "caída de Tesla antes de abrir tras cancelarse la fusión con SpaceX",
    "paso": "Tesla informó el lunes a la SEC de que ella y SpaceX dieron por terminadas las negociaciones para fusionarse, porque no lograron ponerse de acuerdo en las condiciones, entre ellas cuánto valdría cada empresa en la unión. Con SpaceX valorada en unos 1,81 billones de dólares y Tesla en unos 1,58 billones, habría sido la mayor fusión de la historia. Según informes previos, los accionistas de Tesla iban a pedir una prima de al menos un 20 %. Tras el anuncio, Tesla caía cerca de un 10 % antes de abrir y SpaceX subía alrededor de un 3 %.",
    "impacto": [
     [
@@ -2071,7 +2158,7 @@
   [
    "2026-12-11",
    "Vence la financiación del Gobierno de EE. UU.",
-   "Sin una ley nueva, el cierre empezaría el sábado 12; los mercados de apuestas le daban cerca de un 15 %."
+   "Sin una ley nueva, el cierre empezaría el sábado 12. Cámara y Senado presentaron textos para financiarlo hasta el 19 de marzo."
   ],
   [
    "2026-12-11",
