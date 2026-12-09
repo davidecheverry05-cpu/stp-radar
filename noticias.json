@@ -1,5 +1,5 @@
 {
- "actualizado": "9 dic 2026, 3:55 p. m.",
+ "actualizado": "9 dic 2026, 6:55 p. m.",
  "cinta": [
   [
    "FED",
@@ -9,48 +9,183 @@
   ],
   [
    "DXY",
-   "105,12",
-   "+0,4 % tras la Fed",
-   "u"
-  ],
-  [
-   "EURUSD",
-   "1,0830",
-   "−0,3 % tras la Fed",
+   "104,61",
+   "−0,14 %; borra el salto que dio tras la Fed",
    "d"
   ],
   [
+   "EURUSD",
+   "1,0893",
+   "+0,26 %, tocó su máximo en una semana",
+   "u"
+  ],
+  [
    "USDJPY",
-   "161,58",
-   "llegó a 161,68 tras la Fed",
+   "161,12",
+   "+0,20 %, zona de riesgo de intervención",
    "u"
   ],
   [
    "ORO",
-   "3.767 $",
-   "futuros, −0,8 % tras la Fed",
-   "d"
+   "3.843 $",
+   "al contado, +2,3 % el miércoles",
+   "u"
   ],
   [
    "BONO 10 AÑOS",
    "4,96 %",
-   "baja 0,04 puntos",
+   "baja desde el 5,01 %",
    "d"
   ],
   [
    "NASDAQ",
-   "−0,66 %",
-   "cerca de las 2:45 p. m. de Nueva York, tras la Fed",
-   "d"
+   "24.063",
+   "cierre, +0,16 % tras borrar la caída",
+   "u"
   ],
   [
-   "MSFT",
-   "−4,0 %",
-   "a las 2:04 p. m. de Nueva York; borra la subida del martes",
-   "d"
+   "NVDA",
+   "132,82 $",
+   "cierre, +2,28 %; entregó su 10-Q a tiempo",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Nvidia entrega su informe a tiempo y sin corregir sus cuentas, pero admite fallos de su alta dirección",
+   "paso": "Nvidia presentó el miércoles su informe trimestral (10-Q), el último día del plazo extra. No corrigió sus cuentas: mantiene unos ingresos de 115.844 millones de dólares y una ganancia de 65.287 millones. Pero reconoce fallos importantes en sus controles, entre ellos que la alta dirección no dio el ejemplo debido y no declaró sus relaciones personales. También confirma que la SEC y los departamentos de Justicia y Comercio investigan asuntos ligados a Megaspeed, y avisa de que podría recibir multas importantes por entregas en Taiwán. La acción cerró en 132,82 $ (+2,28 %) y subía cerca de un 1,1 % fuera de hora.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Desaparece el peor miedo a corto plazo: otro retraso o unas cuentas corregidas. Siguen abiertas las investigaciones, las demandas y la posible multa."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Es la empresa con más peso del índice: que cumpla el plazo quita una duda grande a toda la tecnología."
+    ]
+   ],
+   "clave": "Las cuentas aguantan, los controles no: baja el riesgo inmediato para NVDA, pero arreglar los fallos llevará tiempo y Huang vuelve al Congreso el jueves 10.",
+   "fuente": [
+    "SEC (10-Q de Nvidia)",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Broadcom más que triplica sus ventas de chips de IA y prevé un trimestre mejor de lo esperado",
+   "paso": "Broadcom ingresó 35.400 millones de dólares en su último trimestre, un 97 % más que hace un año, cuando se esperaban unos 34.900 millones. Sus ventas de chips de IA subieron un 245 %, hasta 22.300 millones. Para el trimestre actual prevé ingresos de unos 38.700 millones, por encima de los cerca de 37.200 millones que calculaba el mercado, con 26.000 millones en chips de IA. La acción subía un 0,4 % poco después del cierre y luego llegó a ganar un 2,85 % fuera de hora.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Confirma que las grandes empresas siguen comprando chips de IA. A la vez, Broadcom es un rival que crece muy rápido."
+    ],
+    [
+     "GOOGL",
+     "neu",
+     "Broadcom diseña chips de IA para Google: el buen dato calma algo las dudas que surgieron en noviembre, cuando un analista habló de un recorte de pedidos para 2027."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Una previsión mejor de lo esperado ayuda a los chips, que venían de días de muchas dudas."
+    ]
+   ],
+   "clave": "La demanda de chips de IA sigue fuerte: es un respiro para el sector tras las dudas por OpenAI, aunque el CPI del jueves 10 puede cambiar el ánimo.",
+   "fuente": [
+    "Stock Analysis",
+    "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El dólar borra su subida tras la Fed y el oro salta un 2,3 %, hasta 3.843 $",
+   "paso": "El índice del dólar subió con fuerza tras la decisión de la Fed, pero lo devolvió todo durante la rueda de prensa de Warsh: a las 4 p. m. de Nueva York estaba en 104,61, un 0,14 % menos en el día. Warsh dijo que la inflación es demasiado alta, pero que no está empeorando. El bono a 10 años bajó al 4,96 %, desde el 5,01 %, y el euro subió a 1,0893 $. El oro ganó un 2,3 %, sobre todo en los últimos 25 minutos y sin una noticia clara que lo explique. El mercado da un 73,5 % a otra subida de tasas en enero.",
+   "impacto": [
+    [
+     "DXY",
+     "down",
+     "Las dos subidas de 2027 ya estaban en buena parte en el precio: sin sorpresas nuevas de Warsh, el dólar perdió impulso."
+    ],
+    [
+     "EURUSD",
+     "up",
+     "El dólar aflojó y el euro tiene su propio apoyo: se espera que el BCE suba tasas el 17 de diciembre."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "El oro no paga intereses: cuando los bonos pagan menos y el dólar baja, gana atractivo."
+    ],
+    [
+     "USDJPY",
+     "up",
+     "Aguanta en 161,12 por la diferencia de tasas, pero Japón repite que vigila el yen junto a EE. UU. «con gran urgencia»."
+    ]
+   ],
+   "clave": "El primer salto tras la Fed no duró: el CPI del jueves 10 (se espera un 3,7 % anual) decidirá si el dólar recupera fuerza o sigue bajando.",
+   "fuente": [
+    "Babypips",
+    "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street borra la caída tras la Fed y cierra casi plano, pero Microsoft pierde un 4 %",
+   "paso": "El S&P 500 cerró en 7.258,07 puntos (+0,01 %), el Dow Jones en 50.735,17 (−0,01 %) y el Nasdaq en 24.063,38 (+0,16 %), después de recuperar las pérdidas que siguieron a la decisión de la Fed. Microsoft cayó un 3,98 %, hasta 457,89 $, en un mal día para el software. Los chips hicieron lo contrario: Micron subió un 11,13 % al quedar libre para recomprar más acciones propias y Nvidia ganó un 2,28 %. Bitcoin subió cerca de un 6 %, hasta unos 50.280 $.",
+   "impacto": [
+    [
+     "MSFT",
+     "down",
+     "Borra toda la subida del martes: pesan la venta general de software y las nuevas reglas de la UE para Azure."
+    ],
+    [
+     "NVDA",
+     "up",
+     "El dinero volvió a los chips el mismo día en que vencía el plazo de su informe trimestral."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "La subida de los chips compensó la caída del software: el índice aguantó la Fed, pero sin un rumbo claro."
+    ]
+   ],
+   "clave": "El mercado digirió bien la Fed: la siguiente prueba es el CPI del jueves 10, antes de que abra la bolsa.",
+   "fuente": [
+    "Vista Partners",
+    "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Meta pierde en un tribunal de la UE su recurso contra el veto a los anuncios personalizados",
+   "paso": "El Tribunal General de la UE rechazó el miércoles el recurso de Meta y dio por válida la decisión de 2023 que le prohibió usar datos personales para mostrar anuncios según el comportamiento de cada usuario sin una base legal adecuada. Meta dice que el caso trata de cómo trabajaba antes de noviembre de 2023, no de su sistema actual, en el que pide permiso al usuario. Puede recurrir ante el Tribunal de Justicia de la UE, pero solo por cuestiones legales.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "No cambia sus ingresos de hoy, pero da más fuerza a los reguladores europeos, que ya la acusan de no frenar los anuncios de estafas."
+    ]
+   ],
+   "clave": "Es una derrota legal más que económica: el riesgo para META es que Europa siga apretando su negocio de publicidad.",
+   "fuente": [
+    "Euronext (Reuters)",
+    "https://live.euronext.com/en/financial-news/meta-loses-court-fight-against-eu-ban-targeted-advertising"
+   ]
+  },
   {
    "dia": "2026-12-09",
    "cat": "USD",
@@ -2387,19 +2522,9 @@
  ],
  "agenda": [
   [
-   "2026-12-09",
-   "Plazo extra del informe trimestral de Nvidia",
-   "Ya avisó del retraso por fallos en su control contable: tiene hasta las 5:30 p. m. de Nueva York para entregar su 10-Q a la SEC."
-  ],
-  [
-   "2026-12-09",
-   "Resultados de Broadcom",
-   "Tras el cierre: una nueva lectura de la demanda de chips de IA mientras se espera el 10-Q de Nvidia."
-  ],
-  [
    "2026-12-10",
    "Inflación CPI de noviembre",
-   "Primera prueba tras la Fed: un dato alto reforzaría las dos subidas previstas para 2027."
+   "Sale a las 8:30 a. m. de Nueva York y se espera un 3,7 % anual, igual que en octubre: un dato alto reforzaría las dos subidas previstas para 2027."
   ],
   [
    "2026-12-10",
@@ -2454,7 +2579,7 @@
   [
    "2027-01-27",
    "Decisión de tasas de la Fed",
-   "Reunión del 26 y 27 de enero: la primera tras prever dos subidas más en 2027."
+   "Reunión del 26 y 27 de enero: el mercado da un 73,5 % a otra subida de tasas."
   ]
  ],
  "cola": []
