@@ -1,5 +1,5 @@
 {
- "actualizado": "8 dic 2026, 6:55 p. m.",
+ "actualizado": "8 dic 2026, 9:45 p. m.",
  "cinta": [
   [
    "NASDAQ",
@@ -8,15 +8,9 @@
    "u"
   ],
   [
-   "MSFT",
-   "+4 %",
-   "martes, la que más empujó al S&P 500",
-   "u"
-  ],
-  [
-   "TSLA",
-   "−3 %",
-   "martes; BNP Paribas la baja a «infraponderar» (objetivo 268 $)",
+   "FUT. NASDAQ 100",
+   "−0,4 %",
+   "miércoles en Asia, a horas de la Fed y del 10-Q de Nvidia",
    "d"
   ],
   [
@@ -27,30 +21,94 @@
   ],
   [
    "DXY",
-   "104,74",
-   "+0,1 % al cierre del martes, cerca de su máximo en casi dos años",
+   "104,77",
+   "+0,1 % en Asia, cerca de su máximo en 21 meses",
    "n"
   ],
   [
    "USDJPY",
-   "160,80",
-   "cierre del martes, desde 160,31",
+   "160,85",
+   "miércoles en Asia, cerca de la zona de intervención",
    "u"
   ],
   [
    "ORO",
-   "3.782,60 $",
-   "−0,38 % el martes, a un día de la Fed",
+   "3.741 $",
+   "−0,5 % en Asia antes de la Fed",
    "d"
   ],
   [
+   "BONO 10 AÑOS",
+   "5,01 %",
+   "−0,01 % en Asia",
+   "n"
+  ],
+  [
    "FED",
-   "95 %",
-   "probabilidad de subida de 0,25 % el 9 dic (CME FedWatch)",
+   "0,25 %",
+   "subida casi descontada para el miércoles 9 (CME FedWatch)",
    "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-08",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "EE. UU. acusa a tres empresarios de llevar chips de Nvidia a China para Megaspeed; Nvidia no está acusada",
+   "paso": "La fiscalía federal de Nueva York (SDNY) acusó el martes a tres personas de un plan para enviar a China servidores con chips de Nvidia en nombre de Megaspeed, la empresa de Singapur, y de sus clientes, algunos con lazos con el ejército chino. Los acusados son el empresario chino Shuwei «Sam» Shao, de 52 años, que según la fiscalía financió la compra de los servidores y coordinó su envío; Wally Liaw, cofundador de Super Micro, y Steven Chang. Es la primera vez que la Justicia de EE. UU. vincula oficialmente a Megaspeed con el contrabando. Los cargos no acusan a Nvidia ni a Jensen Huang.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Nvidia no está acusada, pero el caso confirma que sus chips llegaron a China por intermediarios: más argumentos para reglas de exportación duras, justo el día antes de su 10-Q."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un caso contra intermediarios, no contra las grandes tecnológicas: pesa poco en el índice frente a la Fed del miércoles."
+    ]
+   ],
+   "clave": "El riesgo penal sigue lejos de Nvidia, pero el caso Megaspeed ya está en los tribunales: los titulares seguirán, sobre todo con Huang de nuevo en el Congreso el jueves 10.",
+   "fuente": [
+    "Fortune",
+    "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed/"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Asia cae antes de la Fed: el dólar sigue cerca de su máximo en 21 meses y los futuros del Nasdaq bajan un 0,4 %",
+   "paso": "En la mañana del miércoles en Asia, el índice del dólar subía un 0,1 %, hasta 104,77, cerca de los 105,31 del viernes, su nivel más alto desde marzo de 2025. El yen estaba en 160,85 por dólar y el euro en 1,086. Los futuros del Nasdaq 100 bajaban un 0,4 % y los del S&P 500 un 0,3 %, mientras Tokyo Electron se hundía más de un 7 % y el Nikkei perdía un 1 %. El oro caía un 0,5 %, hasta 3.740,98 $, y el bono a 10 años pagaba un 5,01 %. Nueva Zelanda subió sus tasas un 0,25 %, hasta el 3 %, y avisó de más subidas.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "La subida de 0,25 % de la Fed ya está en el precio: si Warsh suena menos duro sobre 2027, el banco CBA cree que el dólar podría aflojar."
+    ],
+    [
+     "USDJPY",
+     "up",
+     "Sigue cerca de 161, su máximo de cuatro meses: la diferencia de tasas lo empuja, pero es la zona donde Japón puede intervenir."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con una subida de tasas a horas de llegar, pierde algo de atractivo."
+    ],
+    [
+     "NASDAQ · NVDA",
+     "down",
+     "Los chips de Asia caen con el miedo a nuevas reglas para la IA, a la espera del 10-Q de Nvidia, que vence hoy."
+    ]
+   ],
+   "clave": "El día clave ya empezó: la Fed a las 2 p. m. de Nueva York y el 10-Q de Nvidia decidirán si el dólar sigue arriba y si la tecnología respira.",
+   "fuente": [
+    "The Jakarta Post / AOL (Reuters)",
+    "https://www.aol.com/articles/dollar-near-21-month-high-014036000.html"
+   ]
+  },
   {
    "dia": "2026-12-08",
    "cat": "M7",
