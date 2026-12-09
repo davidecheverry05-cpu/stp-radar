@@ -1,64 +1,204 @@
 {
- "actualizado": "9 dic 2026, 12:50 p. m.",
+ "actualizado": "9 dic 2026, 3:55 p. m.",
  "cinta": [
   [
-   "NASDAQ 100",
-   "+0,2 %",
-   "a mediodía en Nueva York, a la espera de la Fed",
+   "FED",
+   "4,00 %–4,25 %",
+   "sube 0,25 % por unanimidad y prevé dos subidas más en 2027",
    "u"
   ],
   [
-   "NVDA",
-   "+2 %",
-   "rebota a mediodía; se espera hoy su 10-Q",
+   "DXY",
+   "105,12",
+   "+0,4 % tras la Fed",
    "u"
-  ],
-  [
-   "MSFT",
-   "−2,2 %",
-   "en la mañana, tras la decisión de la UE sobre Azure",
-   "d"
   ],
   [
    "EURUSD",
-   "1,0876",
-   "+0,1 % antes de la Fed",
-   "u"
+   "1,0830",
+   "−0,3 % tras la Fed",
+   "d"
   ],
   [
    "USDJPY",
-   "161,16",
-   "el yen cede un 0,3 %",
+   "161,58",
+   "llegó a 161,68 tras la Fed",
    "u"
   ],
   [
    "ORO",
-   "3.785 $",
-   "+0,7 % a mediodía",
-   "u"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "4,97 %",
-   "baja 0,05 puntos, por debajo del 5 %",
+   "3.767 $",
+   "futuros, −0,8 % tras la Fed",
    "d"
   ],
   [
-   "FED",
-   "0,25 %",
-   "subida esperada hoy a las 2 p. m. de Nueva York, hasta 4,00 %–4,25 %",
-   "n"
+   "BONO 10 AÑOS",
+   "4,96 %",
+   "baja 0,04 puntos",
+   "d"
+  ],
+  [
+   "NASDAQ",
+   "−0,66 %",
+   "cerca de las 2:45 p. m. de Nueva York, tras la Fed",
+   "d"
+  ],
+  [
+   "MSFT",
+   "−4,0 %",
+   "a las 2:04 p. m. de Nueva York; borra la subida del martes",
+   "d"
   ]
  ],
  "noticias": [
   {
    "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 10,
+   "principal": true,
+   "titulo": "La Fed sube las tasas un 0,25 % y avisa de dos subidas más en 2027",
+   "cifra": "4,00 %–4,25 %",
+   "cifraTxt": "es la nueva tasa de la Fed, tras su segunda subida del año",
+   "paso": "La Reserva Federal subió el miércoles sus tasas un 0,25 %, hasta 4,00 %–4,25 %, con los 12 votos a favor. La sorpresa está en sus previsiones: ahora calcula que la tasa estará en torno al 4,6 % a finales de 2027, es decir, dos subidas más, cuando en septiembre no preveía ninguna para ese año. Además, 8 de los 18 miembros ven una tercera. También subió su previsión de inflación de fondo (PCE) para 2027 al 2,7 %, desde el 2,3 %.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Si la Fed va a subir más de lo que se creía, tener dólares paga más: el índice subía un 0,4 %, hasta 105,12."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Es la otra cara del dólar fuerte: el par bajó a la zona de 1,083."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con más subidas por delante pierde atractivo. Sus futuros bajaban un 0,8 %, hasta 3.767 $."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Tasas altas por más tiempo encarecen el dinero y pesan sobre la tecnología: el índice bajaba un 0,66 % cerca de las 2:45 p. m. de Nueva York."
+    ]
+   ],
+   "clave": "La subida ya estaba en el precio; lo nuevo es el plan para 2027. Mientras la inflación no baje, el dólar tiene apoyo, y el CPI del jueves 10 es la primera prueba.",
+   "fuente": [
+    "Reuters (vía Yahoo Finance)",
+    "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Warsh quita peso al mal dato de empleo y dice que no recibió el correo que pedía bajar tasas",
+   "paso": "En su rueda de prensa, el presidente de la Fed, Kevin Warsh, dijo que «un solo dato no hace una tendencia» al hablar de la pérdida de empleos de noviembre. Insistió en que la Fed necesita estar segura de que la inflación de fondo baja hacia su meta con claridad y a buen ritmo. También aseguró que no recibió el correo del equipo de Trump que pedía bajar las tasas, y que no está muy pendiente de la bolsa. Para 2027 anunció cambios en la forma de comunicar de la Fed, que podrían afectar a estas ruedas de prensa, y prometió avisar con tiempo.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Si un mal dato de empleo no cambia su plan, la Fed sigue centrada en la inflación: eso apoya al dólar."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Una Fed firme le pone techo al oro, pero las dudas sobre la presión política le dan algo de demanda como refugio."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "No da señales de que una caída de la bolsa vaya a frenar las subidas: la tecnología no puede contar con esa ayuda."
+    ]
+   ],
+   "clave": "Para Warsh manda la inflación, no un mes malo de empleo ni la bolsa: los próximos datos de precios serán los que más muevan el dólar.",
+   "fuente": [
+    "Kiplinger",
+    "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
    "cat": "M7",
    "score": 7,
-   "principal": true,
+   "titulo": "Microsoft cae un 4 % y Wall Street baja tras la Fed, mientras Nvidia aguanta en verde",
+   "paso": "A las 2:04 p. m. de Nueva York, minutos después de la decisión de la Fed, Microsoft perdía un 4,0 %, hasta 457,80 $, y borraba la subida del martes. Otras empresas de software también bajaban, como Adobe y Salesforce. Nvidia, en cambio, ganaba un 1,5 %, hasta 131,87 $, aunque a esa hora no constaba que hubiera entregado su informe trimestral (10-Q). Cerca de las 2:45 p. m., el S&P 500 bajaba un 0,75 %, el Dow Jones un 0,69 % y el Nasdaq un 0,66 %. Son datos de media sesión, no de cierre.",
+   "impacto": [
+    [
+     "MSFT",
+     "down",
+     "Llega un día después de que la UE pusiera reglas más duras a Azure, y en una jornada floja para todo el software."
+    ],
+    [
+     "NVDA",
+     "up",
+     "Aguanta por el rebote de los chips, pero el 10-Q vence a las 5:30 p. m. de Nueva York y puede cambiarlo todo."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Más subidas de la Fed en 2027 y la caída del software pesan más que el rebote de los chips."
+    ]
+   ],
+   "clave": "El dinero sale del software y vuelve a los chips, pero la noche es de Nvidia y Broadcom: no te fíes del precio hasta ver el 10-Q.",
+   "fuente": [
+    "TECHi",
+    "https://www.techi.com/fed-raises-rates-4-25-nvidia-ai-chip-stocks-december-9/"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El dólar supera los 161,50 yenes tras la Fed y vuelve a la zona donde Japón puede intervenir",
+   "paso": "Después de que la Fed subiera sus tasas y previera dos subidas más en 2027, el dólar pasó de 161,50 yenes y llegó a tocar 161,68 en el día, por encima del máximo de 161,48 de la semana pasada. El jueves 3, Japón y EE. UU. acordaron coordinarse «con urgencia» para frenar la caída del yen. El Banco de Japón decide sobre sus tasas el 18 de diciembre, y el mercado espera una subida.",
+   "impacto": [
+    [
+     "USDJPY",
+     "up",
+     "Las tasas de EE. UU. suben y siguen muy por encima de las de Japón: tener dólares paga más. El riesgo es una compra de yenes por sorpresa."
+    ],
+    [
+     "DXY",
+     "up",
+     "Un yen más débil ayuda a que el índice del dólar se mantenga por encima de 105."
+    ]
+   ],
+   "clave": "La tendencia es alcista, pero a estos niveles Japón puede actuar en cualquier momento: comprar USDJPY aquí tiene mucho riesgo de una caída brusca.",
+   "fuente": [
+    "FinScans",
+    "https://finscans.com/news/2026/12/09/usdjpy-rallies-past-16150-as-fed-signals-two-more-hikes-in"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La Cámara aprueba financiar el Gobierno hasta el 19 de marzo, pero el Senado sigue con otro plan",
+   "paso": "La Cámara de Representantes aprobó el miércoles, por 344 votos a 74, la ley que mantiene abierto el Gobierno de EE. UU. hasta el 19 de marzo. El dinero actual se acaba el viernes 11. El Senado prefiere un paquete más grande, que une la financiación con la ley de defensa y la ley agrícola, y su primera votación, prevista para el miércoles, se aplazó, según Government Executive. La ley de defensa es la que incluye los límites a la venta de chips de IA a China.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Con una ley ya aprobada en la Cámara, baja el riesgo de un cierre que retrase los datos oficiales; falta el Senado."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Si el Senado une los dos temas, los límites a los chips para China podrían aprobarse antes; si se separan, pueden tardar más."
+    ]
+   ],
+   "clave": "El cierre del Gobierno es menos probable que ayer, pero no está descartado: todo depende de lo que haga el Senado antes del viernes.",
+   "fuente": [
+    "CBS News",
+    "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 7,
    "titulo": "Se rompe el acuerdo sobre la ley de defensa, pero los límites a los chips de Nvidia para China siguen en las dos versiones",
-   "cifra": "3 medidas",
-   "cifraTxt": "contra la venta de chips y equipos a China aparecen en los textos de la Cámara y del Senado",
    "paso": "Según Politico, el pacto entre la Cámara y el Senado sobre la ley anual de defensa, de 1,15 billones de dólares, se vino abajo el martes: cada cámara presentó su propio texto con horas de diferencia. El Senado quiere unirla a la financiación del Gobierno y a una ley agrícola; la Cámara parece preferir votarla sola. Aun así, Yahoo Finance informa de que los dos textos incluyen medidas de las tres leyes que limitan la venta de chips avanzados a China, exigen formas de detectar si se desvían y frenan la venta de máquinas para fabricarlos. Todavía no es ley.",
    "impacto": [
     [
@@ -2248,11 +2388,6 @@
  "agenda": [
   [
    "2026-12-09",
-   "Decisión de tasas de la Fed",
-   "Reunión 8–9 de diciembre. CME FedWatch da cerca de un 95 % a una subida de 0,25 %, hasta 4,00 %–4,25 %, y un 5 % a una de 0,50 %."
-  ],
-  [
-   "2026-12-09",
    "Plazo extra del informe trimestral de Nvidia",
    "Ya avisó del retraso por fallos en su control contable: tiene hasta las 5:30 p. m. de Nueva York para entregar su 10-Q a la SEC."
   ],
@@ -2264,7 +2399,7 @@
   [
    "2026-12-10",
    "Inflación CPI de noviembre",
-   "Llega el día después de la decisión de la Fed: marcará las apuestas para enero."
+   "Primera prueba tras la Fed: un dato alto reforzaría las dos subidas previstas para 2027."
   ],
   [
    "2026-12-10",
@@ -2274,7 +2409,7 @@
   [
    "2026-12-11",
    "Vence la financiación del Gobierno de EE. UU.",
-   "Sin una ley nueva, el cierre empezaría el sábado 12. Cámara y Senado presentaron textos para financiarlo hasta el 19 de marzo."
+   "La Cámara ya aprobó una prórroga hasta el 19 de marzo; falta el Senado. Sin ley, el cierre empezaría el sábado 12."
   ],
   [
    "2026-12-11",
@@ -2315,6 +2450,11 @@
    "2027-01-10",
    "Vence la tregua comercial con China",
    "Los nuevos aranceles de hasta el 20 % no entrarían en vigor antes de enero."
+  ],
+  [
+   "2027-01-27",
+   "Decisión de tasas de la Fed",
+   "Reunión del 26 y 27 de enero: la primera tras prever dos subidas más en 2027."
   ]
  ],
  "cola": []
