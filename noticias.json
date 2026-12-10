@@ -1,6 +1,42 @@
 {
- "actualizado": "10 dic 2026, 9:55 a. m.",
+ "actualizado": "10 dic 2026, 12:54 p. m.",
  "cinta": [
+  [
+   "DXY",
+   "105,34",
+   "+0,74 %; tocó 105,54, máximo en 21 meses",
+   "u"
+  ],
+  [
+   "EURUSD",
+   "1,0793",
+   "−0,9 %, cerca de su mínimo desde abril de 2025",
+   "d"
+  ],
+  [
+   "USDJPY",
+   "161,55",
+   "el yen cede un 0,3 %",
+   "u"
+  ],
+  [
+   "ORO",
+   "3.734 $",
+   "−2,6 % en el día",
+   "d"
+  ],
+  [
+   "NASDAQ",
+   "23.575",
+   "−2,0 % a las 12:15 p. m. de Nueva York",
+   "d"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "4,92 %",
+   "baja: los inversores buscan refugio en bonos",
+   "d"
+  ],
   [
    "CPI EE. UU.",
    "3,7 %",
@@ -10,47 +46,156 @@
   [
    "FED",
    "4,00 %–4,25 %",
-   "prevé dos subidas más en 2027",
+   "cerca de un 80 % de probabilidad de otra subida en enero",
    "u"
-  ],
-  [
-   "DXY",
-   "105,00",
-   "sube tras el CPI; máximo de la semana pasada: 105,31",
-   "u"
-  ],
-  [
-   "EURUSD",
-   "1,0843",
-   "−0,43 % tras el CPI",
-   "d"
-  ],
-  [
-   "USDJPY",
-   "161,10",
-   "jueves en Asia, antes del CPI",
-   "n"
-  ],
-  [
-   "ORO",
-   "3.787 $",
-   "−0,96 % poco después del CPI",
-   "d"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "4,97 %",
-   "sube desde el 4,95 % tras el CPI",
-   "u"
-  ],
-  [
-   "NASDAQ",
-   "23.872",
-   "−0,80 % en la apertura del jueves",
-   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-10",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Wall Street se hunde: el Dow pierde 1.200 puntos y el Nasdaq un 2 % por el miedo a la Fed y a la IA",
+   "paso": "A las 12:15 p. m. de Nueva York del jueves, el Dow Jones caía un 2,4 %, hasta 49.531 puntos; el S&P 500 un 2,1 %, hasta 7.107, y el Nasdaq un 2,0 %, hasta 23.575, ya un 14,6 % por debajo de su récord. El dato de inflación salió como se esperaba, pero recordó que los precios siguen lejos de la meta de la Fed. Además, Nscale frenó la obra de un centro de datos para Anthropic y Nvidia caía un 4,3 % tras su informe trimestral. Son datos de media sesión, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Con tasas más altas por delante, los inversores pagan menos por las ganancias futuras, y la duda sobre quién financia la IA golpea a los chips."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Es la empresa que más sufre cuando se duda de los centros de datos: si hay menos dinero para construirlos, se venden menos chips."
+    ],
+    [
+     "AAPL · MSFT · AMZN · GOOGL",
+     "down",
+     "Caen con todo el mercado: cerca de un 2 % Apple, Microsoft y Amazon, y algo más de un 3 % Alphabet poco después del mediodía."
+    ],
+    [
+     "META · TSLA",
+     "neu",
+     "Aguantan casi planas: hoy el golpe se concentra en los chips y en las empresas más sensibles a las tasas."
+    ]
+   ],
+   "clave": "No fue un mal dato, sino la confirmación de que la Fed seguirá subiendo: si el S&P 500 baja de 7.037 puntos, entraría en corrección (un 10 % por debajo de su récord).",
+   "fuente": [
+    "FinanceFeeds",
+    "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "USD",
+   "score": 8,
+   "titulo": "El dólar toca su nivel más alto en 21 meses y el oro cae un 2,6 % en plena venta de acciones",
+   "paso": "El índice del dólar subía un 0,74 % el jueves, hasta 105,34, después de tocar 105,54, su máximo en 21 meses. El euro perdía un 0,9 %, hasta 1,0793 $; la libra un 0,8 %, hasta 1,2943 $, y el dólar subía a 161,55 yenes. El oro caía un 2,6 %, hasta unos 3.734 $. Lo llamativo es que el dólar sube aunque el bono a 10 años paga algo menos (4,92 %): los inversores venden acciones y buscan tener dólares en efectivo. El mercado da cerca de un 80 % a otra subida de la Fed en enero.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Tiene dos apoyos a la vez: una Fed que quiere seguir subiendo y el miedo en la bolsa, que lleva dinero al dólar."
+    ],
+    [
+     "EURUSD · GBPUSD",
+     "down",
+     "Son la otra cara del dólar fuerte. El euro se mueve cerca de su nivel más bajo desde abril de 2025."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "Un dólar más caro encarece el oro para el resto del mundo, y las tasas altas le quitan atractivo porque no paga intereses."
+    ],
+    [
+     "USDJPY",
+     "up",
+     "El par sigue subiendo, pero en esta zona Japón puede intervenir, y su banco central decide el día 18."
+    ]
+   ],
+   "clave": "El dólar manda mientras haya miedo y una Fed dura, pero ya subió mucho y muy rápido: perseguir la subida aquí tiene más riesgo de un retroceso.",
+   "fuente": [
+    "FXStreet",
+    "https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "El informe de Nvidia revela que la fiscalía le pidió documentos sobre Megaspeed hace un año y ya suma 8 demandas",
+   "paso": "El informe trimestral que Nvidia entregó el miércoles cuenta algo que no estaba en el de agosto: en diciembre de 2025 recibió una citación de un gran jurado federal para entregar información sobre Megaspeed. Nvidia dice que ya dio documentos y que colabora. Desde el 9 de noviembre, los accionistas han presentado ocho demandas por este caso y por Jensen Huang. La empresa también revisa entregas a Taiwán de un solo cliente y avisa de que las multas podrían ser importantes, aunque aún no puede calcularlas. El jueves, la acción caía un 4,3 % a media sesión.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Que la citación tuviera un año y no se hubiera contado resta confianza, y una multa sin cifra es difícil de poner en el precio."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia pesa mucho en el índice: sus problemas legales se suman a un día ya malo para la tecnología."
+    ]
+   ],
+   "clave": "Una citación no es una acusación, pero el caso legal es más grande de lo que se sabía: NVDA seguirá sensible a cada titular, empezando por la audiencia de Huang de hoy.",
+   "fuente": [
+    "Stock Analysis",
+    "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Trump critica a Warsh por subir las tasas: dice que no se atreve a enfrentarse a la Junta de la Fed",
+   "paso": "Un día después de la subida de la Fed, Trump dijo a los periodistas que está decepcionado y que Kevin Warsh, a quien él mismo eligió, «no quiere enfrentarse a la Junta». Lo llamó «un buen hombre», pero insistió en que EE. UU. debería tener las tasas más bajas del mundo. Según Reuters, es su crítica más directa a Warsh hasta ahora. La subida se aprobó con los 12 votos a favor, y el jueves el mercado aumentó sus apuestas por más subidas en 2027.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "El mercado no cree que la presión cambie el plan de la Fed: el dólar siguió subiendo. El riesgo sería que empezara a dudar de su independencia."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Las dudas sobre la Fed suelen ayudar al oro como refugio, pero hoy pesan más el dólar fuerte y las tasas altas."
+    ]
+   ],
+   "clave": "Es más presión política, no un cambio de rumbo: las tasas las decide un comité que votó unido, y la inflación sigue en el 3,7 %.",
+   "fuente": [
+    "Investing.com (Reuters)",
+    "https://www.investing.com/news/economy-news/feds-warsh-doesnt-want-to-take-on-his-board-trump-says-5079963"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Trump dice que EE. UU. alargará la tregua comercial con China, que vence el 10 de enero",
+   "paso": "Trump dijo el jueves en la Casa Blanca que EE. UU. extenderá la tregua comercial con China y que espera que Pekín compre mucha más soja estadounidense. No dio una fecha ni las condiciones. Al hablar de Jensen Huang y Nvidia, añadió que «siempre hay límites al apoyo». El mismo día, China había amenazado con responder si EE. UU. aprueba por ley nuevos límites a la venta de chips.",
+   "impacto": [
+    [
+     "AAPL · TSLA",
+     "up",
+     "Fabrican y venden mucho en China: si la tregua sigue, baja el riesgo de nuevos aranceles en enero."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "La tregua ayuda al ambiente, pero los límites a los chips van por otro camino, el del Congreso, y siguen sobre la mesa."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Menos riesgo de aranceles quita algo de presión a los precios, pero hoy el dólar se mueve por la Fed y por el miedo en la bolsa."
+    ]
+   ],
+   "clave": "Es una buena señal, pero todavía es solo una frase: falta un anuncio oficial con fecha antes del 10 de enero.",
+   "fuente": [
+    "Investing.com (vía Yahoo Finance)",
+    "https://finance.yahoo.com/economy/policy/articles/trump-signals-extended-china-trade-150757376.html"
+   ]
+  },
   {
    "dia": "2026-12-10",
    "cat": "USD",
@@ -2597,7 +2742,7 @@
   [
    "2026-12-11",
    "Vence la financiación del Gobierno de EE. UU.",
-   "La Cámara ya aprobó una prórroga hasta el 19 de marzo y el Senado dio el primer paso para votarla. Sin ley, el cierre empezaría el sábado 12."
+   "La Cámara ya aprobó una prórroga hasta el 19 de marzo y el Senado prevé un primer voto el mismo viernes. Sin ley, el cierre empezaría el sábado 12."
   ],
   [
    "2026-12-11",
@@ -2637,7 +2782,7 @@
   [
    "2027-01-10",
    "Vence la tregua comercial con China",
-   "Los nuevos aranceles de hasta el 20 % no entrarían en vigor antes de enero."
+   "Trump dijo el 10 de diciembre que la alargará, pero falta el anuncio oficial."
   ],
   [
    "2027-01-13",
