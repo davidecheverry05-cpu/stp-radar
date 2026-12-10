@@ -1,5 +1,5 @@
 {
- "actualizado": "9 dic 2026, 6:55 p. m.",
+ "actualizado": "9 dic 2026, 9:50 p. m.",
  "cinta": [
   [
    "FED",
@@ -9,48 +9,149 @@
   ],
   [
    "DXY",
-   "104,61",
-   "−0,14 %; borra el salto que dio tras la Fed",
-   "d"
+   "104,70",
+   "+0,1 % en la apertura de Asia",
+   "u"
   ],
   [
    "EURUSD",
-   "1,0893",
-   "+0,26 %, tocó su máximo en una semana",
-   "u"
+   "1,0888",
+   "casi sin cambios en Asia",
+   "n"
   ],
   [
    "USDJPY",
-   "161,12",
-   "+0,20 %, zona de riesgo de intervención",
-   "u"
-  ],
-  [
-   "ORO",
-   "3.843 $",
-   "al contado, +2,3 % el miércoles",
-   "u"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "4,96 %",
-   "baja desde el 5,01 %",
+   "160,78",
+   "−0,2 %; antes tocó la zona de 161,15",
    "d"
   ],
   [
-   "NASDAQ",
-   "24.063",
-   "cierre, +0,16 % tras borrar la caída",
-   "u"
+   "ORO",
+   "3.762 $",
+   "al contado, −1,8 % en Asia tras subir un 2,3 %",
+   "d"
   ],
   [
-   "NVDA",
-   "132,82 $",
-   "cierre, +2,28 %; entregó su 10-Q a tiempo",
-   "u"
+   "BONO 10 AÑOS",
+   "4,93 %",
+   "baja desde el 4,96 %",
+   "d"
+  ],
+  [
+   "FUT. NASDAQ 100",
+   "−1,8 %",
+   "noche del miércoles, tras borrar la subida inicial",
+   "d"
+  ],
+  [
+   "TSLA",
+   "349,02 $",
+   "cierre, −4,30 %",
+   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Los futuros del Nasdaq giran a la baja y caen un 1,8 % en la noche, y el oro devuelve casi toda su subida",
+   "paso": "El alivio tras la Fed duró poco. Hacia las 8:50 p. m. de Nueva York del miércoles, los futuros del Nasdaq 100 caían un 1,8 % y los del S&P 500 un 1,2 %, después de borrar una subida inicial. El oro bajaba un 1,8 %, hasta 3.762 $, y bitcoin un 2,2 %, hasta unos 48.890 $. El bono a 10 años bajaba al 4,93 % y el yen subía un poco, hasta 160,78 por dólar. No hay una noticia única que lo explique; Bloomberg lo relaciona con el mensaje de Warsh de que la Fed no está pendiente de la bolsa.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Si la Fed no va a salir al rescate cuando cae la bolsa, los inversores pagan menos por la tecnología, que es lo más sensible a las tasas."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "Había subido un 2,3 % el miércoles sin una razón clara: cuando los inversores reducen riesgo, también venden lo que acaba de subir."
+    ],
+    [
+     "USDJPY",
+     "down",
+     "Con miedo en el mercado y bonos de EE. UU. que pagan menos, el yen recupera algo de terreno."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El dólar casi no se mueve: espera el CPI del jueves."
+    ]
+   ],
+   "clave": "Son movimientos nocturnos, con poco volumen, y pueden cambiar rápido: el CPI del jueves 10, a las 8:30 a. m. de Nueva York, es lo que marcará la apertura.",
+   "fuente": [
+    "SWI swissinfo (Bloomberg)",
+    "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Tesla cae otro 4,3 %, hasta 349 $, aunque Alemania ve probable que la UE apruebe su conducción asistida",
+   "paso": "Tesla cerró el miércoles en 349,02 $, un 4,30 % menos, y fue la que más cayó de las 7 Magníficas. Sigue pesando la ruptura de la fusión con SpaceX, anunciada el lunes, y la subida de tasas de la Fed. Morgan Stanley cree que las dos empresas quizá no vuelvan a hablar de fusión hasta que SpaceX valga cerca de 1 billón de dólares más que Tesla; hoy la diferencia es de unos 400.000 millones. La buena noticia vino de Alemania: su ministro de Transporte ve una buena opción de que los países de la UE se pongan de acuerdo sobre la conducción asistida de Tesla, con voto previsto para el 15 de diciembre.",
+   "impacto": [
+    [
+     "TSLA",
+     "down",
+     "La acción sigue perdiendo el valor extra que le daba la fusión, y unas tasas más altas encarecen comprar un coche a crédito."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Tesla pesa mucho en el índice: otra caída fuerte resta fuerza a la tecnología."
+    ]
+   ],
+   "clave": "Sin fusión a la vista, la próxima cita para TSLA es el voto de la UE del 15 de diciembre: un sí ayudaría, y un no anularía los permisos que ya dieron varios países.",
+   "fuente": [
+    "Yahoo Finance (TIKR)",
+    "https://finance.yahoo.com/markets/stocks/articles/tesla-falls-4-morgan-stanley-010539246.html"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El Senado frena su propio plan de gasto y el riesgo de cierre del Gobierno sigue a dos días del plazo",
+   "paso": "El plan del Senado para financiar el Gobierno no pasó su primera votación el miércoles: 45 votos a favor y 50 en contra, cuando necesitaba 60. Los demócratas dicen que no conocían los detalles y piden impedir por ley que se reanuden los ataques contra Irán. El plan unía la financiación hasta el 19 de marzo con la ley de defensa y la ley agrícola. Ahora crece la presión para que el Senado acepte la versión corta que ya aprobó la Cámara. El dinero se acaba el viernes 11 a medianoche.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un cierre corto suele mover poco al dólar, pero puede retrasar datos oficiales justo cuando la Fed los necesita."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Si la ley de defensa se separa y pasa a 2027, los límites a la venta de chips de IA a China tardarían más en llegar."
+    ]
+   ],
+   "clave": "La salida más sencilla es que el Senado apruebe la versión de la Cámara; si el jueves no hay acuerdo, el riesgo de cierre subirá.",
+   "fuente": [
+    "The Hill",
+    "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/amp/"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "El Reino Unido investiga a Meta por bloquear en WhatsApp a los asistentes de IA de sus rivales",
+   "paso": "La autoridad de competencia británica (CMA) abrió el miércoles una investigación para ver si Meta abusa de su posición al impedir que asistentes de IA de otras empresas hablen con los usuarios en WhatsApp, mientras da un lugar destacado a Muse, el suyo. La CMA se inclina por imponer medidas urgentes que obliguen a Meta a dejar entrar a los rivales mientras dura el caso, aunque antes la escuchará. La Comisión Europea ya tiene una investigación parecida y ya impuso medidas propias. Todavía no se ha decidido si Meta incumplió la ley. La acción cerró con una caída del 1,43 %.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "WhatsApp es una gran puerta de entrada para Muse: si tiene que abrirla a los rivales, pierde parte de esa ventaja. El mismo día perdió otro caso en la UE por sus anuncios."
+    ]
+   ],
+   "clave": "No hay multa ni decisión final, pero Europa y el Reino Unido presionan a la vez sobre Muse, el producto que hizo subir a META esta semana.",
+   "fuente": [
+    "CMA (GOV.UK)",
+    "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+   ]
+  },
   {
    "dia": "2026-12-09",
    "cat": "M7",
@@ -2481,44 +2582,44 @@
   [
    "AAPL",
    "Apple",
-   29.4
+   29.6
   ],
   [
    "AMZN",
    "Amazon",
-   11.7
-  ],
-  [
-   "MSFT",
-   "Microsoft",
-   4.7
+   11.6
   ],
   [
    "META",
    "Meta",
-   -6.2
+   -1.4
+  ],
+  [
+   "MSFT",
+   "Microsoft",
+   -5.3
   ],
   [
    "GOOGL",
    "Alphabet",
-   -10.5
+   -9.7
   ],
   [
    "TSLA",
    "Tesla",
-   -15.5
+   -22.4
   ],
   [
    "NVDA",
    "Nvidia",
-   -16.6
+   -28.8
   ]
  ],
- "magFecha": "cierre 17 nov",
- "spy": 7.4,
+ "magFecha": "cierre 9 dic",
+ "spy": 6,
  "magFuente": [
-  "24/7 Wall St.",
-  "https://247wallst.com/investing/2026/11/18/apple-is-the-only-magnificent-seven-stock-near-a-record/"
+  "Slickcharts",
+  "https://www.slickcharts.com/magnificent7/performance"
  ],
  "agenda": [
   [
@@ -2534,7 +2635,7 @@
   [
    "2026-12-11",
    "Vence la financiación del Gobierno de EE. UU.",
-   "La Cámara ya aprobó una prórroga hasta el 19 de marzo; falta el Senado. Sin ley, el cierre empezaría el sábado 12."
+   "La Cámara ya aprobó una prórroga hasta el 19 de marzo, pero el Senado frenó su propio plan el miércoles. Sin ley, el cierre empezaría el sábado 12."
   ],
   [
    "2026-12-11",
