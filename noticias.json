@@ -1,40 +1,40 @@
 {
- "actualizado": "10 dic 2026, 12:54 p. m.",
+ "actualizado": "10 dic 2026, 4:25 p. m.",
  "cinta": [
   [
    "DXY",
-   "105,34",
-   "+0,74 %; tocó 105,54, máximo en 21 meses",
+   "105,44",
+   "+0,81 % a mediodía; en máximos desde marzo de 2025",
    "u"
   ],
   [
    "EURUSD",
-   "1,0793",
-   "−0,9 %, cerca de su mínimo desde abril de 2025",
+   "1,0792",
+   "−0,88 %, camino de su mayor caída diaria desde marzo",
    "d"
   ],
   [
    "USDJPY",
-   "161,55",
-   "el yen cede un 0,3 %",
+   "161,61",
+   "el yen cede un 0,37 %",
    "u"
   ],
   [
    "ORO",
-   "3.734 $",
-   "−2,6 % en el día",
+   "3.720 $",
+   "−2,2 % (futuros, poco antes del cierre de la bolsa)",
    "d"
   ],
   [
    "NASDAQ",
-   "23.575",
-   "−2,0 % a las 12:15 p. m. de Nueva York",
+   "23.334",
+   "−3,03 % al cierre del jueves",
    "d"
   ],
   [
-   "BONO 10 AÑOS",
-   "4,92 %",
-   "baja: los inversores buscan refugio en bonos",
+   "S&P 500",
+   "7.047",
+   "−2,91 % al cierre; a un 9,9 % de su récord",
    "d"
   ],
   [
@@ -46,11 +46,93 @@
   [
    "FED",
    "4,00 %–4,25 %",
-   "cerca de un 80 % de probabilidad de otra subida en enero",
+   "78 % de probabilidad de otra subida en enero",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-10",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Wall Street cierra con fuertes caídas: el Dow pierde 1.587 puntos y el S&P 500 queda a un paso de la corrección",
+   "paso": "El Dow Jones cerró el jueves con una caída del 3,13 %, hasta 49.148,59 puntos; el S&P 500 perdió un 2,91 %, hasta 7.046,57, y el Nasdaq un 3,03 %, hasta 23.334,3. La venta fue creciendo durante el día: al mediodía las bajadas rondaban el 2 %. Bajó el 94 % de las empresas del S&P 500, que queda un 9,9 % por debajo de su récord. El índice de fabricantes de chips (PHLX) perdió cerca de un 4,7 %. Pesaron la inflación, que sigue en el 3,7 %, el plan de la Fed de seguir subiendo tasas y las dudas sobre la IA. Nvidia caía un 5,25 % minutos antes del cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Con tasas altas por más tiempo, los inversores pagan menos por las ganancias futuras, y la tecnología es lo que más lo nota."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Se juntan las dudas sobre quién paga los centros de datos de IA, los riesgos de su informe trimestral y la audiencia de Huang."
+    ],
+    [
+     "AAPL · GOOGL",
+     "down",
+     "Cada una perdió más de 100.000 millones de dólares de valor en bolsa durante la sesión."
+    ],
+    [
+     "DXY",
+     "up",
+     "Cuando el miedo hace vender acciones, muchos inversores buscan dólares: el índice tocó su máximo desde marzo de 2025."
+    ]
+   ],
+   "clave": "El S&P 500 cerró a menos de 10 puntos de entrar en corrección (una caída del 10 % desde su récord): el viernes es un día de mucho riesgo para comprar con prisa.",
+   "fuente": [
+    "JBizNews",
+    "https://jbiznews.com/dow-closes-down-more-than-1580-points-as-technology-shares-slide/"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Nvidia seguirá siendo dueña de los equipos que entregue a nubes regionales, para evitar que acaben en China",
+   "paso": "En su declaración escrita para la audiencia a puerta cerrada del jueves en la Cámara, Jensen Huang dijo que Nvidia cambiará su forma de trabajar con los proveedores regionales de nube: les entregará sistemas completos y conservará la propiedad durante toda su vida útil. Así quiere saber dónde está cada equipo y quién lo usa. También pidió perdón por su relación con Alice Huang, exdirectiva de Megaspeed, y por no proteger bien sus dispositivos en el extranjero. Aparte, Nvidia informó de que Huang perdió 189 millones de dólares en acciones pendientes al dimitir en noviembre y de que ahora cobrará un sueldo base de 1 dólar.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Más control puede calmar al Congreso, pero si Nvidia se queda con los equipos, también puede cargar con más costes y riesgo. Faltan los detalles."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un cambio de una sola empresa: en el índice pesan más la Fed y la financiación de la IA."
+    ]
+   ],
+   "clave": "Nvidia endurece sus reglas antes de que se las impongan: falta saber cómo afectará a sus ventas y si al Congreso le basta.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El líder del Senado promete que el Gobierno seguirá abierto y prevé aprobar la prórroga el viernes",
+   "paso": "John Thune, líder republicano del Senado, dijo el jueves que van a mantener abierto el Gobierno y que intentará aprobar el viernes la ley de la Cámara, que da dinero hasta el 19 de marzo. Trump también cree que se evitará el cierre. Para votar a tiempo hace falta que ningún senador se oponga a acelerar el trámite; si alguno lo hace, el voto pasaría al sábado y habría un cierre breve. La ley de defensa, que incluye los límites a los chips para China, tendría que ir por separado, «si es que sale».",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Baja el riesgo de un cierre largo que retrase los datos oficiales: el dólar sigue pendiente de la Fed y del miedo en la bolsa."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Si la ley de defensa va por su cuenta, los límites a la venta de chips a China pueden tardar más, pero no desaparecen."
+    ]
+   ],
+   "clave": "El cierre está casi descartado, aunque un solo senador puede retrasar el voto unas horas: lo importante es el viernes antes de medianoche.",
+   "fuente": [
+    "ABC News",
+    "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+   ]
+  },
   {
    "dia": "2026-12-10",
    "cat": "M7",
@@ -2735,14 +2817,9 @@
  ],
  "agenda": [
   [
-   "2026-12-10",
-   "Huang ante el Comité de Inteligencia de la Cámara",
-   "Audiencia a puerta cerrada a las 2 p. m. de Nueva York sobre la seguridad de Nvidia frente al espionaje extranjero."
-  ],
-  [
    "2026-12-11",
    "Vence la financiación del Gobierno de EE. UU.",
-   "La Cámara ya aprobó una prórroga hasta el 19 de marzo y el Senado prevé un primer voto el mismo viernes. Sin ley, el cierre empezaría el sábado 12."
+   "El Senado prevé aprobar el viernes la prórroga hasta el 19 de marzo. Si algún senador frena el trámite, el voto pasaría al sábado 12."
   ],
   [
    "2026-12-11",
