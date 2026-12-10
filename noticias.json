@@ -1,56 +1,249 @@
 {
- "actualizado": "10 dic 2026, 6:51 a. m.",
+ "actualizado": "10 dic 2026, 9:55 a. m.",
  "cinta": [
+  [
+   "CPI EE. UU.",
+   "3,7 %",
+   "anual en noviembre, como se esperaba; de fondo, 2,9 %",
+   "n"
+  ],
   [
    "FED",
    "4,00 %–4,25 %",
-   "sube 0,25 % por unanimidad y prevé dos subidas más en 2027",
+   "prevé dos subidas más en 2027",
    "u"
   ],
   [
    "DXY",
-   "104,70",
-   "estable antes del CPI; el miércoles pasó de 105,20",
-   "n"
+   "105,00",
+   "sube tras el CPI; máximo de la semana pasada: 105,31",
+   "u"
   ],
   [
    "EURUSD",
-   "1,0880",
-   "−0,1 % antes del CPI",
+   "1,0843",
+   "−0,43 % tras el CPI",
    "d"
   ],
   [
    "USDJPY",
-   "161,00",
-   "el miércoles llegó a tocar 161,68",
+   "161,10",
+   "jueves en Asia, antes del CPI",
    "n"
   ],
   [
    "ORO",
-   "3.750 $",
-   "aprox.; baja desde 3.855 $, su máximo en tres semanas",
+   "3.787 $",
+   "−0,96 % poco después del CPI",
    "d"
   ],
   [
    "BONO 10 AÑOS",
-   "4,94 %",
-   "sigue por debajo del 5 %",
-   "d"
-  ],
-  [
-   "FUT. NASDAQ 100",
-   "−1,11 %",
-   "jueves, 5:07 a. m. de Nueva York",
-   "d"
-  ],
-  [
-   "BRENT",
-   "90,17 $",
-   "+0,55 %",
+   "4,97 %",
+   "sube desde el 4,95 % tras el CPI",
    "u"
+  ],
+  [
+   "NASDAQ",
+   "23.872",
+   "−0,80 % en la apertura del jueves",
+   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-10",
+   "cat": "USD",
+   "score": 8,
+   "titulo": "La inflación de EE. UU. sale como se esperaba, en el 3,7 %, y el dólar vuelve a 105",
+   "paso": "Los precios (CPI) bajaron un 0,1 % en noviembre, sobre todo porque la gasolina cayó cerca de un 9 %, y la inflación anual siguió en el 3,7 %. La de fondo, que no cuenta comida ni energía, subió un 0,2 % en el mes, menos que el 0,3 % de octubre, pero en el año pasó al 2,9 % desde el 2,6 %. Todo salió según lo previsto. A la misma hora, las peticiones de subsidio por desempleo subieron a 193.000, frente a las 191.000 esperadas. Tras los datos, el índice del dólar rondaba 105,00 y el euro caía un 0,43 %, hasta 1,0843 $.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "El dato no da a la Fed motivos para cambiar su plan de subir más en 2027: tener dólares sigue pagando más."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Es la otra cara del dólar fuerte. El BCE también subiría tasas el 17 de diciembre, pero eso ya se espera."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: pasó de unos 3.805 $ antes del dato a 3.773 $ justo después, cuando el dólar y los bonos subieron."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los futuros del Nasdaq 100 ampliaron su caída al 1,2 %: no hubo una sorpresa a la baja que quitara presión a las tasas."
+    ]
+   ],
+   "clave": "La inflación del mes se calma, pero la anual sigue lejos del 2 %: la Fed mantiene su plan y el dólar conserva su apoyo, cerca del máximo de 105,31 de la semana pasada.",
+   "fuente": [
+    "FXStreet",
+    "https://www.fxstreet.com/news/euro-slides-as-us-cpi-meets-expectations-fed-outlook-remains-hawkish-202612101400"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "China promete responder si EE. UU. aprueba por ley los límites a los chips de Nvidia",
+   "paso": "El Ministerio de Comercio de China dijo el jueves que rechaza las medidas sobre China de la ley de defensa de EE. UU. y que tomará represalias si salen adelante, aunque no explicó cuáles. El texto prohibiría vender a China los chips Blackwell de Nvidia durante 18 meses, obligaría a avisar al Congreso antes de dar permisos para chips avanzados y limitaría la venta de máquinas para fabricarlos. Todavía no es ley: el Congreso sigue sin acordar un texto final.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Puede recibir golpes de los dos lados: límites de EE. UU. a sus ventas y una respuesta de China."
+    ],
+    [
+     "AAPL · TSLA",
+     "neu",
+     "Fabrican y venden mucho en China, así que una pelea comercial les afectaría. Por ahora no hay ninguna medida contra ellas."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Más tensión entre los dos países añade dudas a los chips en un día que ya es malo para la tecnología."
+    ]
+   ],
+   "clave": "Por ahora es una amenaza, no una medida: lo importante es si la ley de defensa se aprueba con estos límites y qué elige China para responder.",
+   "fuente": [
+    "Startup Fortune",
+    "https://startupfortune.com/china-threatens-countermeasures-over-chip-curbs-in-the-us-defense-bill/"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Japón se prepara para subir sus tasas al 1,5 % la próxima semana, el nivel más alto en unos 31 años",
+   "paso": "Según la agencia Jiji, el Banco de Japón subiría su tasa un 0,25 %, hasta el 1,5 %, en su reunión del 17 y 18 de diciembre. Sería su tercera subida del año. El banco cree que la inflación de fondo ya llegó a su meta del 2 % y quiere evitar que los precios suban más. En una encuesta de Reuters, los 70 economistas consultados esperan esta subida, y 47 de 65 ven otra, hasta el 1,75 %, antes de que acabe marzo. Aun así, el dólar seguía en la zona de 161 yenes.",
+   "impacto": [
+    [
+     "USDJPY",
+     "neu",
+     "Una tasa más alta ayuda al yen, pero la subida ya se espera y EE. UU. paga mucho más. Para que el par baje con fuerza, Japón tendría que anunciar más subidas."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Si el yen gana fuerza tras la reunión, le quitaría algo de impulso al índice del dólar."
+    ]
+   ],
+   "clave": "La subida del día 18 casi no sería sorpresa: lo que puede mover el USDJPY es lo que diga el banco sobre 2027, y cerca de 161 sigue el riesgo de que Japón intervenga.",
+   "fuente": [
+    "Nippon.com (Jiji Press)",
+    "https://www.nippon.com/en/articles/-/58732"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street abre a la baja: el Nasdaq pierde un 0,8 % tras el dato de inflación y con Nvidia bajo presión",
+   "paso": "En los primeros minutos del jueves, el Nasdaq bajaba un 0,80 %, hasta 23.872 puntos; el S&P 500 un 0,72 %, hasta 7.206, y el Dow Jones un 0,84 %, hasta 50.311. El dato de inflación salió como se esperaba y no cambió la idea de que la Fed seguirá subiendo tasas. Nvidia perdía un 1,4 % antes de abrir, tras un informe trimestral que avisa de varios riesgos, entre ellos perder a Jensen Huang como CEO. Huang declara hoy a puerta cerrada en la Cámara, a las 2 p. m. de Nueva York. Son datos de apertura, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Tasas altas por más tiempo y dudas sobre quién paga los centros de datos de IA: la tecnología vuelve a sufrir."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Cumplió el plazo de su informe, pero ahora el mercado se fija en los riesgos que reconoce en él."
+    ]
+   ],
+   "clave": "Sin una sorpresa buena en la inflación, el mercado vuelve a sus dos miedos: la Fed y el dinero para la IA. La audiencia de Huang puede traer titulares por la tarde.",
+   "fuente": [
+    "IUX",
+    "https://www.iux24.com/news/wall-street-opens-lower-after-inflation-data-fuels-rate-hike-bets-and-nvidia-weighs-on-tech-stocks-20261210/"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "TSMC, el fabricante de los chips de Nvidia y Apple, vende un 63,5 % más que hace un año",
+   "paso": "La taiwanesa TSMC ingresó 561.910 millones de dólares taiwaneses en noviembre, un 63,5 % más que en el mismo mes de 2025, aunque un 4,3 % menos que en octubre. Entre enero y noviembre suma 5,05 billones de dólares taiwaneses, un 45,3 % más que hace un año.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "TSMC fabrica sus chips de IA: si vende tanto, es que los pedidos siguen llegando."
+    ],
+    [
+     "AAPL",
+     "neu",
+     "También fabrica los chips del iPhone, pero el dato no separa cuánto viene de cada cliente."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una buena señal para los chips, pero hoy pesan más la Fed y las dudas sobre la financiación de la IA."
+    ]
+   ],
+   "clave": "Los chips se siguen fabricando y vendiendo a gran ritmo: la duda del mercado no es la demanda de hoy, sino si habrá dinero para mantenerla.",
+   "fuente": [
+    "SEC (informe de TSMC)",
+    "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Se frena la venta de centros de datos en Asia por hasta 25.000 millones a un grupo en el que está Microsoft",
+   "paso": "Según Bloomberg, Blue Owl dejó en pausa la venta de los centros de datos de Stack en Asia-Pacífico, valorados entre 20.000 y 25.000 millones de dólares con deuda incluida, porque no hubo acuerdo en el precio. Entre los interesados estaba un grupo de inversión en IA respaldado por BlackRock, en el que participan Microsoft y el fondo MGX, de Abu Dabi. Los compradores habían hablado de bajar su oferta por las dudas sobre el sector. La venta podría retomarse más adelante.",
+   "impacto": [
+    [
+     "MSFT",
+     "neu",
+     "Forma parte del grupo comprador, pero no pierde dinero: solo se queda sin acuerdo por ahora."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Si cuesta más ponerle precio a un centro de datos, también cuesta más financiar los nuevos, que son los que compran sus chips."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Llega un día después de que Nscale frenara una obra por falta de dinero: es otra señal de cautela en la IA."
+    ]
+   ],
+   "clave": "Es la segunda señal en dos días de que el dinero para centros de datos se vuelve más exigente: un riesgo de fondo para toda la IA.",
+   "fuente": [
+    "Bloomberg (vía Yahoo Finance)",
+    "https://uk.finance.yahoo.com/news/blue-owl-said-shelve-25-090941699.html"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El Senado da el primer paso hacia la ley de la Cámara para evitar el cierre del Gobierno el viernes",
+   "paso": "Después de que su propio plan fracasara por 45 votos a 50, el líder republicano del Senado, John Thune, inició el miércoles por la noche el trámite para llevar a votación la ley que ya aprobó la Cámara. Esa ley mantiene el dinero del Gobierno hasta el 19 de marzo. El voto podría llegar antes del viernes a las 11:59 p. m. de Nueva York, cuando se acaban los fondos, pero la fuente no confirma una fecha. El senador republicano John Kennedy cree que esa será probablemente la salida.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Baja algo el riesgo de un cierre que retrase los datos oficiales que necesita la Fed, pero todavía falta el voto."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "La ley corta deja fuera la ley de defensa: los límites a los chips para China irían por separado y podrían tardar más."
+    ]
+   ],
+   "clave": "La salida más sencilla gana fuerza, pero el plazo es mañana: hasta que el Senado vote, el riesgo de cierre no desaparece.",
+   "fuente": [
+    "The Eastern Herald",
+    "https://easternherald.com/2026/12/10/house-passes-stopgap-senate-shutdown-deadline-friday/"
+   ]
+  },
   {
    "dia": "2026-12-10",
    "cat": "M7",
@@ -2398,18 +2591,13 @@
  "agenda": [
   [
    "2026-12-10",
-   "Inflación CPI de noviembre",
-   "Sale a las 8:30 a. m. de Nueva York. Se espera un 3,7 % anual, igual que antes, y un 2,9 % en la de fondo, desde el 2,6 %."
-  ],
-  [
-   "2026-12-10",
    "Huang ante el Comité de Inteligencia de la Cámara",
-   "Audiencia a puerta cerrada sobre la seguridad de Nvidia frente al espionaje extranjero."
+   "Audiencia a puerta cerrada a las 2 p. m. de Nueva York sobre la seguridad de Nvidia frente al espionaje extranjero."
   ],
   [
    "2026-12-11",
    "Vence la financiación del Gobierno de EE. UU.",
-   "La Cámara ya aprobó una prórroga hasta el 19 de marzo, pero el Senado frenó su propio plan el miércoles. Sin ley, el cierre empezaría el sábado 12."
+   "La Cámara ya aprobó una prórroga hasta el 19 de marzo y el Senado dio el primer paso para votarla. Sin ley, el cierre empezaría el sábado 12."
   ],
   [
    "2026-12-11",
@@ -2452,9 +2640,14 @@
    "Los nuevos aranceles de hasta el 20 % no entrarían en vigor antes de enero."
   ],
   [
+   "2027-01-13",
+   "Inflación CPI de diciembre",
+   "Es el último dato de precios al consumidor antes de la reunión de la Fed de enero."
+  ],
+  [
    "2027-01-27",
    "Decisión de tasas de la Fed",
-   "Reunión del 26 y 27 de enero: el mercado da un 73,5 % a otra subida de tasas."
+   "Reunión del 26 y 27 de enero: el mercado da cerca de un 80 % a otra subida de tasas."
   ]
  ],
  "cola": []
