@@ -2930,5 +2930,35 @@
    "Reunión del 26 y 27 de enero: el mercado da un 76 % a otra subida de tasas."
   ]
  ],
- "cola": []
+ "cola": [
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El petróleo cae a su nivel más bajo desde agosto tras un voto en EE. UU. contra la guerra de Irán y el cambio de gobierno en Israel",
+   "paso": "El Brent caía el viernes casi un 5 %, hasta 85,62 $ por barril, su nivel más bajo desde el 27 de agosto, aunque sigue por encima de los cerca de 72 $ de antes de la guerra. El jueves por la noche, la Cámara de Representantes aprobó por 213 votos a 208, por cuarta vez, una resolución para frenar la guerra con Irán si el Congreso no la autoriza; el Senado rechazó la anterior en noviembre. Ese mismo día, Gadi Eisenkot sustituyó a Benjamin Netanyahu como primer ministro de Israel, y podría dejar de pedir nuevos ataques contra Irán.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un petróleo más barato ayuda a bajar la inflación y quita algo de presión a la Fed, pero hoy el dólar se mueve más por el miedo en la bolsa."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Menos riesgo de guerra resta algo de demanda de refugio al oro, que además sigue presionado por las tasas altas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Energía más barata es buena para las empresas, pero hoy pesan más las dudas sobre la financiación de la IA."
+    ]
+   ],
+   "clave": "Es una señal de calma en Oriente Medio, no el fin de la guerra: si el Senado no acompaña o hay nuevos ataques en Ormuz, el petróleo puede volver a subir rápido.",
+   "fuente": [
+    "The Brief (The Guardian)",
+    "https://thebrief.news/en/standard/article/52691/oil-prices-fall-to-lowest-since-august-on-hopes-of-easing-iran-conflict"
+   ]
+  }
+ ]
 }
