@@ -1,28 +1,28 @@
 {
- "actualizado": "11 dic 2026, 3:50 p. m.",
+ "actualizado": "11 dic 2026, 6:51 p. m.",
  "cinta": [
   [
    "S&P 500",
-   "7.103,81",
-   "+0,81 % a media sesión del viernes",
+   "7.066,17",
+   "+0,28 % el viernes; −3,2 % en la semana",
    "u"
   ],
   [
    "NASDAQ",
-   "23.646,46",
-   "+1,34 %; los chips suben un 3,5 %",
+   "23.587,96",
+   "+1,09 % el viernes; −2,5 % en la semana",
    "u"
   ],
   [
    "VIX",
-   "23,12",
-   "−11,9 %: baja el miedo tras el desplome del jueves",
+   "23,25",
+   "−11,4 %: baja el miedo tras el desplome del jueves",
    "d"
   ],
   [
    "ORO",
-   "3.747 $",
-   "casi plano a media sesión",
+   "3.753 $",
+   "+0,20 % en el día",
    "n"
   ],
   [
@@ -39,8 +39,8 @@
   ],
   [
    "WTI",
-   "77,24 $",
-   "−5,7 %; el voto contra la guerra con Irán abarata el crudo",
+   "77,20 $",
+   "−5,75 %; el voto contra la guerra con Irán abarata el crudo",
    "d"
   ],
   [
@@ -51,6 +51,64 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-11",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street cierra el viernes con el Nasdaq arriba un 1,09 %, pero deja su peor semana desde noviembre",
+   "paso": "El Nasdaq cerró el viernes con una subida del 1,09 %, hasta 23.587,96 puntos, y el S&P 500 ganó un 0,28 %, hasta 7.066,17; el Dow Jones, en cambio, bajó un 0,31 %, hasta 48.993,88, y quedó por debajo de los 50.000. El rebote vino de los chips y de un petróleo mucho más barato: el WTI terminó en 77,20 $ (−5,75 %) y el Brent en 84,77 $ (−6 %), su nivel más bajo desde agosto. Aun así, la semana fue mala: el S&P 500 perdió un 3,2 % y el Nasdaq un 2,5 %, según Yahoo Finance. El VIX, el índice del miedo, bajó un 11 %, hasta 23,25.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Los chips recuperan parte de la caída del jueves y un crudo más barato quita algo de presión a la inflación."
+    ],
+    [
+     "NVDA · META",
+     "up",
+     "Están entre las grandes que más rebotaron durante la sesión, tras ser de las más castigadas en la semana."
+    ],
+    [
+     "GOOGL",
+     "down",
+     "Siguió a la baja buena parte del día por las dudas sobre su buscador frente a la IA."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Con menos miedo en la bolsa, el dólar pierde algo del apoyo que le da ser refugio, pero sigue cerca de su máximo en 21 meses."
+    ]
+   ],
+   "clave": "El S&P 500 se alejó un poco de la corrección (está a unos 29 puntos de esa zona), pero la semana deja claro que la Fed y la financiación de la IA siguen mandando.",
+   "fuente": [
+    "The Circuitry",
+    "https://thecircuitry.to/article/sp-500-gains-028-to-706617-as-chips-rebound-and-oil-drops-mxji683k"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Un senador frena el voto final contra el cierre del Gobierno para exigir una votación sobre el horario de verano",
+   "paso": "Tras el voto de trámite de 85 a 14, el republicano Rick Scott dijo que no daría su permiso para acelerar el voto final de la prórroga hasta el 19 de marzo si no le dejan votar la semana que viene su ley para dejar fijo el horario de verano. Sin ese permiso, el Senado tendría que agotar 30 horas de debate y el voto pasaría al sábado, con un cierre breve. Más tarde, CNBC informó de que Scott cedió por ahora, lo que abre la puerta a evitar el cierre. Trump ha dicho que firmará la ley.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un cierre de horas, o ninguno, no retrasa los datos que mira la Fed: el dólar sigue pendiente de las tasas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es ruido político de fin de semana: para la bolsa pesan más la Fed y la financiación de la IA."
+    ]
+   ],
+   "clave": "El cierre del Gobierno queda, como mucho, en unas horas: no es un tema que vaya a mover el dólar ni la bolsa el lunes.",
+   "fuente": [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+   ]
+  },
   {
    "dia": "2026-12-11",
    "cat": "M7",
@@ -2752,7 +2810,7 @@
   [
    "2026-12-11",
    "Votación final de la prórroga en el Senado",
-   "Ya pasó el trámite por 85 a 14. Si algún senador frena el voto, pasaría al sábado 12 con un cierre muy breve."
+   "Rick Scott frenó el voto por el horario de verano; según CNBC cedió por ahora. Si se retrasa, pasaría al sábado 12."
   ],
   [
    "2026-12-11",
