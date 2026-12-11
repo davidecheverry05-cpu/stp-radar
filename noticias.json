@@ -1,27 +1,33 @@
 {
- "actualizado": "11 dic 2026, 12:50 p. m.",
+ "actualizado": "11 dic 2026, 3:50 p. m.",
  "cinta": [
   [
    "S&P 500",
-   "7.035,73",
-   "−0,15 % en la apertura del viernes",
-   "d"
+   "7.103,81",
+   "+0,81 % a media sesión del viernes",
+   "u"
   ],
   [
    "NASDAQ",
-   "23.358,51",
-   "+0,10 % en la apertura",
+   "23.646,46",
+   "+1,34 %; los chips suben un 3,5 %",
    "u"
+  ],
+  [
+   "VIX",
+   "23,12",
+   "−11,9 %: baja el miedo tras el desplome del jueves",
+   "d"
   ],
   [
    "ORO",
-   "3.728 $",
-   "+1,3 % tras tocar 3.641 $, su mínimo desde el 4 de diciembre",
-   "u"
+   "3.747 $",
+   "casi plano a media sesión",
+   "n"
   ],
   [
    "BONO 10 AÑOS",
-   "4,879 %",
+   "4,883 %",
    "en su nivel más bajo en más de dos semanas",
    "d"
   ],
@@ -32,15 +38,9 @@
    "u"
   ],
   [
-   "USDJPY",
-   "161,19",
-   "−0,23 %; Japón vigila el yen",
-   "d"
-  ],
-  [
    "WTI",
-   "77,16 $",
-   "−5,8 %; nivel más bajo desde agosto",
+   "77,24 $",
+   "−5,7 %; el voto contra la guerra con Irán abarata el crudo",
    "d"
   ],
   [
@@ -51,6 +51,64 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-11",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street rebota el viernes por la tarde: los chips suben un 3,5 % y Meta un 5 %",
+   "paso": "Tras el desplome de cerca de un 3 % del jueves, la bolsa de EE. UU. subía el viernes por la tarde: los principales índices ganaban entre un 0,48 % y un 1,10 %. El índice de fabricantes de chips subía un 3,5 %, con Broadcom y Micron por encima del 6 % y AMD un 2,8 %; Meta ganaba un 5 % y Amazon un 1,6 %. En cambio, Alphabet perdía un 1,7 % y Nvidia apenas subía un 0,3 %. Ayudó la caída de más de un 5 % del petróleo tras el voto de la Cámara contra la guerra con Irán, que hizo subir a las aerolíneas más de un 10 %. Son datos de media sesión, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Vuelven los compradores a los chips tras una caída que muchos ven exagerada, y un petróleo más barato quita algo de presión a la inflación."
+    ],
+    [
+     "META · AMZN",
+     "up",
+     "Lideran el rebote de las grandes: el dinero vuelve a parte de lo que más cayó el jueves."
+    ],
+    [
+     "GOOGL",
+     "down",
+     "Sigue a la baja por la encuesta de Piper Sandler que ve a la IA como un riesgo para su buscador."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Se queda atrás en el rebote de los chips: le siguen pesando el caso Megaspeed y las dudas sobre el dinero de sus clientes."
+    ]
+   ],
+   "clave": "El S&P 500 se aleja de la corrección, pero un rebote de un día no borra el miedo a la Fed: el cierre de hoy y la semana que viene dirán si aguanta.",
+   "fuente": [
+    "IUX",
+    "https://www.iux24.com/news/wall-street-rebounds-as-oil-price-slump-powers-tech-and-chip-recovery-20261211/"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El Senado aprueba por 85 a 14 el primer paso de la prórroga y el cierre del Gobierno queda casi descartado",
+   "paso": "El Senado de EE. UU. sacó adelante el viernes, por 85 votos a 14, una votación de trámite sobre la ley que ya aprobó la Cámara y que da dinero al Gobierno hasta el 19 de marzo; necesitaba 60. Falta la votación final, todavía sin hora: si todos los senadores están de acuerdo, puede ser antes de medianoche; si no, pasaría al sábado por la mañana, con un cierre muy breve y casi sin efectos. John Thune dejó fuera la ley de defensa, que tendrá que tramitarse por separado, y reconoció que puede que no salga.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un cierre evitado, o de pocas horas, no retrasa los datos oficiales que mira la Fed: el dólar sigue pendiente de las tasas y de la bolsa."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Sin la ley de defensa en este paquete, los límites a la venta de chips a China quedan en el aire y pueden tardar más."
+    ]
+   ],
+   "clave": "El riesgo de cierre casi desaparece: como mucho duraría unas horas el sábado. Lo que queda pendiente es la ley de defensa y sus límites a los chips.",
+   "fuente": [
+    "ABC News",
+    "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+   ]
+  },
   {
    "dia": "2026-12-11",
    "cat": "USD",
@@ -286,7 +344,10 @@
    "fuente": [
     "JBizNews",
     "https://jbiznews.com/dow-closes-down-more-than-1580-points-as-technology-shares-slide/"
-   ]
+   ],
+   "principal": true,
+   "cifra": "−3,13 %",
+   "cifraTxt": "fue la caída del Dow Jones el jueves: el S&P 500 quedó a menos de 10 puntos de la corrección"
   },
   {
    "dia": "2026-12-10",
@@ -996,10 +1057,7 @@
    "dia": "2026-12-09",
    "cat": "USD",
    "score": 10,
-   "principal": true,
    "titulo": "La Fed sube las tasas un 0,25 % y avisa de dos subidas más en 2027",
-   "cifra": "4,00 %–4,25 %",
-   "cifraTxt": "es la nueva tasa de la Fed, tras su segunda subida del año",
    "paso": "La Reserva Federal subió el miércoles sus tasas un 0,25 %, hasta 4,00 %–4,25 %, con los 12 votos a favor. La sorpresa está en sus previsiones: ahora calcula que la tasa estará en torno al 4,6 % a finales de 2027, es decir, dos subidas más, cuando en septiembre no preveía ninguna para ese año. Además, 8 de los 18 miembros ven una tercera. También subió su previsión de inflación de fondo (PCE) para 2027 al 2,7 %, desde el 2,3 %.",
    "impacto": [
     [
@@ -2693,13 +2751,13 @@
  "agenda": [
   [
    "2026-12-11",
-   "Vence la financiación del Gobierno de EE. UU.",
-   "El Senado prevé aprobar el viernes la prórroga hasta el 19 de marzo. Si algún senador frena el trámite, el voto pasaría al sábado 12."
+   "Votación final de la prórroga en el Senado",
+   "Ya pasó el trámite por 85 a 14. Si algún senador frena el voto, pasaría al sábado 12 con un cierre muy breve."
   ],
   [
    "2026-12-11",
    "Cambios del Nasdaq 100",
-   "Nasdaq anunciaría tras el cierre su revisión anual: se espera la entrada de Anthropic."
+   "Nasdaq anuncia tras el cierre su revisión anual, con la entrada de Anthropic."
   ],
   [
    "2026-12-15",
@@ -2720,6 +2778,11 @@
    "2026-12-18",
    "Decisión del Banco de Japón",
    "Se espera una subida al 1,5 % desde el 1,25 %: clave para el USDJPY cerca de 160."
+  ],
+  [
+   "2026-12-21",
+   "Anthropic entra en el Nasdaq 100",
+   "Los fondos que copian el índice compran sus acciones y recortan un poco el peso de las demás."
   ],
   [
    "2026-12-23",
