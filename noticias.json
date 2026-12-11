@@ -1,22 +1,22 @@
 {
- "actualizado": "10 dic 2026, 4:25 p. m.",
+ "actualizado": "10 dic 2026, 9:43 p. m.",
  "cinta": [
   [
    "DXY",
    "105,44",
-   "+0,81 % a mediodía; en máximos desde marzo de 2025",
+   "+0,81 % el jueves; en máximos desde marzo de 2025",
    "u"
   ],
   [
    "EURUSD",
-   "1,0792",
-   "−0,88 %, camino de su mayor caída diaria desde marzo",
+   "1,0769",
+   "tras caer un 1,2 % el jueves; mínimo desde marzo de 2025",
    "d"
   ],
   [
    "USDJPY",
-   "161,61",
-   "el yen cede un 0,37 %",
+   "161,49",
+   "Japón avisa de que los excesos se corregirán",
    "u"
   ],
   [
@@ -26,31 +26,89 @@
    "d"
   ],
   [
-   "NASDAQ",
-   "23.334",
-   "−3,03 % al cierre del jueves",
-   "d"
-  ],
-  [
    "S&P 500",
    "7.047",
    "−2,91 % al cierre; a un 9,9 % de su récord",
    "d"
   ],
   [
-   "CPI EE. UU.",
-   "3,7 %",
-   "anual en noviembre, como se esperaba; de fondo, 2,9 %",
-   "n"
+   "NIKKEI · KOSPI",
+   "−3 %",
+   "caídas del viernes en Asia; Taiwán, cerca de −4 %",
+   "d"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "4,907 %",
+   "baja: el miedo lleva dinero a los bonos",
+   "d"
   ],
   [
    "FED",
    "4,00 %–4,25 %",
-   "78 % de probabilidad de otra subida en enero",
+   "76 % de probabilidad de otra subida en enero",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Asia se hunde tras Wall Street: el Nikkei y el Kospi caen un 3 % y el euro toca su mínimo desde marzo de 2025",
+   "paso": "La venta siguió el viernes en Asia: el Nikkei japonés y el Kospi coreano perdían cerca de un 3 % y la bolsa de Taiwán casi un 4 %, según Reuters. Los futuros del Nasdaq bajaban otro 0,6 % y los europeos un 1 %. Nvidia, que cerró el jueves con una caída del 5,5 %, perdía otro 1,5 % fuera de hora. El euro rondaba 1,0769 $ tras caer un 1,2 % el jueves, su nivel más bajo desde marzo de 2025, y la libra 1,2915 $. El dólar estaba en 161,49 yenes, y Atsushi Mimura, responsable de divisas de Japón, avisó de que los movimientos excesivos probablemente se corregirán. El bono a 10 años de EE. UU. bajaba al 4,907 % y el mercado da un 76 % a otra subida de la Fed en enero.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "El miedo a que falte dinero para los centros de datos de IA no se ha ido: los futuros apuntan a otra apertura en rojo."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Sigue siendo el centro de la venta: a las dudas sobre la financiación de la IA se suma el caso Megaspeed."
+    ],
+    [
+     "EURUSD · GBPUSD",
+     "down",
+     "Con una Fed que sube tasas y miedo en la bolsa, el dinero busca dólares y el euro y la libra pierden."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Las tasas de EE. UU. empujan al par hacia arriba, pero el aviso de Japón eleva el riesgo de una compra de yenes por sorpresa."
+    ]
+   ],
+   "clave": "El viernes arranca con miedo en todo el mundo: con el S&P 500 a un paso de la corrección, no hay prisa por comprar hasta que el mercado se calme.",
+   "fuente": [
+    "Reuters (vía Yahoo Finance)",
+    "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Huang pide perdón en la Cámara, pero los legisladores salen más preocupados que antes",
+   "paso": "Tras casi tres horas de preguntas a puerta cerrada en el Comité de Inteligencia de la Cámara, Jensen Huang admitió que chips de Nvidia se desviaron a China y pidió perdón por fallos de seguridad. El republicano Dan Crenshaw dijo que esperaba salir menos preocupado y que no fue así, y el demócrata Jason Crow dijo que la audiencia dejó más preguntas que respuestas. Nvidia aclaró que, desde ya y en coordinación con el Gobierno de EE. UU., solo ofrecerá sus sistemas Vera Rubin a las nubes regionales si conserva su propiedad.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "El perdón no calmó al Congreso: sigue la presión para leyes más duras sobre la venta de chips, justo con la acción cerca de su mínimo del año."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un tema de una sola empresa; en el índice pesan más la Fed y las dudas sobre el dinero para la IA."
+    ]
+   ],
+   "clave": "La audiencia no cerró el caso: el Congreso sigue desconfiando y NVDA seguirá sensible a cada paso de la ley de defensa.",
+   "fuente": [
+    "Newser (AP, NYT)",
+    "https://www.newser.com/story/401472/huang-to-house-intelligence-committee-im-sorry.html"
+   ]
+  },
   {
    "dia": "2026-12-10",
    "cat": "M7",
@@ -2869,7 +2927,7 @@
   [
    "2027-01-27",
    "Decisión de tasas de la Fed",
-   "Reunión del 26 y 27 de enero: el mercado da cerca de un 80 % a otra subida de tasas."
+   "Reunión del 26 y 27 de enero: el mercado da un 76 % a otra subida de tasas."
   ]
  ],
  "cola": []
