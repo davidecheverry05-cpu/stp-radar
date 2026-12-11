@@ -1,6 +1,36 @@
 {
- "actualizado": "10 dic 2026, 9:43 p. m.",
+ "actualizado": "11 dic 2026, 9:45 a. m.",
  "cinta": [
+  [
+   "S&P 500 FUT",
+   "+0,3 %",
+   "rebota antes de abrir tras llegar a caer un 0,8 %",
+   "u"
+  ],
+  [
+   "NASDAQ FUT",
+   "+0,5 %",
+   "tras llegar a caer un 1,4 % antes de abrir",
+   "u"
+  ],
+  [
+   "BRENT",
+   "85,62 $",
+   "casi −5 %; nivel más bajo desde agosto",
+   "d"
+  ],
+  [
+   "WTI",
+   "77,25 $",
+   "cerca de −6 % el viernes",
+   "d"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "4,905 %",
+   "vuelve a subir desde cerca del 4,87 %",
+   "u"
+  ],
   [
    "DXY",
    "105,44",
@@ -8,40 +38,10 @@
    "u"
   ],
   [
-   "EURUSD",
-   "1,0769",
-   "tras caer un 1,2 % el jueves; mínimo desde marzo de 2025",
-   "d"
-  ],
-  [
    "USDJPY",
    "161,49",
    "Japón avisa de que los excesos se corregirán",
    "u"
-  ],
-  [
-   "ORO",
-   "3.720 $",
-   "−2,2 % (futuros, poco antes del cierre de la bolsa)",
-   "d"
-  ],
-  [
-   "S&P 500",
-   "7.047",
-   "−2,91 % al cierre; a un 9,9 % de su récord",
-   "d"
-  ],
-  [
-   "NIKKEI · KOSPI",
-   "−3 %",
-   "caídas del viernes en Asia; Taiwán, cerca de −4 %",
-   "d"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "4,907 %",
-   "baja: el miedo lleva dinero a los bonos",
-   "d"
   ],
   [
    "FED",
@@ -51,6 +51,69 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-11",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Viernes de rebote: los futuros del Nasdaq borran una caída del 1,4 % y Meta sube un 1,8 % antes de abrir",
+   "paso": "Tras el desplome del jueves, los futuros se dieron la vuelta antes de la apertura del viernes. Según investingLive, los del Nasdaq llegaron a caer un 1,4 % y después subían un 0,5 %, y los del S&P 500 pasaron de −0,8 % a +0,3 %. Según Reuters, antes de abrir Meta ganaba un 1,8 %, Nvidia un 0,3 %, Micron un 2,9 % y Broadcom un 1,4 %, mientras Alphabet perdía un 1,7 % y Dell un 6 %. El bono a 10 años volvía al 4,905 % y el petróleo WTI caía cerca de un 6 %, hasta 77,25 $.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Tras caer un 3 % el jueves, aparecen compradores en la tecnología, aunque el miedo a la Fed y a la financiación de la IA sigue ahí."
+    ],
+    [
+     "META · NVDA",
+     "up",
+     "Lideran el rebote de las grandes: el dinero vuelve a parte de lo que más cayó el jueves."
+    ],
+    [
+     "GOOGL",
+     "down",
+     "Es de las pocas grandes que siguen bajando antes de abrir; la fuente no explica el motivo."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Si el miedo en la bolsa se calma, el dólar pierde parte del apoyo que le da ser refugio."
+    ]
+   ],
+   "clave": "Es un rebote antes de abrir, no un cambio de tendencia: si el S&P 500 baja de 7.037 puntos, entra en corrección.",
+   "fuente": [
+    "investingLive",
+    "https://investinglive.com/stocks/turnaround-friday-in-the-works-us-futures-stage-a-strong-comeback-ahead-of-the-wall-street-open/"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El petróleo cae a su nivel más bajo desde agosto tras un voto en EE. UU. contra la guerra de Irán y el cambio de gobierno en Israel",
+   "paso": "El Brent caía el viernes casi un 5 %, hasta 85,62 $ por barril, su nivel más bajo desde el 27 de agosto, aunque sigue por encima de los cerca de 72 $ de antes de la guerra. El jueves por la noche, la Cámara de Representantes aprobó por 213 votos a 208, por cuarta vez, una resolución para frenar la guerra con Irán si el Congreso no la autoriza; el Senado rechazó la anterior en noviembre. Ese mismo día, Gadi Eisenkot sustituyó a Benjamin Netanyahu como primer ministro de Israel, y podría dejar de pedir nuevos ataques contra Irán.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un petróleo más barato ayuda a bajar la inflación y quita algo de presión a la Fed, pero hoy el dólar se mueve más por el miedo en la bolsa."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Menos riesgo de guerra resta algo de demanda de refugio al oro, que además sigue presionado por las tasas altas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Energía más barata es buena para las empresas, pero hoy pesan más las dudas sobre la financiación de la IA."
+    ]
+   ],
+   "clave": "Es una señal de calma en Oriente Medio, no el fin de la guerra: si el Senado no acompaña o hay nuevos ataques en Ormuz, el petróleo puede volver a subir rápido.",
+   "fuente": [
+    "The Brief (The Guardian)",
+    "https://thebrief.news/en/standard/article/52691/oil-prices-fall-to-lowest-since-august-on-hopes-of-easing-iran-conflict"
+   ]
+  },
   {
    "dia": "2026-12-11",
    "cat": "USD",
@@ -2500,334 +2563,6 @@
     "MarketScreener (Reuters)",
     "https://www.marketscreener.com/news/nasdaq-set-for-lower-open-as-nvidia-falls-on-report-of-delayed-quarterly-filing-ce7851d2dd8dff20"
    ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El dólar toca su nivel más alto desde marzo de 2025 y los bonos suben antes del informe de empleo",
-   "paso": "En la sesión de Asia del viernes, el índice del dólar subía un 0,1 %, hasta 105,11, su nivel más alto desde marzo de 2025, y gana un 1,1 % en la semana. La rentabilidad del bono a 2 años subía al 4,88 % y la del bono a 10 años al 5,10 %: en la semana suben 0,18 % y casi 0,17 %. Los futuros dan por hecha una subida de 0,25 % de la Fed el 9 de diciembre. Para el informe de empleo de noviembre se esperan unos 90.000 empleos y un paro estable en el 4,1 %.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Cada dato fuerte refuerza la idea de una Fed más dura: tener dólares paga más y el índice sigue en máximos."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con el bono a 10 años por encima del 5 %, le cuesta seguir subiendo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Los futuros del Nasdaq estaban planos y los del S&P 500 bajaban un 0,1 %: el mercado espera el dato antes de moverse."
-    ]
-   ],
-   "clave": "Si el empleo de hoy sale fuerte, el mercado apostará por más subidas de la Fed en 2027: más dólar y bonos, y presión para el oro y la tecnología.",
-   "fuente": [
-    "Devdiscourse (Reuters)",
-    "https://www.devdiscourse.com/article/international/4016271-global-markets-asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La libra cae por debajo de 1,30 dólares por primera vez desde abril de 2025",
-   "paso": "El GBPUSD perdió el jueves el nivel de 1,30, que había aguantado ocho sesiones, y bajó hasta 1,2950, su punto más bajo en 20 meses. La caída vino de la fuerza del dólar, no de noticias del Reino Unido. Ese mismo día, Megan Greene, del comité que fija las tasas en el Banco de Inglaterra, dijo que el banco va por detrás de la inflación y necesita una política más dura. La libra empezó a caer desde 1,35 el 4 de noviembre.",
-   "impacto": [
-    [
-     "GBPUSD",
-     "down",
-     "Mientras la Fed siga subiendo tasas, tener dólares paga más y la libra pierde frente a ellos, aunque el Banco de Inglaterra hable duro."
-    ],
-    [
-     "DXY",
-     "up",
-     "La libra pesa en el índice del dólar: su caída ayuda a que el DXY siga en máximos."
-    ]
-   ],
-   "clave": "Romper 1,30 es una señal de debilidad: si el empleo de EE. UU. sale fuerte, la libra puede seguir cayendo.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/british-pound-sterling-heads-into-nfp-friday-at-a-new-20-month-low-202612032218"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Tesla: los accionistas reeligen a Musk y a Denholm, pero todavía no hay acuerdo con SpaceX",
-   "paso": "En la junta anual de Tesla en Texas, los accionistas reeligieron a Elon Musk, a la presidenta del consejo, Robyn Denholm, y a JB Straubel, a pesar de que los asesores de voto ISS y Glass Lewis pedían votar contra Denholm. También aprobaron, en un voto consultivo, el paquete de pago de Musk. Denholm, que dirige el comité que estudia la fusión con SpaceX, dijo que hay avances, pero que aún no hay acuerdo y que no puede garantizar que lo haya. La acción cerró casi plana, en 424,76 $.",
-   "impacto": [
-    [
-     "TSLA",
-     "neu",
-     "El consejo sigue igual y la fusión sigue en el aire: la acción, que ha subido cerca de un 14 % desde que Musk confirmó las conversaciones, depende de que se anuncie un acuerdo y de sus condiciones."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Una fusión crearía una empresa de unos 3,5 billones de dólares, pero mientras no haya acuerdo no cambia nada para el índice."
-    ]
-   ],
-   "clave": "La junta no trajo sorpresas: el próximo gran movimiento de TSLA llegará cuando se conozcan los términos de la fusión con SpaceX, si llegan.",
-   "fuente": [
-    "CNBC",
-    "https://www.cnbc.com/2026/12/03/tesla-sa.html"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "La UE acusa a Meta de no frenar los anuncios de estafas en Facebook e Instagram; la multa podría llegar al 6 % de sus ventas",
-   "paso": "La Comisión Europea concluyó de forma preliminar que Meta incumple la Ley de Servicios Digitales porque no evaluó ni redujo bien el riesgo de anuncios fraudulentos, como los que usan vídeos hechos con IA de famosos que supuestamente se hicieron ricos invirtiendo. Según Bruselas, millones de estos anuncios sumaron miles de millones de visualizaciones en la UE. Si la decisión se confirma, la multa podría llegar al 6 % de la facturación mundial anual de Meta. La empresa rechaza las conclusiones y dice que en el último año retiró más de 159 millones de anuncios de estafas. La acción de Meta cerró con una caída del 2,91 %, la peor entre las 7 Magníficas.",
-   "impacto": [
-    [
-     "META",
-     "down",
-     "Además del riesgo de multa, Meta podría tener que verificar mejor a los anunciantes, lo que encarece su negocio de publicidad en Europa."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una decisión preliminar y Meta puede negociar compromisos para evitar la multa: por ahora pesa sobre la acción, no sobre el índice."
-    ]
-   ],
-   "clave": "Todavía no hay multa, pero Europa vuelve a poner la lupa sobre la publicidad de Meta, su fuente casi única de ingresos.",
-   "fuente": [
-    "Comisión Europea",
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street cierra mixto: el Nasdaq sube un 0,34 % pese a la caída de Bitcoin, y Meta y Microsoft lideran las bajadas",
-   "paso": "El Nasdaq subió un 0,34 %, hasta 24.773,02 puntos, después de borrar una caída inicial del 0,7 %; el S&P 500 ganó un 0,06 % y el Dow Jones bajó un 0,20 %. Entre las 7 Magníficas, Meta cayó un 2,91 %, Microsoft un 1,98 %, Amazon un 1,41 %, Apple un 1,17 % y Nvidia un 0,76 %, mientras Alphabet y Tesla cerraron casi planas. Las empresas de ciberseguridad se dispararon (Palo Alto Networks, +14 %) y las ligadas a las criptomonedas se hundieron (Strategy, −15,5 %), tras el aviso de la NSA sobre el cifrado.",
-   "impacto": [
-    [
-     "META · MSFT · AMZN · AAPL",
-     "down",
-     "El dinero salió de las grandes tecnológicas hacia ciberseguridad y chips como AMD, que subió un 7 %."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Llegó a caer un 3,7 % durante la audiencia de Huang, pero recuperó casi todo y cerró en 150,57 $."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "El índice terminó en verde gracias a la tecnología fuera de las 7 Magníficas: el sector tecnológico del S&P 500 subió un 1,8 %."
-    ]
-   ],
-   "clave": "El mercado aguantó el golpe de Bitcoin y la audiencia de Huang, pero rotó fuera de las 7 Magníficas: el empleo de mañana decide el tono de cara a la Fed.",
-   "fuente": [
-    "TechFlow (Yahoo Finance)",
-    "https://www.techflowpost.com/en-US/newsletter/148158/us-stocks-close-dow-down-0-2-nasdaq-up-0-34-strategy-down-15"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Japón y EE. UU. acuerdan coordinarse «con urgencia» para frenar la caída del yen",
-   "paso": "Tras su reunión en línea de este jueves, la ministra de Finanzas de Japón, Satsuki Katayama, dijo que acordó con el secretario del Tesoro de EE. UU., Scott Bessent, coordinarse de cerca y con sentido de urgencia en el mercado de divisas, y que los dos países coinciden en su visión sobre los movimientos del yen. Avisó que Japón tomará medidas contundentes contra movimientos rápidos y de un solo lado que no reflejen la economía. No anunció ninguna compra de yenes. Antes de la reunión, el dólar ya había bajado a la zona de 160,4 yenes, desde el máximo de 161,48 del miércoles.",
-   "impacto": [
-    [
-     "USDJPY",
-     "down",
-     "Con el respaldo explícito de EE. UU., cada nueva subida del par hacia 161–163 corre más riesgo de chocar con una compra conjunta de yenes."
-    ],
-    [
-     "DXY",
-     "neu",
-     "El dólar sigue fuerte frente al euro y la libra; el freno es solo frente al yen."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Si Japón y EE. UU. llegan a intervenir y el dólar cae, el oro podría ganar algo más de aire."
-    ]
-   ],
-   "clave": "Es una advertencia, no una intervención: mientras la Fed suba tasas el par seguirá presionado al alza, pero ya no conviene perseguirlo por encima de 161.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.es/news/japon-katayama-apunta-a-medidas-contundentes-en-el-mercado-de-divisas-tras-conversaciones-con-bessent-202612031457"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El sector servicios de EE. UU. crece más de lo esperado y los pedidos nuevos se disparan",
-   "paso": "El índice ISM de servicios subió en noviembre a 55,8, desde 54,5 en octubre, cuando se esperaba que se quedara igual. Los pedidos nuevos saltaron a 61,9 desde 55,9. El índice de precios pagados bajó a 68,5 desde 73,0: sigue alto, pero es la primera vez en cinco meses que queda por debajo de 70. El empleo en servicios, en cambio, cayó a 48,9 y entra en contracción por primera vez en tres meses.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Una economía que acelera le da a la Fed motivos para subir tasas el 9 de diciembre y quizá en enero: apoyo para el dólar."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Más crecimiento le pone techo al oro, pero que los precios pagados bajen de 70 calma algo el miedo a la inflación."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Buenas ventas para las empresas, pero tasas más altas por más tiempo pesan sobre las tecnológicas."
-    ]
-   ],
-   "clave": "Los servicios van fuertes y los precios se enfrían un poco, pero el empleo flojea: el informe oficial de empleo del viernes decide el tono.",
-   "fuente": [
-    "CME Group (Econoday)",
-    "https://www.cmegroup.com/education/events/econoday/682820"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Huang admite en el Senado que hay contrabando de chips de Nvidia y Warren le acusa de mentir",
-   "paso": "En su audiencia pública ante el Comité Bancario del Senado, Jensen Huang dijo que, lamentablemente, cree que se están contrabandeando ordenadores con chips de Nvidia, y lo atribuyó a «fugas» en la cadena de suministro. Negó haber mentido antes, cuando dijo que los chips no se desviaban a China, y aseguró que la investigación interna de la empresa no encontró pruebas de desvío. La senadora Elizabeth Warren le acusó de mentir al público y a los inversores. Huang explicó que Nvidia ya tiene un equipo de inteligencia interno con exagentes del Gobierno. La acción, que caía un 3,3 % antes de abrir, cotizaba cerca de 151,36 $ a media sesión, casi igual que el cierre del miércoles.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "La audiencia no trajo sorpresas peores de lo esperado y la acción recuperó la caída previa, pero las acusaciones dan argumentos para reglas de exportación más duras."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Nvidia es la empresa con más peso del índice: que se estabilice ayuda a que la tecnología no caiga más en un día de miedo por Bitcoin."
-    ]
-   ],
-   "clave": "Lo peor de la semana de audiencias ya pasó sin un golpe nuevo: el próximo riesgo para NVDA es su informe trimestral (10-Q), que debe presentar antes del 4 de diciembre.",
-   "fuente": [
-    "USA Today",
-    "https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-nvidia-senate-hearing-appearance-updates--live/93015935007/"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "Bitcoin se hunde un 14 % por el miedo a la computación cuántica y el dinero huye hacia el oro, los bonos y el yen",
-   "paso": "Bitcoin llegó a perder un 14,5 % el jueves, hasta unos 51.275 $, después de que la Agencia de Seguridad Nacional de EE. UU. (NSA) y grandes tecnológicas pidieran acelerar el cambio a sistemas de cifrado preparados para los ordenadores cuánticos. Los inversores reaccionaron saliendo del riesgo: los futuros del S&P 500 bajaban un 1,27 % y los del Nasdaq un 1,42 % antes de abrir, mientras el oro subía un 2,7 %, hasta unos 3.780 $. Según Bloomberg, el bono a 10 años de EE. UU. llegó a bajar hasta el 5,01 % y el yen y el franco suizo fueron las monedas más fuertes.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "up",
-     "Cuando el miedo sube, el dinero busca refugio: el oro subía más de un 2 %, aunque sigue más de un 14 % abajo en el año."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "La misma preocupación por la seguridad y la IA golpea a la tecnología, justo el día en que Huang declara en el Senado."
-    ],
-    [
-     "USDJPY",
-     "down",
-     "El yen es moneda refugio: con miedo en los mercados y la llamada Katayama–Bessent, el par bajó a la zona de 160,4."
-    ],
-    [
-     "DXY",
-     "neu",
-     "El dólar tocó 105,10, su máximo en 21 meses, pero la bajada de los bonos le quita algo de fuerza."
-    ]
-   ],
-   "clave": "Es una huida del riesgo, no un problema de la economía: si el miedo se calma tras la audiencia de Huang, el oro puede devolver parte de la subida; si sigue, la tecnología sufre más.",
-   "fuente": [
-    "Yahoo Finance (Investing.com)",
-    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-selloff-drives-haven-demand-124715312.html"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Las peticiones de subsidio por desempleo bajan a 181.000, su nivel más bajo en 58 años",
-   "paso": "Las nuevas peticiones de subsidio por desempleo en EE. UU. bajaron en 10.000, hasta 181.000, en la semana de Acción de Gracias, frente a las 195.000 que se esperaban. Es la cifra más baja en 58 años. Las personas que siguen cobrando el subsidio subieron en 44.000, hasta 1,73 millones, y la media de cuatro semanas bajó a 194.000. El dato llega un día antes del informe oficial de empleo de noviembre.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Casi nadie pierde su trabajo: la Fed tiene vía libre para subir tasas el 9 de diciembre, y eso sostiene al dólar."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Un mercado laboral fuerte le pone techo al oro, pero hoy pesa más el miedo por la caída de Bitcoin."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "El dato empuja al dólar, pero la llamada Japón–EE. UU. y la búsqueda de refugio frenan al par."
-    ]
-   ],
-   "clave": "Las semanas festivas dan datos ruidosos, pero el mensaje es claro: el empleo en EE. UU. sigue fuerte y la subida de la Fed la semana que viene está casi asegurada.",
-   "fuente": [
-    "Trading Economics",
-    "https://tradingeconomics.com/united-states/jobless-claims"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Huang llega al Senado y admitirá que no vio a tiempo el papel de Nvidia en la geopolítica",
-   "paso": "Jensen Huang declara este jueves a las 10 a. m. de Nueva York ante el Comité Bancario del Senado, en su primera audiencia pública desde que volvió como CEO. Según el texto preparado que obtuvo Fox Business, dirá que no vio con claridad, hasta hace poco, el lugar de Nvidia en la geopolítica, y que ahora entiende mejor cómo China podría conseguir tecnología restringida. También repetirá que, según su opinión, Nvidia no vendió chips restringidos a clientes que creyera que los desviaban a China, y explicará que su jefe de seguridad pasará a reportarle directamente. La acción de Nvidia cerró el miércoles con una caída del 3 %, en 151,72 $.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Reconocer errores en público da a los senadores material para pedir reglas más duras: la acción puede moverse con fuerza durante la audiencia."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Nvidia es la empresa con más peso del índice: una audiencia tranquila calmaría a los chips; una tensa los volvería a frenar."
-    ]
-   ],
-   "clave": "Huang cambia el tono y admite fallos: si los senadores no sacan nada nuevo, el miedo sobre NVDA puede bajar; si aparecen contradicciones, la caída sigue.",
-   "fuente": [
-    "Fox Business",
-    "https://www.foxbusiness.com/business-leaders/nvidia-ceo-faces-fresh-questions-over-chip-diversion-ahead-senate-testimony"
-   ]
-  },
-  {
-   "dia": "2026-12-03",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Japón promete coordinarse con EE. UU. y el yen vuelve a 160,7 antes de la llamada con Bessent",
-   "paso": "El portavoz del Gobierno de Japón, Minoru Kihara, dijo que el país seguirá cooperando de cerca con el Tesoro de EE. UU. sobre las divisas. La reunión en línea entre la ministra de Finanzas, Satsuki Katayama, y el secretario del Tesoro, Scott Bessent, está prevista para las 9 a. m. de Nueva York de este jueves. El dólar, que el miércoles pasó de 161 yenes, cotizaba cerca de 160,70 el jueves por la mañana. En julio, con el yen en 163,99, los dos países compraron yenes juntos, y el Banco de Japón podría subir tasas en su reunión que termina el 18 de diciembre.",
-   "impacto": [
-    [
-     "USDJPY",
-     "down",
-     "La amenaza de una intervención conjunta frena la subida: si después de la llamada Japón vende dólares, el par puede caer varios yenes de golpe."
-    ],
-    [
-     "DXY",
-     "neu",
-     "El dólar sigue fuerte frente al euro y el franco, pero una acción contra el yen le quitaría parte de su impulso."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "El oro solo tomaría aire si el dólar cae con fuerza tras la llamada; mientras la Fed siga lista para subir, tiene techo."
-    ]
-   ],
-   "clave": "La llamada de las 9 a. m. es el momento de mayor riesgo para el USDJPY: no compres el par antes de saber qué dicen Katayama y Bessent.",
-   "fuente": [
-    "The Straits Times (Bloomberg)",
-    "https://www.straitstimes.com/business/japan-official-vows-to-maintain-coordination-with-us-on-yen"
-   ]
   }
  ],
  "mag": [
@@ -2930,35 +2665,5 @@
    "Reunión del 26 y 27 de enero: el mercado da un 76 % a otra subida de tasas."
   ]
  ],
- "cola": [
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El petróleo cae a su nivel más bajo desde agosto tras un voto en EE. UU. contra la guerra de Irán y el cambio de gobierno en Israel",
-   "paso": "El Brent caía el viernes casi un 5 %, hasta 85,62 $ por barril, su nivel más bajo desde el 27 de agosto, aunque sigue por encima de los cerca de 72 $ de antes de la guerra. El jueves por la noche, la Cámara de Representantes aprobó por 213 votos a 208, por cuarta vez, una resolución para frenar la guerra con Irán si el Congreso no la autoriza; el Senado rechazó la anterior en noviembre. Ese mismo día, Gadi Eisenkot sustituyó a Benjamin Netanyahu como primer ministro de Israel, y podría dejar de pedir nuevos ataques contra Irán.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un petróleo más barato ayuda a bajar la inflación y quita algo de presión a la Fed, pero hoy el dólar se mueve más por el miedo en la bolsa."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Menos riesgo de guerra resta algo de demanda de refugio al oro, que además sigue presionado por las tasas altas."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Energía más barata es buena para las empresas, pero hoy pesan más las dudas sobre la financiación de la IA."
-    ]
-   ],
-   "clave": "Es una señal de calma en Oriente Medio, no el fin de la guerra: si el Senado no acompaña o hay nuevos ataques en Ormuz, el petróleo puede volver a subir rápido.",
-   "fuente": [
-    "The Brief (The Guardian)",
-    "https://thebrief.news/en/standard/article/52691/oil-prices-fall-to-lowest-since-august-on-hopes-of-easing-iran-conflict"
-   ]
-  }
- ]
+ "cola": []
 }
