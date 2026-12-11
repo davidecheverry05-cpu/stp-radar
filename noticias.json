@@ -1,56 +1,138 @@
 {
- "actualizado": "11 dic 2026, 9:45 a. m.",
+ "actualizado": "11 dic 2026, 12:50 p. m.",
  "cinta": [
   [
-   "S&P 500 FUT",
-   "+0,3 %",
-   "rebota antes de abrir tras llegar a caer un 0,8 %",
-   "u"
-  ],
-  [
-   "NASDAQ FUT",
-   "+0,5 %",
-   "tras llegar a caer un 1,4 % antes de abrir",
-   "u"
-  ],
-  [
-   "BRENT",
-   "85,62 $",
-   "casi −5 %; nivel más bajo desde agosto",
+   "S&P 500",
+   "7.035,73",
+   "−0,15 % en la apertura del viernes",
    "d"
   ],
   [
-   "WTI",
-   "77,25 $",
-   "cerca de −6 % el viernes",
-   "d"
+   "NASDAQ",
+   "23.358,51",
+   "+0,10 % en la apertura",
+   "u"
+  ],
+  [
+   "ORO",
+   "3.728 $",
+   "+1,3 % tras tocar 3.641 $, su mínimo desde el 4 de diciembre",
+   "u"
   ],
   [
    "BONO 10 AÑOS",
-   "4,905 %",
-   "vuelve a subir desde cerca del 4,87 %",
-   "u"
+   "4,879 %",
+   "en su nivel más bajo en más de dos semanas",
+   "d"
   ],
   [
    "DXY",
-   "105,44",
-   "+0,81 % el jueves; en máximos desde marzo de 2025",
+   "105,67",
+   "rumbo a su séptima semana seguida de subida",
    "u"
   ],
   [
    "USDJPY",
-   "161,49",
-   "Japón avisa de que los excesos se corregirán",
-   "u"
+   "161,19",
+   "−0,23 %; Japón vigila el yen",
+   "d"
+  ],
+  [
+   "WTI",
+   "77,16 $",
+   "−5,8 %; nivel más bajo desde agosto",
+   "d"
   ],
   [
    "FED",
    "4,00 %–4,25 %",
-   "76 % de probabilidad de otra subida en enero",
+   "Goolsbee avisa de que podría hacer falta subir más rápido",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Goolsbee, de la Fed, avisa de que la inflación empeora y de que quizá haya que subir tasas más rápido",
+   "paso": "Austan Goolsbee, presidente de la Fed de Chicago, dijo el viernes que la bajada de la inflación «en el mejor de los casos se ha frenado» y que en varias medidas está empeorando, sobre todo en los servicios, que suelen tardar en corregirse. Ve señales de que la economía se recalienta, en parte por la fuerte demanda ligada a la IA, y avisó de que eso podría exigir subidas más agresivas para recuperar la credibilidad de la Fed. Respaldó la subida del miércoles y dijo que el ritmo de 2027 dependerá de los datos. Goolsbee tendrá voto en las reuniones de la Fed en 2027.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Si un miembro con voto en 2027 habla de subir más rápido, tener dólares puede pagar todavía más: apoyo para el dólar."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: más subidas de tasas por delante le quitan atractivo."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Tasas más altas por más tiempo pesan sobre la tecnología, que ya viene de una semana muy mala."
+    ]
+   ],
+   "clave": "Otro aviso de que la Fed no piensa aflojar: mientras la inflación de servicios no baje, el mercado seguirá esperando más subidas en 2027.",
+   "fuente": [
+    "Mace News",
+    "https://macenews.com/feds-goolsbee-more-aggressive-rate-hikes-may-be-needed-to-curb-inflation/"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Alphabet toca su mínimo del año: una encuesta de anunciantes ve a la IA como riesgo para el buscador de Google",
+   "paso": "La acción de Alphabet llegó a caer un 2,5 % el viernes por la mañana, hasta 265,19 $, y tocó 262,68 $, su nivel más bajo en 52 semanas. Piper Sandler bajó su precio objetivo de 345 $ a 342 $ tras su encuesta anual a compradores de publicidad: el 88 % ve un riesgo de fondo para la búsqueda por el avance de los chatbots de IA, que ganan parte de ese gasto. A la vez, en el tercer trimestre Alphabet invirtió 51.400 millones de dólares, más de lo que generó su negocio (42.300 millones). El resto del mercado estaba casi plano a esa hora.",
+   "impacto": [
+    [
+     "GOOGL",
+     "down",
+     "Se juntan dos dudas: que la IA le quite anunciantes al buscador y que gaste más dinero del que genera para construir centros de datos."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una caída de una sola empresa: el índice apenas se movía mientras Alphabet bajaba."
+    ]
+   ],
+   "clave": "El mercado castiga a Alphabet por partida doble, gasto en IA y riesgo para su buscador: hasta que muestre que los anuncios aguantan, GOOGL seguirá débil.",
+   "fuente": [
+    "Investing.com",
+    "https://investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5082310"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El oro rebota un 1,3 % y Wall Street abre casi plano tras el desplome del jueves",
+   "paso": "El oro subía un 1,3 % el viernes, hasta 3.728,49 $ a las 9:25 a. m. de Nueva York, después de tocar 3.641 $, su mínimo desde el 4 de diciembre; aun así va camino de perder un 1,7 % en la semana. Le ayudaron un dólar algo más flojo y el bono a 10 años, que bajó a su nivel más bajo en más de dos semanas. En la apertura, el Dow Jones bajaba un 0,37 %, hasta 48.968,95 puntos; el S&P 500 un 0,15 %, hasta 7.035,73, y el Nasdaq subía un 0,10 %, hasta 23.358,51. El índice del dólar va hacia su séptima semana seguida de subida.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Con el dólar y los bonos pagando algo menos, el oro, que no paga intereses, recupera atractivo."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Devuelve parte de lo ganado el jueves, pero sigue cerca de su máximo en 21 meses."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Tras caer un 3 % el jueves, abre sin rumbo claro: el S&P 500 sigue muy cerca de entrar en corrección."
+    ]
+   ],
+   "clave": "Es un respiro, no un giro: el oro rebota desde mínimos, pero mientras la Fed siga hablando de subir tasas, tendrá techo.",
+   "fuente": [
+    "Reuters (vía MarketScreener)",
+    "https://marketscreener.com/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-ce7850d8d08af220"
+   ]
+  },
   {
    "dia": "2026-12-11",
    "cat": "M7",
