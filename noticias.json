@@ -1,5 +1,5 @@
 {
- "actualizado": "11 dic 2026, 9:50 p. m.",
+ "actualizado": "12 dic 2026, 1:00 p. m.",
  "cinta": [
   [
    "S&P 500",
@@ -21,9 +21,9 @@
   ],
   [
    "ORO",
-   "3.753 $",
-   "+0,20 % en el día",
-   "n"
+   "3.727 $",
+   "+1,22 % el viernes; cerca de −2 % en la semana",
+   "u"
   ],
   [
    "BONO 10 AÑOS",
@@ -46,11 +46,69 @@
   [
    "FED",
    "4,00 %–4,25 %",
-   "Goolsbee avisa de que podría hacer falta subir más rápido",
+   "Waller y Cook ven dos o tres subidas más en 2027",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Waller y Cook, de la Fed, ven dos o tres subidas más en 2027 y dejan lista la de enero",
+   "paso": "Dos gobernadores de la Fed, que votan en todas las reuniones, hablaron el viernes por la tarde. Christopher Waller contó que llegó a pensar en una subida del 0,50 % esta semana, pero apoyó la de 0,25 % porque las previsiones de la Fed ya anuncian más subidas y preparan al mercado para otra en enero. Lisa Cook dijo que «no hemos subido lo suficiente» y que hacen falta dos o tres subidas más, porque la inflación lleva más de cinco años por encima de la meta del 2 %.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Dos votos fijos de la Fed confirman más subidas: tener dólares sigue pagando más, y eso sostiene al dólar cerca de su máximo en 21 meses."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: cada subida que se confirma le quita atractivo, aunque el viernes rebotó."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Tasas más altas por más tiempo pesan sobre la tecnología, que viene de perder un 2,5 % en la semana."
+    ]
+   ],
+   "clave": "La Fed habla con una sola voz: la subida de enero es el escenario base y solo una inflación más baja podría frenarla.",
+   "fuente": [
+    "Goodman Macro (Reuters)",
+    "https://www.goodman-macro.com/en/articles/20261212-fed/"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "China confirma que Xi irá al G20 de Miami, pero no confirma que se alargue la tregua comercial",
+   "paso": "China anunció el viernes que Xi Jinping asistirá a la cumbre del G20 en Miami, el 14 y 15 de diciembre, donde se espera su cuarta reunión del año con Trump. Pero Pekín no quiso confirmar lo que dijo Trump el jueves, que la tregua comercial que vence el 10 de enero se alargará, y remitió la pregunta a «las autoridades competentes». La tregua incluye más compras chinas de soja y una pausa en los límites de China a la venta de tierras raras.",
+   "impacto": [
+    [
+     "AAPL · TSLA",
+     "neu",
+     "Fabrican y venden mucho en China: una tregua más larga quitaría el riesgo de nuevos aranceles en enero, pero aún falta el sí de Pekín."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Los límites a los chips que prepara el Congreso pueden enturbiar la reunión: China ya avisó de que responderá si se aprueban."
+    ],
+    [
+     "DXY",
+     "neu",
+     "La reunión puede mover el ánimo del mercado a comienzos de semana, pero el dólar sigue guiado por la Fed."
+    ]
+   ],
+   "clave": "La reunión Trump–Xi en Miami es la cita política de la semana: un anuncio de tregua ayudaría a AAPL y TSLA; un choque por los chips, no.",
+   "fuente": [
+    "The Straits Times (AFP)",
+    "https://www.straitstimes.com/asia/east-asia/chinas-xi-will-attend-g20-summit-in-florida-beijing-says"
+   ]
+  },
   {
    "dia": "2026-12-11",
    "cat": "M7",
@@ -2387,59 +2445,6 @@
    ]
   },
   {
-   "dia": "2026-12-04",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "EE. UU. tiene hasta el viernes 11 para evitar otro cierre del Gobierno, con la guerra de Irán en medio",
-   "paso": "La financiación del Gobierno de EE. UU. vence el viernes 11 de diciembre; sin una nueva ley, el cierre empezaría el sábado 12. Ninguna de las 12 leyes de gasto del año fiscal 2027 está aprobada, así que la salida más probable es otra prórroga temporal hasta principios de 2027. Las peleas son por 350.000 millones de dólares extra que Trump pide para el Pentágono y por los límites al gasto en la guerra de Irán que piden algunos demócratas. El viernes por la mañana, los mercados de apuestas Kalshi y Polymarket daban cerca de un 15 % de probabilidad a un cierre el 12 de diciembre.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un cierre corto suele mover poco al dólar, pero si se alarga retrasa datos oficiales y añade dudas sobre la economía justo después de la subida de la Fed."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Si el cierre se confirma, algo de dinero podría buscar refugio en el oro; con un 15 % de probabilidad, el mercado aún no lo descuenta."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un riesgo de fondo, no el tema principal: la Fed del 9, el CPI del 10 y el 10-Q de Nvidia pesan más esta semana."
-    ]
-   ],
-   "clave": "Lo más probable es una prórroga de última hora, pero si el jueves 10 no hay acuerdo, el riesgo de cierre se suma a una semana ya cargada para el dólar y la bolsa.",
-   "fuente": [
-    "USA Today (Delaware Online)",
-    "https://www.delawareonline.com/story/news/2026/12/04/government-shutdown-december-2026-latest-news-odds-predictions-polymarket-kalshi-when-is-deadline/93072630007/"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Trump dice que no vio «nada criminal» en Huang, pero las apuestas de que deje Nvidia antes de marzo suben a 1 de cada 3",
-   "paso": "Trump dijo el viernes que, tras ver la audiencia del Senado, no vio nada que obligue a Jensen Huang a dejar Nvidia ni «nada criminal», y pidió que terminen las audiencias para que vuelva a trabajar. Aun así, dejó en manos de los senadores si debe seguir como CEO. El Comité Bancario del Senado acordó citar por la fuerza al secretario de Comercio, Howard Lutnick, si no declara el 17 de diciembre, y dijo que planea citar a todo el consejo de Nvidia para saber por qué devolvió a Huang el cargo. Según CNBC, en Kalshi la probabilidad de que Huang deje de ser CEO antes de marzo subió a cerca de 1 de cada 3, desde un 20 % antes de la audiencia.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "El apoyo de Trump no frenó la caída del viernes: el riesgo de un nuevo cambio de CEO y de más citaciones al consejo mantiene la incertidumbre sobre la empresa."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Nvidia es la empresa con más peso del índice, pero estas apuestas son especulación, no una decisión: pesa más lo que diga el 10-Q del miércoles 9."
-    ]
-   ],
-   "clave": "El caso Huang pasa del CEO al consejo y al Gobierno: con Lutnick el 17 de diciembre y el consejo en la mira, los titulares sobre NVDA seguirán hasta fin de año.",
-   "fuente": [
-    "BBC News",
-    "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
-   ]
-  },
-  {
    "dia": "2026-12-05",
    "cat": "M7",
    "score": 7,
@@ -2461,353 +2466,6 @@
    "fuente": [
     "Stock Analysis",
     "https://stockanalysis.com/news/huang-transcript-did-not-recall-200-times/"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "CBS revela que un distribuidor clave de Nvidia en el sudeste asiático tiene como socio a una empresa estatal china",
-   "paso": "Según una investigación de CBS News, VSTECS, la empresa de Hong Kong dueña de los distribuidores de Nvidia en Singapur, Tailandia, Indonesia y Filipinas, tiene entre sus accionistas a Eternal Asia, una empresa de logística controlada por el Estado chino, con puestos en su consejo. VSTECS pagó 11.900 millones de dólares a sus proveedores el año pasado, entre ellos Nvidia, y también distribuye productos de Huawei. VSTECS no está acusada de saltarse ninguna regla, y ni ella ni Nvidia respondieron a CBS.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Llega justo después de que Huang admitiera el contrabando de chips: da más argumentos al Congreso para vigilar a sus distribuidores en Asia y endurecer las reglas."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa y no hay acusación formal: pesa sobre Nvidia, no sobre el índice."
-    ]
-   ],
-   "clave": "El foco pasa de Megaspeed a toda la red de distribución de Nvidia en Asia: cuantos más casos salgan, más difícil será evitar reglas de exportación más duras.",
-   "fuente": [
-    "CBS News",
-    "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Tesla empieza a activar en China su conducción asistida avanzada tras una aprobación parcial",
-   "paso": "Tesla comenzó el viernes a enviar a sus clientes en China una actualización de «Tesla Assisted Driving», el nombre que allí lleva su FSD. Con supervisión del conductor y las manos siempre en el volante, el sistema puede cambiar de carril, cruzar intersecciones, girar y esquivar obstáculos también en ciudad; hasta ahora en China se limitaba casi solo a autopistas. Se vende en un pago único de 64.000 yuanes (unos 9.600 $), solo para 10 versiones de coche con el ordenador AI4, y la activación tarda de 2 a 6 semanas. Un representante de Tesla en China habló de una «aprobación parcial»: la aprobación completa sigue pendiente.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Abre a la venta de su software el mayor mercado de coches del mundo, algo que Musk prometía desde 2024; pero el viernes pesó más la caída de la IA y la acción cerró un 3,3 % abajo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: no cambia el rumbo del índice."
-    ]
-   ],
-   "clave": "Es un paso real tras años de retrasos: si llega la aprobación completa en China y la de la UE el 15 de diciembre, TSLA tendrá un argumento de negocio además de la fusión con SpaceX.",
-   "fuente": [
-    "Reuters (vía AOL)",
-    "https://www.aol.com/articles/tesla-deliver-assisted-driving-upgrade-105103000.html"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Nvidia retira su aval a sus propios controles contables y revela que sus directivos ocultaron conflictos de interés; la acción cae otro 2,7 % fuera de hora",
-   "paso": "Tras el cierre del viernes, Nvidia presentó a la SEC el aviso formal de retraso de su informe trimestral (10-Q), que ahora espera entregar como tarde el miércoles 9 de diciembre. En el aviso explica que la alta dirección no declaró, como exige su política de conflictos de interés, ciertas relaciones personales: la de Jensen Huang con un exdirectivo de Megaspeed, de Singapur, y la del exjefe de ventas Ajay Puri con un exresponsable de ventas de Super Micro. Además, el jueves decidió que ya no se puede confiar en su conclusión, ni en la de su auditor PwC, de que sus controles contables funcionaban bien. Nvidia dice que, por ahora, esto no ha causado errores en sus cuentas publicadas. Es su primer informe trimestral tardío desde 2006, y la acción bajaba otro 2,7 % en la sesión fuera de hora, después de caer un 7,8 % en el día.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Que la propia empresa y su auditor retiren su aval a los controles es un golpe a la confianza: muchos fondos esperan a ver el 10-Q antes de volver a comprar."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia es la empresa con más peso del índice: si la caída fuera de hora se confirma el lunes, el Nasdaq empieza la semana de la Fed bajo presión."
-    ]
-   ],
-   "clave": "El problema ya toca a la dirección, no solo a las cuentas: hasta que Nvidia entregue el 10-Q el 9 de diciembre, cualquier detalle nuevo puede mover la acción con fuerza.",
-   "fuente": [
-    "StockAnalysis (CNBC)",
-    "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 9,
-   "titulo": "Nvidia confirma que no entregará a tiempo su informe trimestral y admite fallos graves en su control contable",
-   "paso": "Nvidia avisó a la SEC (el regulador de la bolsa de EE. UU.) de que no presentará a tiempo su informe trimestral (10-Q). Explicó que encontró «debilidades materiales» en su control interno de las cuentas, es decir, fallos importantes en cómo vigila sus propios números, y que lo habló con su auditor. Está revisando algunos envíos de productos con control de exportación en Taiwán para ver si cumplen las reglas de EE. UU. y cómo afectan a sus cuentas, y dijo que la declaración de Jensen Huang en Washington también influyó. La acción cerró con una caída del 7,81 %, en 138,81 $, cerca de un 42 % por debajo de su récord de octubre.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Admitir fallos en el control de sus cuentas abre la puerta a correcciones, más investigaciones y desconfianza de los fondos: es más grave que un simple retraso."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia es la empresa con más peso del índice: su caída fue la principal razón de que el Nasdaq perdiera un 2,37 % el viernes."
-    ],
-    [
-     "MSFT · AMZN · GOOGL · META",
-     "neu",
-     "Son sus grandes clientes: si las ventas de chips a Asia quedan bajo revisión, todo el negocio de la IA vuelve a estar en duda."
-    ]
-   ],
-   "clave": "El problema ya no es solo político: Nvidia reconoce fallos en sus propios controles, y hasta que presente el 10-Q (plazo extra hasta el 9 de diciembre) la acción seguirá bajo presión.",
-   "fuente": [
-    "The National",
-    "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Wall Street cierra con fuertes caídas: el Nasdaq pierde un 2,37 % por Nvidia, OpenAI y el mal dato de empleo",
-   "paso": "El Nasdaq cerró el viernes con una caída del 2,37 %, hasta 24.186,78 puntos; el S&P 500 bajó un 1,47 %, hasta 7.297,07, y el Dow Jones un 0,77 %, hasta 50.760,79. Pesaron el retraso del informe de Nvidia, que cayó un 7,81 %, las ventas de OpenAI por debajo de lo previsto y la pérdida de 6.000 empleos en noviembre. Microsoft llegó a perder un 3,3 % durante la sesión y Tesla cerró en 410,65 $, un 3,3 % menos, porque la junta no trajo novedades sobre la fusión con SpaceX. La rentabilidad del bono a 10 años bajó al 5,02 %.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "down",
-     "El dinero sale de la IA y la tecnología, que son la mayor parte del índice, y busca sectores defensivos como la salud."
-    ],
-    [
-     "MSFT · NVDA",
-     "down",
-     "Son los más ligados a OpenAI y a la venta de chips: los dos golpes del día les tocan de lleno."
-    ],
-    [
-     "TSLA",
-     "down",
-     "Sin noticias de la fusión con SpaceX en la junta, parte de la prima que el mercado había puesto en la acción se deshace."
-    ]
-   ],
-   "clave": "La semana termina con la IA otra vez en duda: la Fed del 9 de diciembre y el 10-Q de Nvidia marcarán si la caída sigue la próxima semana.",
-   "fuente": [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Pese al mal dato de empleo, el mercado sigue esperando unas tres subidas de la Fed hasta junio de 2027",
-   "paso": "Tras conocerse que EE. UU. perdió 6.000 empleos en noviembre, la rentabilidad del bono a 10 años bajó a cerca del 5,01 %, desde el 5,08 % del jueves, y la del bono a 2 años al 4,82 %, desde el 4,86 %. Aun así, los futuros siguen dando un 100 % a una subida de 0,25 % el 9 de diciembre. Según esos mismos contratos, la tasa media llegaría al 4,63 % en junio de 2027, frente al 3,89 % actual: unas tres subidas de 0,25 %, la primera el miércoles. Lo que el mercado recortó fueron las apuestas por una subida grande, de 0,50 %, y por más subidas en 2027.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "El dólar bajó un 0,22 %, hasta 104,86, tras tocar 105,16 por la mañana: el empleo flojo le quita algo de fuerza, pero la Fed sigue subiendo y eso lo sostiene."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Con el bono a 10 años todavía cerca del 5 %, el oro sigue teniendo techo aunque los bonos hoy paguen algo menos."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Tasas un poco más bajas ayudan a la tecnología, pero hoy pesa mucho más la venta de chips por OpenAI y Nvidia."
-    ]
-   ],
-   "clave": "Un mal dato de empleo no cambia el plan: la Fed sube el 9 de diciembre y el mercado aún ve más subidas en 2027; el CPI del 10 de diciembre dirá si se mantienen.",
-   "fuente": [
-    "The Private Banker",
-    "https://leprivatebanker.com/2026/12/04/treasury-rate-regime-after-the-payroll-miss-overheating-reading-holds-as-futures-still-price-three-fed-hikes/"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Anthropic entrará en el Nasdaq 100 este mes y los fondos indexados tendrán que comprar unos 12.700 millones de dólares",
-   "paso": "Anthropic, que cotiza con el símbolo ANT, entrará en el Nasdaq 100 en la revisión anual del índice. Nasdaq anunciaría los cambios tras el cierre del viernes 11 de diciembre, y entrarían en vigor el 18 o el 21 de diciembre. JPMorgan calcula que los fondos que copian el índice tendrán que comprar unos 12.700 millones de dólares en acciones de Anthropic, dentro de una reorganización de unos 83.000 millones, y cree que CoreWeave saldrá del índice. Nvidia, Microsoft y Alphabet están entre las siete empresas que compraron 26.000 millones de dólares en acciones de Anthropic que no se venden en bolsa.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "neu",
-     "Para hacer hueco a una empresa nueva, los fondos venden un poco de todas las demás: es un ajuste de pesos, no un cambio de tendencia."
-    ],
-    [
-     "NVDA · MSFT · GOOGL",
-     "neu",
-     "Pierden algo de peso en el índice, pero también son accionistas de Anthropic: si su acción sube con las compras de los fondos, esa inversión vale más."
-    ]
-   ],
-   "clave": "Es un movimiento técnico de dinero, no una noticia de negocio: vigila el anuncio del 11 de diciembre, que puede mover a Anthropic y a las que salgan del índice.",
-   "fuente": [
-    "The Private Banker",
-    "https://leprivatebanker.com/2026/12/04/anthropic-is-set-to-enter-the-nasdaq-100-this-month-with-jpmorgan-estimating-12-7-billion-of-index-fund-buying/"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Nvidia se hunde un 8 % y arrastra al Nasdaq, que cae casi un 2 % a media sesión",
-   "paso": "A las 11:31 a. m. de Nueva York, el Nasdaq perdía un 1,97 %, hasta 24.284 puntos, y el S&P 500 un 1,04 %, hasta 7.329; el Dow Jones apenas se movía (−0,06 %). Nvidia caía un 8,16 % y AMD un 8,37 %, por las dudas sobre los ingresos de OpenAI y el posible retraso del informe trimestral de Nvidia. El dinero se iba hacia la salud, el sector que más subía, y la rentabilidad del bono a 10 años seguía cerca del 5,08 %.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Suma dos golpes a la vez: dudas sobre si su gran cliente, OpenAI, podrá pagar todos los chips, y ninguna explicación todavía sobre su 10-Q."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia es la empresa con más peso del índice: su caída explica buena parte del rojo del Nasdaq, mientras el Dow, con menos tecnología, aguanta."
-    ]
-   ],
-   "clave": "La venta se concentra en chips e IA, no en todo el mercado: mientras Nvidia no aclare su 10-Q (plazo extra hasta el 9 de diciembre), el Nasdaq seguirá frágil.",
-   "fuente": [
-    "The Motley Fool",
-    "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La confianza del consumidor de EE. UU. sube a su nivel más alto en 10 meses y bajan las expectativas de inflación",
-   "paso": "El índice de confianza del consumidor de la Universidad de Michigan subió en su lectura preliminar de diciembre a 55,7, desde 51,5 en noviembre, por encima del 53 que se esperaba y en su nivel más alto desde febrero. La inflación que los hogares esperan para el próximo año bajó al 3,5 %, desde el 3,7 %, y la de largo plazo al 3,2 %, desde el 3,3 %. Aun así, por cuarto mes seguido al menos un 60 % de los consumidores espera que las tasas de interés suban en el próximo año.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Más confianza apoya al dólar, pero menos inflación esperada le quita a la Fed motivos para seguir subiendo en 2027: los dos efectos se compensan."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "El oro cotizaba cerca de 3.720 $ tras el dato, un 0,37 % abajo en el día: el dato no cambió su rumbo."
-    ]
-   ],
-   "clave": "Es un dato blando que pesa menos que el empleo, pero va en la misma dirección: menos presión de inflación y menos razones para más subidas de la Fed después del 9 de diciembre.",
-   "fuente": [
-    "Kitco",
-    "https://www.kitco.com/news/article/2026-12-04/gold-price-trades-near-3720oz-after-preliminary-consumer-sentiment-rises"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Tesla y SpaceX quieren anunciar su fusión antes de Navidad, según CNBC",
-   "paso": "Según David Faber, de CNBC, Tesla y SpaceX están en negociaciones «intensas» y buscan anunciar antes de Navidad una fusión pagada solo con acciones. Todavía no hay nada firmado. CNBC calcula que SpaceX vale unos 1,9 billones de dólares y Tesla unos 1,7 billones, así que la empresa combinada valdría unos 3,6 billones: sería la mayor fusión de la historia. El jueves, Tesla cerró en 424,76 $ (+0,04 %) y SpaceX en 138,74 $ (−0,81 %).",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Una fecha cercana para el anuncio mantiene viva la apuesta por una prima en el canje, que es lo que ha empujado a la acción en las últimas semanas."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Una fusión de este tamaño cambiaría el peso de Tesla en los índices, pero mientras no haya acuerdo firmado no cambia nada."
-    ]
-   ],
-   "clave": "Ya hay fecha que vigilar: si el anuncio llega antes de Navidad, la cifra del canje decidirá si TSLA sube más o devuelve lo ganado.",
-   "fuente": [
-    "Unusual Whales (CNBC)",
-    "https://unusualwhales.com/news/tesla-spacex-merger-christmas-announcement-cnbc"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "USD",
-   "score": 9,
-   "titulo": "EE. UU. pierde 6.000 empleos en noviembre cuando se esperaba que ganara 90.000, y el dólar cae",
-   "paso": "Según la oficina de estadísticas laborales (BLS), la economía de EE. UU. perdió 6.000 empleos en noviembre, muy por debajo de los 86.000–90.000 que se esperaban. Además, septiembre y octubre se revisaron a la baja en 78.000 empleos en total: octubre queda en 144.000 y septiembre en solo 3.000. El paro bajó al 4,0 % desde el 4,1 %, pero sobre todo porque 178.000 personas dejaron de buscar trabajo. Los sueldos subieron un 0,2 % en el mes, menos del 0,3 % previsto, y un 3,0 % en el año.",
-   "impacto": [
-    [
-     "DXY",
-     "down",
-     "Menos empleo quita motivos a la Fed para seguir subiendo tasas en 2027: el índice bajó de 105,17 a 104,70 justo después del dato."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Con el dólar y los bonos pagando menos, el oro recuperó terreno: pasó de unos 3.637 $ a 3.700 $ tras el dato."
-    ],
-    [
-     "USDJPY",
-     "down",
-     "La rentabilidad del bono a 2 años bajó de 4,88 % a cerca de 4,80 %: si los bonos de EE. UU. pagan menos, el yen tiene algo de aire."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Tasas algo más bajas ayudan a la tecnología, pero hoy pesa más la venta de acciones de IA: los futuros del Nasdaq 100 seguían cayendo un 1,4 %."
-    ]
-   ],
-   "clave": "La subida de la Fed del 9 de diciembre sigue casi segura (cerca de un 95 % para 0,25 %), pero el mercado ya duda de que haya más subidas en 2027: menos fuerza para el dólar.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/us-nonfarm-payrolls-expected-to-rise-in-november-202612040930"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Las ventas de OpenAI se frenan y arrastran a Nvidia, Microsoft y Amazon antes de abrir",
-   "paso": "Según The Wall Street Journal, OpenAI cerró noviembre con unos ingresos anualizados de 50.000 millones de dólares, casi lo mismo que hace dos meses y cerca de un 20 % por debajo de su objetivo interno para el trimestre. La causa principal sería la débil acogida de su último modelo, GPT-6.2. Como OpenAI es uno de los mayores compradores de computación para IA, sus proveedores cayeron antes de abrir: CoreWeave un 7,5 %, AMD un 5,7 % y Nvidia un 4 %; Microsoft y Amazon, socios e inversores de OpenAI, bajaban cerca de un 1,6 %. Los futuros del Nasdaq 100 llegaron a caer un 2,6 %.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Si su gran cliente vende menos de lo previsto, el mercado duda de que pueda pagar todos los chips que ha comprometido (unos 750.000 millones de dólares hasta 2030)."
-    ],
-    [
-     "MSFT",
-     "down",
-     "Es el socio más expuesto: según el informe, ingresa 24.100 millones de dólares al año por sus acuerdos con OpenAI."
-    ],
-    [
-     "AMZN",
-     "down",
-     "OpenAI se comprometió a comprar mucha computación en AWS: un OpenAI más débil pone en duda parte de esos ingresos."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "La duda vuelve a ser si el gasto gigante en IA se convertirá en ventas: los chips y la nube lideran las caídas."
-    ]
-   ],
-   "clave": "Es el primer aviso serio de que la demanda de IA puede frenarse: mientras no haya datos que lo desmientan, Nvidia y los socios de OpenAI seguirán bajo presión.",
-   "fuente": [
-    "CNBC",
-    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-   ]
-  },
-  {
-   "dia": "2026-12-04",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Nvidia cae cerca de un 7 % antes de abrir por un posible retraso de su informe trimestral",
-   "paso": "Un periodista de Semafor publicó, citando fuentes, que Nvidia retrasará su informe trimestral (10-Q) a la SEC, que vence justo hoy, 4 de diciembre. No se conoce el motivo y la empresa no lo ha explicado. Con un aviso de presentación tardía, Nvidia tendría cinco días más, hasta el 9 de diciembre. Normalmente presenta el 10-Q el mismo día de sus resultados. La acción llegó a caer un 6,8 % antes de la apertura, sumando el golpe a las dudas por OpenAI y a la audiencia de Huang en el Senado.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Un retraso sin explicación hace temer que haya algo pendiente de revisar en sus cuentas o en sus riesgos legales, en plena polémica por los chips en China."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia es la empresa con más peso del índice: su caída es la mayor razón de que el Nasdaq abra en rojo."
-    ]
-   ],
-   "clave": "Un retraso no significa que haya un problema, pero hasta que Nvidia explique el motivo o presente el 10-Q (plazo extra hasta el 9 de diciembre), la acción seguirá frágil.",
-   "fuente": [
-    "MarketScreener (Reuters)",
-    "https://www.marketscreener.com/news/nasdaq-set-for-lower-open-as-nvidia-falls-on-report-of-delayed-quarterly-filing-ce7851d2dd8dff20"
    ]
   }
  ],
@@ -2856,9 +2514,24 @@
  ],
  "agenda": [
   [
+   "2026-12-14",
+   "Cumbre del G20 en Miami (14 y 15)",
+   "Se espera la reunión Trump–Xi: clave para la tregua comercial con China."
+  ],
+  [
+   "2026-12-15",
+   "Inflación de productores (PPI) de noviembre",
+   "8:30 a. m. de Nueva York: otra pista sobre la inflación tras el CPI."
+  ],
+  [
    "2026-12-15",
    "Voto de la UE sobre la conducción asistida de Tesla",
    "El comité técnico decide si aprueba el sistema en toda la UE: puede mover a TSLA."
+  ],
+  [
+   "2026-12-16",
+   "Ventas minoristas de noviembre",
+   "8:30 a. m. de Nueva York: el mes de las compras navideñas."
   ],
   [
    "2026-12-17",
