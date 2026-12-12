@@ -1,5 +1,5 @@
 {
- "actualizado": "11 dic 2026, 6:51 p. m.",
+ "actualizado": "11 dic 2026, 9:50 p. m.",
  "cinta": [
   [
    "S&P 500",
@@ -51,6 +51,54 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-11",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Nasdaq confirma su cambio anual: entran Anthropic y General Motors y sale CoreWeave",
+   "paso": "Tras el cierre del viernes, Nasdaq publicó la revisión anual del Nasdaq 100. Entran cinco empresas: Anthropic, General Motors, Hilton, Kimberly-Clark y Medline. Salen otras cinco: Alnylam, CoreWeave, DexCom, Microchip y Old Dominion. Los cambios se aplican antes de la apertura del lunes 21 de diciembre; la entrada de Anthropic ya se había adelantado el 3 de diciembre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "neu",
+     "Es un cambio de piezas, no de rumbo: los fondos que copian el índice venderán las que salen y comprarán las que entran, sobre todo al cierre del viernes 18."
+    ],
+    [
+     "NVDA · MSFT · GOOGL",
+     "neu",
+     "Pierden un poco de peso en el índice para hacer sitio a Anthropic, pero también son accionistas de Anthropic."
+    ]
+   ],
+   "clave": "No cambia el negocio de las 7 Magníficas: espera más volumen y movimientos raros al cierre del 18 de diciembre, cuando los fondos ajustan sus carteras.",
+   "fuente": [
+    "Nasdaq",
+    "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El Senado aprueba la prórroga y evita el cierre del Gobierno a tres horas del plazo",
+   "paso": "El Senado aprobó el viernes por la noche, por 82 votos a 14, la ley que ya había pasado la Cámara y que mantiene abierto el Gobierno hasta el 19 de marzo, casi con el gasto actual. Llegó unas tres horas antes de la medianoche, después de que Rick Scott retirara su bloqueo por el horario de verano. La ley pasa a Trump para que la firme. La ley de defensa, con los límites a los chips para China, quedó fuera y sigue pendiente.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Sin cierre, los datos oficiales que mira la Fed llegarán a tiempo: el dólar seguirá pendiente de las tasas, no de Washington."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "La ley de defensa sigue sin aprobarse: los límites a la venta de chips a China quedan en el aire hasta el próximo Congreso."
+    ]
+   ],
+   "clave": "Se acabó el riesgo de cierre hasta marzo: el lunes el mercado vuelve a mirar a la Fed, la inflación y la financiación de la IA.",
+   "fuente": [
+    "Washington Examiner",
+    "https://www.washingtonexaminer.com/news/senate/4831883/senate-government-funding-march-shutdown/"
+   ]
+  },
   {
    "dia": "2026-12-11",
    "cat": "M7",
@@ -2807,16 +2855,6 @@
   "https://www.slickcharts.com/magnificent7/performance"
  ],
  "agenda": [
-  [
-   "2026-12-11",
-   "Votación final de la prórroga en el Senado",
-   "Rick Scott frenó el voto por el horario de verano; según CNBC cedió por ahora. Si se retrasa, pasaría al sábado 12."
-  ],
-  [
-   "2026-12-11",
-   "Cambios del Nasdaq 100",
-   "Nasdaq anuncia tras el cierre su revisión anual, con la entrada de Anthropic."
-  ],
   [
    "2026-12-15",
    "Voto de la UE sobre la conducción asistida de Tesla",
