@@ -1,5 +1,5 @@
 {
- "actualizado": "12 dic 2026, 1:00 p. m.",
+ "actualizado": "12 dic 2026, 4:43 p. m.",
  "cinta": [
   [
    "S&P 500",
@@ -51,6 +51,59 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Lisa Cook no irá a la audiencia de la Casa Blanca que el lunes estudiará si la destituyen de la Fed",
+   "paso": "Los abogados de Lisa Cook, gobernadora de la Fed con voto en todas las reuniones, dijeron el viernes que no asistirá a la audiencia del lunes 14 en la Casa Blanca. Ese comité, de tres miembros del Gobierno, debe decidir si hay motivo para despedirla por unas acusaciones de fraude hipotecario de 2021 que ella niega y por las que no ha sido acusada. Su abogado la llamó una «emboscada» para preparar un caso penal, después de que Kevin Hassett, uno de los miembros del comité, dijera que el Departamento de Justicia presentará pruebas. La Casa Blanca mantiene la fecha.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Si el mercado empieza a dudar de que la Fed decide sola, el dólar puede perder parte del apoyo que le dan las tasas altas."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Las dudas sobre la independencia de la Fed suelen llevar dinero al oro como refugio."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Por ahora no cambia las tasas: la Fed votó 12 a 0 por subir y Cook pide dos o tres subidas más."
+    ]
+   ],
+   "clave": "Cook es de las que piden más subidas: si la Casa Blanca logra apartarla, el mercado verá una Fed más expuesta a la presión de Trump, que quiere tasas más bajas.",
+   "fuente": [
+    "AP (vía ABC News)",
+    "https://abcnews.com/Business/wireStory/federal-reserves-cook-white-house-hearing-ambush-attend-138853439"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "EE. UU. abre una investigación que podría acabar en aranceles a las baterías importadas",
+   "paso": "El Departamento de Comercio hizo público el viernes, después del cierre de la bolsa, que investiga si las baterías importadas son un riesgo para la seguridad nacional (Sección 232). Incluye celdas y sus materiales, sistemas de almacenamiento para la red eléctrica, inversores y su software, y pregunta si hacen falta aranceles o cuotas. Todavía no hay ningún arancel: los comentarios se reciben hasta el 6 de enero y Comercio tiene hasta cerca del 31 de julio de 2027 para entregar su informe.",
+   "impacto": [
+    [
+     "TSLA",
+     "neu",
+     "Vende baterías Megapack y en su último informe avisó de que los aranceles podrían encarecer mucho sus celdas; ya fabrica algunas en Nevada, lo que reduce en parte el riesgo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un riesgo lejano: el lunes 14 es la primera sesión en la que el mercado puede reaccionar, pero la decisión puede tardar meses."
+    ]
+   ],
+   "clave": "Es el primer paso, no un arancel: puede pesar algo en TSLA el lunes, pero lo importante llegará con el informe de Comercio en 2027.",
+   "fuente": [
+    "AI Stock Wire",
+    "https://aistockwire.com/blog/section-232-battery-probe-fluence-flnc-enphase-enph-december-2026"
+   ]
+  },
   {
    "dia": "2026-12-11",
    "cat": "USD",
@@ -2515,6 +2568,11 @@
  "agenda": [
   [
    "2026-12-14",
+   "Audiencia en la Casa Blanca sobre Lisa Cook",
+   "El comité decide si hay motivo para destituirla de la Fed; ella dice que no asistirá."
+  ],
+  [
+   "2026-12-14",
    "Cumbre del G20 en Miami (14 y 15)",
    "Se espera la reunión Trump–Xi: clave para la tregua comercial con China."
   ],
@@ -2562,6 +2620,11 @@
    "2027-01-05",
    "Cierre de comentarios sobre los nuevos aranceles",
    "Último día para opinar sobre las tasas propuestas (Vietnam hasta 35 %, UE 15 %)."
+  ],
+  [
+   "2027-01-06",
+   "Cierre de comentarios sobre aranceles a baterías",
+   "Último día para opinar en la investigación de Comercio: puede afectar a TSLA."
   ],
   [
    "2027-01-10",
