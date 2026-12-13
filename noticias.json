@@ -1,5 +1,5 @@
 {
- "actualizado": "12 dic 2026, 4:43 p. m.",
+ "actualizado": "13 dic 2026, 9:43 a. m.",
  "cinta": [
   [
    "S&P 500",
@@ -38,9 +38,9 @@
    "u"
   ],
   [
-   "WTI",
-   "77,20 $",
-   "−5,75 %; el voto contra la guerra con Irán abarata el crudo",
+   "BRENT",
+   "84,77 $",
+   "−6,0 % el viernes; −7,5 % en la semana",
    "d"
   ],
   [
@@ -51,6 +51,62 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-12",
+   "cat": "USD",
+   "score": 7,
+   "principal": true,
+   "titulo": "Los hutíes dicen haber atacado un oleoducto saudí, el puerto de Yeda y el distrito financiero de Riad",
+   "cifra": "5",
+   "cifraTxt": "ataques que los hutíes dicen haber lanzado contra Arabia Saudí, entre ellos un oleoducto y el puerto de Yeda",
+   "paso": "Los hutíes de Yemen afirmaron el sábado que lanzaron cinco ataques dentro de Arabia Saudí: contra una estación de bombeo del oleoducto Este-Oeste, el puerto de Yeda, una planta de gas que abastece a Riad, el distrito financiero de la capital y un puesto de guardias fronterizos. Dicen que hubo impactos e incendios, pero nada se ha confirmado de forma independiente y Arabia Saudí no ha comentado los daños; la coalición que dirige solo informó de misiles y drones interceptados cerca de Riad. Los hutíes lo presentan como respuesta a los bombardeos saudíes en Yemen y amenazan con seguir atacando instalaciones petroleras.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Más ataques en el Golfo suelen llevar dinero al oro como refugio, sobre todo si se confirman daños."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Si el petróleo vuelve a subir, la inflación de EE. UU. aguanta y la Fed tiene más motivos para seguir subiendo tasas: apoyo para el dólar."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Un crudo más caro sería otro freno para la tecnología, que viene de perder un 2,5 % en la semana."
+    ]
+   ],
+   "clave": "El petróleo acaba de caer un 7,5 % en la semana: si se confirman daños en el oleoducto o en Yeda, puede recuperar parte de esa caída en cuanto reabra el mercado el domingo por la noche.",
+   "fuente": [
+    "The Defense Post",
+    "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "EE. UU. declara injustas las políticas industriales de México y abre la puerta a aranceles",
+   "paso": "La oficina comercial de EE. UU. (USTR) concluyó el viernes que siete prácticas de México, como sus programas de apoyo a la exportación o no frenar las piezas que llegan de China, son injustas y se pueden castigar con la Sección 301. El déficit comercial de EE. UU. con México pasó de 63.300 millones de dólares en 2016 a 197.000 millones en 2025, y 117.000 millones vienen de los coches. Todavía no hay aranceles: USTR propondrá una respuesta más adelante, sin fecha ni tasa.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Nuevos aranceles encarecerían productos importados y ayudarían a mantener alta la inflación, pero aún no hay tasa ni fecha."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Los ordenadores y equipos electrónicos (más de 106.000 millones de dólares importados de México en 2025) están entre los sectores señalados: un arancel los encarecería."
+    ]
+   ],
+   "clave": "Es el paso previo a un arancel, no el arancel: lo que importará es qué tasa propone USTR y si deja fuera los productos que cumplen el T-MEC.",
+   "fuente": [
+    "The Company Chronicle",
+    "https://thecompanychronicle.com/story/ustr-section-301-mexico-unreasonable-tariffs-pending-december-12-2026"
+   ]
+  },
   {
    "dia": "2026-12-11",
    "cat": "USD",
@@ -561,10 +617,7 @@
    "fuente": [
     "JBizNews",
     "https://jbiznews.com/dow-closes-down-more-than-1580-points-as-technology-shares-slide/"
-   ],
-   "principal": true,
-   "cifra": "−3,13 %",
-   "cifraTxt": "fue la caída del Dow Jones el jueves: el S&P 500 quedó a menos de 10 puntos de la corrección"
+   ]
   },
   {
    "dia": "2026-12-10",
@@ -2380,146 +2433,6 @@
     "Assahifa (UKMTO)",
     "https://en.assahifa.com/middle-east/tanker-hit-uae/"
    ]
-  },
-  {
-   "dia": "2026-12-05",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Irán dice que ardieron otros 5 petroleros cerca de Ormuz y la CIA prevé que se quede sin ingresos por petróleo este mes",
-   "paso": "La Guardia Revolucionaria de Irán dijo el sábado por la noche que cinco petroleros sufrieron explosiones e incendios al este del estrecho de Ormuz, mientras pasaban su crudo a barcos más grandes por una ruta que Teherán no autoriza. No dio nombres de los barcos ni la causa, y nadie lo ha confirmado de forma independiente. Ese mismo día, el director de la CIA, John Ratcliffe, dijo que los últimos cargamentos de petróleo de Irán fuera del bloqueo naval de EE. UU. se acabarán a finales de diciembre, y que Trump prefiere tener «paciencia estratégica» antes que buscar un acuerdo. Las dos noticias llegaron con los mercados cerrados; el Brent estaba en 93,46 $, un 1,57 % menos en 24 horas.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "up",
-     "Más ataques en el Golfo suelen llevar dinero al oro como refugio: si se confirman los daños, puede abrir el lunes con subida."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Un petróleo más caro mantiene alta la inflación de EE. UU. y le da a la Fed motivos para subir tasas: apoyo para el dólar, pero solo si el crudo sube de verdad."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Si el crudo se dispara, sube la inflación y presiona a las tecnológicas justo en la semana de la Fed; si el dato no se confirma, el efecto será pequeño."
-    ]
-   ],
-   "clave": "Si se confirman los daños a los petroleros, el petróleo y el oro pueden abrir el lunes con subidas; si no, el mercado lo tratará como otro aviso más de Irán.",
-   "fuente": [
-    "TNFX",
-    "https://tnfx.co/hormuz-five-tankers-fire-cia-iran-oil-income-december-2026/"
-   ]
-  },
-  {
-   "dia": "2026-12-05",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "OpenAI recorta su ronda de financiación a 20.000 millones de dólares y pide a su plantilla priorizar las ventas",
-   "paso": "Según Bloomberg, OpenAI busca ahora reunir hasta 20.000 millones de dólares con una valoración de 1,25 billones, cuando antes apuntaba a 30.000 millones o más con una valoración de 1,4 billones. La empresa va camino de gastar unos 45.000 millones de dólares en efectivo este año. Su presidente, Greg Brockman, dijo a los empleados en un memo que, de cara a su salida a bolsa prevista para el próximo año, la métrica más importante serán los ingresos y no el número de usuarios. OpenAI espera ingresar unos 105.000 millones el próximo año, frente a unos 35.000 millones este año.",
-   "impacto": [
-    [
-     "MSFT",
-     "down",
-     "Es su mayor socio e inversor: una OpenAI que vale menos y quema mucho dinero pesa sobre el valor de esa apuesta."
-    ],
-    [
-     "NVDA · AMZN",
-     "down",
-     "Venden chips y nube a OpenAI: si le cuesta más conseguir dinero, puede tardar más en pagar o recortar sus compras de computación."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Confirma las dudas del viernes sobre el negocio de la IA, pero no es un dato nuevo de ventas: pesa menos que la Fed y el 10-Q de Nvidia."
-    ]
-   ],
-   "clave": "OpenAI pasa de crecer a cualquier precio a tener que demostrar ventas: mientras no lo logre, sus socios en bolsa seguirán sensibles a cada titular.",
-   "fuente": [
-    "Bloomberg (vía The Hindu BusinessLine)",
-    "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece"
-   ]
-  },
-  {
-   "dia": "2026-12-05",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Bitcoin toca casi 40.900 $ y rebota tras un comunicado de OpenAI y Anthropic sobre el cifrado",
-   "paso": "Bitcoin bajó el sábado por la mañana hasta cerca de 40.900 $, su punto más bajo de la semana y más de un 25 % por debajo del cierre del martes, cerca de 59.600 $. Al mediodía, OpenAI y Anthropic publicaron un comunicado conjunto: sus modelos de IA en pruebas encontraron debilidades en parte del cifrado que protege internet, pero aseguran que no son una amenaza inmediata y que no afectan a los nuevos estándares preparados para ordenadores cuánticos. En minutos, bitcoin rebotó hasta cerca de 44.900 $, aunque por la tarde volvió a la zona de 43.200 $. El viernes, Standard Chartered había bajado su objetivo para bitcoin a fin de año a 60.000 $.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "neu",
-     "El miedo al cifrado ya golpeó a la tecnología esta semana: que las propias empresas de IA digan que no hay amenaza inmediata calma algo el ánimo antes del lunes."
-    ],
-    [
-     "MSFT · AMZN · GOOGL",
-     "neu",
-     "Son socios e inversores de OpenAI y Anthropic: el comunicado baja el ruido, pero no dice qué cifrados están afectados, así que la duda sigue."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "En días de miedo, el dinero busca refugio fuera de las criptomonedas: el oro cerró la semana con una subida de cerca del 3,9 %."
-    ]
-   ],
-   "clave": "El pánico se frena, pero no se cierra: mientras no se sepa qué cifrado está afectado, bitcoin seguirá muy volátil y puede contagiar el ánimo de la tecnología.",
-   "fuente": [
-    "Bitcoin Magazine",
-    "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"
-   ]
-  },
-  {
-   "dia": "2026-12-05",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Cae un caza F-16 de EE. UU. en el estrecho de Ormuz y al menos 4 petroleros son atacados cerca",
-   "paso": "Un caza F-16 de la Fuerza Aérea de EE. UU. cayó el viernes en el estrecho de Ormuz; el piloto se eyectó y fue rescatado por un barco no tripulado. Al principio, un funcionario dijo al Washington Post que el Pentágono veía probable un misil iraní, pero según fuentes citadas por ABC News, las primeras pistas apuntan a fuego amigo, quizá de otro caza estadounidense. El sábado, la agencia marítima británica UKMTO informó de que al menos 4 petroleros fueron atacados al sur del estrecho, y el ministro de Exteriores de Irán dijo que su país está «preparado para la guerra y para la paz».",
-   "impacto": [
-    [
-     "XAUUSD",
-     "up",
-     "Más tensión en el Golfo suele llevar algo de dinero al oro como refugio, sobre todo si los ataques a petroleros continúan."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Si el petróleo sube, la inflación de EE. UU. aguanta y la Fed tiene más motivos para subir tasas: apoyo para el dólar."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Un crudo más caro sube costes e inflación: otro freno para las tecnológicas en la semana de la Fed."
-    ]
-   ],
-   "clave": "Si se confirma el fuego amigo, el riesgo de una escalada con Irán baja; los ataques a petroleros, en cambio, mantienen el petróleo como riesgo para la apertura del lunes.",
-   "fuente": [
-    "ABC News",
-    "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying?id=138525913"
-   ]
-  },
-  {
-   "dia": "2026-12-05",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "La Cámara publica la declaración de Huang: dijo «no lo recuerdo» 138 veces y ya no tiene acceso de seguridad",
-   "paso": "Los presidentes de los comités de Asuntos Exteriores y de China de la Cámara, Brian Mast y John Moolenaar, publicaron la transcripción completa de la entrevista bajo juramento a Jensen Huang del 1 de diciembre. Según su recuento, Huang respondió «no lo recuerdo» 138 veces y «no lo sé» 122 veces, por ejemplo sobre si tenía una autorización de seguridad del Gobierno. El secretario de Energía, Chris Wright, dijo a NBC que esa autorización se le retiró cuando dejó Nvidia en noviembre y que es muy poco probable que se le devuelva. Mast y Moolenaar piden aprobar una ley de controles de exportación antes de fin de año, y Huang tiene una audiencia a puerta cerrada con el Comité de Inteligencia el jueves 10 de diciembre.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Más titulares negativos sobre su CEO y la presión para una ley de exportaciones antes de fin de año: la acción ya caía otro 3,6 % fuera de hora el viernes."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia es la empresa con más peso del índice: si la caída fuera de hora se confirma el lunes, la tecnología abre la semana de la Fed en rojo."
-    ]
-   ],
-   "clave": "La semana que viene es decisiva para NVDA: el 10-Q vence el miércoles 9 y Huang vuelve al Congreso el jueves 10; hasta entonces, la volatilidad seguirá alta.",
-   "fuente": [
-    "Stock Analysis",
-    "https://stockanalysis.com/news/huang-transcript-did-not-recall-200-times/"
-   ]
   }
  ],
  "mag": [
@@ -2600,6 +2513,11 @@
    "2026-12-17",
    "Decisión de tasas del BCE",
    "Se espera la tercera subida del año aunque la inflación bajó al 3,7 %: puede mover el EURUSD."
+  ],
+  [
+   "2026-12-17",
+   "Decisión del Banco de Inglaterra",
+   "Se espera una subida de tasas: puede mover el GBPUSD."
   ],
   [
    "2026-12-18",
