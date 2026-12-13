@@ -1,5 +1,5 @@
 {
- "actualizado": "13 dic 2026, 9:43 a. m.",
+ "actualizado": "13 dic 2026, 3:45 p. m.",
  "cinta": [
   [
    "S&P 500",
@@ -51,6 +51,59 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-13",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "EE. UU. y Vietnam firman el lunes en el G20 un acuerdo comercial: Vietnam quitará sus aranceles a la industria de EE. UU.",
+   "paso": "Jamieson Greer, representante comercial de EE. UU., dijo el domingo en Fox News que Vietnam bajará a cero sus aranceles a todos los productos industriales de EE. UU. y eliminará casi todos los que cobra a los agrícolas. Trump y el presidente vietnamita, To Lam, firmarán el acuerdo el lunes 14 durante la cumbre del G20 en Miami. Greer no dijo qué arancel pagarán los productos de Vietnam al entrar en EE. UU.: el Gobierno había hablado antes de un máximo del 20 %, que subiría al 35 % si no había acuerdo.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "neu",
+     "Vietnam es un gran exportador de electrónica a EE. UU.: firmar el acuerdo aleja la amenaza del 35 %, pero falta ver la tasa final y qué productos quedan fuera."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Menos riesgo de aranceles más altos quita algo de presión a los precios, pero el dólar sigue guiado por la Fed."
+    ]
+   ],
+   "clave": "Es una buena señal para quienes fabrican en Asia, pero hasta ver el texto firmado no se sabe qué arancel pagará Vietnam.",
+   "fuente": [
+    "Reuters (vía Yahoo Finance)",
+    "https://finance.yahoo.com/economy/policy/articles/vietnam-cut-tariffs-us-industrial-155723576.html"
+   ]
+  },
+  {
+   "dia": "2026-12-13",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Trump cenará con Xi el martes en el G20 de Miami, pero la Casa Blanca no espera anuncios",
+   "paso": "Trump recibirá a Xi Jinping en una cena el martes 15 durante la cumbre del G20 en Miami (14 y 15 de diciembre). Un alto cargo de EE. UU. dijo que Washington quiere alargar la tregua comercial, que vence el 10 de enero, por las mayores compras chinas de productos agrícolas y el flujo de minerales críticos. Pero la portavoz adjunta Anna Kelly describió la cena como un repaso del acuerdo actual y dijo que «no esperamos ningún anuncio»; los controles de exportación, añadió, son «un asunto interno».",
+   "impacto": [
+    [
+     "AAPL · TSLA",
+     "neu",
+     "Fabrican y venden mucho en China: sin anuncio en Miami, la prórroga de la tregua sigue pendiente y el riesgo de aranceles en enero no desaparece."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "EE. UU. dice que los límites a los chips no se negocian con China: la cena no cambiará ese riesgo."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Sin sorpresas comerciales a la vista, el dólar seguirá guiado por la Fed y los datos de la semana."
+    ]
+   ],
+   "clave": "Baja la expectativa de un gran anuncio en Miami: la tregua con China probablemente se decida más cerca del 10 de enero.",
+   "fuente": [
+    "Yeni Şafak (Anadolu)",
+    "https://en.yenisafak.com/world/trump-to-host-xi-for-g20-dinner-as-us-eyes-trade-truce-extension-3726638"
+   ]
+  },
   {
    "dia": "2026-12-12",
    "cat": "USD",
@@ -2488,6 +2541,11 @@
    "2026-12-14",
    "Cumbre del G20 en Miami (14 y 15)",
    "Se espera la reunión Trump–Xi: clave para la tregua comercial con China."
+  ],
+  [
+   "2026-12-14",
+   "Firma del acuerdo comercial EE. UU.–Vietnam",
+   "Trump y To Lam lo firman en el G20: falta conocer el arancel final para Vietnam."
   ],
   [
    "2026-12-15",
