@@ -1,53 +1,53 @@
 {
- "actualizado": "14 dic 2026, 6:43 a. m.",
+ "actualizado": "14 dic 2026, 9:43 a. m.",
  "cinta": [
   [
-   "FUT. S&P 500",
-   "+0,5 %",
-   "hacia 7.115 en la apertura europea",
+   "NASDAQ",
+   "+0,81 %",
+   "al abrir el lunes, tras perder un 2,5 % la semana pasada",
    "u"
   ],
   [
-   "FUT. NASDAQ",
-   "+0,4 %",
-   "tras subir un 1,1 % el viernes",
+   "S&P 500",
+   "+0,45 %",
+   "en la apertura del lunes",
    "u"
   ],
   [
-   "USDJPY",
-   "161,40",
-   "riesgo de intervención de Japón",
-   "n"
+   "TSLA",
+   "+5,6 %",
+   "rebota al abrir tras caer hasta un 14 % la semana pasada",
+   "u"
   ],
   [
-   "EURUSD",
-   "1,0786",
-   "el dólar se mantiene firme",
-   "n"
-  ],
-  [
-   "ORO",
-   "3.701 $",
-   "−0,8 % el lunes por la mañana",
-   "d"
+   "NVDA",
+   "+1,1 %",
+   "sube con los chips al abrir",
+   "u"
   ],
   [
    "BONO 10 AÑOS",
-   "4,90 %",
-   "estable antes del PPI y las ventas minoristas",
-   "n"
+   "4,88 %",
+   "baja desde el 5,01 % de hace una semana",
+   "d"
   ],
   [
-   "BRENT",
-   "85,76 $",
-   "+1,2 % tras caer un 6 % el viernes",
+   "ORO",
+   "3.714 $",
+   "−0,78 % el lunes",
+   "d"
+  ],
+  [
+   "WTI",
+   "77,93 $",
+   "+0,95 % tras caer un 5,75 % el viernes",
    "u"
   ],
   [
-   "NIKKEI",
-   "+1,9 %",
-   "la confianza de sus fábricas, en máximos desde 1991",
-   "u"
+   "VIX",
+   "22,81",
+   "−1,89 %: algo menos de miedo",
+   "d"
   ]
  ],
  "noticias": [
@@ -56,9 +56,67 @@
    "cat": "USD",
    "score": 7,
    "principal": true,
+   "titulo": "La Casa Blanca admite que no hay ninguna investigación penal contra Lisa Cook, horas antes de la audiencia para destituirla",
+   "cifra": "0",
+   "cifraTxt": "investigaciones penales activas del Departamento de Justicia contra Cook, según la carta de Hassett",
+   "paso": "En una carta del 11 de diciembre a los abogados de Lisa Cook, conocida el domingo por la noche, Kevin Hassett, uno de los tres miembros del comité que decide si hay motivo para despedirla de la Fed, escribió que el Departamento de Justicia no tiene ninguna investigación penal activa contra ella y que su personal no irá a la audiencia. La audiencia empezaba el lunes a las 8 a. m. de Nueva York en la Casa Blanca y Cook no tenía previsto asistir. Hassett se negó a apartarse del comité. Su abogado, Abbe Lowell, dijo que si no hay motivo ni para acusarla, tampoco puede haberlo para destituirla.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Si el caso contra Cook se debilita, baja el riesgo de que Trump controle la Fed, y eso protege el apoyo que dan al dólar las tasas altas."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Menos dudas sobre la independencia de la Fed restan algo de demanda de refugio al oro, que además caía un 0,78 % el lunes."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "No cambia las tasas: Cook es de las que piden más subidas, y la Fed votó unida la semana pasada."
+    ]
+   ],
+   "clave": "El caso para despedir a Cook pierde su base penal: si aun así la Casa Blanca la destituye, el mercado lo leerá como presión política sobre la Fed.",
+   "fuente": [
+    "Stock Analysis (CNBC)",
+    "https://stockanalysis.com/news/hassett-no-doj-case-against-fed-cook/"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street abre en verde: el Nasdaq sube un 0,8 % y Tesla rebota un 5,6 %",
+   "paso": "En los primeros minutos del lunes, el Nasdaq subía un 0,81 % y el S&P 500 un 0,45 %, mientras el Dow Jones bajaba 6 puntos. Tesla ganaba un 5,6 %, después de llegar a caer un 14 % la semana pasada, y Nvidia un 1,1 %; entre los chips, Marvell subía un 5,6 %, Micron un 4,1 % y Broadcom un 3,2 %. La semana pasada el Dow perdió un 3,5 %, el S&P 500 un 3,2 % y el Nasdaq un 2,5 %. Oracle presenta resultados hoy tras el cierre y Micron el jueves. Son datos de apertura, no de cierre.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Rebota con fuerza tras una semana muy mala, en el día en que su web añade China a los países con suscripción mensual al FSD."
+    ],
+    [
+     "NVDA",
+     "up",
+     "Los chips vuelven a atraer compradores tras las fuertes caídas de la semana pasada."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "La tecnología lidera el rebote, pero los resultados de Oracle esta tarde pueden cambiar el ánimo sobre la IA."
+    ]
+   ],
+   "clave": "Es un rebote tras una semana dura, no un giro: los resultados de Oracle esta tarde y los datos de la semana dirán si aguanta.",
+   "fuente": [
+    "Invezz",
+    "https://invezz.com/news/2026/12/14/nasdaq-opens-higher-as-ai-concerns-persist-oracle-earnings-in-focus/"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "USD",
+   "score": 7,
    "titulo": "Trump dice que EE. UU. podría volver a atacar a Irán y el petróleo rebota desde su mínimo en cuatro meses",
-   "cifra": "+0,84 %",
-   "cifraTxt": "sube el Brent el lunes, hasta 85,48 $, tras perder más de un 7 % la semana pasada",
    "paso": "El domingo, en Miami, Trump dijo que vetaría una ley de defensa que limite las operaciones militares contra Irán «porque podríamos pasar a la ofensiva y terminarlo todo», aunque no anunció ninguna decisión de volver a atacar. El lunes, Irán dijo haber atacado un centro de control de drones de EE. UU. en una base de Kuwait, y la agencia británica UKMTO informó de un petrolero incendiado frente a Omán. El Brent subía un 0,84 %, hasta 85,48 $, y el WTI un 0,78 %, hasta 77,80 $, después de caer el viernes a su nivel más bajo desde agosto.",
    "impacto": [
     [
