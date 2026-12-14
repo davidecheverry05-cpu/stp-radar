@@ -1,56 +1,117 @@
 {
- "actualizado": "13 dic 2026, 3:45 p. m.",
+ "actualizado": "13 dic 2026, 9:43 p. m.",
  "cinta": [
   [
-   "S&P 500",
-   "7.066,17",
-   "+0,28 % el viernes; −3,2 % en la semana",
+   "FUT. S&P 500",
+   "+0,5 %",
+   "en la apertura de Asia del lunes",
    "u"
   ],
   [
-   "NASDAQ",
-   "23.587,96",
-   "+1,09 % el viernes; −2,5 % en la semana",
+   "FUT. NASDAQ",
+   "+0,3 %",
+   "tras perder un 2,5 % la semana pasada",
    "u"
   ],
   [
-   "VIX",
-   "23,25",
-   "−11,4 %: baja el miedo tras el desplome del jueves",
-   "d"
+   "USDJPY",
+   "161,45",
+   "cerca de su máximo en cuatro meses (161,745)",
+   "u"
+  ],
+  [
+   "EURUSD",
+   "1,0783",
+   "tras tocar 1,0754, su mínimo en 20 meses",
+   "n"
   ],
   [
    "ORO",
-   "3.727 $",
-   "+1,22 % el viernes; cerca de −2 % en la semana",
+   "3.744 $",
+   "+0,4 % tras caer un 1,6 % la semana pasada",
    "u"
   ],
   [
    "BONO 10 AÑOS",
-   "4,883 %",
-   "en su nivel más bajo en más de dos semanas",
+   "4,903 %",
+   "bajó un 0,14 % la semana pasada",
    "d"
-  ],
-  [
-   "DXY",
-   "105,67",
-   "rumbo a su séptima semana seguida de subida",
-   "u"
   ],
   [
    "BRENT",
-   "84,77 $",
-   "−6,0 % el viernes; −7,5 % en la semana",
-   "d"
+   "85,01 $",
+   "+0,3 % tras caer un 7,5 % en la semana",
+   "u"
   ],
   [
-   "FED",
-   "4,00 %–4,25 %",
-   "Waller y Cook ven dos o tres subidas más en 2027",
+   "DXY",
+   "105,51",
+   "cierre del viernes: séptima semana seguida de subida",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-13",
+   "cat": "USD",
+   "score": 7,
+   "principal": true,
+   "titulo": "Asia arranca la semana en verde: el Nikkei sube un 2 % y los futuros de Wall Street apuntan arriba",
+   "cifra": "+2 %",
+   "cifraTxt": "sube el Nikkei japonés en la apertura del lunes, tras perder casi un 4 % la semana pasada",
+   "paso": "En las primeras horas del lunes en Asia, el Nikkei japonés y el Kospi coreano subían cerca de un 2 %, y los futuros del S&P 500 ganaban un 0,5 % y los del Nasdaq un 0,3 %. El petróleo apenas se movía: el Brent subía un 0,3 %, hasta 85,01 $, aunque Irán afirmó que cinco petroleros chocaron con minas en Ormuz el domingo, algo que el Mando Central de EE. UU. desmiente. El dólar estaba en 161,45 yenes, cerca de su máximo en cuatro meses; el euro en 1,0783 $; el oro subía un 0,4 %, hasta 3.744 $, y el bono a 10 años pagaba un 4,903 %.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Tras una semana muy mala, los futuros apuntan a una apertura en verde: aparecen compradores, aunque Nvidia ya ha perdido casi la mitad de su valor desde octubre."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Con el bono a 10 años pagando menos que la semana pasada, el oro, que no paga intereses, recupera algo de atractivo."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Sigue cerca de su máximo en cuatro meses: las tasas de EE. UU. lo empujan, pero el Banco de Japón debería subir tasas el viernes."
+    ],
+    [
+     "EURUSD",
+     "neu",
+     "El euro se mantiene cerca de su mínimo en 20 meses, a la espera de la subida del BCE del jueves."
+    ]
+   ],
+   "clave": "El mercado ignora por ahora las amenazas en el Golfo: la semana la deciden los bancos centrales (BCE, Inglaterra y Japón suben tasas) y el ánimo con la IA.",
+   "fuente": [
+    "Inside AI News",
+    "https://insideai.news/news/ai-hardware-infrastructure/nvidia-stock-ai-selloff-central-banks/17055/"
+   ]
+  },
+  {
+   "dia": "2026-12-13",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La confianza de las grandes fábricas de Japón toca su nivel más alto desde 1991 y refuerza la subida de tasas del viernes",
+   "paso": "La encuesta Tankan del Banco de Japón, publicada el lunes, mostró que el ánimo de los grandes fabricantes subió a +27 puntos, su nivel más alto desde 1991. Las empresas esperan una inflación de alrededor del 2,5 %. Tras el dato, el bono japonés a 10 años subió hasta cerca del 2,57 % y el mercado sigue esperando que el Banco de Japón suba su tasa al 1,5 % el viernes.",
+   "impacto": [
+    [
+     "USDJPY",
+     "neu",
+     "Un dato tan fuerte da al Banco de Japón razones para seguir subiendo, lo que ayuda al yen; pero el par seguía en 161,40 porque EE. UU. paga mucho más."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Si el yen se fortalece tras la reunión del viernes, le quitaría algo de impulso al índice del dólar."
+    ]
+   ],
+   "clave": "Japón tiene la economía para subir tasas: lo que puede mover el USDJPY es si el banco anuncia más subidas para 2027.",
+   "fuente": [
+    "investingLive",
+    "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/"
+   ]
+  },
   {
    "dia": "2026-12-13",
    "cat": "USD",
@@ -108,10 +169,7 @@
    "dia": "2026-12-12",
    "cat": "USD",
    "score": 7,
-   "principal": true,
    "titulo": "Los hutíes dicen haber atacado un oleoducto saudí, el puerto de Yeda y el distrito financiero de Riad",
-   "cifra": "5",
-   "cifraTxt": "ataques que los hutíes dicen haber lanzado contra Arabia Saudí, entre ellos un oleoducto y el puerto de Yeda",
    "paso": "Los hutíes de Yemen afirmaron el sábado que lanzaron cinco ataques dentro de Arabia Saudí: contra una estación de bombeo del oleoducto Este-Oeste, el puerto de Yeda, una planta de gas que abastece a Riad, el distrito financiero de la capital y un puesto de guardias fronterizos. Dicen que hubo impactos e incendios, pero nada se ha confirmado de forma independiente y Arabia Saudí no ha comentado los daños; la coalición que dirige solo informó de misiles y drones interceptados cerca de Riad. Los hutíes lo presentan como respuesta a los bombardeos saudíes en Yemen y amenazan con seguir atacando instalaciones petroleras.",
    "impacto": [
     [
