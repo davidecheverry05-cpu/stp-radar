@@ -1,56 +1,117 @@
 {
- "actualizado": "14 dic 2026, 3:43 p. m.",
+ "actualizado": "14 dic 2026, 6:45 p. m.",
  "cinta": [
   [
-   "NASDAQ",
-   "−0,54 %",
-   "23.461 puntos a las 12:38 p. m. de Nueva York, tras subir un 1,3 % al abrir",
-   "d"
-  ],
-  [
    "S&P 500",
-   "−0,4 %",
-   "cerca de 7.030 puntos hacia el mediodía",
+   "6.984,58",
+   "−1,15 %: cierra por debajo de 7.000 puntos",
    "d"
   ],
   [
-   "DXY",
-   "105,80",
-   "+0,3 %: el dólar sigue firme",
+   "NASDAQ",
+   "23.308,75",
+   "−1,18 % tras llegar a subir un 1,4 %",
+   "d"
+  ],
+  [
+   "DOW JONES",
+   "48.499,55",
+   "−1,01 %",
+   "d"
+  ],
+  [
+   "VIX",
+   "24,50",
+   "+5,38 %: sube el miedo",
    "u"
-  ],
-  [
-   "NVDA",
-   "125,50 $",
-   "−1,6 % a las 12:38 p. m., con la presión del Senado",
-   "d"
-  ],
-  [
-   "TSLA",
-   "362,17 $",
-   "+3,7 % a mediodía: sigue el rebote",
-   "u"
-  ],
-  [
-   "META",
-   "−2,2 %",
-   "tras la caída de Instagram, Facebook y WhatsApp",
-   "d"
   ],
   [
    "ORO",
-   "3.690 $",
-   "baja entre un 1 % y un 2 %: lo frena un dólar fuerte",
+   "3.682,50 $",
+   "−1,63 %: lo frena un dólar fuerte",
    "d"
   ],
   [
    "BONO 10 AÑOS",
-   "4,87 %",
-   "frente al 4,90 % del viernes",
+   "4,859 %",
+   "algo por debajo del 4,90 % del viernes",
    "d"
+  ],
+  [
+   "BITCOIN",
+   "46.406 $",
+   "−3,06 %",
+   "d"
+  ],
+  [
+   "ORCL",
+   "+3 % a +6 %",
+   "fuera de hora, tras ganar más de lo esperado",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 8,
+   "principal": true,
+   "titulo": "Wall Street borra su subida y cierra con fuertes caídas: el S&P 500 baja de 7.000 puntos",
+   "cifra": "6.984",
+   "cifraTxt": "puntos: el S&P 500 cierra por debajo de los 7.037 que marcaban la corrección",
+   "paso": "El lunes, el S&P 500 cerró con una caída del 1,15 %, en 6.984,58 puntos; el Nasdaq perdió un 1,18 %, hasta 23.308,75, y el Dow Jones un 1,01 %, hasta 48.499,55, después de que el Nasdaq llegara a subir un 1,4 % por la mañana. Pesaron la tecnología y los bancos (JPMorgan cayó casi un 3 %), con un mercado que da un 85 % a otra subida de la Fed en enero. El oro bajó un 1,63 %, hasta 3.682,50 $; el bitcoin un 3,06 %, y el bono a 10 años cerró en el 4,859 %.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "El rebote de la mañana no aguantó: con la Fed hablando de más subidas, los inversores siguen vendiendo tecnología."
+    ],
+    [
+     "META · NVDA · AAPL",
+     "down",
+     "Estuvieron entre las grandes que bajaron en la sesión; a Nvidia le pesa además la presión del Senado sobre sus ventas en Asia."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con un dólar fuerte y apuestas por más subidas de la Fed, pierde atractivo."
+    ]
+   ],
+   "clave": "El S&P 500 ya está más de un 10 % por debajo de su récord: hasta ver el PPI del martes y las ventas minoristas del miércoles, no hay prisa por comprar.",
+   "fuente": [
+    "Vista Partners",
+    "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Oracle gana más de lo esperado y su nube crece un 80 %, pero su cartera de contratos baja",
+   "paso": "Oracle ingresó 22.100 millones de dólares en su trimestre, un 38 % más que hace un año y por encima de los 21.320 millones esperados, con un beneficio ajustado de 2,04 $ por acción frente a 1,89 $ previstos. Su nube creció un 80 %, hasta 14.300 millones. Pero su cartera de contratos pendientes bajó a 638.000 millones, desde 664.000 millones el trimestre anterior, y gastó 30.800 millones en centros de datos, lo que dejó un flujo de caja negativo de 24.400 millones. Firmó 42.000 millones en nuevos contratos de nube, entre ellos con Google y Meta. La acción subía entre un 3 % y un 6 % fuera de hora.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Oracle mantiene su plan de invertir entre 90.000 y 95.000 millones este año en centros de datos, que se llenan de chips de IA: la demanda sigue."
+    ],
+    [
+     "GOOGL · META",
+     "neu",
+     "Aparecen entre los clientes de los nuevos contratos: siguen comprando capacidad de nube para su IA, lo que confirma su gran gasto."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un alivio para el ánimo con la IA tras un cierre en rojo, pero la bajada de la cartera de contratos deja dudas."
+    ]
+   ],
+   "clave": "Las ventas de IA siguen creciendo, pero quien construye los centros de datos quema mucho dinero: el rebote fuera de hora tiene que confirmarse el martes.",
+   "fuente": [
+    "FinanceFeeds",
+    "https://financefeeds.com/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue/"
+   ]
+  },
   {
    "dia": "2026-12-14",
    "cat": "USD",
@@ -108,10 +169,7 @@
    "dia": "2026-12-14",
    "cat": "M7",
    "score": 7,
-   "principal": true,
    "titulo": "Senadores de los dos partidos piden quitarle a Nvidia los permisos para vender chips a China y el Sudeste Asiático",
-   "cifra": "10",
-   "cifraTxt": "medidas que los senadores exigen a Comercio contra el contrabando de chips de Nvidia",
    "paso": "Un grupo de senadores de los dos partidos, liderado por Elizabeth Warren y con los republicanos Jim Banks y John Kennedy, enviará el lunes una carta al secretario de Comercio, Howard Lutnick, según un borrador que vio The Washington Post. Le piden frenar ya la exportación de los chips de IA de Nvidia, retirar sus permisos para vender a China y a países del Sudeste Asiático, tomar 10 medidas contra empresas sospechosas de contrabando y decidir si los directivos de Nvidia mintieron a los reguladores. Lutnick declara el jueves 17 ante el Comité Bancario del Senado. Según Newsquawk, los futuros de Wall Street recortaron su subida tras la noticia.",
    "impacto": [
     [
@@ -2784,14 +2842,9 @@
  ],
  "agenda": [
   [
-   "2026-12-14",
-   "Cumbre del G20 en Miami (14 y 15)",
-   "Se espera la reunión Trump–Xi: clave para la tregua comercial con China."
-  ],
-  [
-   "2026-12-14",
-   "Resultados de Oracle",
-   "Tras el cierre: prueba clave para el ánimo con la IA y los centros de datos."
+   "2026-12-15",
+   "Cena Trump–Xi en el G20 de Miami",
+   "La Casa Blanca no espera anuncios: clave para la tregua comercial con China."
   ],
   [
    "2026-12-15",
