@@ -1,64 +1,180 @@
 {
- "actualizado": "13 dic 2026, 9:43 p. m.",
+ "actualizado": "14 dic 2026, 6:43 a. m.",
  "cinta": [
   [
    "FUT. S&P 500",
    "+0,5 %",
-   "en la apertura de Asia del lunes",
+   "hacia 7.115 en la apertura europea",
    "u"
   ],
   [
    "FUT. NASDAQ",
-   "+0,3 %",
-   "tras perder un 2,5 % la semana pasada",
+   "+0,4 %",
+   "tras subir un 1,1 % el viernes",
    "u"
   ],
   [
    "USDJPY",
-   "161,45",
-   "cerca de su máximo en cuatro meses (161,745)",
-   "u"
+   "161,40",
+   "riesgo de intervención de Japón",
+   "n"
   ],
   [
    "EURUSD",
-   "1,0783",
-   "tras tocar 1,0754, su mínimo en 20 meses",
+   "1,0786",
+   "el dólar se mantiene firme",
    "n"
   ],
   [
    "ORO",
-   "3.744 $",
-   "+0,4 % tras caer un 1,6 % la semana pasada",
-   "u"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "4,903 %",
-   "bajó un 0,14 % la semana pasada",
+   "3.701 $",
+   "−0,8 % el lunes por la mañana",
    "d"
   ],
   [
+   "BONO 10 AÑOS",
+   "4,90 %",
+   "estable antes del PPI y las ventas minoristas",
+   "n"
+  ],
+  [
    "BRENT",
-   "85,01 $",
-   "+0,3 % tras caer un 7,5 % en la semana",
+   "85,76 $",
+   "+1,2 % tras caer un 6 % el viernes",
    "u"
   ],
   [
-   "DXY",
-   "105,51",
-   "cierre del viernes: séptima semana seguida de subida",
+   "NIKKEI",
+   "+1,9 %",
+   "la confianza de sus fábricas, en máximos desde 1991",
    "u"
   ]
  ],
  "noticias": [
   {
-   "dia": "2026-12-13",
+   "dia": "2026-12-14",
    "cat": "USD",
    "score": 7,
    "principal": true,
+   "titulo": "Trump dice que EE. UU. podría volver a atacar a Irán y el petróleo rebota desde su mínimo en cuatro meses",
+   "cifra": "+0,84 %",
+   "cifraTxt": "sube el Brent el lunes, hasta 85,48 $, tras perder más de un 7 % la semana pasada",
+   "paso": "El domingo, en Miami, Trump dijo que vetaría una ley de defensa que limite las operaciones militares contra Irán «porque podríamos pasar a la ofensiva y terminarlo todo», aunque no anunció ninguna decisión de volver a atacar. El lunes, Irán dijo haber atacado un centro de control de drones de EE. UU. en una base de Kuwait, y la agencia británica UKMTO informó de un petrolero incendiado frente a Omán. El Brent subía un 0,84 %, hasta 85,48 $, y el WTI un 0,78 %, hasta 77,80 $, después de caer el viernes a su nivel más bajo desde agosto.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Si el petróleo vuelve a subir, la inflación de EE. UU. aguanta y la Fed tiene más motivos para seguir subiendo tasas: apoyo para el dólar."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Más riesgo de guerra suele llevar dinero al oro como refugio, pero esta mañana caía porque el dólar y los bonos siguen pagando mucho."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Un veto frenaría la ley de defensa, que es la que trae los límites a la venta de chips a China: más retraso, pero los límites no desaparecen."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Un crudo más caro frenaría el alivio en la inflación que ayudó a la tecnología el viernes."
+    ]
+   ],
+   "clave": "Es una amenaza, no una decisión: el petróleo ya no tiene el colchón de la semana pasada y cualquier ataque nuevo puede hacerlo subir rápido.",
+   "fuente": [
+    "Markets Brief (CNBC)",
+    "https://marketsbrief.org/finish-it-all-up-trump-says-us-could-go-on-the-offensive-against-iran/"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El oro cae un 0,8 % y los futuros de Wall Street suben un 0,5 % al abrir Europa, en una semana de bancos centrales",
+   "paso": "En la mañana europea del lunes, el oro bajaba un 0,8 %, hasta 3.701 $, y borraba la subida de la noche en Asia. Los futuros del S&P 500 ganaban un 0,5 %, hacia 7.115 puntos, y los del Nasdaq 100 un 0,4 %. El bono a 10 años pagaba entre un 4,90 % y un 4,91 %, el euro estaba en 1,0786 $ y el dólar en 161,40 yenes. Esta semana se esperan subidas de tasas del BCE y del Banco de Inglaterra el jueves y del Banco de Japón el viernes; en EE. UU. salen el PPI el martes y las ventas minoristas el miércoles.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el dólar firme y los bonos pagando cerca del 4,9 %, pierde atractivo."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Tras una semana muy mala, los futuros apuntan a otra subida, ayudados por un petróleo más barato que hace una semana."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Cerca de 161,40: la diferencia de tasas lo empuja, pero Japón puede intervenir y su banco central sube tasas el viernes."
+    ],
+    [
+     "EURUSD",
+     "neu",
+     "El dólar se mantiene firme y el euro espera la subida del BCE del jueves."
+    ]
+   ],
+   "clave": "La semana empieza con alivio en la bolsa, pero la deciden tres bancos centrales y dos datos de EE. UU.: no te fíes del primer rebote.",
+   "fuente": [
+    "TalkMarkets",
+    "https://talkmarkets.com/article/market-pulse-monday-dec-14"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Una caída de la nube Azure de Microsoft deja sin servicio a clientes de todo el mundo durante unas 11 horas",
+   "paso": "Desde las 17:30 UTC del domingo hasta cerca de las 04:30 UTC del lunes, parte del almacenamiento de Azure falló en varias regiones del mundo y arrastró a máquinas virtuales, bases de datos y otros servicios. Microsoft culpa a un programa interno de sus servidores, probablemente tras un cambio reciente, y dice que no fue un ciberataque. La aerolínea india IndiGo tuvo que cancelar o cambiar vuelos por el problema. Microsoft da el incidente por resuelto en su mayor parte, aunque algunos recursos pueden seguir con fallos.",
+   "impacto": [
+    [
+     "MSFT",
+     "down",
+     "Azure es uno de sus grandes motores de crecimiento: un fallo tan amplio daña la confianza de los clientes y llega justo después de las nuevas reglas de la UE para su nube."
+    ],
+    [
+     "AMZN · GOOGL",
+     "neu",
+     "Son sus rivales en la nube: los clientes afectados pueden plantearse repartir su trabajo entre varios proveedores."
+    ]
+   ],
+   "clave": "No cambia las cuentas de un trimestre, pero sí la confianza: vigila cómo abre MSFT y si Microsoft explica la causa exacta.",
+   "fuente": [
+    "KernelPost (Microsoft)",
+    "https://kernelpost.com/azure-storage-multiregion-outage/"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Tesla añade China a los países donde se puede pagar cada mes por su conducción asistida FSD",
+   "paso": "La web de soporte de Tesla en inglés incluye ahora a China entre los 23 mercados donde se puede suscribir cada mes el FSD (Supervisado). Sin embargo, la web china de Tesla todavía solo ofrece el paquete de pago único de 64.000 yuanes (unos 9.540 $), y su servicio al cliente en China dice que no ha recibido ningún aviso. Tesla empezó a activar esta función en China el 4 de diciembre. Antes de abrir la bolsa, la acción subía un 1,78 %, hasta 355,37 $.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Cobrar el FSD cada mes en China le daría ingresos de software que se repiten, en uno de sus mayores mercados, justo cuando busca motivos tras romper la fusión con SpaceX."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "Es una señal, no un lanzamiento: hasta que la web china lo ofrezca no hay ingresos nuevos, y el voto de la UE del martes 15 es la otra cita para TSLA.",
+   "fuente": [
+    "CnEVPost",
+    "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/"
+   ]
+  },
+  {
+   "dia": "2026-12-13",
+   "cat": "USD",
+   "score": 7,
    "titulo": "Asia arranca la semana en verde: el Nikkei sube un 2 % y los futuros de Wall Street apuntan arriba",
-   "cifra": "+2 %",
-   "cifraTxt": "sube el Nikkei japonés en la apertura del lunes, tras perder casi un 4 % la semana pasada",
    "paso": "En las primeras horas del lunes en Asia, el Nikkei japonés y el Kospi coreano subían cerca de un 2 %, y los futuros del S&P 500 ganaban un 0,5 % y los del Nasdaq un 0,3 %. El petróleo apenas se movía: el Brent subía un 0,3 %, hasta 85,01 $, aunque Irán afirmó que cinco petroleros chocaron con minas en Ormuz el domingo, algo que el Mando Central de EE. UU. desmiente. El dólar estaba en 161,45 yenes, cerca de su máximo en cuatro meses; el euro en 1,0783 $; el oro subía un 0,4 %, hasta 3.744 $, y el bono a 10 años pagaba un 4,903 %.",
    "impacto": [
     [
@@ -2404,146 +2520,6 @@
     "Investing.com (Reuters)",
     "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
    ]
-  },
-  {
-   "dia": "2026-12-06",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "La Justicia de EE. UU. investiga a Alice Huang, exdirectiva de Megaspeed, como posible agente extranjero",
-   "paso": "Según CBS News, el Departamento de Justicia y el FBI investigan si Alice Huang, ciudadana china y exdirectiva de Megaspeed, la empresa de Singapur que compró chips de Nvidia, actuó como agente no declarado de un gobierno extranjero. Es una investigación aparte de la de exportaciones y ella no ha sido acusada de ningún delito. No es familiar de Jensen Huang, aunque él reconoció en el Senado que tuvo una relación con ella. El fiscal general Todd Blanche dijo el domingo que no hay pruebas para acusar a Huang ni a nadie de Nvidia, y el sábado el director de la CIA dijo que su agencia vio riesgos de seguridad con ella y pasó el caso a la policía.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Nvidia no está acusada, pero cada paso de este caso mantiene el foco sobre su CEO justo antes de su audiencia del jueves 10."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un riesgo de titulares, no de ventas: esta semana pesan más el 10-Q de Nvidia y la Fed del miércoles."
-    ]
-   ],
-   "clave": "La sospecha sobre Alice Huang pasa a investigación formal: no toca a Nvidia directamente, pero alarga la polémica sobre Huang.",
-   "fuente": [
-    "HNGN (CBS News)",
-    "https://www.hngn.com/articles/274069/20261207/doj-probes-alice-huang-taiwan-joins-nvidia-chip-inquiry.htm"
-   ]
-  },
-  {
-   "dia": "2026-12-06",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "El fiscal general de EE. UU. dice que no tiene pruebas de delitos de Nvidia ni de Huang, y la acción sube un 5,5 % en el mercado gris",
-   "paso": "El fiscal general Todd Blanche dijo el domingo en ABC y en NBC que el Departamento de Justicia no tiene pruebas de que Nvidia o su CEO, Jensen Huang, hayan cometido un delito, y volvió a llamar a Nvidia «buen ciudadano corporativo». Aclaró que siguen abiertas varias investigaciones, pero sobre los intermediarios que habrían falsificado papeles para llevar servidores de Nvidia a China, y que Nvidia colabora en ellas. Tras sus palabras, Nvidia subía más de un 5,5 % en el mercado gris del domingo, después de caer un 7,8 % el viernes y otro 3,7 % fuera de hora. En el mismo programa, el congresista John Moolenaar dijo que el testimonio de Huang «no es creíble».",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Baja el miedo al peor escenario, una acusación penal contra la empresa o su CEO: por eso recupera parte de la caída del viernes."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Nvidia es la empresa con más peso del índice: en contratos que cotizan el fin de semana, el Nasdaq 100 pasó a estar un 0,64 % por encima del cierre del viernes."
-    ],
-    [
-     "MSFT · AMZN · GOOGL · META",
-     "neu",
-     "Son sus grandes clientes de chips: el alivio calma algo las dudas sobre la IA, pero el 10-Q del miércoles 9 sigue pendiente."
-    ]
-   ],
-   "clave": "Se aleja el riesgo penal, pero no los demás: el 10-Q del 9 de diciembre, la audiencia de Huang del 10 y la investigación del propio consejo siguen abiertos.",
-   "fuente": [
-    "StockAnalysis (ABC, Reuters)",
-    "https://stockanalysis.com/news/blanche-no-evidence-huang-nvidia-crimes/"
-   ]
-  },
-  {
-   "dia": "2026-12-06",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Trump pide a la Fed un recorte de tasas «gigante» a tres días de la reunión en la que se espera una subida",
-   "paso": "El domingo por la mañana, Trump escribió en su red social que las tasas de EE. UU. son «demasiado altas», que la culpa es de la Fed y que no hace falta un recorte pequeño, sino uno «gigante». También dijo que no hay inflación sino deflación y que la vivienda está «muerta» por culpa de la Fed. Los datos no lo respaldan: la inflación PCE de octubre fue del 3,8 %, la más alta en tres años. La Fed decide el miércoles 9 y, según CME FedWatch, el mercado da cerca de un 94,6 % a una subida de 0,25 %, hasta 4,00 %–4,25 %.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "El mercado no cambia su apuesta: el índice del dólar apenas se movía (+0,04 %, en 104,95) tras el mensaje, porque la subida del miércoles sigue casi segura."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Si el mercado empezara a dudar de la independencia de la Fed, el oro ganaría como refugio; por ahora pesa más la subida de tasas, que le pone techo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Un recorte ayudaría a la tecnología, pero no llegará el miércoles: lo que importa es si la Fed deja la puerta abierta a más subidas en 2027."
-    ]
-   ],
-   "clave": "Es presión política, no un cambio de plan: la Fed debería subir igual el miércoles, y la clave será cómo responde Warsh en su rueda de prensa.",
-   "fuente": [
-    "Bloomberg (vía Yahoo Finance)",
-    "https://finance.yahoo.com/economy/policy/articles/trump-demands-fed-giant-rate-161451463.html"
-   ]
-  },
-  {
-   "dia": "2026-12-06",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "La bolsa de EE. UU. ya abre casi 24 horas: los futuros del Nasdaq suben y Asia arranca en verde",
-   "paso": "Desde el domingo a las 9 p. m. de Nueva York, Nasdaq, NYSE Arca y otras tres bolsas de EE. UU. abren 23 horas al día, cinco días a la semana, con una nueva sesión nocturna de 9 p. m. a 4 a. m.; en ese horario no se aceptan órdenes a mercado, solo órdenes con precio límite. En la reapertura, los futuros del Nasdaq 100 llegaron a subir un 0,5 % y los del S&P 500 un 0,2 %, tras las palabras del fiscal general sobre Nvidia. En Asia, el Nikkei japonés abrió con una subida del 1,07 %, hasta 60.586,68 puntos.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "Se podrá comprar y vender de noche en la bolsa: la reacción a noticias como el 10-Q del miércoles 9 llegará antes, pero con menos volumen y saltos de precio más bruscos."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Los futuros apuntan a una apertura más tranquila tras la caída del 2,37 % del viernes."
-    ],
-    [
-     "AAPL · MSFT · GOOGL · AMZN · META · TSLA",
-     "neu",
-     "De noche el volumen se concentra en las acciones más negociadas (las 10 primeras sumaron el 43 % en agosto): con pocos compradores y vendedores, el precio puede saltar más."
-    ]
-   ],
-   "clave": "Hay más horas para operar, pero con menos liquidez: si operas de noche, usa siempre órdenes límite y espera movimientos más bruscos.",
-   "fuente": [
-    "Bloomberg (vía SWI swissinfo)",
-    "https://www.swissinfo.ch/eng/us-stock-futures-edge-higher%2c-bitcoin-fluctuates%3a-markets-wrap/92497430"
-   ]
-  },
-  {
-   "dia": "2026-12-06",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Un proyectil alcanza a un petrolero fondeado frente a Emiratos, fuera del estrecho de Ormuz",
-   "paso": "La agencia marítima británica UKMTO informó de que un petrolero fue alcanzado el domingo por un proyectil de origen desconocido mientras estaba fondeado a 13 millas náuticas al este de Khor Fakkan, en Emiratos Árabes Unidos. La tripulación está a salvo, no hubo vertido y nadie se ha atribuido el ataque. Es una zona de espera para barcos fuera del estrecho, cerca de Fujairah, el puerto por el que Emiratos exporta parte de su crudo sin pasar por Ormuz. El mismo día, el ejército de Irán dijo que otro petrolero se incendió tras chocar con una mina al este del estrecho.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "up",
-     "Cada ataque nuevo en la zona suma demanda de refugio: el oro empieza la semana cerca de 3.795 $."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Si el crudo sube con fuerza, la inflación de EE. UU. aguanta y la Fed tiene más motivos para subir tasas: apoyo para el dólar."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Esta semana pesan más Nvidia y la Fed, pero un petróleo más caro es un freno para la tecnología."
-    ]
-   ],
-   "clave": "Los ataques ya llegan a barcos fondeados fuera del estrecho: si siguen, el petróleo mantendrá un piso alto en la semana de la Fed.",
-   "fuente": [
-    "Assahifa (UKMTO)",
-    "https://en.assahifa.com/middle-east/tanker-hit-uae/"
-   ]
   }
  ],
  "mag": [
@@ -2609,6 +2585,11 @@
    "2026-12-15",
    "Inflación de productores (PPI) de noviembre",
    "8:30 a. m. de Nueva York: otra pista sobre la inflación tras el CPI."
+  ],
+  [
+   "2026-12-15",
+   "Michelle Bowman declara ante el Senado",
+   "La vicepresidenta de supervisión de la Fed comparece el mismo día del PPI."
   ],
   [
    "2026-12-15",
