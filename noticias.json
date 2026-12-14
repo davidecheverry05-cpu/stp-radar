@@ -1,64 +1,170 @@
 {
- "actualizado": "14 dic 2026, 9:43 a. m.",
+ "actualizado": "14 dic 2026, 12:43 p. m.",
  "cinta": [
   [
    "NASDAQ",
-   "+0,81 %",
-   "al abrir el lunes, tras perder un 2,5 % la semana pasada",
-   "u"
+   "−0,1 %",
+   "hacia el mediodía, tras llegar a subir un 1,3 % al abrir",
+   "d"
   ],
   [
    "S&P 500",
-   "+0,45 %",
-   "en la apertura del lunes",
-   "u"
+   "−0,3 %",
+   "hacia el mediodía, tras subir un 0,8 % al abrir",
+   "d"
   ],
   [
    "TSLA",
-   "+5,6 %",
-   "rebota al abrir tras caer hasta un 14 % la semana pasada",
+   "362,17 $",
+   "+3,7 % a mediodía: sigue el rebote",
    "u"
   ],
   [
-   "NVDA",
-   "+1,1 %",
-   "sube con los chips al abrir",
-   "u"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "4,88 %",
-   "baja desde el 5,01 % de hace una semana",
+   "META",
+   "−2,2 %",
+   "tras la caída de Instagram, Facebook y WhatsApp",
    "d"
   ],
   [
    "ORO",
-   "3.714 $",
-   "−0,78 % el lunes",
+   "3.674 $",
+   "−1,44 %: lo frena un dólar fuerte",
    "d"
   ],
   [
-   "WTI",
-   "77,93 $",
-   "+0,95 % tras caer un 5,75 % el viernes",
+   "USDJPY",
+   "161,97",
+   "sube desde 161,21 el viernes",
    "u"
   ],
   [
-   "VIX",
-   "22,81",
-   "−1,89 %: algo menos de miedo",
+   "EURUSD",
+   "1,0756",
+   "baja desde 1,0787 el viernes",
+   "d"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "4,87 %",
+   "baja 0,03 puntos en el día",
    "d"
   ]
  ],
  "noticias": [
   {
    "dia": "2026-12-14",
-   "cat": "USD",
+   "cat": "M7",
    "score": 7,
    "principal": true,
+   "titulo": "Senadores de los dos partidos piden quitarle a Nvidia los permisos para vender chips a China y el Sudeste Asiático",
+   "cifra": "10",
+   "cifraTxt": "medidas que los senadores exigen a Comercio contra el contrabando de chips de Nvidia",
+   "paso": "Un grupo de senadores de los dos partidos, liderado por Elizabeth Warren y con los republicanos Jim Banks y John Kennedy, enviará el lunes una carta al secretario de Comercio, Howard Lutnick, según un borrador que vio The Washington Post. Le piden frenar ya la exportación de los chips de IA de Nvidia, retirar sus permisos para vender a China y a países del Sudeste Asiático, tomar 10 medidas contra empresas sospechosas de contrabando y decidir si los directivos de Nvidia mintieron a los reguladores. Lutnick declara el jueves 17 ante el Comité Bancario del Senado. Según Newsquawk, los futuros de Wall Street recortaron su subida tras la noticia.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Si Comercio retira los permisos, Nvidia perdería ventas en China y en el Sudeste Asiático, que ya están bajo sospecha por el caso Megaspeed."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: más presión de Washington resta fuerza al rebote de la tecnología."
+    ]
+   ],
+   "clave": "El riesgo para NVDA ya no es solo la ley de defensa: el jueves 17, con Lutnick en el Senado, puede llegar la presión para cortar sus ventas en Asia.",
+   "fuente": [
+    "The Washington Post",
+    "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Se apaga el rebote de Wall Street: el Nasdaq pasa de subir un 1,3 % a estar en rojo a mediodía",
+   "paso": "El Nasdaq llegó a subir un 1,3 % y el S&P 500 un 0,8 % poco después de abrir, pero hacia el mediodía de Nueva York los tres grandes índices estaban algo abajo: el S&P 500 perdía un 0,3 %, el Nasdaq un 0,1 % y el Dow Jones unos 233 puntos. Ese mismo día, Alberto Musalem, presidente de la Fed de San Luis, dijo en televisión que ve «unas cuantas subidas más» de tasas hasta la primavera. Meta bajaba un 2,23 % y Microsoft un 0,97 % tras sus caídas de servicio, mientras Oracle subía un 3,6 % antes de sus resultados de esta tarde. Son datos de media sesión, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Si la Fed habla de más subidas, los inversores pagan menos por la tecnología y el rebote pierde fuerza."
+    ],
+    [
+     "META · MSFT",
+     "down",
+     "Las caídas de sus servicios pesan en la acción en un día en que el mercado no perdona."
+    ],
+    [
+     "TSLA",
+     "up",
+     "Sigue entre las que más suben de las grandes: cotizaba en 362,17 $ a mediodía, un 3,7 % por encima del cierre del viernes."
+    ]
+   ],
+   "clave": "Un buen arranque no garantiza un buen día: los resultados de Oracle tras el cierre dirán si vuelve la confianza en la IA.",
+   "fuente": [
+    "Trading Differently",
+    "https://tradingdifferently.com/markets-in-60-seconds-midday-2026-12-14/"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Instagram, Facebook y WhatsApp sufren una caída masiva en todo el mundo",
+   "paso": "Las principales aplicaciones de Meta fallaron desde alrededor de la medianoche del lunes, hora de Nueva York. Instagram acumuló más de 180.000 avisos de problemas en Downdetector y Facebook unos 40.000; también hubo quejas sobre WhatsApp y sobre Muse, su agente de IA. La propia página de estado de Meta marcaba fallos graves en su herramienta para anunciantes (Marketing API), mientras Ads Manager y WhatsApp Business ya aparecían como resueltos. Llega el mismo día que una caída de la nube Azure de Microsoft.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "Si los anunciantes no pueden gestionar sus campañas, Meta deja de cobrar publicidad durante el fallo; la acción caía un 2,23 % a media mañana."
+    ],
+    [
+     "MSFT",
+     "neu",
+     "Coincide con su propia caída de Azure: dos fallos grandes el mismo día aumentan las dudas sobre la fiabilidad de los servicios en la nube."
+    ]
+   ],
+   "clave": "Una caída de horas no cambia las cuentas del trimestre, pero sí la confianza de los anunciantes: vigila si Meta explica la causa.",
+   "fuente": [
+    "Investing.com",
+    "https://investing.com/news/stock-market-news/metas-instagram-facebook-and-whatsapp-hit-by-widespread-outage-5084505"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El dólar roza los 162 yenes, el euro baja a 1,0756 $ y el oro cae un 1,4 %",
+   "paso": "El dólar ganaba terreno el lunes a la espera de las subidas de tasas del BCE, el Banco de Inglaterra y el Banco de Japón esta semana. Según AFP, hacia las 11:15 GMT el dólar estaba en 161,97 yenes (161,21 el viernes), el euro en 1,0756 $ (1,0787) y la libra en 1,2886 $ (1,2917). El índice del dólar se mantenía cerca de 105,50, junto a su máximo en 21 meses, tras siete semanas seguidas de subida. El oro perdía un 1,44 %, hasta 3.674 $, y el bono a 10 años bajaba al 4,87 %.",
+   "impacto": [
+    [
+     "USDJPY",
+     "up",
+     "La Fed sigue pagando mucho más que Japón, pero cerca de 162 crece el riesgo de que Japón compre yenes por sorpresa antes de su reunión del viernes."
+    ],
+    [
+     "EURUSD · GBPUSD",
+     "down",
+     "El dinero prefiere el dólar aunque el BCE y el Banco de Inglaterra también suban tasas el jueves."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el dólar fuerte y la Fed hablando de más subidas, pierde atractivo."
+    ]
+   ],
+   "clave": "El dólar sigue mandando antes de tres bancos centrales: con el USDJPY cerca de 162, comprar dólares contra el yen aquí tiene mucho riesgo de un giro brusco.",
+   "fuente": [
+    "EconomyLens (AFP)",
+    "https://www.economylens.com/stocks-start-week-firmer-on-tech-boost/"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "USD",
+   "score": 7,
    "titulo": "La Casa Blanca admite que no hay ninguna investigación penal contra Lisa Cook, horas antes de la audiencia para destituirla",
-   "cifra": "0",
-   "cifraTxt": "investigaciones penales activas del Departamento de Justicia contra Cook, según la carta de Hassett",
    "paso": "En una carta del 11 de diciembre a los abogados de Lisa Cook, conocida el domingo por la noche, Kevin Hassett, uno de los tres miembros del comité que decide si hay motivo para despedirla de la Fed, escribió que el Departamento de Justicia no tiene ninguna investigación penal activa contra ella y que su personal no irá a la audiencia. La audiencia empezaba el lunes a las 8 a. m. de Nueva York en la Casa Blanca y Cook no tenía previsto asistir. Hassett se negó a apartarse del comité. Su abogado, Abbe Lowell, dijo que si no hay motivo ni para acusarla, tampoco puede haberlo para destituirla.",
    "impacto": [
     [
@@ -2626,11 +2732,6 @@
  "agenda": [
   [
    "2026-12-14",
-   "Audiencia en la Casa Blanca sobre Lisa Cook",
-   "El comité decide si hay motivo para destituirla de la Fed; ella dice que no asistirá."
-  ],
-  [
-   "2026-12-14",
    "Cumbre del G20 en Miami (14 y 15)",
    "Se espera la reunión Trump–Xi: clave para la tregua comercial con China."
   ],
@@ -2638,6 +2739,11 @@
    "2026-12-14",
    "Firma del acuerdo comercial EE. UU.–Vietnam",
    "Trump y To Lam lo firman en el G20: falta conocer el arancel final para Vietnam."
+  ],
+  [
+   "2026-12-14",
+   "Resultados de Oracle",
+   "Tras el cierre: prueba clave para el ánimo con la IA y los centros de datos."
   ],
   [
    "2026-12-15",
@@ -2673,6 +2779,11 @@
    "2026-12-17",
    "Decisión del Banco de Inglaterra",
    "Se espera una subida de tasas: puede mover el GBPUSD."
+  ],
+  [
+   "2026-12-17",
+   "Resultados de Micron",
+   "Tras el cierre: termómetro de la demanda de chips de memoria para IA."
   ],
   [
    "2026-12-18",
