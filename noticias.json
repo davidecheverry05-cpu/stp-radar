@@ -1,64 +1,122 @@
 {
- "actualizado": "15 dic 2026, 6:45 a. m.",
+ "actualizado": "15 dic 2026, 9:45 a. m.",
  "cinta": [
+  [
+   "PPI NOV.",
+   "5,7 %",
+   "anual; baja desde el 6,3 %",
+   "d"
+  ],
+  [
+   "PPI DE FONDO",
+   "+0,4 %",
+   "en el mes; se esperaba 0,2 %",
+   "u"
+  ],
+  [
+   "ORO",
+   "3.701 $",
+   "+1 % tras el PPI",
+   "u"
+  ],
+  [
+   "FED ENERO",
+   "85 %",
+   "probabilidad de otra subida",
+   "u"
+  ],
   [
    "DXY",
    "106",
-   "lo supera por primera vez desde marzo de 2025",
+   "máximo desde marzo de 2025",
    "u"
   ],
   [
    "USDJPY",
-   "161,9",
+   "161,85",
    "cerca de su máximo en cuatro meses",
    "u"
   ],
   [
    "EURUSD",
-   "1,0728",
-   "el euro no levanta cabeza",
+   "1,074",
+   "el euro sigue débil",
    "d"
   ],
   [
-   "ORO",
-   "3.695,50 $",
-   "+0,8 % pese al dólar fuerte",
+   "TSLA",
+   "+2,5 %",
+   "la UE aprueba su conducción asistida",
    "u"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "4,859 %",
-   "plano; el de 2 años baja por quinta sesión",
-   "n"
-  ],
-  [
-   "FUT. S&P 500",
-   "+0,8 %",
-   "rebote tras caer más de un 1 % el lunes",
-   "u"
-  ],
-  [
-   "KOSPI",
-   "−2,4 %",
-   "Asia cae a su mínimo en tres semanas",
-   "d"
-  ],
-  [
-   "BITCOIN",
-   "44.292 $",
-   "−4,5 %",
-   "d"
   ]
  ],
  "noticias": [
   {
    "dia": "2026-12-15",
-   "cat": "M7",
+   "cat": "USD",
    "score": 8,
    "principal": true,
+   "titulo": "La inflación de los productores baja al 5,7 %, pero la de fondo sube el doble de lo esperado",
+   "cifra": "+0,4 %",
+   "cifraTxt": "subió en noviembre la inflación de fondo de los productores, el doble del 0,2 % esperado",
+   "paso": "Los precios que cobran los productores de EE. UU. (PPI) bajaron un 0,1 % en noviembre, sobre todo porque la gasolina cayó un 15,6 %, y la subida anual se moderó al 5,7 %, desde el 6,3 % de octubre y por debajo del 6 % esperado. Pero la parte de fondo, sin comida ni energía, subió un 0,4 % en el mes, el doble del 0,2 % previsto, y los servicios subieron un 0,5 %. Tras el dato, el oro mantenía una subida del 1 %, en 3.701 $, y el mercado da cerca de un 85 % a otra subida de la Fed en enero.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "La inflación de fondo no cede: da a la Fed motivos para volver a subir en enero, y tener dólares sigue pagando más."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Es la otra cara del dólar fuerte, a dos días de la subida de tasas del BCE."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Sube un 1 % como refugio, pero más subidas de tasas le ponen techo, porque el oro no paga intereses."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Una inflación de fondo más alta aleja cualquier alivio en las tasas, y la tecnología es lo que más lo nota."
+    ]
+   ],
+   "clave": "No te fijes solo en la bajada de la gasolina: la inflación de fondo sigue subiendo, y eso sostiene al dólar y la subida de la Fed de enero.",
+   "fuente": [
+    "Quartz",
+    "https://qz.com/wholesale-prices-november-core-inflation-ppi-121526"
+   ]
+  },
+  {
+   "dia": "2026-12-15",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "La UE aprueba la conducción asistida de Tesla para toda Europa",
+   "paso": "Los países de la UE aprobaron el martes, por mayoría cualificada en su comité técnico de vehículos (TCMV), que el permiso que dio Países Bajos al sistema de Tesla valga en toda la Unión. En Europa se llamará «Tesla Assisted Driving» (antes FSD Supervisado), y Tesla aceptó condiciones: solo podrá pasar un 10 % por encima del límite de velocidad detectado y la vigilancia del conductor será más estricta. Funciona en coches con el hardware HW4 o más nuevo y se activará cuando la Comisión publique la aprobación, todavía sin fecha. Hasta ahora solo 12 países lo permitían. La acción subía cerca de un 2,5 % tras la noticia.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Le abre mercados grandes como Alemania, Francia o España para vender su software por suscripción, que en EE. UU. cuesta 99 $ al mes."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "Se despeja la cita más esperada para TSLA: ahora falta saber cuándo lo publica la Comisión y cuántos conductores europeos pagan por el sistema.",
+   "fuente": [
+    "Electrek",
+    "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+   ]
+  },
+  {
+   "dia": "2026-12-15",
+   "cat": "M7",
+   "score": 8,
    "titulo": "Nvidia frena la venta a China de cuatro chips de IA que sí cumplían las reglas de EE. UU.",
-   "cifra": "11.050 M$",
-   "cifraTxt": "ingresó Nvidia de China y Hong Kong en su último trimestre; no se sabe qué parte viene de estos chips",
    "paso": "Según Reuters, que cita a dos personas al tanto, Nvidia avisó a sus clientes chinos de que suspende los envíos de cuatro chips permitidos por las reglas de exportación de EE. UU., entre ellos el L20, el RTX Pro 5000 y el RTX Pro 6000D, y canceló las pequeñas entregas de diciembre del nuevo RTX Pro 5500. ByteDance, Alibaba y Tencent habían pedido más de 3 millones de RTX Pro 5500, por más de 35.000 millones de dólares a precio de lista. No se sabe el motivo ni cuánto durará la pausa, y Nvidia no ha comentado. En su último trimestre ingresó 11.050 millones de dólares de clientes de China y Hong Kong.",
    "impacto": [
     [
@@ -2737,18 +2795,8 @@
   ],
   [
    "2026-12-15",
-   "Inflación de productores (PPI) de noviembre",
-   "8:30 a. m. de Nueva York: otra pista sobre la inflación tras el CPI."
-  ],
-  [
-   "2026-12-15",
    "Michelle Bowman declara ante el Senado",
    "La vicepresidenta de supervisión de la Fed comparece el mismo día del PPI."
-  ],
-  [
-   "2026-12-15",
-   "Voto de la UE sobre la conducción asistida de Tesla",
-   "El comité técnico decide si aprueba el sistema en toda la UE: puede mover a TSLA."
   ],
   [
    "2026-12-16",
