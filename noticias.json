@@ -1,64 +1,175 @@
 {
- "actualizado": "14 dic 2026, 6:45 p. m.",
+ "actualizado": "15 dic 2026, 6:45 a. m.",
  "cinta": [
   [
-   "S&P 500",
-   "6.984,58",
-   "−1,15 %: cierra por debajo de 7.000 puntos",
-   "d"
-  ],
-  [
-   "NASDAQ",
-   "23.308,75",
-   "−1,18 % tras llegar a subir un 1,4 %",
-   "d"
-  ],
-  [
-   "DOW JONES",
-   "48.499,55",
-   "−1,01 %",
-   "d"
-  ],
-  [
-   "VIX",
-   "24,50",
-   "+5,38 %: sube el miedo",
+   "DXY",
+   "106",
+   "lo supera por primera vez desde marzo de 2025",
    "u"
   ],
   [
-   "ORO",
-   "3.682,50 $",
-   "−1,63 %: lo frena un dólar fuerte",
+   "USDJPY",
+   "161,9",
+   "cerca de su máximo en cuatro meses",
+   "u"
+  ],
+  [
+   "EURUSD",
+   "1,0728",
+   "el euro no levanta cabeza",
    "d"
+  ],
+  [
+   "ORO",
+   "3.695,50 $",
+   "+0,8 % pese al dólar fuerte",
+   "u"
   ],
   [
    "BONO 10 AÑOS",
    "4,859 %",
-   "algo por debajo del 4,90 % del viernes",
+   "plano; el de 2 años baja por quinta sesión",
+   "n"
+  ],
+  [
+   "FUT. S&P 500",
+   "+0,8 %",
+   "rebote tras caer más de un 1 % el lunes",
+   "u"
+  ],
+  [
+   "KOSPI",
+   "−2,4 %",
+   "Asia cae a su mínimo en tres semanas",
    "d"
   ],
   [
    "BITCOIN",
-   "46.406 $",
-   "−3,06 %",
+   "44.292 $",
+   "−4,5 %",
    "d"
-  ],
-  [
-   "ORCL",
-   "+3 % a +6 %",
-   "fuera de hora, tras ganar más de lo esperado",
-   "u"
   ]
  ],
  "noticias": [
   {
-   "dia": "2026-12-14",
+   "dia": "2026-12-15",
    "cat": "M7",
    "score": 8,
    "principal": true,
+   "titulo": "Nvidia frena la venta a China de cuatro chips de IA que sí cumplían las reglas de EE. UU.",
+   "cifra": "11.050 M$",
+   "cifraTxt": "ingresó Nvidia de China y Hong Kong en su último trimestre; no se sabe qué parte viene de estos chips",
+   "paso": "Según Reuters, que cita a dos personas al tanto, Nvidia avisó a sus clientes chinos de que suspende los envíos de cuatro chips permitidos por las reglas de exportación de EE. UU., entre ellos el L20, el RTX Pro 5000 y el RTX Pro 6000D, y canceló las pequeñas entregas de diciembre del nuevo RTX Pro 5500. ByteDance, Alibaba y Tencent habían pedido más de 3 millones de RTX Pro 5500, por más de 35.000 millones de dólares a precio de lista. No se sabe el motivo ni cuánto durará la pausa, y Nvidia no ha comentado. En su último trimestre ingresó 11.050 millones de dólares de clientes de China y Hong Kong.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Renuncia por ahora a pedidos enormes en China; a cambio, puede rebajar la presión del Congreso antes de que Lutnick declare el jueves 17."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Los futuros de EE. UU. subían pese a la noticia, pero en Asia los chips cayeron con fuerza: SK Hynix perdía un 3,5 %."
+    ]
+   ],
+   "clave": "Nvidia elige protegerse en Washington antes que vender en China: es menos negocio futuro, y la acción seguirá pendiente de Lutnick el jueves 17.",
+   "fuente": [
+    "Reuters (vía AOL)",
+    "https://www.aol.com/articles/exclusive-nvidia-halts-china-shipments-050918000.html"
+   ]
+  },
+  {
+   "dia": "2026-12-15",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Nvidia da a Amazon hasta 364 días para pagar sus chips de IA, y a Meta 90 días",
+   "paso": "Según el Financial Times, Nvidia firmó este año un contrato que da a Amazon 364 días para pagar decenas de miles de millones de dólares en sus chips más avanzados, y otro que da a Meta 90 días; lo normal es pagar poco después de la entrega. Así, Nvidia puede contar esas ventas como ingresos de 2026 aunque el dinero llegue más tarde. Lo que sus clientes le deben pasó de 38.500 millones de dólares en enero a 81.000 millones en octubre. Ninguna de las tres empresas lo ha confirmado.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Vende mucho, pero cobra más tarde: el mercado puede pensar que parte de su crecimiento lo financia la propia Nvidia."
+    ],
+    [
+     "AMZN · META",
+     "up",
+     "Tener hasta casi un año para pagar les deja más dinero libre para seguir construyendo centros de datos."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Suma a la gran duda del mercado sobre quién paga la IA, en una semana en que los chips ya sufren."
+    ]
+   ],
+   "clave": "La demanda de IA sigue, pero cada vez se paga más tarde: vigila cuánto dinero le deben a Nvidia en su próximo informe.",
+   "fuente": [
+    "i10X (Financial Times, 10-Q de Nvidia)",
+    "https://i10x.ai/news/nvidia-amazon-364-days-to-pay-receivables-doubled-81-billion-dso-64"
+   ]
+  },
+  {
+   "dia": "2026-12-15",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El dólar supera los 106 puntos por primera vez desde marzo de 2025 y Asia cae a su mínimo en tres semanas",
+   "paso": "El índice del dólar pasó de 106 durante la madrugada del martes por primera vez desde marzo de 2025, tras cerrar el lunes en su nivel más alto desde abril de 2025. Las bolsas de Asia cayeron a su mínimo en tres semanas, porque los resultados de Oracle no calmaron las dudas sobre la IA, mientras los futuros del S&P 500 subían un 0,8 % y los del Nasdaq 100 un 0,7 %. El oro ganaba un 0,8 %, hasta 3.695,50 $, el Brent superaba los 85 $ y el bitcoin caía cerca de un 4,5 %, hasta unos 44.292 $. A las 8:30 a. m. de Nueva York sale el PPI de noviembre.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Con dudas sobre la IA y una Fed que quiere seguir subiendo, el dinero busca refugio en el dólar."
+    ],
+    [
+     "EURUSD · GBPUSD",
+     "down",
+     "Son la otra cara del dólar fuerte, aunque el BCE y el Banco de Inglaterra subirán tasas el jueves."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Sube pese al dólar fuerte: cuando cae el ánimo en las bolsas, parte del dinero busca también el oro como refugio."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Los futuros rebotan tras caer más de un 1 % el lunes, pero Asia muestra que el miedo con la IA sigue ahí."
+    ]
+   ],
+   "clave": "El dólar está en máximos de casi dos años: si el PPI de hoy sale más alto de lo esperado, puede tener todavía más fuerza.",
+   "fuente": [
+    "FXBrokerTrust (Bloomberg)",
+    "https://www.fxbrokertrust.com/insights/oracle-earnings-lift-us-futures-as-bitcoin-falls-below-45000"
+   ]
+  },
+  {
+   "dia": "2026-12-15",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Apple Intelligence llega por fin a China, con el modelo Qwen de Alibaba",
+   "paso": "Apple lanzó en China continental sus primeras funciones de Apple Intelligence con iOS 27.3, iPadOS 27.3 y macOS Golden Gate 27.3. Gracias a un acuerdo con Alibaba, su modelo Qwen funciona dentro de Siri, las herramientas de escritura y la inteligencia visual. Llegan, entre otras, la traducción en directo, los resúmenes de correo y notificaciones y Genmoji, pero no Siri AI ni las novedades presentadas en la WWDC 2026. Funciona en el iPhone 15 Pro, el iPhone 16 y modelos posteriores.",
+   "impacto": [
+    [
+     "AAPL",
+     "up",
+     "En China sus iPhone competían sin IA propia frente a marcas locales: ahora tienen un argumento más para vender."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "Apple cierra un hueco en China, aunque con una versión recortada: el efecto en las ventas de iPhone se verá en los próximos trimestres.",
+   "fuente": [
+    "GEroundtable",
+    "https://geroundtable.com/apple-intelligence-china-ios-27-3-qwen-launch"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 8,
    "titulo": "Wall Street borra su subida y cierra con fuertes caídas: el S&P 500 baja de 7.000 puntos",
-   "cifra": "6.984",
-   "cifraTxt": "puntos: el S&P 500 cierra por debajo de los 7.037 que marcaban la corrección",
    "paso": "El lunes, el S&P 500 cerró con una caída del 1,15 %, en 6.984,58 puntos; el Nasdaq perdió un 1,18 %, hasta 23.308,75, y el Dow Jones un 1,01 %, hasta 48.499,55, después de que el Nasdaq llegara a subir un 1,4 % por la mañana. Pesaron la tecnología y los bancos (JPMorgan cayó casi un 3 %), con un mercado que da un 85 % a otra subida de la Fed en enero. El oro bajó un 1,63 %, hasta 3.682,50 $; el bitcoin un 3,06 %, y el bono a 10 años cerró en el 4,859 %.",
    "impacto": [
     [
@@ -2512,30 +2623,6 @@
    ]
   },
   {
-   "dia": "2026-12-07",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Un senador acusa a Nvidia de un posible «pago por favores» con su donación de 25 millones al salón de baile de Trump",
-   "paso": "El senador demócrata Richard Blumenthal envió el lunes una carta a Jensen Huang. Según los registros que cita, Nvidia prometió 5 millones de dólares para el salón de baile de la Casa Blanca el 7 de octubre de 2025 y añadió otros 20 millones hacia el 1 de noviembre; cinco semanas después, Trump anunció que Nvidia podría vender sus chips H200 a China a cambio de dar al Tesoro un 25 % de esas ventas. Blumenthal pide saber quién pidió el dinero y si hubo trato de favor, con plazo hasta el 4 de enero, y avisa de posibles citaciones cuando presida un subcomité de investigación del Senado en enero. También pide documentos a Apple, Meta, Google, Amazon y Microsoft, que también donaron. Nvidia no respondió.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Abre otro frente en el Congreso, ahora sobre sus ventas a China, justo en la semana del 10-Q y de la nueva audiencia de Huang."
-    ],
-    [
-     "AAPL · MSFT · GOOGL · AMZN · META",
-     "neu",
-     "También donaron al salón de baile: por ahora solo se les piden documentos, pero el tema puede traer titulares en 2027."
-    ]
-   ],
-   "clave": "Es presión política, no una acusación formal: suma ruido a NVDA en una semana ya cargada, pero lo que más moverá la acción es el 10-Q del miércoles 9.",
-   "fuente": [
-    "The Straits Times (Reuters)",
-    "https://www.straitstimes.com/world/united-states/us-senator-blasts-nvidia-donation-for-trump-ballroom-as-pay-to-play-scheme"
-   ]
-  },
-  {
    "dia": "2026-12-08",
    "cat": "M7",
    "score": 6,
@@ -2596,204 +2683,6 @@
    "fuente": [
     "The Star (Reuters)",
     "https://www.thestar.com.my/business/business-news/2026/12/08/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall"
-   ]
-  },
-  {
-   "dia": "2026-12-07",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Wall Street cierra el lunes en rojo: el Nasdaq pierde un 1,49 %, Tesla un 10,4 % y Nvidia un 5,7 %",
-   "paso": "Al cierre del lunes, el Nasdaq bajó un 1,49 %, hasta 23.826,04 puntos; el S&P 500 un 1,02 %, hasta 7.222,54, y el Dow Jones un 0,67 %, hasta 50.420,61. Tesla terminó con una caída del 10,4 %, en 368,12 $, tras romper sus negociaciones de fusión con SpaceX, y Nvidia perdió un 5,7 %, hasta 130,87 $: otra vez fue la peor acción del Dow. El Nasdaq 100 cayó un 1,64 % y en lo que va de diciembre ya pierde un 2,26 %.",
-   "impacto": [
-    [
-     "TSLA",
-     "down",
-     "Sin la prima de la fusión, la acción devuelve en un solo día buena parte de lo que había subido por esa apuesta."
-    ],
-    [
-     "NVDA",
-     "down",
-     "Dos sesiones seguidas de fuertes caídas: el mercado no volverá a confiar hasta ver el 10-Q, que vence el miércoles 9."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Tesla y Nvidia pesan mucho en el índice: su caída arrastra a toda la tecnología justo antes de la Fed."
-    ]
-   ],
-   "clave": "La caída tiene dos nombres, pero arrastra al índice: el miércoles 9 llegan a la vez el 10-Q de Nvidia y la decisión de la Fed.",
-   "fuente": [
-    "Kiplinger",
-    "https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today"
-   ]
-  },
-  {
-   "dia": "2026-12-07",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El dólar y los bonos bajan a dos días de la Fed, mientras Alemania da otra señal de frenazo",
-   "paso": "El índice del dólar (DXY) bajaba un 0,18 % el lunes por la mañana, según datos de Barchart, porque los bonos del Tesoro pagaban algo menos; el euro subía un 0,30 % y el yen un 0,23 % frente al dólar. En Europa, los pedidos de las fábricas alemanas cayeron un 3,1 % en octubre, cuando se esperaba una subida del 1,0 %, y la confianza de los inversores (índice Sentix) bajó a 0,7, su nivel más bajo en cinco meses. Aun así, el mercado da un 99 % a una subida de 0,25 % del BCE el 17 de diciembre y un 96 % a otra del Banco de Japón el 18.",
-   "impacto": [
-    [
-     "DXY",
-     "down",
-     "Bonos que pagan un poco menos le quitan algo de atractivo al dólar, aunque la subida de la Fed del miércoles sigue casi segura."
-    ],
-    [
-     "EURUSD",
-     "up",
-     "El euro sube por la debilidad del dólar, no por Europa: los malos datos alemanes le ponen techo."
-    ],
-    [
-     "USDJPY",
-     "down",
-     "Con el Banco de Japón casi seguro de subir tasas el 18 de diciembre, tener yenes paga algo más y el yen recupera terreno."
-    ]
-   ],
-   "clave": "La Fed, el BCE y el Banco de Japón suben tasas este mes: el dólar pierde algo de ventaja, y lo que diga la Fed el miércoles sobre 2027 marcará el rumbo.",
-   "fuente": [
-    "Wisevoter (Barchart)",
-    "https://wisevoter.com/world/2026/12/07/dollar-index-falls-treasury-yields"
-   ]
-  },
-  {
-   "dia": "2026-12-07",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Sale a la luz un acuerdo oculto de Nvidia con Pekín y un accionista demanda al consejo por devolverle el cargo a Huang",
-   "paso": "Según una investigación de CBS News publicada el lunes, en 2020 China aprobó la compra de la israelí Mellanox por Nvidia (6.900 millones de dólares) con siete condiciones, dos de ellas secretas. El abogado jefe de Nvidia, Tim Teter, reconoció ante la Cámara que una era el compromiso de no traer a EE. UU. tecnología clave de Mellanox. Documentos chinos muestran que empresas ligadas al Estado montaron grupos de chips H800 conectados con equipos de Mellanox, uno de unos 1.000 chips en mayo de 2024; Nvidia dice que siempre cumplió las reglas de exportación. Además, el accionista Rob Jennis demandó al consejo en un tribunal de Delaware por devolver el cargo a Huang antes de terminar la investigación interna. El lunes por la tarde Nvidia caía un 6,46 %, hasta 129,84 $, cerca de un 46 % por debajo de su máximo de octubre.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Un acuerdo con China que no se contó entero a los inversores suma otra duda sobre lo que revela la empresa, justo antes de entregar el 10-Q el miércoles 9."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia es la empresa con más peso del índice: cada nuevo frente legal suyo pesa sobre todo el índice en la semana de la Fed."
-    ]
-   ],
-   "clave": "Los frentes de Nvidia ya no son solo Huang y sus cuentas: también qué prometió a China. Hasta el 10-Q del miércoles 9, la acción seguirá muy volátil.",
-   "fuente": [
-    "CBS News",
-    "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
-   ]
-  },
-  {
-   "dia": "2026-12-07",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Nvidia cae otro 8 % y Tesla un 11 %: el Nasdaq pierde un 1,5 % a dos días de la Fed",
-   "paso": "La bolsa de EE. UU. abrió el lunes en rojo por culpa de la tecnología. Nvidia caía un 8,22 % al inicio, después de perder un 7,8 % el viernes, por el retraso de su informe trimestral (10-Q) y los fallos en sus controles contables; además, Citi, UBS y Baird bajaron su precio objetivo, y Baird lo dejó en 154 $ desde 200 $. Tesla se hundía un 11 % tras romper sus negociaciones con SpaceX. Según CNBC, a media sesión el Nasdaq perdía un 1,5 %, el S&P 500 un 1 % y el Dow Jones un 0,5 %. Alphabet, en cambio, subía cerca de un 1,2 % a mediodía.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Dos caídas fuertes seguidas y bancos que bajan su precio objetivo: hasta que entregue el 10-Q el miércoles 9, cada noticia la moverá con fuerza."
-    ],
-    [
-     "TSLA",
-     "down",
-     "Sin la prima de la fusión, la acción vuelve a valorarse solo por su propio negocio de coches, software y robots."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia y Tesla pesan mucho en el índice: el dinero sale de la IA justo antes de la decisión de la Fed."
-    ],
-    [
-     "GOOGL",
-     "up",
-     "Aguanta en verde: la venta se concentra en chips y en Tesla, no en toda la tecnología."
-    ]
-   ],
-   "clave": "La caída tiene nombres propios, Nvidia y Tesla: el 10-Q y la Fed, los dos el miércoles 9, decidirán si el Nasdaq sigue bajando.",
-   "fuente": [
-    "Invezz",
-    "https://invezz.com/news/2026/12/07/nasdaq-falls-1-5-as-tesla-and-nvidia-extend-losses-ahead-of-fed-decision/"
-   ]
-  },
-  {
-   "dia": "2026-12-07",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Los hogares de EE. UU. esperan menos inflación: la previsión a un año baja al 3,5 %",
-   "paso": "Según la encuesta mensual de la Reserva Federal de Nueva York, publicada el lunes, la inflación que los hogares esperan para dentro de un año bajó en noviembre al 3,5 %, desde el 3,9 % de octubre. A tres años bajó al 3,2 % y a cinco años se quedó en el 3,0 %. Esperan subidas menores en la gasolina (2,6 %) y la comida (4,9 %). En cambio, la probabilidad que ven de perder su empleo en el próximo año subió al 15,4 %, la más alta desde marzo de 2025.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Menos inflación esperada quita motivos a la Fed para seguir subiendo en 2027, pero no cambia la subida casi segura del miércoles 9."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Si el mercado empieza a ver menos subidas de tasas, el oro gana algo de aire; el lunes seguía plano, cerca de 3.788 $."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Menos miedo a la inflación ayuda a la tecnología, pero hoy pesan mucho más Nvidia y Tesla."
-    ]
-   ],
-   "clave": "Va en la misma línea que la encuesta de Michigan del viernes: la inflación esperada baja, y el CPI del jueves 10 dirá si los precios reales acompañan.",
-   "fuente": [
-    "MLQ.ai (Fed de Nueva York)",
-    "https://mlq.ai/news/ny-fed-survey-year-ahead-inflation-expectations-fall-to-35-in-november/"
-   ]
-  },
-  {
-   "dia": "2026-12-07",
-   "cat": "M7",
-   "score": 9,
-   "titulo": "Tesla y SpaceX rompen sus negociaciones de fusión y la acción de Tesla cae cerca de un 10 % antes de abrir",
-   "paso": "Tesla informó el lunes a la SEC de que ella y SpaceX dieron por terminadas las negociaciones para fusionarse, porque no lograron ponerse de acuerdo en las condiciones, entre ellas cuánto valdría cada empresa en la unión. Con SpaceX valorada en unos 1,81 billones de dólares y Tesla en unos 1,58 billones, habría sido la mayor fusión de la historia. Según informes previos, los accionistas de Tesla iban a pedir una prima de al menos un 20 %. Tras el anuncio, Tesla caía cerca de un 10 % antes de abrir y SpaceX subía alrededor de un 3 %.",
-   "impacto": [
-    [
-     "TSLA",
-     "down",
-     "Desaparece la prima que el mercado había puesto por la fusión: la acción había subido en las últimas semanas justo por esa apuesta."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Tesla es una de las empresas grandes del índice: su caída se suma a la presión sobre la tecnología en la semana de la Fed."
-    ]
-   ],
-   "clave": "Sin fusión, TSLA vuelve a depender de su propio negocio (coches, conducción asistida en China y la UE): unos analistas citados por CNBC creen que el acuerdo podría volver más adelante, pero por ahora está muerto.",
-   "fuente": [
-    "NDTV Profit (Reuters, NBC News)",
-    "https://www.ndtvprofit.com/business/musks-mega-merger-is-off-tesla-walks-away-from-spacex-deal-shares-crash-9-12429577"
-   ]
-  },
-  {
-   "dia": "2026-12-07",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Taiwán investiga con EE. UU. el envío de servidores de IA a China y su bolsa se hunde un 5,1 %",
-   "paso": "El Ministerio de Economía de Taiwán dijo el domingo por la noche que colabora con las autoridades de EE. UU. para investigar posibles envíos ilegales de servidores de IA avanzados a China a través de otros países. Varios casos ya están en manos de la justicia, aunque no dio nombres, y estudia ampliar sus controles de exportación. Nvidia ya había dicho el viernes que revisa algunos envíos de productos controlados en Taiwán. El lunes, la bolsa de Taiwán cerró con una caída del 5,1 %, según Reuters. En la primera sesión nocturna de la bolsa de EE. UU., Nvidia cotizaba cerca de 136,20 $, por debajo de su cierre del viernes (138,81 $), y los futuros del Nasdaq pasaron de subir a caer un 0,7 %.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Si sus envíos desde Taiwán quedan bajo la lupa, algunas ventas pueden retrasarse; un analista taiwanés dijo que nadie sabe aún cuánto afectará."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "La subida del domingo por las palabras del fiscal general se borró: el miedo vuelve a los chips dos días antes de la Fed."
-    ],
-    [
-     "MSFT · AMZN · GOOGL · META",
-     "neu",
-     "Compran servidores de IA a los ensambladores de Taiwán, pero según ese analista el impacto en Foxconn y Quanta, que les venden directo, sería pequeño."
-    ]
-   ],
-   "clave": "El alivio del domingo duró poco: con Taiwán investigando y el 10-Q pendiente hasta el miércoles 9, NVDA seguirá muy volátil.",
-   "fuente": [
-    "Investing.com (Reuters)",
-    "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
    ]
   }
  ],
