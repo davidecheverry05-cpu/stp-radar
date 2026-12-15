@@ -1,23 +1,17 @@
 {
- "actualizado": "15 dic 2026, 9:45 a. m.",
+ "actualizado": "15 dic 2026, 12:50 p. m.",
  "cinta": [
-  [
-   "PPI NOV.",
-   "5,7 %",
-   "anual; baja desde el 6,3 %",
-   "d"
-  ],
   [
    "PPI DE FONDO",
    "+0,4 %",
-   "en el mes; se esperaba 0,2 %",
+   "en noviembre; se esperaba 0,2 %",
    "u"
   ],
   [
-   "ORO",
-   "3.701 $",
-   "+1 % tras el PPI",
-   "u"
+   "DOW",
+   "−1,24 %",
+   "a mediodía del martes",
+   "d"
   ],
   [
    "FED ENERO",
@@ -33,24 +27,107 @@
   ],
   [
    "USDJPY",
-   "161,85",
-   "cerca de su máximo en cuatro meses",
+   "162,01",
+   "el yen cae un 0,1 %",
    "u"
   ],
   [
    "EURUSD",
-   "1,074",
+   "1,0750",
    "el euro sigue débil",
    "d"
   ],
   [
+   "BRENT",
+   "81,54 $",
+   "−2,11 % el martes",
+   "d"
+  ],
+  [
    "TSLA",
-   "+2,5 %",
+   "Sube",
    "la UE aprueba su conducción asistida",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-15",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street pierde fuerza a mediodía: el Dow cae un 1,24 % y el petróleo baja más de un 2 %",
+   "paso": "La bolsa abrió en verde por los resultados de Oracle, pero hacia el mediodía de Nueva York del martes el Dow Jones (DIA) perdía un 1,24 % y el S&P 500 (SPY) un 0,6 %, mientras el Nasdaq 100 (QQQ) aún ganaba un 0,2 %. Pesa la inflación de fondo de los productores, que subió un 0,4 % en noviembre, el doble de lo esperado. Tesla subía tras el visto bueno de la UE a su conducción asistida. El Brent caía un 2,11 %, hasta 81,54 $, y el WTI un 2,13 %, hasta 75,87 $. Son datos de media sesión, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "neu",
+     "La tecnología aguanta mejor que el resto gracias a Oracle, pero con la Fed lista para subir en enero el rebote es frágil."
+    ],
+    [
+     "TSLA",
+     "up",
+     "Es de las que suben en un día flojo: el permiso de la UE le abre el mercado europeo para su software."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Un petróleo más barato ayuda a bajar la inflación, pero la de fondo sigue alta y eso mantiene el apoyo al dólar."
+    ]
+   ],
+   "clave": "La subida de la mañana no se sostuvo en el Dow: mañana llegan las ventas minoristas y pueden decidir el rumbo de la semana.",
+   "fuente": [
+    "TipRanks",
+    "https://www.tipranks.com/news/u-s-stocks-are-mixed-amid-persistent-inflation-and-ai-optimism"
+   ]
+  },
+  {
+   "dia": "2026-12-15",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "El Supremo de EE. UU. rechaza el recurso de Apple en el caso Masimo y Apple retrasa dos funciones de IA del Apple Watch",
+   "paso": "El Tribunal Supremo rechazó, sin dar explicaciones, estudiar el recurso de Apple contra la prohibición de importar relojes ligada a patentes de Masimo sobre la medición del oxígeno en sangre. Los relojes rediseñados pueden seguir vendiéndose, porque en abril la ITC concluyó que no infringen. Aparte, un jurado ya había ordenado a Apple pagar a Masimo unos 818 millones de dólares con intereses, que Apple recurrirá. Además, Apple dejó fuera de su última actualización dos funciones de IA del Apple Watch, Siri Recap y Live Rewind, sin fecha de salida. La acción cerró el lunes en 332,67 $ (−1,77 %), su nivel más bajo desde el 3 de noviembre.",
+   "impacto": [
+    [
+     "AAPL",
+     "down",
+     "El golpe en dinero es pequeño para Apple, pero suma otro retraso en su IA justo cuando la acción ya cae desde su récord de noviembre."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "No cambia las cuentas de Apple, pero sí su imagen en IA: vigila si fija fecha para las funciones retrasadas.",
+   "fuente": [
+    "24/7 Wall St.",
+    "https://247wallst.com/investing/2026/12/15/apple-loses-at-the-supreme-court-and-delays-siri-features/"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Florida se suma a los estados que investigan a Muse, el agente de IA de Meta, por privacidad",
+   "paso": "El fiscal general de Florida, James Uthmeier, envió el lunes una citación a Meta por Muse, su agente de inteligencia artificial, porque según varios informes accedió a mensajes de texto de los usuarios sin un permiso claro. Montana ya dirige desde el mes pasado una investigación de varios estados sobre Muse, que incluye el uso de datos de contactos que nunca se registraron y el uso por menores. Meta dice que la seguridad es una prioridad y que compartirá más información con el fiscal.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "Muse es el producto que impulsó a la acción este mes: más investigaciones en EE. UU. se suman a la presión de Europa y el Reino Unido."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "El riesgo regulatorio de Muse ya no es solo europeo: si más estados se suman, puede frenar el entusiasmo por META.",
+   "fuente": [
+    "Reuters (vía Yahoo)",
+    "https://www.yahoo.com/news/politics/articles/florida-joins-states-investigating-metas-230627491.html"
+   ]
+  },
   {
    "dia": "2026-12-15",
    "cat": "USD",
