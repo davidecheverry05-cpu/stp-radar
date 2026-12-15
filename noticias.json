@@ -1,22 +1,34 @@
 {
- "actualizado": "15 dic 2026, 12:50 p. m.",
+ "actualizado": "15 dic 2026, 6:45 p. m.",
  "cinta": [
+  [
+   "DOW",
+   "−1,62 %",
+   "47.713,51; borra lo ganado en 2026",
+   "d"
+  ],
+  [
+   "S&P 500",
+   "−1,30 %",
+   "6.893,46 al cierre",
+   "d"
+  ],
+  [
+   "NASDAQ",
+   "−0,87 %",
+   "23.106,43 al cierre",
+   "d"
+  ],
+  [
+   "NVDA",
+   "119,22 $",
+   "−3,56 %, mínimo desde mayo de 2025",
+   "d"
+  ],
   [
    "PPI DE FONDO",
    "+0,4 %",
    "en noviembre; se esperaba 0,2 %",
-   "u"
-  ],
-  [
-   "DOW",
-   "−1,24 %",
-   "a mediodía del martes",
-   "d"
-  ],
-  [
-   "FED ENERO",
-   "85 %",
-   "probabilidad de otra subida",
    "u"
   ],
   [
@@ -26,31 +38,80 @@
    "u"
   ],
   [
-   "USDJPY",
-   "162,01",
-   "el yen cae un 0,1 %",
+   "ORO",
+   "3.727 $",
+   "+1,02 % el martes",
    "u"
   ],
   [
-   "EURUSD",
-   "1,0750",
-   "el euro sigue débil",
+   "BONO 10 AÑOS",
+   "4,84 %",
+   "baja 0,02 puntos",
    "d"
-  ],
-  [
-   "BRENT",
-   "81,54 $",
-   "−2,11 % el martes",
-   "d"
-  ],
-  [
-   "TSLA",
-   "Sube",
-   "la UE aprueba su conducción asistida",
-   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-15",
+   "cat": "M7",
+   "score": 8,
+   "principal": true,
+   "titulo": "Wall Street cierra con fuertes caídas: el Dow pierde 786 puntos y borra todo lo ganado en 2026",
+   "cifra": "−786",
+   "cifraTxt": "puntos perdió el Dow Jones el martes, que ya queda en negativo en el año",
+   "paso": "El martes, el Dow Jones cerró con una caída del 1,62 %, hasta 47.713,51 puntos, y quedó cerca de un 0,7 % por debajo de donde empezó el año. El S&P 500 perdió un 1,30 %, hasta 6.893,46, y el Nasdaq un 0,87 %, hasta 23.106,43; todos los sectores del S&P 500 bajaron. Nvidia cayó un 3,56 %, hasta 119,22 $, su cierre más bajo desde mayo de 2025, presionada por la preocupación del Congreso por sus chips en China. Oracle subió casi un 10 % por sus resultados, pero no logró arrastrar al resto. Pesó la inflación de fondo de los productores, que subió un 0,4 % en noviembre, el doble de lo esperado.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Con la Fed lista para seguir subiendo tasas, los inversores pagan menos por la tecnología: el índice ya está en negativo en el año."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Vale cerca de la mitad que en su récord de octubre: a las dudas sobre China se suma la de quién paga los centros de datos."
+    ],
+    [
+     "DXY",
+     "up",
+     "Cuando el miedo hace vender acciones, parte del dinero busca dólares, que además pagan más con una Fed que sigue subiendo tasas."
+    ]
+   ],
+   "clave": "El Dow ya está en negativo en 2026: con la Fed apuntando a más subidas, las ventas minoristas del miércoles pueden decidir si la caída sigue.",
+   "fuente": [
+    "Unbiased Headlines",
+    "https://unbiasedheadlines.com/article/dow-falls-786-points-to-erase-2026-gains-as-nvidia-closes-at-lowest-level-since"
+   ]
+  },
+  {
+   "dia": "2026-12-15",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Williams, número dos de la Fed, ve probable seguir subiendo tasas el año que viene",
+   "paso": "John Williams, presidente de la Fed de Nueva York y con voto en todas las reuniones, dijo el martes que «probablemente será apropiado» endurecer algo más la política el año que viene, sin decir cuántas subidas ni cuándo. Ve la inflación «demasiado alta» y con riesgo de subir, en torno al 2,5 % el próximo año y sin volver al 2 % hasta 2029. Aun así, el bono a 5 años bajó cerca de 0,05 %, hasta alrededor del 4,66 %, y el de 10 años al 4,83 %. El mercado da cerca de un 83 % a otra subida en enero.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Otro voto fijo de la Fed confirma más subidas: tener dólares sigue pagando más."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: cada subida que se confirma le quita atractivo."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Tasas altas por más tiempo pesan sobre la tecnología, y el S&P 500 bajó más tras el discurso."
+    ]
+   ],
+   "clave": "La Fed sigue hablando con una sola voz: la subida de enero es el escenario base mientras la inflación no baje.",
+   "fuente": [
+    "FinancialMarkets.com",
+    "https://www.financialmarkets.com/article/the-new-york-feds-williams-says-more-tightening-is-likely-next-year-five-year-yi"
+   ]
+  },
   {
    "dia": "2026-12-15",
    "cat": "M7",
@@ -132,10 +193,7 @@
    "dia": "2026-12-15",
    "cat": "USD",
    "score": 8,
-   "principal": true,
    "titulo": "La inflación de los productores baja al 5,7 %, pero la de fondo sube el doble de lo esperado",
-   "cifra": "+0,4 %",
-   "cifraTxt": "subió en noviembre la inflación de fondo de los productores, el doble del 0,2 % esperado",
    "paso": "Los precios que cobran los productores de EE. UU. (PPI) bajaron un 0,1 % en noviembre, sobre todo porque la gasolina cayó un 15,6 %, y la subida anual se moderó al 5,7 %, desde el 6,3 % de octubre y por debajo del 6 % esperado. Pero la parte de fondo, sin comida ni energía, subió un 0,4 % en el mes, el doble del 0,2 % previsto, y los servicios subieron un 0,5 %. Tras el dato, el oro mantenía una subida del 1 %, en 3.701 $, y el mercado da cerca de un 85 % a otra subida de la Fed en enero.",
    "impacto": [
     [
@@ -2869,11 +2927,6 @@
    "2026-12-15",
    "Cena Trump–Xi en el G20 de Miami",
    "La Casa Blanca no espera anuncios: clave para la tregua comercial con China."
-  ],
-  [
-   "2026-12-15",
-   "Michelle Bowman declara ante el Senado",
-   "La vicepresidenta de supervisión de la Fed comparece el mismo día del PPI."
   ],
   [
    "2026-12-16",
