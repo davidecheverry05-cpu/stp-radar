@@ -2994,5 +2994,35 @@
    "Reunión del 26 y 27 de enero: el mercado da un 76 % a otra subida de tasas."
   ]
  ],
- "cola": []
+ "cola": [
+  {
+   "dia": "2026-12-16",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Asia cae a su nivel más bajo desde abril tras Wall Street y el dólar sigue cerca de su máximo desde marzo de 2025",
+   "paso": "En la mañana del miércoles en Asia, el índice MSCI de Asia-Pacífico perdía un 1,9 %, hasta su nivel más bajo desde abril; el Nikkei japonés y el Kospi coreano caían más de un 2 % y la bolsa de Taiwán un 3 %. Los futuros del Nasdaq bajaban un 0,74 % y Nvidia perdía otro 1 % fuera de hora, tras caer un 3,5 % el martes. El índice del dólar estaba en 105,80, cerca de su nivel más alto desde marzo de 2025, y el Brent en 83,17 $, camino de perder un 13 % en el mes. El mercado da un 81 % a otra subida de la Fed en enero.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Con miedo en las bolsas y una Fed que sigue subiendo tasas, el dinero prefiere quedarse en dólares."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los futuros apuntan a otra apertura en rojo: las dudas sobre la IA y las tasas altas siguen pesando."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Sigue bajando fuera de hora tras la pausa en sus envíos de chips a China y la caída del 3,5 % del martes."
+    ]
+   ],
+   "clave": "El miedo sigue en todo el mundo: las ventas minoristas de EE. UU. de este miércoles pueden frenar la caída o agrandarla.",
+   "fuente": [
+    "Reuters (vía AOL)",
+    "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
+   ]
+  }
+ ]
 }
