@@ -1,56 +1,122 @@
 {
- "actualizado": "16 dic 2026, 6:55 a. m.",
+ "actualizado": "16 dic 2026, 12:50 p. m.",
  "cinta": [
   [
    "DXY",
-   "105,80",
-   "cerca de su máximo desde marzo de 2025",
+   "106,25",
+   "+0,39 % el miércoles por la mañana",
    "u"
   ],
   [
-   "FUT. NASDAQ 100",
-   "+1,06 %",
-   "antes de abrir el miércoles",
+   "NASDAQ",
+   "23.347,95",
+   "+1,04 % al abrir el miércoles",
    "u"
   ],
   [
    "NVDA",
-   "+1,53 %",
-   "antes de abrir; cerró el martes en 119,22 $",
+   "+3,1 %",
+   "al abrir; cerró el martes en 119,22 $",
    "u"
   ],
   [
-   "S&P 500",
-   "6.893,46",
-   "−1,30 % el martes",
+   "VENTAS DE FONDO",
+   "+0,7 %",
+   "noviembre; se esperaba +0,4 %",
+   "u"
+  ],
+  [
+   "ORO",
+   "3.655,69 $",
+   "−1,04 % el miércoles",
    "d"
   ],
   [
    "GBPUSD",
-   "1,278",
-   "−0,45 % tras la inflación británica",
+   "1,2739",
+   "su nivel más bajo desde abril de 2025",
    "d"
   ],
   [
-   "USDJPY",
-   "161,78",
-   "cerca de su máximo en cinco meses",
+   "EURUSD",
+   "1,0698",
+   "tras un PMI europeo flojo",
+   "d"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "4,85 %",
+   "miércoles por la mañana",
    "n"
-  ],
-  [
-   "ORO",
-   "3.703,84 $",
-   "+1,02 % el martes",
-   "u"
-  ],
-  [
-   "BRENT",
-   "83,88 $",
-   "+0,85 % el miércoles",
-   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-16",
+   "cat": "USD",
+   "score": 8,
+   "principal": true,
+   "titulo": "Las ventas minoristas de EE. UU. no se mueven en noviembre, pero el consumo de fondo sube casi el doble de lo esperado",
+   "cifra": "+0,7 %",
+   "cifraTxt": "subieron las ventas de fondo en noviembre, casi el doble del 0,4 % esperado",
+   "paso": "Las ventas de las tiendas de EE. UU. quedaron sin cambios en noviembre, tal como esperaban los economistas, después de subir un 0,3 % en octubre (revisado al alza). Pesó la gasolina, cuyo precio medio bajó cerca de un 11 % en el mes. Pero las ventas de fondo, sin coches, gasolina, materiales de construcción ni restaurantes, subieron un 0,7 %, frente al 0,4 % previsto; la de octubre se revisó a la baja, al 0,4 %.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Un consumo de fondo fuerte da a la Fed otro motivo para volver a subir tasas en enero: tener dólares sigue pagando más."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: si se afianzan más subidas de la Fed, pierde atractivo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es buena señal para las ventas de las empresas, pero también para más subidas de tasas, que pesan sobre la tecnología."
+    ]
+   ],
+   "clave": "No te quedes con el 0 %: sin la gasolina, el consumidor de EE. UU. sigue gastando con fuerza, y eso sostiene la subida de la Fed de enero.",
+   "fuente": [
+    "Reuters (vía KFGO)",
+    "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/"
+   ]
+  },
+  {
+   "dia": "2026-12-16",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street rebota al abrir: el Nasdaq sube un 1 % y Nvidia un 3 %, mientras el dólar llega a 106,25",
+   "paso": "Tras dos días de caídas, la bolsa abrió en verde el miércoles: hacia las 9:34 a. m. de Nueva York, el Nasdaq subía un 1,04 %, hasta 23.347,95 puntos, y el S&P 500 un 0,51 %, mientras el Dow Jones bajaba un 0,21 %. Los chips iban al frente: Nvidia ganaba cerca de un 3 %, Micron un 6,7 % y AMD un 5,5 %; Apple, en cambio, perdía un 0,83 %. A la vez, el índice del dólar subía un 0,39 %, hasta 106,25, el oro caía un 1,04 %, hasta 3.655,69 $, y el bono a 10 años pagaba un 4,85 %. Son datos de apertura, no de cierre.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Rebota desde su cierre más bajo desde mayo de 2025, pero el jueves 17 Lutnick declara en el Senado sobre sus ventas a China."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Los chips tiran del índice, aunque el sector tecnológico del S&P 500 sigue cerca de un 20 % por debajo de su máximo reciente."
+    ],
+    [
+     "DXY",
+     "up",
+     "El consumo fuerte refuerza la subida de la Fed de enero, a la que el mercado da cerca de un 83 %: tener dólares sigue pagando más."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el dólar en máximos y más subidas a la vista, pierde atractivo."
+    ]
+   ],
+   "clave": "Es un rebote de apertura con el dólar en máximos: hasta ver a Lutnick y los resultados de Micron el jueves, no confundas un día verde con un cambio de tendencia.",
+   "fuente": [
+    "HDFC SKY",
+    "https://hdfcsky.com/news/nasdaq-jumps-1-04percent-as-nvidia-rebounds-3-16percent-but-dow-slips-98-85-points-on-mixed-retail-sales-data"
+   ]
+  },
   {
    "dia": "2026-12-16",
    "cat": "M7",
@@ -180,10 +246,7 @@
    "dia": "2026-12-15",
    "cat": "M7",
    "score": 8,
-   "principal": true,
    "titulo": "Wall Street cierra con fuertes caídas: el Dow pierde 786 puntos y borra todo lo ganado en 2026",
-   "cifra": "−786",
-   "cifraTxt": "puntos perdió el Dow Jones el martes, que ya queda en negativo en el año",
    "paso": "El martes, el Dow Jones cerró con una caída del 1,62 %, hasta 47.713,51 puntos, y quedó cerca de un 0,7 % por debajo de donde empezó el año. El S&P 500 perdió un 1,30 %, hasta 6.893,46, y el Nasdaq un 0,87 %, hasta 23.106,43; todos los sectores del S&P 500 bajaron. Nvidia cayó un 3,56 %, hasta 119,22 $, su cierre más bajo desde mayo de 2025, presionada por la preocupación del Congreso por sus chips en China. Oracle subió casi un 10 % por sus resultados, pero no logró arrastrar al resto. Pesó la inflación de fondo de los productores, que subió un 0,4 % en noviembre, el doble de lo esperado.",
    "impacto": [
     [
@@ -2700,11 +2763,6 @@
   "https://www.slickcharts.com/magnificent7/performance"
  ],
  "agenda": [
-  [
-   "2026-12-16",
-   "Ventas minoristas de noviembre",
-   "8:30 a. m. de Nueva York: el mes de las compras navideñas."
-  ],
   [
    "2026-12-17",
    "Lutnick declara ante el Senado",
