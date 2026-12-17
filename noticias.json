@@ -1,56 +1,172 @@
 {
- "actualizado": "17 dic 2026, 12:50 p. m.",
+ "actualizado": "17 dic 2026, 6:44 p. m.",
  "cinta": [
   [
    "NVDA",
-   "135,62 $",
-   "sube cerca de un 10 % tras la audiencia de Lutnick",
+   "137,77 $",
+   "+11,75 % al cierre, mejor día desde el 23 nov",
    "u"
   ],
   [
    "NASDAQ",
-   "24.154,25",
-   "+3,01 % a media mañana del jueves",
+   "24.420,18",
+   "+4,14 % al cierre del jueves",
    "u"
   ],
   [
    "S&P 500",
-   "7.131,94",
-   "+2,26 % a media mañana del jueves",
+   "7.196,60",
+   "+3,19 %, su mayor subida desde el 23 nov",
    "u"
   ],
   [
-   "PHILLY FED",
-   "2,3",
-   "se esperaba 12,0; mínimo desde mayo",
+   "MICRON",
+   "63.610 M$",
+   "ingresos récord; cae cerca de un 5 % fuera de hora",
    "d"
+  ],
+  [
+   "DXY",
+   "106,05",
+   "−0,53 % en la sesión",
+   "d"
+  ],
+  [
+   "BONO 10A",
+   "4,97 %",
+   "sube cerca de 0,08 % en el día",
+   "u"
+  ],
+  [
+   "USDJPY",
+   "161,9",
+   "antes del Banco de Japón del viernes",
+   "n"
   ],
   [
    "SUBSIDIOS",
    "181.000",
    "peticiones semanales, mínimo desde 1969",
    "n"
-  ],
-  [
-   "DXY",
-   "106,17",
-   "−0,42 % en la sesión",
-   "d"
-  ],
-  [
-   "USDJPY",
-   "161,54",
-   "−0,41 % antes del Banco de Japón",
-   "d"
-  ],
-  [
-   "ORO",
-   "3.679,65 $",
-   "+0,6 % en la sesión europea",
-   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-17",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Wall Street cierra con su mejor día desde noviembre: el Nasdaq sube un 4,14 % y las 7 Magníficas terminan en verde",
+   "paso": "El jueves, el Nasdaq cerró con una subida del 4,14 %, hasta 24.420,18 puntos; el S&P 500 ganó un 3,19 %, hasta 7.196,60, y el Dow Jones un 2,21 %, hasta 48.973,79, con más de 1.000 puntos de alza. Fue la mayor subida del S&P 500 desde el 23 de noviembre y ningún sector bajó. Las siete grandes subieron: Nvidia un 12 %, Alphabet un 5,3 %, Microsoft un 4,1 %, Meta y Amazon un 3,7 %, Tesla un 3,4 % y Apple un 0,6 %. Aun así, el S&P 500 sigue cerca de un 8 % por debajo de su récord de octubre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Dos días seguidos de fuertes compras en chips: el índice ya gana un 3,5 % en la semana."
+    ],
+    [
+     "NVDA · GOOGL · MSFT",
+     "up",
+     "Fueron las que más empujaron al S&P 500, tras la audiencia de Lutnick y el acuerdo de chips que negocia Anthropic."
+    ],
+    [
+     "META · AMZN · TSLA",
+     "up",
+     "Subieron entre un 3 % y un 4 % con el regreso de las compras a la tecnología."
+    ],
+    [
+     "AAPL",
+     "neu",
+     "Fue la que menos subió de las siete, apenas un 0,6 %."
+    ]
+   ],
+   "clave": "El rebote se confirmó al cierre y con fuerza, pero el mercado sigue lejos de su récord: la caída de Micron fuera de hora y el Banco de Japón del viernes son la siguiente prueba.",
+   "fuente": [
+    "TechFlow (datos de Bitget)",
+    "https://techflowpost.com/en-US/newsletter/150284/us-stocks-close-dec17-2026-nasdaq-up-nvidia"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Micron vende un récord de 63.610 millones de dólares, pero su acción cae cerca de un 5 % fuera de hora",
+   "paso": "Micron, fabricante de memoria para la IA, ingresó 63.610 millones de dólares en su trimestre, frente a 13.640 millones hace un año y por encima de los 62.120 millones esperados. Ganó 39,93 $ por acción, frente a 38,34 $ previstos. Para el próximo trimestre espera unos 68.000 millones de ingresos y amplió en 36.000 millones su plan de recompra de acciones. Aun así, tras subir un 7,24 % en la sesión, hasta 859,81 $, la acción caía más de un 5 % fuera de hora.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Ventas récord de memoria confirman que la demanda de chips para IA sigue fuerte, pero la caída de Micron fuera de hora puede enfriar el rebote del sector."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Tras dos días de fuertes subidas, el mercado esperaba aún más: el viernes puede abrir con dudas en los chips."
+    ]
+   ],
+   "clave": "Los números son excelentes, pero tras subir tanto el mercado pide más: vigila si la caída de Micron arrastra a los chips el viernes.",
+   "fuente": [
+    "Swingfolio (CNBC, LSEG)",
+    "https://swingfolio.com/daily/us/2026-12-17/afternoon"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "China dice que alargará la tregua comercial con EE. UU. que vencía el 10 de enero",
+   "paso": "El Ministerio de Comercio de China dijo el jueves que los dos países seguirán prolongando los acuerdos comerciales que ya habían alcanzado, para dar un entorno estable a sus empresas. La tregua vencía el 10 de enero. Además, Trump dijo a Reuters que estaría dispuesto a vender a China chips que no sean los más avanzados, y el secretario del Tesoro, Scott Bessent, lo respaldó. Todavía no se conocen la nueva fecha ni las condiciones.",
+   "impacto": [
+    [
+     "AAPL · TSLA",
+     "up",
+     "Fabrican y venden mucho en China: si la tregua sigue, baja el riesgo de nuevos aranceles en enero."
+    ],
+    [
+     "NVDA",
+     "up",
+     "Abre la puerta a vender chips menos avanzados en China, aunque un funcionario de EE. UU. dijo que la política de exportación no ha cambiado."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Menos riesgo de una guerra comercial quita algo de demanda de refugio al dólar, que bajó un 0,53 % el jueves."
+    ]
+   ],
+   "clave": "Se aleja el riesgo de aranceles en enero, pero falta el texto oficial con la nueva fecha: hasta entonces, es una buena señal, no un acuerdo cerrado.",
+   "fuente": [
+    "Maeil Business (MK)",
+    "https://www.mk.co.kr/en/world/12236915"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Goolsbee avisa de una inflación «mucho más peligrosa» por la IA y Hammack ve «unas cuantas» subidas más en 2027",
+   "paso": "Austan Goolsbee, presidente de la Fed de Chicago, dijo el jueves en CNBC que el efecto de la energía y los aranceles sobre los precios se está apagando, pero que llega otra inflación por exceso de demanda, impulsada por la construcción de centros de datos de IA, que suele durar más y es «mucho más peligrosa». No dijo si apoyará más subidas. Ese mismo día, Beth Hammack, presidenta de la Fed de Cleveland, escribió que espera que la Fed tenga que subir las tasas «unas cuantas veces más» en 2027. El bono a 10 años terminó cerca del 4,97 %.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Más voces de la Fed hablando de subir tasas sostienen la ventaja de tener dólares, aunque el jueves el índice bajó por el BCE."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "El oro rebotaba con fuerza el jueves, pero más subidas de la Fed le ponen techo porque no paga intereses."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Si la propia IA alimenta la inflación, la Fed tendría motivos para mantener tasas altas, algo que pesa sobre la tecnología."
+    ]
+   ],
+   "clave": "La Fed sigue con el pie en el freno: la subida de enero es el escenario base y la IA ya aparece como un motivo de inflación.",
+   "fuente": [
+    "Quartz (CNBC)",
+    "http://qz.com/goolsbee-ai-data-center-inflation-fed-121726"
+   ]
+  },
   {
    "dia": "2026-12-17",
    "cat": "M7",
@@ -2599,14 +2715,9 @@
  ],
  "agenda": [
   [
-   "2026-12-17",
-   "Resultados de Micron",
-   "Tras el cierre: termómetro de la demanda de chips de memoria para IA."
-  ],
-  [
    "2026-12-18",
    "Decisión del Banco de Japón",
-   "Se espera una subida al 1,5 % desde el 1,25 %: clave para el USDJPY cerca de 162."
+   "Se espera una subida al 1,5 % desde el 1,25 %: clave para el USDJPY cerca de 162. También sale la inflación de Japón."
   ],
   [
    "2026-12-21",
@@ -2631,7 +2742,7 @@
   [
    "2027-01-10",
    "Vence la tregua comercial con China",
-   "Trump dijo el 10 de diciembre que la alargará, pero falta el anuncio oficial."
+   "China dijo el 17 de diciembre que la prolongará; falta conocer la nueva fecha."
   ],
   [
    "2027-01-13",
