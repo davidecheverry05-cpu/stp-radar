@@ -1,6 +1,30 @@
 {
- "actualizado": "17 dic 2026, 9:43 a. m.",
+ "actualizado": "17 dic 2026, 12:50 p. m.",
  "cinta": [
+  [
+   "NVDA",
+   "135,62 $",
+   "sube cerca de un 10 % tras la audiencia de Lutnick",
+   "u"
+  ],
+  [
+   "NASDAQ",
+   "24.154,25",
+   "+3,01 % a media mañana del jueves",
+   "u"
+  ],
+  [
+   "S&P 500",
+   "7.131,94",
+   "+2,26 % a media mañana del jueves",
+   "u"
+  ],
+  [
+   "PHILLY FED",
+   "2,3",
+   "se esperaba 12,0; mínimo desde mayo",
+   "d"
+  ],
   [
    "SUBSIDIOS",
    "181.000",
@@ -9,56 +33,109 @@
   ],
   [
    "DXY",
-   "106,15",
-   "−0,42 % tras los datos de EE. UU.",
-   "d"
-  ],
-  [
-   "EURUSD",
-   "1,0714",
-   "sube tras la subida del BCE al 2,75 %",
-   "u"
-  ],
-  [
-   "GBPUSD",
-   "1,2711",
-   "mínimo desde abril de 2025 tras la pausa del Banco de Inglaterra",
+   "106,17",
+   "−0,42 % en la sesión",
    "d"
   ],
   [
    "USDJPY",
-   "162,1",
-   "pasa de 162 antes del Banco de Japón",
-   "u"
+   "161,54",
+   "−0,41 % antes del Banco de Japón",
+   "d"
   ],
   [
    "ORO",
-   "3.685 $",
-   "+0,7 % en la sesión europea",
-   "u"
-  ],
-  [
-   "NASDAQ",
-   "23.448,50",
-   "+1,48 % al cierre del miércoles",
-   "u"
-  ],
-  [
-   "NVDA",
-   "123,28 $",
-   "+3,41 % al cierre del miércoles",
+   "3.679,65 $",
+   "+0,6 % en la sesión europea",
    "u"
   ]
  ],
  "noticias": [
   {
    "dia": "2026-12-17",
+   "cat": "M7",
+   "score": 9,
+   "principal": true,
+   "titulo": "Nvidia se dispara cerca de un 10 % después de que Lutnick defienda a Jensen Huang ante el Senado",
+   "cifra": "+10 %",
+   "cifraTxt": "subida de la acción de Nvidia el jueves, su mayor alza en un día desde el 23 de noviembre",
+   "paso": "Durante más de tres horas de preguntas en el Comité Bancario del Senado, el secretario de Comercio, Howard Lutnick, dijo que no cree que Jensen Huang pusiera en riesgo la seguridad nacional ni que deba ser acusado, y que Nvidia hizo lo correcto al dejar de venderle a Megaspeed en junio de 2025. Sí espera que acusen pronto a Alice Huang. Además, el secretario del Tesoro, Scott Bessent, dijo que hoy el H200 es el chip más avanzado que se puede vender a China, pero que ese límite subirá a medida que salgan chips nuevos. La acción de Nvidia llegó a subir cerca de un 10 %, hasta unos 135 $, y puede sumar más de 300.000 millones de dólares de valor si mantiene la subida. El Senado pedirá en enero que declaren miembros del consejo de Nvidia y su jefe legal.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Se aleja el peor escenario, que el Gobierno culpara a Nvidia y a su CEO, y vuelve la esperanza de vender más chips en China."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Nvidia es la empresa con más peso del índice: su subida tira de todos los chips y de la tecnología."
+    ]
+   ],
+   "clave": "Es un gran alivio para NVDA, pero no el final del caso: la acusación de Alice Huang y las declaraciones del consejo en enero pueden traer más volatilidad.",
+   "fuente": [
+    "Reuters (vía AOL)",
+    "https://www.aol.com/articles/nvidia-shares-jump-lutnick-defends-170055000.html"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street sube con fuerza: el Nasdaq gana un 3 % y Meta y Alphabet más de un 3 %",
+   "paso": "El jueves por la mañana, la bolsa de EE. UU. siguió con el rebote del miércoles. Hacia las 10:55 a. m. de Nueva York, el Nasdaq subía un 3,01 %, hasta 24.154,25 puntos; el S&P 500 un 2,26 %, hasta 7.131,94, y el Dow Jones un 1,52 %. El índice de chips subía un 5,6 %, a su nivel más alto desde el 3 de diciembre. Entre las grandes, Meta ganaba un 4,1 % y Alphabet un 3,5 % poco después de abrir. Solo bajaban los sectores defensivos, como consumo básico y salud. Son datos de media sesión, no de cierre; tras el cierre llegan los resultados de Micron.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Vuelven los compradores a la tecnología tras semanas de caídas, ayudados por la audiencia de Lutnick."
+    ],
+    [
+     "META · GOOGL",
+     "up",
+     "Recuperan parte de lo perdido este mes, cuando sufrieron por las demandas y las dudas sobre el gasto en IA."
+    ],
+    [
+     "NVDA",
+     "up",
+     "Lidera la subida con un alza cercana al 10 %."
+    ]
+   ],
+   "clave": "Dos días seguidos de subida, pero el S&P 500 sigue en corrección: los resultados de Micron de esta tarde dirán si el rebote tiene fuerza.",
+   "fuente": [
+    "Reuters (vía Kitco)",
+    "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La industria de Filadelfia se frena: el índice cae a 2,3 cuando se esperaba 12",
+   "paso": "El índice de la Fed de Filadelfia, que mide la actividad de las fábricas de la región, bajó a 2,3 en diciembre desde 6,3 en noviembre, cuando los economistas esperaban 12,0. Es su nivel más bajo desde mayo, aunque sigue en positivo, lo que indica que la actividad todavía crece. El empleo de las fábricas bajó a 5,3 desde 11,6, pero los nuevos pedidos subieron a 21,5 desde −0,4. Los precios que pagan las fábricas bajaron a 51,3 desde 58,2.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un dato más flojo de lo esperado resta algo de apoyo al dólar, que hoy bajaba, aunque los pedidos fuertes lo compensan."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Si la industria se enfría, la Fed tendría menos prisa por subir tasas, algo que ayuda al oro, que no paga intereses."
+    ]
+   ],
+   "clave": "Es un dato regional y mezclado: la actividad se frena, pero los pedidos suben; no cambia por sí solo la subida de la Fed de enero.",
+   "fuente": [
+    "RTTNews (vía TradingCharts)",
+    "https://forex.tradingcharts.com/international_financial_news/philly_fed_index_unexpectedly_dips_12172026_0498.html"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
    "cat": "USD",
    "score": 8,
-   "principal": true,
    "titulo": "Las peticiones de subsidio por desempleo caen a 181.000, su nivel más bajo desde 1969",
-   "cifra": "181.000",
-   "cifraTxt": "peticiones de subsidio por desempleo en una semana, la cifra más baja desde 1969",
    "paso": "Las nuevas peticiones de subsidio por desempleo en EE. UU. bajaron en 14.000, hasta 181.000, en la semana que terminó el 12 de diciembre, cuando se esperaban unas 195.000. Es el nivel más bajo desde 1969. Pero hay letra pequeña: las fiestas y una ola de ciberataques contra los sistemas de subsidio de al menos 17 estados pudieron frenar las solicitudes. Las personas que siguen cobrando el subsidio subieron en 30.000, hasta 1,683 millones.",
    "impacto": [
     [
@@ -2529,7 +2606,7 @@
   [
    "2026-12-18",
    "Decisión del Banco de Japón",
-   "Se espera una subida al 1,5 % desde el 1,25 %: clave para el USDJPY cerca de 160."
+   "Se espera una subida al 1,5 % desde el 1,25 %: clave para el USDJPY cerca de 162."
   ],
   [
    "2026-12-21",
