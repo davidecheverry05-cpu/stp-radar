@@ -1,6 +1,42 @@
 {
- "actualizado": "17 dic 2026, 6:45 a. m.",
+ "actualizado": "17 dic 2026, 9:43 a. m.",
  "cinta": [
+  [
+   "SUBSIDIOS",
+   "181.000",
+   "peticiones semanales, mínimo desde 1969",
+   "n"
+  ],
+  [
+   "DXY",
+   "106,15",
+   "−0,42 % tras los datos de EE. UU.",
+   "d"
+  ],
+  [
+   "EURUSD",
+   "1,0714",
+   "sube tras la subida del BCE al 2,75 %",
+   "u"
+  ],
+  [
+   "GBPUSD",
+   "1,2711",
+   "mínimo desde abril de 2025 tras la pausa del Banco de Inglaterra",
+   "d"
+  ],
+  [
+   "USDJPY",
+   "162,1",
+   "pasa de 162 antes del Banco de Japón",
+   "u"
+  ],
+  [
+   "ORO",
+   "3.685 $",
+   "+0,7 % en la sesión europea",
+   "u"
+  ],
   [
    "NASDAQ",
    "23.448,50",
@@ -12,45 +48,113 @@
    "123,28 $",
    "+3,41 % al cierre del miércoles",
    "u"
-  ],
-  [
-   "DXY",
-   "106,56",
-   "máximo desde marzo de 2025 (106,65)",
-   "u"
-  ],
-  [
-   "USDJPY",
-   "162,1",
-   "pasa de 162 antes del Banco de Japón",
-   "u"
-  ],
-  [
-   "EURUSD",
-   "1,0674",
-   "cerca de mínimos de 18 meses",
-   "d"
-  ],
-  [
-   "ORO",
-   "3.655,59 $",
-   "−1,35 % el miércoles",
-   "d"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "4,91 %",
-   "sube 0,07 % en la noche",
-   "u"
-  ],
-  [
-   "BRENT",
-   "86,18 $",
-   "+3,62 % al cierre del miércoles",
-   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-17",
+   "cat": "USD",
+   "score": 8,
+   "principal": true,
+   "titulo": "Las peticiones de subsidio por desempleo caen a 181.000, su nivel más bajo desde 1969",
+   "cifra": "181.000",
+   "cifraTxt": "peticiones de subsidio por desempleo en una semana, la cifra más baja desde 1969",
+   "paso": "Las nuevas peticiones de subsidio por desempleo en EE. UU. bajaron en 14.000, hasta 181.000, en la semana que terminó el 12 de diciembre, cuando se esperaban unas 195.000. Es el nivel más bajo desde 1969. Pero hay letra pequeña: las fiestas y una ola de ciberataques contra los sistemas de subsidio de al menos 17 estados pudieron frenar las solicitudes. Las personas que siguen cobrando el subsidio subieron en 30.000, hasta 1,683 millones.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un empleo tan fuerte da a la Fed motivos para seguir subiendo tasas, pero el dólar bajaba un 0,42 %, hasta 106,15, porque pesaron más el BCE y el Banco de Inglaterra."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "El oro subía algo con el dólar más flojo, pero más subidas de la Fed le ponen techo porque no paga intereses."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Un empleo firme es bueno para las ventas de las empresas, pero sostiene la subida de tasas de enero, que pesa sobre la tecnología."
+    ]
+   ],
+   "clave": "El empleo de EE. UU. sigue fuerte y sostiene la subida de la Fed de enero, aunque los ciberataques pueden haber exagerado la caída: confírmalo con el dato de la semana que viene.",
+   "fuente": [
+    "Reuters (vía PiQ Markets)",
+    "https://piqmarkets.com/reuters/us-weekly-jobless-claims-lowest-in-more-than-57-years-2026-12-17-13-41-41"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El BCE sube sus tasas al 2,75 %, la tercera subida del año, y el euro vuelve por encima de 1,07 $",
+   "paso": "El Banco Central Europeo subió su tasa de depósito un 0,25 %, del 2,50 % al 2,75 %, tal como se esperaba; el cambio entra en vigor el 23 de diciembre. Elevó su previsión de inflación para 2027 al 3,1 %, desde el 2,5 %, por la energía cara, pero dijo que los riesgos están «más equilibrados» y no se comprometió a nuevas subidas. Tras la decisión, el euro cotizaba en 1,0714 $, en positivo en el día.",
+   "impacto": [
+    [
+     "EURUSD",
+     "up",
+     "Una tasa más alta en Europa hace más atractivo tener euros, y el euro rebota desde su mínimo en 21 meses."
+    ],
+    [
+     "DXY",
+     "down",
+     "El euro es la moneda con más peso en el índice del dólar: cuando sube, el DXY baja."
+    ]
+   ],
+   "clave": "El BCE sube, pero sin prometer más: el euro respira, aunque mientras la Fed siga subiendo, el dólar conserva la ventaja.",
+   "fuente": [
+    "Reuters (vía Euronext)",
+    "https://live.euronext.com/en/financial-news/ecb-raises-rates-third-time-year"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "USD",
+   "score": 8,
+   "titulo": "Sorpresa en Londres: el Banco de Inglaterra no sube tasas y la libra cae a su nivel más bajo desde abril de 2025",
+   "paso": "El Banco de Inglaterra mantuvo su tasa en el 4 % por 5 votos a 4; los otros cuatro miembros querían subirla al 4,25 %. El mercado daba cerca de un 80 % a una subida. El banco explicó que la energía se ha abaratado y ahora espera que la inflación toque techo en torno al 4 % a mediados de 2027, frente al 5 % que preveía en noviembre, aunque dejó abierta una subida en febrero. Tras la decisión, la libra cayó hasta 1,2711 $, su nivel más bajo frente al dólar desde abril de 2025.",
+   "impacto": [
+    [
+     "GBPUSD",
+     "down",
+     "Si el Banco de Inglaterra sube menos de lo esperado, tener libras paga menos frente al dólar."
+    ],
+    [
+     "DXY",
+     "neu",
+     "La libra pesa en el índice del dólar: su caída le da algo de apoyo, aunque hoy el euro tiraba en sentido contrario."
+    ]
+   ],
+   "clave": "La libra pierde un apoyo: mientras el Banco de Inglaterra dude, al GBPUSD le costará recuperarse; la próxima cita es el 4 de febrero.",
+   "fuente": [
+    "NEWS1 (The Guardian)",
+    "http://news1.fr/news/bank-of-england-holds-rates-at-four-percent-in-close-vote"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Lutnick, ante el Senado: espera que acusen «muy pronto» a Alice Huang, la exdirectiva de Megaspeed",
+   "paso": "El secretario de Comercio, Howard Lutnick, comparece desde las 9 a. m. de Nueva York ante el Comité Bancario del Senado por cómo llegaron chips de Nvidia a China. Al empezar, dijo que espera que Alice Huang y su socio Kang Wei sean acusados «muy pronto», aunque esa decisión es del Departamento de Justicia, no de Comercio. Defiende que su departamento investiga a Megaspeed desde finales de 2024 y que Nvidia dejó de venderle chips en junio de 2025. Antes de la audiencia, cuatro senadores le pidieron suspender las licencias de chips de Nvidia para China y el Sudeste Asiático. La audiencia sigue en marcha.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Si se confirma que Nvidia cortó a tiempo con Megaspeed, ayuda a su CEO; si los senadores logran suspender licencias, perdería ventas en Asia."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Nvidia es la empresa con más peso del índice: lo que salga de la audiencia puede mover a todo el sector de chips."
+    ]
+   ],
+   "clave": "La audiencia no ha terminado: para NVDA lo clave es si Comercio suspende licencias y qué fecha se confirma para el corte de ventas a Megaspeed.",
+   "fuente": [
+    "TechCrunch",
+    "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+   ]
+  },
   {
    "dia": "2026-12-17",
    "cat": "USD",
@@ -209,10 +313,7 @@
    "dia": "2026-12-16",
    "cat": "M7",
    "score": 8,
-   "principal": true,
    "titulo": "Wall Street cierra con fuerte rebote: los chips suben un 6 % y el Nasdaq un 1,48 %",
-   "cifra": "+5,99 %",
-   "cifraTxt": "subió el índice de fabricantes de chips (PHLX) el miércoles, hasta 9.369,93 puntos",
    "paso": "El miércoles, el Nasdaq cerró con una subida del 1,48 %, hasta 23.448,50 puntos; el S&P 500 ganó un 1,17 %, hasta 6.974,08, y el Dow Jones un 0,43 %, hasta 47.916,42, con lo que cortó su racha de caídas. Los chips tiraron del mercado: AMD subió un 9,30 %, Micron un 7,88 % y Nvidia un 3,41 %, hasta 123,28 $, tras tocar por la mañana 118,25 $, su mínimo en 52 semanas. Ayudaron las noticias de que Trump estaría dispuesto a vender más chips a China. El VIX, el índice del miedo, bajó un 6,42 %, hasta 23,77. Aun así, el S&P 500 sigue un 10,81 % por debajo de su récord de octubre.",
    "impacto": [
     [
@@ -2420,21 +2521,6 @@
   "https://www.slickcharts.com/magnificent7/performance"
  ],
  "agenda": [
-  [
-   "2026-12-17",
-   "Lutnick declara ante el Senado",
-   "El secretario de Comercio responde sobre los controles de exportación de chips de Nvidia."
-  ],
-  [
-   "2026-12-17",
-   "Decisión de tasas del BCE",
-   "Se espera la tercera subida del año aunque la inflación bajó al 3,7 %: puede mover el EURUSD."
-  ],
-  [
-   "2026-12-17",
-   "Decisión del Banco de Inglaterra",
-   "Se espera una subida de tasas: puede mover el GBPUSD."
-  ],
   [
    "2026-12-17",
    "Resultados de Micron",
