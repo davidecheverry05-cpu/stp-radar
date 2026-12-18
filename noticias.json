@@ -1,56 +1,80 @@
 {
- "actualizado": "17 dic 2026, 9:45 p. m.",
+ "actualizado": "18 dic 2026, 6:45 a. m.",
  "cinta": [
   [
-   "NVDA",
-   "137,77 $",
-   "+11,75 % al cierre del jueves, mejor día desde el 23 nov",
-   "u"
-  ],
-  [
-   "NASDAQ",
-   "24.420,18",
-   "+4,14 % al cierre del jueves",
-   "u"
-  ],
-  [
-   "FUT. NASDAQ",
-   "−0,8 %",
-   "en la mañana del viernes en Asia",
-   "d"
-  ],
-  [
-   "MICRON",
-   "−8 %",
-   "fuera de hora: previsión de 68.000 M$, bajo lo esperado",
-   "d"
-  ],
-  [
-   "DXY",
-   "106,05",
-   "−0,53 % el jueves",
-   "d"
-  ],
-  [
-   "BONO 10A",
-   "4,98 %",
-   "casi sin cambios en Asia",
+   "BANCO DE JAPÓN",
+   "1,5 %",
+   "sube un 0,25 %, máximo desde 1995",
    "u"
   ],
   [
    "USDJPY",
-   "161,5",
-   "horas antes del Banco de Japón",
+   "161,50",
+   "sin cambios tras el Banco de Japón",
    "n"
   ],
   [
-   "IPC JAPÓN",
-   "2,6 %",
-   "subyacente de noviembre, máximo en un año",
+   "DXY",
+   "106,11",
+   "+0,1 % el viernes",
    "u"
+  ],
+  [
+   "FUT. NASDAQ",
+   "−0,5 %",
+   "antes de la apertura del viernes",
+   "d"
+  ],
+  [
+   "MICRON",
+   "−5 %",
+   "antes de abrir, pese a ventas récord",
+   "d"
+  ],
+  [
+   "NVDA",
+   "137,77 $",
+   "+11,75 % al cierre del jueves",
+   "u"
+  ],
+  [
+   "BONO 10A",
+   "4,97 %",
+   "casi sin cambios el viernes",
+   "n"
+  ],
+  [
+   "EURUSD",
+   "1,0719",
+   "sin cambios el viernes",
+   "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-18",
+   "cat": "USD",
+   "score": 8,
+   "titulo": "El Banco de Japón sube su tasa al 1,5 %, la más alta desde 1995, pero el yen apenas reacciona",
+   "paso": "El Banco de Japón subió el viernes su tasa un 0,25 %, del 1,25 % al 1,5 %, el nivel más alto desde 1995 y su tercera subida del año. Votaron 7 a 2: Toichiro Asada y Ayano Sato preferían esperar. El banco repitió que seguirá subiendo, pero su gobernador, Kazuo Ueda, no dio fecha para la próxima: decidirá reunión a reunión, también en enero, y avisó de que el yen débil empuja cada vez más la inflación. El yen se fortaleció tras el anuncio, pero devolvió la subida mientras Ueda hablaba: el dólar volvía a 161,30 yenes por la tarde en Asia.",
+   "impacto": [
+    [
+     "USDJPY",
+     "neu",
+     "La subida ya se esperaba y Ueda no dio pistas sobre la siguiente: con la Fed entre el 4 % y el 4,25 %, tener dólares sigue pagando mucho más que tener yenes."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Sin un yen más fuerte, el índice del dólar sigue cerca de 106."
+    ]
+   ],
+   "clave": "Japón sube, pero no lo bastante para frenar al dólar: mientras la diferencia de tasas siga tan grande, el USDJPY se queda alto y el riesgo de que Japón intervenga sigue vivo.",
+   "fuente": [
+    "The Business Times (Reuters)",
+    "https://www.businesstimes.com.sg/international/global/bank-japan-raises-rates-31-year-high-signals-more-hikes-yen-risks-mount"
+   ]
+  },
   {
    "dia": "2026-12-18",
    "cat": "M7",
@@ -97,6 +121,54 @@
    "fuente": [
     "investingLive",
     "https://investinglive.com/central-banks/japan-core-inflation-hits-one-year-high-but-the-boj-s-underlying-gauge-hasn-t-moved/"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "EE. UU. exige revisión antimonopolio para los acuerdos de «licencia y fichaje» con startups de IA",
+   "paso": "La FTC y el Departamento de Justicia dijeron el jueves que los acuerdos en los que una empresa licencia la tecnología de otra y contrata a sus fundadores, directivos o a la mayoría de sus ingenieros cuentan como una compra de activos. Si superan los 133,9 millones de dólares, habrá que avisar al Gobierno y esperar 30 días antes de cerrarlos; si no se avisa, el Gobierno puede pedir a un juez que los bloquee o que imponga multas. Es la fórmula que las grandes tecnológicas han usado para quedarse con equipos de startups de IA sin comprarlas.",
+   "impacto": [
+    [
+     "MSFT · GOOGL · AMZN · META",
+     "neu",
+     "Pierden la vía más rápida para sumar equipos de IA: no cambia sus cuentas, pero cada fichaje grande pasará por una revisión de 30 días."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una regla de procedimiento, no una multa: apenas mueve al índice."
+    ]
+   ],
+   "clave": "No frena la carrera de la IA, pero la hace más lenta y más vigilada: las grandes ya no podrán absorber startups sin pasar por el regulador.",
+   "fuente": [
+    "Edit USA",
+    "https://www.editusa.com/business/ftc-doj-tech-hiring-licensing-antitrust-review"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Nueva York aprueba una ley que cambia cómo reparte Amazon sus paquetes en la ciudad",
+   "paso": "El Concejo de Nueva York aprobó el jueves por 41 votos a 8 la Ley de Protección del Reparto, que apoya el alcalde Zohran Mamdani. Las empresas con más de 3.000 entregas al mes en la ciudad necesitarán una licencia, y Amazon tendrá que contratar directamente a sus repartidores, usar empresas como UPS o FedEx, o dejar que sus subcontratas trabajen de verdad por su cuenta. Amazon dice que podría cobrar hasta 5 $ más por pedido y que hay 5.000 empleos en riesgo; el Concejo cita un estudio pagado por la propia Amazon que calcula unos 0,15 $.",
+   "impacto": [
+    [
+     "AMZN",
+     "down",
+     "Repartir en la mayor ciudad de EE. UU. le saldrá más caro, aunque un analista lo ve más como una molestia que como un golpe grande a sus cuentas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "No cambia las cuentas de Amazon a corto plazo, pero si otras ciudades copian a Nueva York, su modelo de reparto barato quedaría en duda.",
+   "fuente": [
+    "The Company Chronicle",
+    "https://thecompanychronicle.com/story/nyc-council-passes-delivery-protection-act-41-8-amazon-december-17-2026"
    ]
   },
   {
@@ -850,30 +922,6 @@
    ]
   },
   {
-   "dia": "2026-12-15",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Francia multa a Meta con 275 millones de euros por abusar de su dominio en la publicidad",
-   "paso": "La autoridad de competencia de Francia multó el martes a Meta con 275 millones de euros (unos 295 millones de dólares) por abusar de su posición dominante en la publicidad en redes sociales. Según el organismo, Meta puso condiciones injustas a las empresas independientes que comprueban si los anuncios se ven de verdad y dónde aparecen, y dejó fuera a una de ellas, Adloox. Meta controla cerca del 60 % de la publicidad en redes sociales en Francia, un mercado de unos 4.200 millones de euros. Es la última de varias derrotas de Meta ante reguladores europeos.",
-   "impacto": [
-    [
-     "META",
-     "down",
-     "La multa es pequeña para Meta, pero se suma a la presión de Europa sobre la publicidad, su gran fuente de ingresos."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "No cambia las cuentas de META, pero Europa sigue apretando: suma multas e investigaciones en pocas semanas.",
-   "fuente": [
-    "Reuters (vía Euronext)",
-    "https://live.euronext.com/en/financial-news/french-competition-watchdog-fines-meta-eur275-million-abusing-position-online-ad"
-   ]
-  },
-  {
    "dia": "2026-12-16",
    "cat": "USD",
    "score": 7,
@@ -900,6 +948,30 @@
    "fuente": [
     "Reuters (vía AOL)",
     "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
+   ]
+  },
+  {
+   "dia": "2026-12-15",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Francia multa a Meta con 275 millones de euros por abusar de su dominio en la publicidad",
+   "paso": "La autoridad de competencia de Francia multó el martes a Meta con 275 millones de euros (unos 295 millones de dólares) por abusar de su posición dominante en la publicidad en redes sociales. Según el organismo, Meta puso condiciones injustas a las empresas independientes que comprueban si los anuncios se ven de verdad y dónde aparecen, y dejó fuera a una de ellas, Adloox. Meta controla cerca del 60 % de la publicidad en redes sociales en Francia, un mercado de unos 4.200 millones de euros. Es la última de varias derrotas de Meta ante reguladores europeos.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "La multa es pequeña para Meta, pero se suma a la presión de Europa sobre la publicidad, su gran fuente de ingresos."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "No cambia las cuentas de META, pero Europa sigue apretando: suma multas e investigaciones en pocas semanas.",
+   "fuente": [
+    "Reuters (vía Euronext)",
+    "https://live.euronext.com/en/financial-news/french-competition-watchdog-fines-meta-eur275-million-abusing-position-online-ad"
    ]
   },
   {
@@ -1011,30 +1083,6 @@
    "fuente": [
     "24/7 Wall St.",
     "https://247wallst.com/investing/2026/12/15/apple-loses-at-the-supreme-court-and-delays-siri-features/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Florida se suma a los estados que investigan a Muse, el agente de IA de Meta, por privacidad",
-   "paso": "El fiscal general de Florida, James Uthmeier, envió el lunes una citación a Meta por Muse, su agente de inteligencia artificial, porque según varios informes accedió a mensajes de texto de los usuarios sin un permiso claro. Montana ya dirige desde el mes pasado una investigación de varios estados sobre Muse, que incluye el uso de datos de contactos que nunca se registraron y el uso por menores. Meta dice que la seguridad es una prioridad y que compartirá más información con el fiscal.",
-   "impacto": [
-    [
-     "META",
-     "down",
-     "Muse es el producto que impulsó a la acción este mes: más investigaciones en EE. UU. se suman a la presión de Europa y el Reino Unido."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "El riesgo regulatorio de Muse ya no es solo europeo: si más estados se suman, puede frenar el entusiasmo por META.",
-   "fuente": [
-    "Reuters (vía Yahoo)",
-    "https://www.yahoo.com/news/politics/articles/florida-joins-states-investigating-metas-230627491.html"
    ]
   },
   {
@@ -1204,6 +1252,30 @@
    "fuente": [
     "GEroundtable",
     "https://geroundtable.com/apple-intelligence-china-ios-27-3-qwen-launch"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Florida se suma a los estados que investigan a Muse, el agente de IA de Meta, por privacidad",
+   "paso": "El fiscal general de Florida, James Uthmeier, envió el lunes una citación a Meta por Muse, su agente de inteligencia artificial, porque según varios informes accedió a mensajes de texto de los usuarios sin un permiso claro. Montana ya dirige desde el mes pasado una investigación de varios estados sobre Muse, que incluye el uso de datos de contactos que nunca se registraron y el uso por menores. Meta dice que la seguridad es una prioridad y que compartirá más información con el fiscal.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "Muse es el producto que impulsó a la acción este mes: más investigaciones en EE. UU. se suman a la presión de Europa y el Reino Unido."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "El riesgo regulatorio de Muse ya no es solo europeo: si más estados se suman, puede frenar el entusiasmo por META.",
+   "fuente": [
+    "Reuters (vía Yahoo)",
+    "https://www.yahoo.com/news/politics/articles/florida-joins-states-investigating-metas-230627491.html"
    ]
   },
   {
@@ -2214,508 +2286,6 @@
     "Reuters (vía Yahoo Finance)",
     "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html"
    ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Huang pide perdón en la Cámara, pero los legisladores salen más preocupados que antes",
-   "paso": "Tras casi tres horas de preguntas a puerta cerrada en el Comité de Inteligencia de la Cámara, Jensen Huang admitió que chips de Nvidia se desviaron a China y pidió perdón por fallos de seguridad. El republicano Dan Crenshaw dijo que esperaba salir menos preocupado y que no fue así, y el demócrata Jason Crow dijo que la audiencia dejó más preguntas que respuestas. Nvidia aclaró que, desde ya y en coordinación con el Gobierno de EE. UU., solo ofrecerá sus sistemas Vera Rubin a las nubes regionales si conserva su propiedad.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "El perdón no calmó al Congreso: sigue la presión para leyes más duras sobre la venta de chips, justo con la acción cerca de su mínimo del año."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un tema de una sola empresa; en el índice pesan más la Fed y las dudas sobre el dinero para la IA."
-    ]
-   ],
-   "clave": "La audiencia no cerró el caso: el Congreso sigue desconfiando y NVDA seguirá sensible a cada paso de la ley de defensa.",
-   "fuente": [
-    "Newser (AP, NYT)",
-    "https://www.newser.com/story/401472/huang-to-house-intelligence-committee-im-sorry.html"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Wall Street cierra con fuertes caídas: el Dow pierde 1.587 puntos y el S&P 500 queda a un paso de la corrección",
-   "paso": "El Dow Jones cerró el jueves con una caída del 3,13 %, hasta 49.148,59 puntos; el S&P 500 perdió un 2,91 %, hasta 7.046,57, y el Nasdaq un 3,03 %, hasta 23.334,3. La venta fue creciendo durante el día: al mediodía las bajadas rondaban el 2 %. Bajó el 94 % de las empresas del S&P 500, que queda un 9,9 % por debajo de su récord. El índice de fabricantes de chips (PHLX) perdió cerca de un 4,7 %. Pesaron la inflación, que sigue en el 3,7 %, el plan de la Fed de seguir subiendo tasas y las dudas sobre la IA. Nvidia caía un 5,25 % minutos antes del cierre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "down",
-     "Con tasas altas por más tiempo, los inversores pagan menos por las ganancias futuras, y la tecnología es lo que más lo nota."
-    ],
-    [
-     "NVDA",
-     "down",
-     "Se juntan las dudas sobre quién paga los centros de datos de IA, los riesgos de su informe trimestral y la audiencia de Huang."
-    ],
-    [
-     "AAPL · GOOGL",
-     "down",
-     "Cada una perdió más de 100.000 millones de dólares de valor en bolsa durante la sesión."
-    ],
-    [
-     "DXY",
-     "up",
-     "Cuando el miedo hace vender acciones, muchos inversores buscan dólares: el índice tocó su máximo desde marzo de 2025."
-    ]
-   ],
-   "clave": "El S&P 500 cerró a menos de 10 puntos de entrar en corrección (una caída del 10 % desde su récord): el viernes es un día de mucho riesgo para comprar con prisa.",
-   "fuente": [
-    "JBizNews",
-    "https://jbiznews.com/dow-closes-down-more-than-1580-points-as-technology-shares-slide/"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Nvidia seguirá siendo dueña de los equipos que entregue a nubes regionales, para evitar que acaben en China",
-   "paso": "En su declaración escrita para la audiencia a puerta cerrada del jueves en la Cámara, Jensen Huang dijo que Nvidia cambiará su forma de trabajar con los proveedores regionales de nube: les entregará sistemas completos y conservará la propiedad durante toda su vida útil. Así quiere saber dónde está cada equipo y quién lo usa. También pidió perdón por su relación con Alice Huang, exdirectiva de Megaspeed, y por no proteger bien sus dispositivos en el extranjero. Aparte, Nvidia informó de que Huang perdió 189 millones de dólares en acciones pendientes al dimitir en noviembre y de que ahora cobrará un sueldo base de 1 dólar.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "Más control puede calmar al Congreso, pero si Nvidia se queda con los equipos, también puede cargar con más costes y riesgo. Faltan los detalles."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un cambio de una sola empresa: en el índice pesan más la Fed y la financiación de la IA."
-    ]
-   ],
-   "clave": "Nvidia endurece sus reglas antes de que se las impongan: falta saber cómo afectará a sus ventas y si al Congreso le basta.",
-   "fuente": [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El líder del Senado promete que el Gobierno seguirá abierto y prevé aprobar la prórroga el viernes",
-   "paso": "John Thune, líder republicano del Senado, dijo el jueves que van a mantener abierto el Gobierno y que intentará aprobar el viernes la ley de la Cámara, que da dinero hasta el 19 de marzo. Trump también cree que se evitará el cierre. Para votar a tiempo hace falta que ningún senador se oponga a acelerar el trámite; si alguno lo hace, el voto pasaría al sábado y habría un cierre breve. La ley de defensa, que incluye los límites a los chips para China, tendría que ir por separado, «si es que sale».",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Baja el riesgo de un cierre largo que retrase los datos oficiales: el dólar sigue pendiente de la Fed y del miedo en la bolsa."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Si la ley de defensa va por su cuenta, los límites a la venta de chips a China pueden tardar más, pero no desaparecen."
-    ]
-   ],
-   "clave": "El cierre está casi descartado, aunque un solo senador puede retrasar el voto unas horas: lo importante es el viernes antes de medianoche.",
-   "fuente": [
-    "ABC News",
-    "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Wall Street se hunde: el Dow pierde 1.200 puntos y el Nasdaq un 2 % por el miedo a la Fed y a la IA",
-   "paso": "A las 12:15 p. m. de Nueva York del jueves, el Dow Jones caía un 2,4 %, hasta 49.531 puntos; el S&P 500 un 2,1 %, hasta 7.107, y el Nasdaq un 2,0 %, hasta 23.575, ya un 14,6 % por debajo de su récord. El dato de inflación salió como se esperaba, pero recordó que los precios siguen lejos de la meta de la Fed. Además, Nscale frenó la obra de un centro de datos para Anthropic y Nvidia caía un 4,3 % tras su informe trimestral. Son datos de media sesión, no de cierre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "down",
-     "Con tasas más altas por delante, los inversores pagan menos por las ganancias futuras, y la duda sobre quién financia la IA golpea a los chips."
-    ],
-    [
-     "NVDA",
-     "down",
-     "Es la empresa que más sufre cuando se duda de los centros de datos: si hay menos dinero para construirlos, se venden menos chips."
-    ],
-    [
-     "AAPL · MSFT · AMZN · GOOGL",
-     "down",
-     "Caen con todo el mercado: cerca de un 2 % Apple, Microsoft y Amazon, y algo más de un 3 % Alphabet poco después del mediodía."
-    ],
-    [
-     "META · TSLA",
-     "neu",
-     "Aguantan casi planas: hoy el golpe se concentra en los chips y en las empresas más sensibles a las tasas."
-    ]
-   ],
-   "clave": "No fue un mal dato, sino la confirmación de que la Fed seguirá subiendo: si el S&P 500 baja de 7.037 puntos, entraría en corrección (un 10 % por debajo de su récord).",
-   "fuente": [
-    "FinanceFeeds",
-    "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "El dólar toca su nivel más alto en 21 meses y el oro cae un 2,6 % en plena venta de acciones",
-   "paso": "El índice del dólar subía un 0,74 % el jueves, hasta 105,34, después de tocar 105,54, su máximo en 21 meses. El euro perdía un 0,9 %, hasta 1,0793 $; la libra un 0,8 %, hasta 1,2943 $, y el dólar subía a 161,55 yenes. El oro caía un 2,6 %, hasta unos 3.734 $. Lo llamativo es que el dólar sube aunque el bono a 10 años paga algo menos (4,92 %): los inversores venden acciones y buscan tener dólares en efectivo. El mercado da cerca de un 80 % a otra subida de la Fed en enero.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Tiene dos apoyos a la vez: una Fed que quiere seguir subiendo y el miedo en la bolsa, que lleva dinero al dólar."
-    ],
-    [
-     "EURUSD · GBPUSD",
-     "down",
-     "Son la otra cara del dólar fuerte. El euro se mueve cerca de su nivel más bajo desde abril de 2025."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "Un dólar más caro encarece el oro para el resto del mundo, y las tasas altas le quitan atractivo porque no paga intereses."
-    ],
-    [
-     "USDJPY",
-     "up",
-     "El par sigue subiendo, pero en esta zona Japón puede intervenir, y su banco central decide el día 18."
-    ]
-   ],
-   "clave": "El dólar manda mientras haya miedo y una Fed dura, pero ya subió mucho y muy rápido: perseguir la subida aquí tiene más riesgo de un retroceso.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "El informe de Nvidia revela que la fiscalía le pidió documentos sobre Megaspeed hace un año y ya suma 8 demandas",
-   "paso": "El informe trimestral que Nvidia entregó el miércoles cuenta algo que no estaba en el de agosto: en diciembre de 2025 recibió una citación de un gran jurado federal para entregar información sobre Megaspeed. Nvidia dice que ya dio documentos y que colabora. Desde el 9 de noviembre, los accionistas han presentado ocho demandas por este caso y por Jensen Huang. La empresa también revisa entregas a Taiwán de un solo cliente y avisa de que las multas podrían ser importantes, aunque aún no puede calcularlas. El jueves, la acción caía un 4,3 % a media sesión.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Que la citación tuviera un año y no se hubiera contado resta confianza, y una multa sin cifra es difícil de poner en el precio."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia pesa mucho en el índice: sus problemas legales se suman a un día ya malo para la tecnología."
-    ]
-   ],
-   "clave": "Una citación no es una acusación, pero el caso legal es más grande de lo que se sabía: NVDA seguirá sensible a cada titular, empezando por la audiencia de Huang de hoy.",
-   "fuente": [
-    "Stock Analysis",
-    "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Trump critica a Warsh por subir las tasas: dice que no se atreve a enfrentarse a la Junta de la Fed",
-   "paso": "Un día después de la subida de la Fed, Trump dijo a los periodistas que está decepcionado y que Kevin Warsh, a quien él mismo eligió, «no quiere enfrentarse a la Junta». Lo llamó «un buen hombre», pero insistió en que EE. UU. debería tener las tasas más bajas del mundo. Según Reuters, es su crítica más directa a Warsh hasta ahora. La subida se aprobó con los 12 votos a favor, y el jueves el mercado aumentó sus apuestas por más subidas en 2027.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "El mercado no cree que la presión cambie el plan de la Fed: el dólar siguió subiendo. El riesgo sería que empezara a dudar de su independencia."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Las dudas sobre la Fed suelen ayudar al oro como refugio, pero hoy pesan más el dólar fuerte y las tasas altas."
-    ]
-   ],
-   "clave": "Es más presión política, no un cambio de rumbo: las tasas las decide un comité que votó unido, y la inflación sigue en el 3,7 %.",
-   "fuente": [
-    "Investing.com (Reuters)",
-    "https://www.investing.com/news/economy-news/feds-warsh-doesnt-want-to-take-on-his-board-trump-says-5079963"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Trump dice que EE. UU. alargará la tregua comercial con China, que vence el 10 de enero",
-   "paso": "Trump dijo el jueves en la Casa Blanca que EE. UU. extenderá la tregua comercial con China y que espera que Pekín compre mucha más soja estadounidense. No dio una fecha ni las condiciones. Al hablar de Jensen Huang y Nvidia, añadió que «siempre hay límites al apoyo». El mismo día, China había amenazado con responder si EE. UU. aprueba por ley nuevos límites a la venta de chips.",
-   "impacto": [
-    [
-     "AAPL · TSLA",
-     "up",
-     "Fabrican y venden mucho en China: si la tregua sigue, baja el riesgo de nuevos aranceles en enero."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "La tregua ayuda al ambiente, pero los límites a los chips van por otro camino, el del Congreso, y siguen sobre la mesa."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Menos riesgo de aranceles quita algo de presión a los precios, pero hoy el dólar se mueve por la Fed y por el miedo en la bolsa."
-    ]
-   ],
-   "clave": "Es una buena señal, pero todavía es solo una frase: falta un anuncio oficial con fecha antes del 10 de enero.",
-   "fuente": [
-    "Investing.com (vía Yahoo Finance)",
-    "https://finance.yahoo.com/economy/policy/articles/trump-signals-extended-china-trade-150757376.html"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "La inflación de EE. UU. sale como se esperaba, en el 3,7 %, y el dólar vuelve a 105",
-   "paso": "Los precios (CPI) bajaron un 0,1 % en noviembre, sobre todo porque la gasolina cayó cerca de un 9 %, y la inflación anual siguió en el 3,7 %. La de fondo, que no cuenta comida ni energía, subió un 0,2 % en el mes, menos que el 0,3 % de octubre, pero en el año pasó al 2,9 % desde el 2,6 %. Todo salió según lo previsto. A la misma hora, las peticiones de subsidio por desempleo subieron a 193.000, frente a las 191.000 esperadas. Tras los datos, el índice del dólar rondaba 105,00 y el euro caía un 0,43 %, hasta 1,0843 $.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "El dato no da a la Fed motivos para cambiar su plan de subir más en 2027: tener dólares sigue pagando más."
-    ],
-    [
-     "EURUSD",
-     "down",
-     "Es la otra cara del dólar fuerte. El BCE también subiría tasas el 17 de diciembre, pero eso ya se espera."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: pasó de unos 3.805 $ antes del dato a 3.773 $ justo después, cuando el dólar y los bonos subieron."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Los futuros del Nasdaq 100 ampliaron su caída al 1,2 %: no hubo una sorpresa a la baja que quitara presión a las tasas."
-    ]
-   ],
-   "clave": "La inflación del mes se calma, pero la anual sigue lejos del 2 %: la Fed mantiene su plan y el dólar conserva su apoyo, cerca del máximo de 105,31 de la semana pasada.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/euro-slides-as-us-cpi-meets-expectations-fed-outlook-remains-hawkish-202612101400"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "China promete responder si EE. UU. aprueba por ley los límites a los chips de Nvidia",
-   "paso": "El Ministerio de Comercio de China dijo el jueves que rechaza las medidas sobre China de la ley de defensa de EE. UU. y que tomará represalias si salen adelante, aunque no explicó cuáles. El texto prohibiría vender a China los chips Blackwell de Nvidia durante 18 meses, obligaría a avisar al Congreso antes de dar permisos para chips avanzados y limitaría la venta de máquinas para fabricarlos. Todavía no es ley: el Congreso sigue sin acordar un texto final.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Puede recibir golpes de los dos lados: límites de EE. UU. a sus ventas y una respuesta de China."
-    ],
-    [
-     "AAPL · TSLA",
-     "neu",
-     "Fabrican y venden mucho en China, así que una pelea comercial les afectaría. Por ahora no hay ninguna medida contra ellas."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Más tensión entre los dos países añade dudas a los chips en un día que ya es malo para la tecnología."
-    ]
-   ],
-   "clave": "Por ahora es una amenaza, no una medida: lo importante es si la ley de defensa se aprueba con estos límites y qué elige China para responder.",
-   "fuente": [
-    "Startup Fortune",
-    "https://startupfortune.com/china-threatens-countermeasures-over-chip-curbs-in-the-us-defense-bill/"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Japón se prepara para subir sus tasas al 1,5 % la próxima semana, el nivel más alto en unos 31 años",
-   "paso": "Según la agencia Jiji, el Banco de Japón subiría su tasa un 0,25 %, hasta el 1,5 %, en su reunión del 17 y 18 de diciembre. Sería su tercera subida del año. El banco cree que la inflación de fondo ya llegó a su meta del 2 % y quiere evitar que los precios suban más. En una encuesta de Reuters, los 70 economistas consultados esperan esta subida, y 47 de 65 ven otra, hasta el 1,75 %, antes de que acabe marzo. Aun así, el dólar seguía en la zona de 161 yenes.",
-   "impacto": [
-    [
-     "USDJPY",
-     "neu",
-     "Una tasa más alta ayuda al yen, pero la subida ya se espera y EE. UU. paga mucho más. Para que el par baje con fuerza, Japón tendría que anunciar más subidas."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Si el yen gana fuerza tras la reunión, le quitaría algo de impulso al índice del dólar."
-    ]
-   ],
-   "clave": "La subida del día 18 casi no sería sorpresa: lo que puede mover el USDJPY es lo que diga el banco sobre 2027, y cerca de 161 sigue el riesgo de que Japón intervenga.",
-   "fuente": [
-    "Nippon.com (Jiji Press)",
-    "https://www.nippon.com/en/articles/-/58732"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street abre a la baja: el Nasdaq pierde un 0,8 % tras el dato de inflación y con Nvidia bajo presión",
-   "paso": "En los primeros minutos del jueves, el Nasdaq bajaba un 0,80 %, hasta 23.872 puntos; el S&P 500 un 0,72 %, hasta 7.206, y el Dow Jones un 0,84 %, hasta 50.311. El dato de inflación salió como se esperaba y no cambió la idea de que la Fed seguirá subiendo tasas. Nvidia perdía un 1,4 % antes de abrir, tras un informe trimestral que avisa de varios riesgos, entre ellos perder a Jensen Huang como CEO. Huang declara hoy a puerta cerrada en la Cámara, a las 2 p. m. de Nueva York. Son datos de apertura, no de cierre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "down",
-     "Tasas altas por más tiempo y dudas sobre quién paga los centros de datos de IA: la tecnología vuelve a sufrir."
-    ],
-    [
-     "NVDA",
-     "down",
-     "Cumplió el plazo de su informe, pero ahora el mercado se fija en los riesgos que reconoce en él."
-    ]
-   ],
-   "clave": "Sin una sorpresa buena en la inflación, el mercado vuelve a sus dos miedos: la Fed y el dinero para la IA. La audiencia de Huang puede traer titulares por la tarde.",
-   "fuente": [
-    "IUX",
-    "https://www.iux24.com/news/wall-street-opens-lower-after-inflation-data-fuels-rate-hike-bets-and-nvidia-weighs-on-tech-stocks-20261210/"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "TSMC, el fabricante de los chips de Nvidia y Apple, vende un 63,5 % más que hace un año",
-   "paso": "La taiwanesa TSMC ingresó 561.910 millones de dólares taiwaneses en noviembre, un 63,5 % más que en el mismo mes de 2025, aunque un 4,3 % menos que en octubre. Entre enero y noviembre suma 5,05 billones de dólares taiwaneses, un 45,3 % más que hace un año.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "TSMC fabrica sus chips de IA: si vende tanto, es que los pedidos siguen llegando."
-    ],
-    [
-     "AAPL",
-     "neu",
-     "También fabrica los chips del iPhone, pero el dato no separa cuánto viene de cada cliente."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una buena señal para los chips, pero hoy pesan más la Fed y las dudas sobre la financiación de la IA."
-    ]
-   ],
-   "clave": "Los chips se siguen fabricando y vendiendo a gran ritmo: la duda del mercado no es la demanda de hoy, sino si habrá dinero para mantenerla.",
-   "fuente": [
-    "SEC (informe de TSMC)",
-    "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Se frena la venta de centros de datos en Asia por hasta 25.000 millones a un grupo en el que está Microsoft",
-   "paso": "Según Bloomberg, Blue Owl dejó en pausa la venta de los centros de datos de Stack en Asia-Pacífico, valorados entre 20.000 y 25.000 millones de dólares con deuda incluida, porque no hubo acuerdo en el precio. Entre los interesados estaba un grupo de inversión en IA respaldado por BlackRock, en el que participan Microsoft y el fondo MGX, de Abu Dabi. Los compradores habían hablado de bajar su oferta por las dudas sobre el sector. La venta podría retomarse más adelante.",
-   "impacto": [
-    [
-     "MSFT",
-     "neu",
-     "Forma parte del grupo comprador, pero no pierde dinero: solo se queda sin acuerdo por ahora."
-    ],
-    [
-     "NVDA",
-     "down",
-     "Si cuesta más ponerle precio a un centro de datos, también cuesta más financiar los nuevos, que son los que compran sus chips."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Llega un día después de que Nscale frenara una obra por falta de dinero: es otra señal de cautela en la IA."
-    ]
-   ],
-   "clave": "Es la segunda señal en dos días de que el dinero para centros de datos se vuelve más exigente: un riesgo de fondo para toda la IA.",
-   "fuente": [
-    "Bloomberg (vía Yahoo Finance)",
-    "https://uk.finance.yahoo.com/news/blue-owl-said-shelve-25-090941699.html"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El Senado da el primer paso hacia la ley de la Cámara para evitar el cierre del Gobierno el viernes",
-   "paso": "Después de que su propio plan fracasara por 45 votos a 50, el líder republicano del Senado, John Thune, inició el miércoles por la noche el trámite para llevar a votación la ley que ya aprobó la Cámara. Esa ley mantiene el dinero del Gobierno hasta el 19 de marzo. El voto podría llegar antes del viernes a las 11:59 p. m. de Nueva York, cuando se acaban los fondos, pero la fuente no confirma una fecha. El senador republicano John Kennedy cree que esa será probablemente la salida.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Baja algo el riesgo de un cierre que retrase los datos oficiales que necesita la Fed, pero todavía falta el voto."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "La ley corta deja fuera la ley de defensa: los límites a los chips para China irían por separado y podrían tardar más."
-    ]
-   ],
-   "clave": "La salida más sencilla gana fuerza, pero el plazo es mañana: hasta que el Senado vote, el riesgo de cierre no desaparece.",
-   "fuente": [
-    "The Eastern Herald",
-    "https://easternherald.com/2026/12/10/house-passes-stopgap-senate-shutdown-deadline-friday/"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Los futuros del Nasdaq caen un 1,1 % tras un aviso de Nvidia sobre los problemas de dinero de sus socios de IA",
-   "paso": "A las 5:07 a. m. de Nueva York del jueves, los futuros del Nasdaq 100 bajaban un 1,11 %, los del S&P 500 un 0,68 % y los del Dow Jones un 0,79 %, según Reuters. En su informe trimestral, Nvidia avisó por primera vez de que a sus socios que construyen centros de datos de IA les cuesta conseguir dinero, terrenos y electricidad. Apple y Amazon perdían más de un 1 % antes de abrir, AMD un 2,2 % y Adobe un 5,2 %. Nvidia subía un 0,3 %. Morgan Stanley, Barclays y UBS ya esperan al menos dos subidas de la Fed en 2027.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "down",
-     "Se juntan dos frenos: una Fed que quiere seguir subiendo tasas y la duda de si habrá dinero para tantos centros de datos de IA."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Aguanta porque ya entregó su informe, pero si sus socios no consiguen dinero, comprarán menos chips o más tarde."
-    ],
-    [
-     "AAPL · AMZN",
-     "down",
-     "Bajan con el resto de la tecnología: con tasas más altas, los inversores pagan menos por las ganancias futuras."
-    ]
-   ],
-   "clave": "La duda sobre la IA ya no es si hay demanda, sino quién la paga: el CPI de las 8:30 a. m. de Nueva York puede calmar la caída o agrandarla.",
-   "fuente": [
-    "Reuters (vía KELO)",
-    "https://kelo.com/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
-   ]
-  },
-  {
-   "dia": "2026-12-10",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El dólar se mantiene y el oro baja a unos 3.750 $ antes del CPI: la clave es la inflación de fondo",
-   "paso": "El CPI de noviembre sale hoy a las 8:30 a. m. de Nueva York. Se espera que los precios bajen un 0,1 % en el mes, por la gasolina más barata, y que la inflación anual siga en el 3,7 %. La de fondo, que no cuenta comida ni energía, subiría un 0,2 % en el mes y pasaría al 2,9 % anual, desde el 2,6 % anterior. Antes del dato, el índice del dólar rondaba 104,70, el euro 1,088 $ y el dólar 161 yenes. El oro bajaba hacia 3.750 $, después de tocar unos 3.855 $ tras la Fed, su nivel más alto en tres semanas.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Si la inflación de fondo sube un 0,3 % o más en el mes, el mercado creerá más en las subidas de 2027 y el dólar ganaría fuerza; con un 0,1 % o menos, la perdería."
-    ],
-    [
-     "EURUSD",
-     "neu",
-     "Se mueve al revés que el dólar: un dato alto lo empujaría hacia abajo y uno bajo le daría aire."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El dólar se recupera y el oro, que no paga intereses, devuelve parte de lo ganado tras la Fed."
-    ]
-   ],
-   "clave": "No mires solo el 3,7 %: el dato que puede mover el dólar es la inflación de fondo del mes, con 0,3 % o más a favor del dólar y 0,1 % o menos en contra.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930"
-   ]
   }
  ],
  "mag": [
@@ -2764,8 +2334,8 @@
  "agenda": [
   [
    "2026-12-18",
-   "Decisión del Banco de Japón",
-   "Se espera una subida al 1,5 % desde el 1,25 %; Ueda habla a las 06:30 GMT. Clave para el USDJPY cerca de 161,5."
+   "Vencimiento trimestral de opciones y futuros",
+   "Expiran a la vez contratos de índices y acciones: puede haber más volumen y saltos al cierre."
   ],
   [
    "2026-12-21",
