@@ -1,10 +1,10 @@
 {
- "actualizado": "17 dic 2026, 6:44 p. m.",
+ "actualizado": "17 dic 2026, 9:45 p. m.",
  "cinta": [
   [
    "NVDA",
    "137,77 $",
-   "+11,75 % al cierre, mejor día desde el 23 nov",
+   "+11,75 % al cierre del jueves, mejor día desde el 23 nov",
    "u"
   ],
   [
@@ -14,43 +14,91 @@
    "u"
   ],
   [
-   "S&P 500",
-   "7.196,60",
-   "+3,19 %, su mayor subida desde el 23 nov",
-   "u"
+   "FUT. NASDAQ",
+   "−0,8 %",
+   "en la mañana del viernes en Asia",
+   "d"
   ],
   [
    "MICRON",
-   "63.610 M$",
-   "ingresos récord; cae cerca de un 5 % fuera de hora",
+   "−8 %",
+   "fuera de hora: previsión de 68.000 M$, bajo lo esperado",
    "d"
   ],
   [
    "DXY",
    "106,05",
-   "−0,53 % en la sesión",
+   "−0,53 % el jueves",
    "d"
   ],
   [
    "BONO 10A",
-   "4,97 %",
-   "sube cerca de 0,08 % en el día",
+   "4,98 %",
+   "casi sin cambios en Asia",
    "u"
   ],
   [
    "USDJPY",
-   "161,9",
-   "antes del Banco de Japón del viernes",
+   "161,5",
+   "horas antes del Banco de Japón",
    "n"
   ],
   [
-   "SUBSIDIOS",
-   "181.000",
-   "peticiones semanales, mínimo desde 1969",
-   "n"
+   "IPC JAPÓN",
+   "2,6 %",
+   "subyacente de noviembre, máximo en un año",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-18",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Micron cae cerca de un 8 % fuera de hora y los futuros del Nasdaq bajan casi un 1 % en Asia",
+   "paso": "Tras el gran día del jueves, el ánimo se enfrió por la noche. Micron borró en las operaciones fuera de hora su subida del 7 % de la sesión y llegó a caer cerca de un 8 %: prevé ingresar unos 68.000 millones de dólares el próximo trimestre, menos de los más de 70.000 millones que esperaban algunos analistas, y avisó de que los controles de exportación, la débil demanda de China y las reglas para centros de datos frenan parte de las ventas. En la mañana del viernes en Asia, los futuros del Nasdaq bajaban entre un 0,8 % y un 0,9 % y los del S&P 500 un 0,4 %, aunque el Nikkei japonés subía un 1,3 %. El viernes vencen opciones por unos 7,6 billones de dólares.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Tras subir casi un 12 % el jueves, una previsión de Micron por debajo de lo esperado puede frenar a los chips al abrir el viernes."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los futuros apuntan a una apertura en rojo después de su mejor día desde noviembre: parte del rebote puede devolverse."
+    ]
+   ],
+   "clave": "El rebote de los chips tiene una prueba el viernes: si Micron arrastra al sector, no confundas dos días verdes con el fin de la corrección.",
+   "fuente": [
+    "Bloomberg (vía swissinfo)",
+    "https://www.swissinfo.ch/eng/asian-stocks-gain-on-ai-trade-bounce,-bonds-drop:-markets-wrap/92564074"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La inflación de Japón sube al 2,6 %, su nivel más alto en un año, horas antes del Banco de Japón",
+   "paso": "Los precios en Japón, sin contar los alimentos frescos, subieron un 2,6 % en el año hasta noviembre, desde el 2,2 % de octubre, tal como se esperaba; es la subida más alta en un año, en parte por el fin de las ayudas a la luz y el gas. La inflación general fue del 2,5 % y la de fondo, sin alimentos frescos ni energía, se quedó en el 2,2 %. El dato apenas movió al dólar, que seguía cerca de 161,5 yenes. Se espera que el Banco de Japón suba hoy su tasa al 1,5 %, desde el 1,25 %, la más alta en 31 años; su gobernador, Kazuo Ueda, habla a las 06:30 GMT (1:30 a. m. de Bogotá).",
+   "impacto": [
+    [
+     "USDJPY",
+     "neu",
+     "El dato confirma la subida de hoy, que ya se espera: lo que puede mover el par es si Ueda anuncia más subidas para 2027."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Si el yen se fortalece tras la reunión, le quitaría algo de fuerza al índice del dólar."
+    ]
+   ],
+   "clave": "La inflación de Japón no frena al Banco de Japón: la subida al 1,5 % está casi segura y la clave para el USDJPY son las palabras de Ueda.",
+   "fuente": [
+    "investingLive",
+    "https://investinglive.com/central-banks/japan-core-inflation-hits-one-year-high-but-the-boj-s-underlying-gauge-hasn-t-moved/"
+   ]
+  },
   {
    "dia": "2026-12-17",
    "cat": "M7",
@@ -2717,7 +2765,7 @@
   [
    "2026-12-18",
    "Decisión del Banco de Japón",
-   "Se espera una subida al 1,5 % desde el 1,25 %: clave para el USDJPY cerca de 162. También sale la inflación de Japón."
+   "Se espera una subida al 1,5 % desde el 1,25 %; Ueda habla a las 06:30 GMT. Clave para el USDJPY cerca de 161,5."
   ],
   [
    "2026-12-21",
