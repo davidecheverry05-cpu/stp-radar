@@ -1,56 +1,215 @@
 {
- "actualizado": "18 dic 2026, 6:45 a. m.",
+ "actualizado": "18 dic 2026, 12:43 p. m.",
  "cinta": [
   [
-   "BANCO DE JAPÓN",
-   "1,5 %",
-   "sube un 0,25 %, máximo desde 1995",
+   "S&P 500",
+   "+1,25 %",
+   "a mediodía, tercer día al alza",
    "u"
   ],
   [
-   "USDJPY",
-   "161,50",
-   "sin cambios tras el Banco de Japón",
-   "n"
-  ],
-  [
-   "DXY",
-   "106,11",
-   "+0,1 % el viernes",
+   "NASDAQ",
+   "+1,23 %",
+   "sube pese a la caída de los chips",
    "u"
-  ],
-  [
-   "FUT. NASDAQ",
-   "−0,5 %",
-   "antes de la apertura del viernes",
-   "d"
   ],
   [
    "MICRON",
-   "−5 %",
-   "antes de abrir, pese a ventas récord",
+   "−10 %",
+   "llegó a caer más de un 10 % por su previsión",
    "d"
   ],
   [
    "NVDA",
-   "137,77 $",
-   "+11,75 % al cierre del jueves",
+   "−1,76 %",
+   "135,35 $ en la mañana",
+   "d"
+  ],
+  [
+   "TSLA",
+   "+3,42 %",
+   "388,88 $ pese al choque del Cybercab",
    "u"
   ],
   [
-   "BONO 10A",
-   "4,97 %",
-   "casi sin cambios el viernes",
-   "n"
+   "BONO 10 AÑOS",
+   "4,98 %",
+   "cerca del 5 %",
+   "u"
   ],
   [
-   "EURUSD",
-   "1,0719",
-   "sin cambios el viernes",
-   "n"
+   "ORO",
+   "3.641 $",
+   "−1,33 %, segunda semana a la baja",
+   "d"
+  ],
+  [
+   "U. MICHIGAN",
+   "56,4",
+   "confianza en máximos de 10 meses",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-18",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street gira al alza pese a la caída de Micron: el dinero pasa de los chips al software",
+   "paso": "Tras abrir sin rumbo, los tres grandes índices subían el viernes por tercer día seguido: el S&P 500 ganaba un 1,25 %, el Nasdaq un 1,23 % y el Dow Jones un 1,46 %. Micron llegó a caer más de un 10 % por su previsión, y el índice de chips de Filadelfia perdía más de un 3 %, pero un fondo de empresas de software subía casi un 4 %, con CrowdStrike y Fortinet cerca de un 7 % arriba. El VIX, el índice del miedo, bajaba a unos 18. Son datos de media sesión, no de cierre, en el día del mayor vencimiento de opciones de la historia, unos 7,6 billones de dólares.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Sube aunque caigan los chips: el dinero no sale de la bolsa, se mueve hacia el software, las tiendas y los bancos."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Devuelve parte del alza de casi un 12 % del jueves, arrastrada por la previsión de Micron."
+    ],
+    [
+     "MSFT · TSLA",
+     "up",
+     "Están entre las grandes que más suben: el dinero que sale de los chips busca otras tecnológicas."
+    ]
+   ],
+   "clave": "Una acción grande puede caer y el índice subir: es rotación, no huida; pero espera al cierre, porque el vencimiento de opciones se liquida a las 4 p. m. de Nueva York.",
+   "fuente": [
+    "Oninvest (Reuters)",
+    "https://en.oninvest.com/article/micron-s-cautious-forecast-didn-t-dampen-the-rally-u-s-stocks-rise-for-the-third-day-in-a-row"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La confianza del consumidor de EE. UU. sube a su nivel más alto en 10 meses y bajan sus expectativas de inflación",
+   "paso": "El índice de confianza de la Universidad de Michigan subió en diciembre a 56,4 puntos, desde 51,5 en noviembre y por encima del 55,7 esperado; es su nivel más alto desde febrero. Los consumidores esperan una inflación del 3,5 % para el próximo año, frente al 3,7 % de noviembre, y del 3,2 % a cinco años, frente al 3,3 %. Aun así, la mayoría sigue diciendo que la inflación le preocupa más que el desempleo.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Consumidores más animados sostienen el gasto y la subida de la Fed de enero, pero que esperen menos inflación quita algo de presión."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Más confianza suele significar más compras en las fiestas, buena señal para las ventas de las empresas."
+    ]
+   ],
+   "clave": "El consumidor se anima y espera algo menos de inflación, pero no cambia la subida de enero: el próximo dato clave es la inflación PCE del 23 de diciembre.",
+   "fuente": [
+    "Reuters (vía MarketScreener)",
+    "https://www.marketscreener.com/news/us-consumer-sentiment-improves-in-december-but-inflation-concerns-remain-ce7850d2db81f627"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Tesla sube un 3,4 % pese a pausar su Cybercab en dos ciudades de Texas tras un choque",
+   "paso": "Un Cybercab de Tesla sin pasajeros chocó contra una barrera el 15 de diciembre en Round Rock, Texas, al esquivar un posible choque; no hubo heridos. Tesla bloqueó su servicio de robotaxi en Round Rock y Pflugerville, y la agencia de seguridad vial de EE. UU. (NHTSA) está en contacto con Tesla, aunque no ha abierto una investigación formal. Aun así, la acción subía un 3,42 %, hasta 388,88 $, hacia las 10:15 a. m. de Nueva York, después de que Seaport Global subiera su precio objetivo de 475 $ a 483 $.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "El mercado da más peso a los avances del robotaxi, como la petición de permiso en California, que a un choque sin heridos."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "Un choque sin heridos no frena a TSLA hoy, pero si la NHTSA abre una investigación formal, el robotaxi, que sostiene buena parte de su valor, quedaría bajo la lupa.",
+   "fuente": [
+    "JKN News",
+    "https://news.jkn.co.kr/editions/english/post/1177202"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Williams, número dos de la Fed: el gasto en IA dispara la demanda y hará falta subir más las tasas",
+   "paso": "John Williams, presidente de la Fed de Nueva York y vicepresidente del comité que fija las tasas, dijo el viernes en CNBC que la inversión en IA está creando un golpe de demanda «más persistente» que sube los precios de consumidores y empresas, y que eso implica tasas «algo más altas» y una política más dura. No dijo cuántas subidas. Cree que el fin del efecto de la energía y los aranceles ayudará a enfriar la inflación y espera que EE. UU. crezca un 2,5 % el año que viene. El mercado da cerca de un 85 % a otra subida en enero.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Otro voto clave de la Fed pide más subidas: tener dólares sigue pagando más."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con más subidas a la vista, pierde atractivo y va camino de su segunda semana a la baja."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Si la propia IA obliga a subir tasas, el sector que más gasta en ella tendrá menos apoyo de la Fed."
+    ]
+   ],
+   "clave": "La Fed ya ve la IA como un motor de inflación: la subida de enero es el escenario base, y la Casa Blanca, que pide bajadas, choca con esa idea.",
+   "fuente": [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Nvidia obliga a las nubes de IA a vigilar a los clientes de sus clientes, y prevén retrasos en sus envíos",
+   "paso": "Según documentos que vio CNBC, Nvidia exige a las empresas que alquilan sus chips en la nube que controlen también a los clientes de sus clientes y que le avisen si saben o sospechan que se están saltando las reglas de exportación de EE. UU. Dos personas al tanto dicen que estas nubes más pequeñas, las llamadas «neoclouds», esperan algunos retrasos en los envíos de chips de Nvidia por los nuevos controles. Llega un día después de que Lutnick defendiera ante el Senado que Nvidia cortó a tiempo con Megaspeed.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Más controles pueden retrasar algunas ventas a clientes pequeños, pero también le ayudan a defenderse en Washington del caso del contrabando a China."
+    ],
+    [
+     "MSFT · AMZN · GOOGL",
+     "neu",
+     "Las grandes nubes tienen equipos para cumplir estas reglas: el retraso afecta sobre todo a las nubes pequeñas."
+    ]
+   ],
+   "clave": "Es un cambio de papeleo, no de demanda: puede mover alguna venta de trimestre, pero muestra que Nvidia prefiere ir con cuidado mientras el Senado la investiga.",
+   "fuente": [
+    "CNBC",
+    "https://cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street se prepara para abrir en rojo: Micron cae un 6 % y Nvidia un 1,5 % antes de la campana",
+   "paso": "Tras el mejor día desde el 23 de noviembre, los futuros apuntaban a una apertura floja el viernes: a las 8:32 a. m. de Nueva York, los del Nasdaq 100 bajaban un 0,61 %, los del S&P 500 un 0,29 % y los del Dow Jones un 0,05 %. Micron caía un 6,1 % antes de abrir por su aviso sobre los controles de exportación, China y las reglas para centros de datos; Nvidia perdía un 1,5 % y Alphabet un 0,8 %, mientras Microsoft subía un 0,4 % y Apple un 0,2 %. Nike bajaba un 3 % por sus malas ventas en China. Hoy vencen a la vez opciones y futuros, lo que puede traer saltos bruscos.",
+   "impacto": [
+    [
+     "NVDA · GOOGL",
+     "down",
+     "Devuelven parte del rebote del jueves: la previsión de Micron enfría las compras en todo lo ligado a la IA."
+    ],
+    [
+     "MSFT · AAPL",
+     "up",
+     "Suben un poco antes de abrir: el dinero se mueve de los chips a las grandes menos ligadas a la memoria."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los futuros apuntan a una apertura en rojo tras subir un 4,14 % el jueves, aunque el índice sigue camino de ganar en la semana."
+    ]
+   ],
+   "clave": "Tras dos días de fuertes subidas, toca recoger beneficios: con el gran vencimiento de opciones de hoy, no tomes los saltos del cierre como una señal de tendencia.",
+   "fuente": [
+    "Reuters (vía MarketScreener)",
+    "https://www.marketscreener.com/news/wall-st-set-for-lower-open-as-micron-results-stall-chip-led-rally-nike-slides-ce7850d2d88df021"
+   ]
+  },
   {
    "dia": "2026-12-18",
    "cat": "USD",
