@@ -1,5 +1,5 @@
 {
- "actualizado": "19 dic 2026, 9:50 a. m.",
+ "actualizado": "19 dic 2026, 3:44 p. m.",
  "cinta": [
   [
    "S&P 500",
@@ -51,6 +51,54 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-18",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Amazon planea financiar 12 pequeños reactores nucleares en Pensilvania para su IA",
+   "paso": "Según un documento que vio Bloomberg, Amazon planea invertir en un proyecto para construir una docena de reactores nucleares pequeños, del modelo Xe-100 de X-Energy, en la central de Beaver Valley de Vistra, cerca de Pittsburgh. Sumarían hasta 960 megavatios. Además, Amazon busca un contrato de 20 años para comprar la electricidad de los dos reactores que ya funcionan allí, con unos 1.800 megavatios. No hay nada firmado, ni precio ni calendario, y las empresas no quisieron comentar.",
+   "impacto": [
+    [
+     "AMZN",
+     "neu",
+     "Asegura energía para sus centros de datos de IA durante décadas, pero es más gasto en una empresa cuyo flujo de caja ya está en negativo por la inversión en IA."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice, aunque confirma que la carrera por la energía para la IA sigue."
+    ]
+   ],
+   "clave": "Amazon sigue comprando energía a largo plazo para la IA: no cambia sus cuentas hoy, pero muestra que el gasto en centros de datos no se frena.",
+   "fuente": [
+    "Bloomberg (vía Luxembourg Times)",
+    "https://www.luxtimes.lu/world/amazon-plans-nuclear-powered-data-centre-campus-to-fuel-ai-needs/166506604.html"
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Comercio prepara una regla para que los chips de IA lleven localizador y se apaguen si llegan a China",
+   "paso": "El secretario de Comercio, Howard Lutnick, dijo ante el Senado que su departamento redacta una regla que obligará a los fabricantes a poner en sus chips de IA un programa que verifique dónde están y a apagarlos si aparecen en China. Cree que saldrá en las próximas semanas o en un mes, pero todavía no hay texto. Nombró a Nvidia, AMD e Intel. En la misma audiencia confirmó que EE. UU. dio licencias para vender unos 127.000 chips H200 de Nvidia a China, y avisó de que Nvidia podría enfrentarse a multas muy grandes si no controló bien a sus clientes.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Más costes y más control sobre dónde acaban sus chips; según la prensa, Nvidia se opone en privado a un botón de apagado obligatorio."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Afecta sobre todo a los fabricantes de chips; por ahora es un anuncio, no una regla publicada."
+    ]
+   ],
+   "clave": "Washington quiere que el propio chip vigile a dónde va: vigila cuándo sale el texto, porque marcará cuánto le cuesta a NVDA vender fuera de EE. UU.",
+   "fuente": [
+    "Reuters (vía AOL)",
+    "https://www.aol.com/articles/lutnick-says-chip-tracking-requirement-212758000.html"
+   ]
+  },
   {
    "dia": "2026-12-19",
    "cat": "USD",
@@ -480,6 +528,9 @@
    "dia": "2026-12-18",
    "cat": "USD",
    "score": 8,
+   "principal": true,
+   "cifra": "1,5 %",
+   "cifraTxt": "nueva tasa del Banco de Japón, la más alta desde 1995",
    "titulo": "El Banco de Japón sube su tasa al 1,5 %, la más alta desde 1995, pero el yen apenas reacciona",
    "paso": "El Banco de Japón subió el viernes su tasa un 0,25 %, del 1,25 % al 1,5 %, el nivel más alto desde 1995 y su tercera subida del año. Votaron 7 a 2: Toichiro Asada y Ayano Sato preferían esperar. El banco repitió que seguirá subiendo, pero su gobernador, Kazuo Ueda, no dio fecha para la próxima: decidirá reunión a reunión, también en enero, y avisó de que el yen débil empuja cada vez más la inflación. El yen se fortaleció tras el anuncio, pero devolvió la subida mientras Ueda hablaba: el dólar volvía a 161,30 yenes por la tarde en Asia.",
    "impacto": [
@@ -740,10 +791,7 @@
    "dia": "2026-12-17",
    "cat": "M7",
    "score": 9,
-   "principal": true,
    "titulo": "Nvidia se dispara cerca de un 10 % después de que Lutnick defienda a Jensen Huang ante el Senado",
-   "cifra": "+10 %",
-   "cifraTxt": "subida de la acción de Nvidia el jueves, su mayor alza en un día desde el 23 de noviembre",
    "paso": "Durante más de tres horas de preguntas en el Comité Bancario del Senado, el secretario de Comercio, Howard Lutnick, dijo que no cree que Jensen Huang pusiera en riesgo la seguridad nacional ni que deba ser acusado, y que Nvidia hizo lo correcto al dejar de venderle a Megaspeed en junio de 2025. Sí espera que acusen pronto a Alice Huang. Además, el secretario del Tesoro, Scott Bessent, dijo que hoy el H200 es el chip más avanzado que se puede vender a China, pero que ese límite subirá a medida que salgan chips nuevos. La acción de Nvidia llegó a subir cerca de un 10 %, hasta unos 135 $, y puede sumar más de 300.000 millones de dólares de valor si mantiene la subida. El Senado pedirá en enero que declaren miembros del consejo de Nvidia y su jefe legal.",
    "impacto": [
     [
