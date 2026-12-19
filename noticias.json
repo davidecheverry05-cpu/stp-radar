@@ -1,5 +1,5 @@
 {
- "actualizado": "18 dic 2026, 6:43 p. m.",
+ "actualizado": "19 dic 2026, 9:50 a. m.",
  "cinta": [
   [
    "S&P 500",
@@ -17,12 +17,6 @@
    "TSLA",
    "+4,60 %",
    "393,33 $, la que más sube de las 7",
-   "u"
-  ],
-  [
-   "MSFT",
-   "+2,95 %",
-   "452,15 $",
    "u"
   ],
   [
@@ -46,11 +40,133 @@
   [
    "BONO 10 AÑOS",
    "4,98 %",
-   "casi sin cambios",
-   "n"
+   "+0,10 % en la semana",
+   "u"
+  ],
+  [
+   "BRENT",
+   "90,02 $",
+   "+5 % en la semana por ataques a petroleros",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-19",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Irán dice que otros dos petroleros arden en Ormuz y lleva sus ataques fuera del Golfo",
+   "paso": "La Guardia Revolucionaria de Irán dijo este sábado que dos petroleros explotaron y quedaron en llamas en el estrecho de Ormuz por usar rutas «no autorizadas». Según CNN, Irán ya ataca también frente a Omán y al puerto emiratí de Fujairah, donde se pasaba el crudo de un barco a otro, y el petróleo que cruza Ormuz bajó de casi el 85 % de lo normal en octubre a cerca del 60 % a comienzos de diciembre. Además, el viernes EE. UU. sancionó a 12 empresas y 4 personas de siete países por comerciar con petróleo iraní.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Un petróleo más caro empuja la inflación de EE. UU. y refuerza la idea de que la Fed seguirá subiendo tasas, lo que sostiene al dólar."
+    ],
+    [
+     "USDJPY",
+     "up",
+     "Japón compra fuera casi todo su petróleo: si el crudo sube, necesita más dólares y el yen se debilita."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Más tensión en Oriente Medio atrae dinero al oro como refugio, pero las tasas altas en EE. UU. lo frenan."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Energía más cara y bonos pagando más suelen pesar en las tecnológicas."
+    ]
+   ],
+   "clave": "Lo ocurrido el fin de semana puede hacer abrir el lunes con el petróleo más caro: vigila si el Brent pasa de 90 $ y si eso empuja al dólar y a los bonos.",
+   "fuente": [
+    "CNN",
+    "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "EE. UU. veta a 47 empresas más por desviar chips de IA, entre ellas la filial de Megaspeed en Indonesia",
+   "paso": "Un día después de la audiencia de Lutnick en el Senado, el Departamento de Comercio añadió 47 empresas y personas de 12 países a su lista negra de exportaciones. Entre ellas están la filial de Megaspeed en Indonesia, varias nubes de Singapur y Malasia, y empresas de Taiwán y Japón acusadas de desviar chips y servidores avanzados. Desde ahora necesitan un permiso para recibir tecnología de EE. UU., que en principio se les negará; los envíos que ya estaban en camino tienen hasta el 19 de enero.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Son compradores que ya no podrán conseguir sus chips, ni directamente ni por intermediarios: algo menos de ventas en Asia."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "El golpe es acotado y el alivio de la semana ya está en el precio, pero más vetos pueden frenar el rebote de los chips."
+    ]
+   ],
+   "clave": "Washington aprieta a los intermediarios y no a Nvidia: es un riesgo menor para NVDA, pero la lista de vetados sigue creciendo.",
+   "fuente": [
+    "Al Jazeera",
+    "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Trump critica por primera vez a Warsh, su propio jefe de la Fed: «Estoy decepcionado»",
+   "paso": "Preguntado si la Fed actúa por política incluso con Kevin Warsh al frente, Trump respondió: «Estoy decepcionado, por ahora», y pidió bajar las tasas. Es la primera vez que critica en público a Warsh, a quien él mismo eligió para sustituir a Powell hace menos de siete meses. Al día siguiente, su asesor Kevin Hassett dijo que la Fed podría estar «exagerando», mientras Williams, número dos de la Fed, pedía tasas algo más altas. El mercado sigue dando un 85 % a una subida en enero.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Por ahora manda la Fed y no la Casa Blanca: el dólar cerró su octava semana al alza. Pero si crece la presión política, puede perder parte de ese apoyo."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Las dudas sobre la independencia de la Fed suelen atraer dinero al oro como refugio, aunque hoy le pesan más las tasas altas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Trump quiere tasas más bajas, que ayudarían a la tecnología, pero la Fed no da señales de hacerle caso."
+    ]
+   ],
+   "clave": "Se abre un choque entre Trump y la Fed que él mismo eligió: mientras la Fed mantenga la subida de enero, el dólar sigue fuerte, pero vigila si la presión sube de tono.",
+   "fuente": [
+    "RatesQuant",
+    "https://ratesquant.com/news/trump-disappointed-warsh-williams-ai-inflation-higher-rates-january-hike/"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El petróleo sube más de un 5 % en la semana: el Brent cierra en 90 $ por los ataques a petroleros",
+   "paso": "El Brent cerró el viernes en 90,02 $ por barril y el WTI en 81,25 $, con una subida de más de un 5 % en la semana. Según Reuters, Irán atacó al menos ocho petroleros en 24 horas, el mayor número en un día desde que empezó la guerra el 28 de febrero, y más de la mitad de los ataques de diciembre fueron fuera del estrecho de Ormuz. El viernes por la tarde, la marina iraní dijo que otro petrolero ardió tras chocar con una mina al este de Ormuz, y Trump pidió una ley de defensa para «terminar el trabajo» con Irán.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Un petróleo más caro mantiene alta la inflación de EE. UU. y da a la Fed más motivos para subir tasas: apoyo para el dólar."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Más riesgo de guerra atrae dinero al oro, pero con el dólar y los bonos pagando cerca del 5 %, el oro igual cerró su segunda semana a la baja."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Un crudo más caro frena el alivio en la inflación que necesita la tecnología, aunque esta semana pesó más el rebote de la IA."
+    ]
+   ],
+   "clave": "El petróleo vuelve a la zona de 90 $: si los ataques siguen el fin de semana, el lunes puede abrir con más subidas y reforzar la subida de la Fed de enero.",
+   "fuente": [
+    "TradeNews USA (Reuters)",
+    "https://tradenewsusa.com/oil-gains-more-than-5-this-week-as-iranian-tanker-attacks-spread-beyond-strait-of-hormuz/"
+   ]
+  },
   {
    "dia": "2026-12-18",
    "cat": "M7",
@@ -2141,484 +2257,6 @@
     "The Defense Post",
     "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"
    ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "EE. UU. declara injustas las políticas industriales de México y abre la puerta a aranceles",
-   "paso": "La oficina comercial de EE. UU. (USTR) concluyó el viernes que siete prácticas de México, como sus programas de apoyo a la exportación o no frenar las piezas que llegan de China, son injustas y se pueden castigar con la Sección 301. El déficit comercial de EE. UU. con México pasó de 63.300 millones de dólares en 2016 a 197.000 millones en 2025, y 117.000 millones vienen de los coches. Todavía no hay aranceles: USTR propondrá una respuesta más adelante, sin fecha ni tasa.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Nuevos aranceles encarecerían productos importados y ayudarían a mantener alta la inflación, pero aún no hay tasa ni fecha."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Los ordenadores y equipos electrónicos (más de 106.000 millones de dólares importados de México en 2025) están entre los sectores señalados: un arancel los encarecería."
-    ]
-   ],
-   "clave": "Es el paso previo a un arancel, no el arancel: lo que importará es qué tasa propone USTR y si deja fuera los productos que cumplen el T-MEC.",
-   "fuente": [
-    "The Company Chronicle",
-    "https://thecompanychronicle.com/story/ustr-section-301-mexico-unreasonable-tariffs-pending-december-12-2026"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Lisa Cook no irá a la audiencia de la Casa Blanca que el lunes estudiará si la destituyen de la Fed",
-   "paso": "Los abogados de Lisa Cook, gobernadora de la Fed con voto en todas las reuniones, dijeron el viernes que no asistirá a la audiencia del lunes 14 en la Casa Blanca. Ese comité, de tres miembros del Gobierno, debe decidir si hay motivo para despedirla por unas acusaciones de fraude hipotecario de 2021 que ella niega y por las que no ha sido acusada. Su abogado la llamó una «emboscada» para preparar un caso penal, después de que Kevin Hassett, uno de los miembros del comité, dijera que el Departamento de Justicia presentará pruebas. La Casa Blanca mantiene la fecha.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Si el mercado empieza a dudar de que la Fed decide sola, el dólar puede perder parte del apoyo que le dan las tasas altas."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Las dudas sobre la independencia de la Fed suelen llevar dinero al oro como refugio."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Por ahora no cambia las tasas: la Fed votó 12 a 0 por subir y Cook pide dos o tres subidas más."
-    ]
-   ],
-   "clave": "Cook es de las que piden más subidas: si la Casa Blanca logra apartarla, el mercado verá una Fed más expuesta a la presión de Trump, que quiere tasas más bajas.",
-   "fuente": [
-    "AP (vía ABC News)",
-    "https://abcnews.com/Business/wireStory/federal-reserves-cook-white-house-hearing-ambush-attend-138853439"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "EE. UU. abre una investigación que podría acabar en aranceles a las baterías importadas",
-   "paso": "El Departamento de Comercio hizo público el viernes, después del cierre de la bolsa, que investiga si las baterías importadas son un riesgo para la seguridad nacional (Sección 232). Incluye celdas y sus materiales, sistemas de almacenamiento para la red eléctrica, inversores y su software, y pregunta si hacen falta aranceles o cuotas. Todavía no hay ningún arancel: los comentarios se reciben hasta el 6 de enero y Comercio tiene hasta cerca del 31 de julio de 2027 para entregar su informe.",
-   "impacto": [
-    [
-     "TSLA",
-     "neu",
-     "Vende baterías Megapack y en su último informe avisó de que los aranceles podrían encarecer mucho sus celdas; ya fabrica algunas en Nevada, lo que reduce en parte el riesgo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un riesgo lejano: el lunes 14 es la primera sesión en la que el mercado puede reaccionar, pero la decisión puede tardar meses."
-    ]
-   ],
-   "clave": "Es el primer paso, no un arancel: puede pesar algo en TSLA el lunes, pero lo importante llegará con el informe de Comercio en 2027.",
-   "fuente": [
-    "AI Stock Wire",
-    "https://aistockwire.com/blog/section-232-battery-probe-fluence-flnc-enphase-enph-december-2026"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Waller y Cook, de la Fed, ven dos o tres subidas más en 2027 y dejan lista la de enero",
-   "paso": "Dos gobernadores de la Fed, que votan en todas las reuniones, hablaron el viernes por la tarde. Christopher Waller contó que llegó a pensar en una subida del 0,50 % esta semana, pero apoyó la de 0,25 % porque las previsiones de la Fed ya anuncian más subidas y preparan al mercado para otra en enero. Lisa Cook dijo que «no hemos subido lo suficiente» y que hacen falta dos o tres subidas más, porque la inflación lleva más de cinco años por encima de la meta del 2 %.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Dos votos fijos de la Fed confirman más subidas: tener dólares sigue pagando más, y eso sostiene al dólar cerca de su máximo en 21 meses."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: cada subida que se confirma le quita atractivo, aunque el viernes rebotó."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Tasas más altas por más tiempo pesan sobre la tecnología, que viene de perder un 2,5 % en la semana."
-    ]
-   ],
-   "clave": "La Fed habla con una sola voz: la subida de enero es el escenario base y solo una inflación más baja podría frenarla.",
-   "fuente": [
-    "Goodman Macro (Reuters)",
-    "https://www.goodman-macro.com/en/articles/20261212-fed/"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "China confirma que Xi irá al G20 de Miami, pero no confirma que se alargue la tregua comercial",
-   "paso": "China anunció el viernes que Xi Jinping asistirá a la cumbre del G20 en Miami, el 14 y 15 de diciembre, donde se espera su cuarta reunión del año con Trump. Pero Pekín no quiso confirmar lo que dijo Trump el jueves, que la tregua comercial que vence el 10 de enero se alargará, y remitió la pregunta a «las autoridades competentes». La tregua incluye más compras chinas de soja y una pausa en los límites de China a la venta de tierras raras.",
-   "impacto": [
-    [
-     "AAPL · TSLA",
-     "neu",
-     "Fabrican y venden mucho en China: una tregua más larga quitaría el riesgo de nuevos aranceles en enero, pero aún falta el sí de Pekín."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Los límites a los chips que prepara el Congreso pueden enturbiar la reunión: China ya avisó de que responderá si se aprueban."
-    ],
-    [
-     "DXY",
-     "neu",
-     "La reunión puede mover el ánimo del mercado a comienzos de semana, pero el dólar sigue guiado por la Fed."
-    ]
-   ],
-   "clave": "La reunión Trump–Xi en Miami es la cita política de la semana: un anuncio de tregua ayudaría a AAPL y TSLA; un choque por los chips, no.",
-   "fuente": [
-    "The Straits Times (AFP)",
-    "https://www.straitstimes.com/asia/east-asia/chinas-xi-will-attend-g20-summit-in-florida-beijing-says"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Nasdaq confirma su cambio anual: entran Anthropic y General Motors y sale CoreWeave",
-   "paso": "Tras el cierre del viernes, Nasdaq publicó la revisión anual del Nasdaq 100. Entran cinco empresas: Anthropic, General Motors, Hilton, Kimberly-Clark y Medline. Salen otras cinco: Alnylam, CoreWeave, DexCom, Microchip y Old Dominion. Los cambios se aplican antes de la apertura del lunes 21 de diciembre; la entrada de Anthropic ya se había adelantado el 3 de diciembre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "neu",
-     "Es un cambio de piezas, no de rumbo: los fondos que copian el índice venderán las que salen y comprarán las que entran, sobre todo al cierre del viernes 18."
-    ],
-    [
-     "NVDA · MSFT · GOOGL",
-     "neu",
-     "Pierden un poco de peso en el índice para hacer sitio a Anthropic, pero también son accionistas de Anthropic."
-    ]
-   ],
-   "clave": "No cambia el negocio de las 7 Magníficas: espera más volumen y movimientos raros al cierre del 18 de diciembre, cuando los fondos ajustan sus carteras.",
-   "fuente": [
-    "Nasdaq",
-    "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El Senado aprueba la prórroga y evita el cierre del Gobierno a tres horas del plazo",
-   "paso": "El Senado aprobó el viernes por la noche, por 82 votos a 14, la ley que ya había pasado la Cámara y que mantiene abierto el Gobierno hasta el 19 de marzo, casi con el gasto actual. Llegó unas tres horas antes de la medianoche, después de que Rick Scott retirara su bloqueo por el horario de verano. La ley pasa a Trump para que la firme. La ley de defensa, con los límites a los chips para China, quedó fuera y sigue pendiente.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Sin cierre, los datos oficiales que mira la Fed llegarán a tiempo: el dólar seguirá pendiente de las tasas, no de Washington."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "La ley de defensa sigue sin aprobarse: los límites a la venta de chips a China quedan en el aire hasta el próximo Congreso."
-    ]
-   ],
-   "clave": "Se acabó el riesgo de cierre hasta marzo: el lunes el mercado vuelve a mirar a la Fed, la inflación y la financiación de la IA.",
-   "fuente": [
-    "Washington Examiner",
-    "https://www.washingtonexaminer.com/news/senate/4831883/senate-government-funding-march-shutdown/"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Wall Street cierra el viernes con el Nasdaq arriba un 1,09 %, pero deja su peor semana desde noviembre",
-   "paso": "El Nasdaq cerró el viernes con una subida del 1,09 %, hasta 23.587,96 puntos, y el S&P 500 ganó un 0,28 %, hasta 7.066,17; el Dow Jones, en cambio, bajó un 0,31 %, hasta 48.993,88, y quedó por debajo de los 50.000. El rebote vino de los chips y de un petróleo mucho más barato: el WTI terminó en 77,20 $ (−5,75 %) y el Brent en 84,77 $ (−6 %), su nivel más bajo desde agosto. Aun así, la semana fue mala: el S&P 500 perdió un 3,2 % y el Nasdaq un 2,5 %, según Yahoo Finance. El VIX, el índice del miedo, bajó un 11 %, hasta 23,25.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Los chips recuperan parte de la caída del jueves y un crudo más barato quita algo de presión a la inflación."
-    ],
-    [
-     "NVDA · META",
-     "up",
-     "Están entre las grandes que más rebotaron durante la sesión, tras ser de las más castigadas en la semana."
-    ],
-    [
-     "GOOGL",
-     "down",
-     "Siguió a la baja buena parte del día por las dudas sobre su buscador frente a la IA."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Con menos miedo en la bolsa, el dólar pierde algo del apoyo que le da ser refugio, pero sigue cerca de su máximo en 21 meses."
-    ]
-   ],
-   "clave": "El S&P 500 se alejó un poco de la corrección (está a unos 29 puntos de esa zona), pero la semana deja claro que la Fed y la financiación de la IA siguen mandando.",
-   "fuente": [
-    "The Circuitry",
-    "https://thecircuitry.to/article/sp-500-gains-028-to-706617-as-chips-rebound-and-oil-drops-mxji683k"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Un senador frena el voto final contra el cierre del Gobierno para exigir una votación sobre el horario de verano",
-   "paso": "Tras el voto de trámite de 85 a 14, el republicano Rick Scott dijo que no daría su permiso para acelerar el voto final de la prórroga hasta el 19 de marzo si no le dejan votar la semana que viene su ley para dejar fijo el horario de verano. Sin ese permiso, el Senado tendría que agotar 30 horas de debate y el voto pasaría al sábado, con un cierre breve. Más tarde, CNBC informó de que Scott cedió por ahora, lo que abre la puerta a evitar el cierre. Trump ha dicho que firmará la ley.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un cierre de horas, o ninguno, no retrasa los datos que mira la Fed: el dólar sigue pendiente de las tasas."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es ruido político de fin de semana: para la bolsa pesan más la Fed y la financiación de la IA."
-    ]
-   ],
-   "clave": "El cierre del Gobierno queda, como mucho, en unas horas: no es un tema que vaya a mover el dólar ni la bolsa el lunes.",
-   "fuente": [
-    "CNBC",
-    "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Wall Street rebota el viernes por la tarde: los chips suben un 3,5 % y Meta un 5 %",
-   "paso": "Tras el desplome de cerca de un 3 % del jueves, la bolsa de EE. UU. subía el viernes por la tarde: los principales índices ganaban entre un 0,48 % y un 1,10 %. El índice de fabricantes de chips subía un 3,5 %, con Broadcom y Micron por encima del 6 % y AMD un 2,8 %; Meta ganaba un 5 % y Amazon un 1,6 %. En cambio, Alphabet perdía un 1,7 % y Nvidia apenas subía un 0,3 %. Ayudó la caída de más de un 5 % del petróleo tras el voto de la Cámara contra la guerra con Irán, que hizo subir a las aerolíneas más de un 10 %. Son datos de media sesión, no de cierre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Vuelven los compradores a los chips tras una caída que muchos ven exagerada, y un petróleo más barato quita algo de presión a la inflación."
-    ],
-    [
-     "META · AMZN",
-     "up",
-     "Lideran el rebote de las grandes: el dinero vuelve a parte de lo que más cayó el jueves."
-    ],
-    [
-     "GOOGL",
-     "down",
-     "Sigue a la baja por la encuesta de Piper Sandler que ve a la IA como un riesgo para su buscador."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Se queda atrás en el rebote de los chips: le siguen pesando el caso Megaspeed y las dudas sobre el dinero de sus clientes."
-    ]
-   ],
-   "clave": "El S&P 500 se aleja de la corrección, pero un rebote de un día no borra el miedo a la Fed: el cierre de hoy y la semana que viene dirán si aguanta.",
-   "fuente": [
-    "IUX",
-    "https://www.iux24.com/news/wall-street-rebounds-as-oil-price-slump-powers-tech-and-chip-recovery-20261211/"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El Senado aprueba por 85 a 14 el primer paso de la prórroga y el cierre del Gobierno queda casi descartado",
-   "paso": "El Senado de EE. UU. sacó adelante el viernes, por 85 votos a 14, una votación de trámite sobre la ley que ya aprobó la Cámara y que da dinero al Gobierno hasta el 19 de marzo; necesitaba 60. Falta la votación final, todavía sin hora: si todos los senadores están de acuerdo, puede ser antes de medianoche; si no, pasaría al sábado por la mañana, con un cierre muy breve y casi sin efectos. John Thune dejó fuera la ley de defensa, que tendrá que tramitarse por separado, y reconoció que puede que no salga.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un cierre evitado, o de pocas horas, no retrasa los datos oficiales que mira la Fed: el dólar sigue pendiente de las tasas y de la bolsa."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Sin la ley de defensa en este paquete, los límites a la venta de chips a China quedan en el aire y pueden tardar más."
-    ]
-   ],
-   "clave": "El riesgo de cierre casi desaparece: como mucho duraría unas horas el sábado. Lo que queda pendiente es la ley de defensa y sus límites a los chips.",
-   "fuente": [
-    "ABC News",
-    "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Goolsbee, de la Fed, avisa de que la inflación empeora y de que quizá haya que subir tasas más rápido",
-   "paso": "Austan Goolsbee, presidente de la Fed de Chicago, dijo el viernes que la bajada de la inflación «en el mejor de los casos se ha frenado» y que en varias medidas está empeorando, sobre todo en los servicios, que suelen tardar en corregirse. Ve señales de que la economía se recalienta, en parte por la fuerte demanda ligada a la IA, y avisó de que eso podría exigir subidas más agresivas para recuperar la credibilidad de la Fed. Respaldó la subida del miércoles y dijo que el ritmo de 2027 dependerá de los datos. Goolsbee tendrá voto en las reuniones de la Fed en 2027.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Si un miembro con voto en 2027 habla de subir más rápido, tener dólares puede pagar todavía más: apoyo para el dólar."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: más subidas de tasas por delante le quitan atractivo."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Tasas más altas por más tiempo pesan sobre la tecnología, que ya viene de una semana muy mala."
-    ]
-   ],
-   "clave": "Otro aviso de que la Fed no piensa aflojar: mientras la inflación de servicios no baje, el mercado seguirá esperando más subidas en 2027.",
-   "fuente": [
-    "Mace News",
-    "https://macenews.com/feds-goolsbee-more-aggressive-rate-hikes-may-be-needed-to-curb-inflation/"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Alphabet toca su mínimo del año: una encuesta de anunciantes ve a la IA como riesgo para el buscador de Google",
-   "paso": "La acción de Alphabet llegó a caer un 2,5 % el viernes por la mañana, hasta 265,19 $, y tocó 262,68 $, su nivel más bajo en 52 semanas. Piper Sandler bajó su precio objetivo de 345 $ a 342 $ tras su encuesta anual a compradores de publicidad: el 88 % ve un riesgo de fondo para la búsqueda por el avance de los chatbots de IA, que ganan parte de ese gasto. A la vez, en el tercer trimestre Alphabet invirtió 51.400 millones de dólares, más de lo que generó su negocio (42.300 millones). El resto del mercado estaba casi plano a esa hora.",
-   "impacto": [
-    [
-     "GOOGL",
-     "down",
-     "Se juntan dos dudas: que la IA le quite anunciantes al buscador y que gaste más dinero del que genera para construir centros de datos."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una caída de una sola empresa: el índice apenas se movía mientras Alphabet bajaba."
-    ]
-   ],
-   "clave": "El mercado castiga a Alphabet por partida doble, gasto en IA y riesgo para su buscador: hasta que muestre que los anuncios aguantan, GOOGL seguirá débil.",
-   "fuente": [
-    "Investing.com",
-    "https://investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5082310"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El oro rebota un 1,3 % y Wall Street abre casi plano tras el desplome del jueves",
-   "paso": "El oro subía un 1,3 % el viernes, hasta 3.728,49 $ a las 9:25 a. m. de Nueva York, después de tocar 3.641 $, su mínimo desde el 4 de diciembre; aun así va camino de perder un 1,7 % en la semana. Le ayudaron un dólar algo más flojo y el bono a 10 años, que bajó a su nivel más bajo en más de dos semanas. En la apertura, el Dow Jones bajaba un 0,37 %, hasta 48.968,95 puntos; el S&P 500 un 0,15 %, hasta 7.035,73, y el Nasdaq subía un 0,10 %, hasta 23.358,51. El índice del dólar va hacia su séptima semana seguida de subida.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "up",
-     "Con el dólar y los bonos pagando algo menos, el oro, que no paga intereses, recupera atractivo."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Devuelve parte de lo ganado el jueves, pero sigue cerca de su máximo en 21 meses."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Tras caer un 3 % el jueves, abre sin rumbo claro: el S&P 500 sigue muy cerca de entrar en corrección."
-    ]
-   ],
-   "clave": "Es un respiro, no un giro: el oro rebota desde mínimos, pero mientras la Fed siga hablando de subir tasas, tendrá techo.",
-   "fuente": [
-    "Reuters (vía MarketScreener)",
-    "https://marketscreener.com/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-ce7850d8d08af220"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Viernes de rebote: los futuros del Nasdaq borran una caída del 1,4 % y Meta sube un 1,8 % antes de abrir",
-   "paso": "Tras el desplome del jueves, los futuros se dieron la vuelta antes de la apertura del viernes. Según investingLive, los del Nasdaq llegaron a caer un 1,4 % y después subían un 0,5 %, y los del S&P 500 pasaron de −0,8 % a +0,3 %. Según Reuters, antes de abrir Meta ganaba un 1,8 %, Nvidia un 0,3 %, Micron un 2,9 % y Broadcom un 1,4 %, mientras Alphabet perdía un 1,7 % y Dell un 6 %. El bono a 10 años volvía al 4,905 % y el petróleo WTI caía cerca de un 6 %, hasta 77,25 $.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Tras caer un 3 % el jueves, aparecen compradores en la tecnología, aunque el miedo a la Fed y a la financiación de la IA sigue ahí."
-    ],
-    [
-     "META · NVDA",
-     "up",
-     "Lideran el rebote de las grandes: el dinero vuelve a parte de lo que más cayó el jueves."
-    ],
-    [
-     "GOOGL",
-     "down",
-     "Es de las pocas grandes que siguen bajando antes de abrir; la fuente no explica el motivo."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Si el miedo en la bolsa se calma, el dólar pierde parte del apoyo que le da ser refugio."
-    ]
-   ],
-   "clave": "Es un rebote antes de abrir, no un cambio de tendencia: si el S&P 500 baja de 7.037 puntos, entra en corrección.",
-   "fuente": [
-    "investingLive",
-    "https://investinglive.com/stocks/turnaround-friday-in-the-works-us-futures-stage-a-strong-comeback-ahead-of-the-wall-street-open/"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El petróleo cae a su nivel más bajo desde agosto tras un voto en EE. UU. contra la guerra de Irán y el cambio de gobierno en Israel",
-   "paso": "El Brent caía el viernes casi un 5 %, hasta 85,62 $ por barril, su nivel más bajo desde el 27 de agosto, aunque sigue por encima de los cerca de 72 $ de antes de la guerra. El jueves por la noche, la Cámara de Representantes aprobó por 213 votos a 208, por cuarta vez, una resolución para frenar la guerra con Irán si el Congreso no la autoriza; el Senado rechazó la anterior en noviembre. Ese mismo día, Gadi Eisenkot sustituyó a Benjamin Netanyahu como primer ministro de Israel, y podría dejar de pedir nuevos ataques contra Irán.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un petróleo más barato ayuda a bajar la inflación y quita algo de presión a la Fed, pero hoy el dólar se mueve más por el miedo en la bolsa."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Menos riesgo de guerra resta algo de demanda de refugio al oro, que además sigue presionado por las tasas altas."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Energía más barata es buena para las empresas, pero hoy pesan más las dudas sobre la financiación de la IA."
-    ]
-   ],
-   "clave": "Es una señal de calma en Oriente Medio, no el fin de la guerra: si el Senado no acompaña o hay nuevos ataques en Ormuz, el petróleo puede volver a subir rápido.",
-   "fuente": [
-    "The Brief (The Guardian)",
-    "https://thebrief.news/en/standard/article/52691/oil-prices-fall-to-lowest-since-august-on-hopes-of-easing-iran-conflict"
-   ]
-  },
-  {
-   "dia": "2026-12-11",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Asia se hunde tras Wall Street: el Nikkei y el Kospi caen un 3 % y el euro toca su mínimo desde marzo de 2025",
-   "paso": "La venta siguió el viernes en Asia: el Nikkei japonés y el Kospi coreano perdían cerca de un 3 % y la bolsa de Taiwán casi un 4 %, según Reuters. Los futuros del Nasdaq bajaban otro 0,6 % y los europeos un 1 %. Nvidia, que cerró el jueves con una caída del 5,5 %, perdía otro 1,5 % fuera de hora. El euro rondaba 1,0769 $ tras caer un 1,2 % el jueves, su nivel más bajo desde marzo de 2025, y la libra 1,2915 $. El dólar estaba en 161,49 yenes, y Atsushi Mimura, responsable de divisas de Japón, avisó de que los movimientos excesivos probablemente se corregirán. El bono a 10 años de EE. UU. bajaba al 4,907 % y el mercado da un 76 % a otra subida de la Fed en enero.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "down",
-     "El miedo a que falte dinero para los centros de datos de IA no se ha ido: los futuros apuntan a otra apertura en rojo."
-    ],
-    [
-     "NVDA",
-     "down",
-     "Sigue siendo el centro de la venta: a las dudas sobre la financiación de la IA se suma el caso Megaspeed."
-    ],
-    [
-     "EURUSD · GBPUSD",
-     "down",
-     "Con una Fed que sube tasas y miedo en la bolsa, el dinero busca dólares y el euro y la libra pierden."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "Las tasas de EE. UU. empujan al par hacia arriba, pero el aviso de Japón eleva el riesgo de una compra de yenes por sorpresa."
-    ]
-   ],
-   "clave": "El viernes arranca con miedo en todo el mundo: con el S&P 500 a un paso de la corrección, no hay prisa por comprar hasta que el mercado se calme.",
-   "fuente": [
-    "Reuters (vía Yahoo Finance)",
-    "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html"
-   ]
   }
  ],
  "mag": [
@@ -2678,7 +2316,7 @@
   [
    "2026-12-23",
    "Inflación PCE de noviembre",
-   "Llega dos semanas después de la decisión de la Fed."
+   "Sale el mismo día que el PIB del tercer trimestre, dos semanas después de la decisión de la Fed."
   ],
   [
    "2027-01-05",
