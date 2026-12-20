@@ -1,5 +1,5 @@
 {
- "actualizado": "19 dic 2026, 3:44 p. m.",
+ "actualizado": "20 dic 2026, 6:50 p. m.",
  "cinta": [
   [
    "S&P 500",
@@ -51,6 +51,64 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-20",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Irán eleva a cuatro los petroleros que ardieron el sábado y los hutíes amenazan los puertos saudíes del mar Rojo",
+   "paso": "La Guardia Revolucionaria de Irán dice que cuatro petroleros explotaron y ardieron el sábado en Ormuz y al este del estrecho, dos de ellos mientras pasaban crudo de un barco a otro; no dio nombres ni heridos y nadie lo ha confirmado de forma independiente. El Mando Central de EE. UU. rechaza que fueran minas, porque las rutas principales están limpias. Además, los hutíes de Yemen avisaron de que Yeda y todos los puertos saudíes del mar Rojo, la ruta que usa Arabia Saudí para evitar Ormuz, serán objetivo. Irán cerró el paso por Ormuz del sábado por la noche al domingo por la mañana por mal tiempo.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Si el petróleo sigue caro, la inflación de EE. UU. aguanta y la Fed tiene más motivos para subir tasas en enero: apoyo para el dólar."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Más riesgo en el Golfo atrae dinero al oro como refugio, pero el dólar y los bonos cerca del 5 % lo frenan."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Un crudo más caro y bonos pagando más suelen pesar sobre las tecnológicas."
+    ]
+   ],
+   "clave": "El riesgo ya no es solo Ormuz, también el mar Rojo: si se confirman ataques a puertos saudíes, el Brent puede pasar con claridad de 90 $ esta semana.",
+   "fuente": [
+    "The Gold Herald (Reuters)",
+    "https://thegoldherald.com/news/gh-news-20261220-iran-four-more-tankers-hormuz-mines"
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Trump dice que le «gustaría» despedir a Lisa Cook, de la Fed, y el informe para decidirlo llega «pronto»",
+   "paso": "Preguntado el viernes en Mar-a-Lago si despedirá a la gobernadora de la Fed Lisa Cook, Trump respondió: «Me gustaría». Dijo que la ve incompetente y que la Fed debería bajar las tasas. Kevin Hassett, que forma parte del comité de la Casa Blanca que revisó el caso, dijo que el informe con su recomendación estará listo «pronto» y que la decisión será de Trump. En junio, el Tribunal Supremo dijo que un presidente no puede despedir a un miembro de la Fed por diferencias de política, solo por una causa grave, y el juicio de Cook tiene una cita el 12 de enero.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Las dudas sobre la independencia de la Fed pueden restar apoyo al dólar, aunque por ahora pesan más las subidas de tasas previstas."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Si Trump la despide, el oro podría atraer dinero como refugio; hoy lo frenan las tasas altas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Cook apoya más subidas, pero sacarla sola no cambia la mayoría de la Fed que quiere subir tasas en enero."
+    ]
+   ],
+   "clave": "El caso Cook vuelve a calentarse: un despido abriría otra batalla legal y pondría a prueba la independencia de la Fed, algo que el dólar y el oro notarían.",
+   "fuente": [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html"
+   ]
+  },
   {
    "dia": "2026-12-18",
    "cat": "M7",
@@ -2276,35 +2334,6 @@
     "Yeni Şafak (Anadolu)",
     "https://en.yenisafak.com/world/trump-to-host-xi-for-g20-dinner-as-us-eyes-trade-truce-extension-3726638"
    ]
-  },
-  {
-   "dia": "2026-12-12",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Los hutíes dicen haber atacado un oleoducto saudí, el puerto de Yeda y el distrito financiero de Riad",
-   "paso": "Los hutíes de Yemen afirmaron el sábado que lanzaron cinco ataques dentro de Arabia Saudí: contra una estación de bombeo del oleoducto Este-Oeste, el puerto de Yeda, una planta de gas que abastece a Riad, el distrito financiero de la capital y un puesto de guardias fronterizos. Dicen que hubo impactos e incendios, pero nada se ha confirmado de forma independiente y Arabia Saudí no ha comentado los daños; la coalición que dirige solo informó de misiles y drones interceptados cerca de Riad. Los hutíes lo presentan como respuesta a los bombardeos saudíes en Yemen y amenazan con seguir atacando instalaciones petroleras.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "up",
-     "Más ataques en el Golfo suelen llevar dinero al oro como refugio, sobre todo si se confirman daños."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Si el petróleo vuelve a subir, la inflación de EE. UU. aguanta y la Fed tiene más motivos para seguir subiendo tasas: apoyo para el dólar."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Un crudo más caro sería otro freno para la tecnología, que viene de perder un 2,5 % en la semana."
-    ]
-   ],
-   "clave": "El petróleo acaba de caer un 7,5 % en la semana: si se confirman daños en el oleoducto o en Yeda, puede recuperar parte de esa caída en cuanto reabra el mercado el domingo por la noche.",
-   "fuente": [
-    "The Defense Post",
-    "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"
-   ]
   }
  ],
  "mag": [
@@ -2364,7 +2393,17 @@
   [
    "2026-12-23",
    "Inflación PCE de noviembre",
-   "Sale el mismo día que el PIB del tercer trimestre, dos semanas después de la decisión de la Fed."
+   "Sale con el PIB del tercer trimestre; se espera una inflación de fondo del 3,3 % en el año."
+  ],
+  [
+   "2026-12-24",
+   "Wall Street cierra antes por Nochebuena",
+   "La bolsa de Nueva York cierra a la 1 p. m. y el 25 no abre."
+  ],
+  [
+   "2026-12-30",
+   "Actas de la reunión de la Fed de diciembre",
+   "Mostrarán cuántos miembros quieren seguir subiendo tasas en 2027."
   ],
   [
    "2027-01-05",
