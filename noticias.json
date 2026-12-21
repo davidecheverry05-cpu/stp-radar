@@ -1,56 +1,143 @@
 {
- "actualizado": "21 dic 2026, 6:55 a. m.",
+ "actualizado": "21 dic 2026, 9:52 a. m.",
  "cinta": [
   [
-   "FUT. NASDAQ 100",
-   "+0,58 %",
-   "28.280,50 antes de abrir el lunes",
+   "NASDAQ",
+   "+0,73 %",
+   "25.069,10 en los primeros minutos del lunes",
    "u"
   ],
   [
-   "FUT. S&P 500",
-   "+0,44 %",
-   "7.404,25 antes de abrir el lunes",
-   "u"
-  ],
-  [
-   "NVDA",
-   "+2,6 %",
-   "144,90 $ antes de abrir, el día del voto de la Cámara",
+   "S&P 500",
+   "+0,60 %",
+   "7.345,25 en los primeros minutos del lunes",
    "u"
   ],
   [
    "GOOGL",
-   "+3,6 %",
-   "antes de abrir, tras lanzar Gemini Helium",
+   "+3,8 %",
+   "antes de abrir, la que más subía de las 7 grandes",
+   "u"
+  ],
+  [
+   "META",
+   "+2,8 %",
+   "antes de abrir el lunes",
    "u"
   ],
   [
    "DXY",
-   "106,30",
-   "se aleja un poco de su máximo en 21 meses",
+   "106,15",
+   "−0,1 % antes de abrir, cerca de su máximo en 21 meses",
    "d"
   ],
   [
    "ORO",
-   "3.662,90 $",
-   "−0,41 %, futuros antes de abrir el lunes",
+   "3.659,70 $",
+   "−0,49 %, futuros antes de abrir el lunes",
    "d"
   ],
   [
    "BONO 10 AÑOS",
    "4,98 %",
-   "cierre del viernes",
+   "a un paso del 5 %",
    "n"
   ],
   [
    "BRENT",
-   "89,76 $",
-   "−0,29 %, tras tocar 90,84 $",
-   "d"
+   "90,21 $",
+   "+0,2 % antes de abrir Wall Street",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "La Unión Europea revisará la compra de Hugging Face por Nvidia, y los demócratas avisan de que tendría demasiado poder",
+   "paso": "La Comisión Europea dijo el lunes que revisará la compra de Hugging Face, la gran plataforma donde se comparten modelos de IA, por 12.930 millones de dólares. Lo pidió la propia Nvidia, para pasar un solo examen en vez de tres (Alemania, Irlanda e Italia). Nvidia todavía tiene que presentar los papeles y no puede cerrar la compra sin el visto bueno; espera hacerlo en la primera mitad de 2027. En EE. UU., Chuck Schumer y otros líderes demócratas advirtieron de que la operación puede reforzar su dominio en la IA.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Un solo examen simplifica el trámite, pero Bruselas puede poner condiciones o frenar la compra, y crece la presión política en EE. UU."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa y la decisión tardará meses: mueve poco al índice."
+    ]
+   ],
+   "clave": "No es un no, es el inicio del examen: para NVDA el riesgo a vigilar es que Bruselas exija condiciones para aprobar la compra.",
+   "fuente": [
+    "The Next Web",
+    "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street abre en verde y busca su cuarto día al alza: el Nasdaq sube un 0,7 %, con Alphabet y Meta al frente",
+   "paso": "En los primeros minutos del lunes, el Nasdaq subía un 0,73 %, hasta 25.069,10 puntos; el S&P 500 un 0,60 %, hasta 7.345,25, y el Dow Jones un 0,29 %, hasta 49.717,33. Antes de abrir, Alphabet ganaba un 3,8 %, Meta un 2,8 %, Tesla un 1,8 % y Nvidia un 1,3 %, menos que de madrugada. En cambio, los fabricantes de máquinas para hacer chips bajaban por la ley que vota hoy la Cámara: Lam Research perdía un 1,8 % y KLA un 1,6 %. Son datos de apertura, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Las grandes tecnológicas tiran del índice y crece la idea de una subida de fin de año."
+    ],
+    [
+     "GOOGL · META",
+     "up",
+     "Eran las que más subían de las 7 grandes antes de abrir; a Alphabet le ayuda su nueva IA, Gemini Helium."
+    ],
+    [
+     "TSLA",
+     "up",
+     "Sube con el resto de las grandes, sin una noticia propia detrás."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Pierde parte de la fuerza que tenía de madrugada: el voto de la Cámara sobre los chips para China sigue pendiente."
+    ]
+   ],
+   "clave": "La bolsa abre con buen ánimo, pero esta semana hay poca gente operando por las fiestas y los movimientos pueden exagerarse: espera al voto de la Cámara y al cierre.",
+   "fuente": [
+    "Reuters (vía Yahoo Finance)",
+    "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-higher-megacaps-143719636.html"
+   ]
+  },
+  {
+   "dia": "2026-12-20",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Trump pide que la Fed baje las tasas 3 puntos de golpe, justo cuando el mercado espera otra subida en enero",
+   "paso": "El domingo, Trump publicó en Truth Social que bajar las tasas 3 puntos porcentuales daría a EE. UU. 20 billones de dólares en beneficios en diez años. No explicó cómo hizo la cuenta. El portal Seeking Alpha calcula que, incluso aplicando la bajada a toda la deuda pública, el ahorro sería de unos 1,23 billones al año, no 2 billones. El mercado va en sentido contrario: da cerca de un 83 % a que la Fed suba un 0,25 % a finales de enero, y el bono a 10 años sigue en torno al 4,98 %.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "El mercado no le cree por ahora y el dólar sigue cerca de su máximo en 21 meses; si la presión sobre la Fed crece, puede perder apoyo."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Las dudas sobre la independencia de la Fed ayudan al oro como refugio, pero hoy pesan más las tasas altas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Unas tasas más bajas ayudarían a la tecnología, pero la Fed no da señales de bajarlas."
+    ]
+   ],
+   "clave": "Es presión política, no un cambio de rumbo: para el dólar mandan la inflación PCE del miércoles y la Fed de enero.",
+   "fuente": [
+    "Seeking Alpha",
+    "https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade"
+   ]
+  },
   {
    "dia": "2026-12-21",
    "cat": "M7",
@@ -2369,44 +2456,44 @@
   [
    "AAPL",
    "Apple",
-   20.9
+   24.7
   ],
   [
    "AMZN",
    "Amazon",
-   12.4
+   14.5
   ],
   [
    "META",
    "Meta",
-   6.6
+   8.3
   ],
   [
    "MSFT",
    "Microsoft",
-   -9.2
+   -5.7
   ],
   [
    "GOOGL",
    "Alphabet",
-   -12.3
+   -9.5
   ],
   [
    "TSLA",
    "Tesla",
-   -16.4
+   -12.5
   ],
   [
    "NVDA",
    "Nvidia",
-   -26.1
+   -24
   ]
  ],
- "magFecha": "cierre 17 dic",
- "spy": 5.1,
+ "magFecha": "cierre 18 dic",
+ "spy": 6.7,
  "magFuente": [
-  "Slickcharts",
-  "https://www.slickcharts.com/magnificent7/performance"
+  "24/7 Wall St.",
+  "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/"
  ],
  "agenda": [
   [
