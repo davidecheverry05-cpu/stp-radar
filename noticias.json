@@ -1,56 +1,117 @@
 {
- "actualizado": "20 dic 2026, 6:50 p. m.",
+ "actualizado": "20 dic 2026, 9:45 p. m.",
  "cinta": [
   [
    "S&P 500",
    "+1,46 %",
-   "7.301,33, +3,33 % en la semana",
+   "7.301,33 el viernes, +3,33 % en la semana",
    "u"
   ],
   [
    "NASDAQ",
    "+1,92 %",
-   "24.888,18, +5,51 % en la semana",
+   "24.888,18 el viernes, +5,51 % en la semana",
    "u"
   ],
   [
-   "TSLA",
-   "+4,60 %",
-   "393,33 $, la que más sube de las 7",
+   "NVDA",
+   "+2,50 %",
+   "141,22 $ el viernes, antes del voto del Senado",
    "u"
   ],
   [
    "DXY",
    "106,41",
-   "+0,34 %, octava semana al alza",
+   "cierre del viernes, octava semana al alza",
    "u"
   ],
   [
    "EURUSD",
-   "1,0665",
-   "−0,53 %",
-   "d"
+   "1,0680",
+   "+0,1 % al abrir Asia el lunes",
+   "u"
   ],
   [
    "ORO",
-   "3.677,90 $",
-   "−1,52 %, segunda semana a la baja",
-   "d"
+   "3.692,90 $",
+   "+0,41 %, futuros del domingo por la noche",
+   "u"
   ],
   [
    "BONO 10 AÑOS",
    "4,98 %",
-   "+0,10 % en la semana",
-   "u"
+   "casi sin cambios al abrir la semana",
+   "n"
   ],
   [
    "BRENT",
-   "90,02 $",
-   "+5 % en la semana por ataques a petroleros",
+   "90,50 $",
+   "+0,53 % al abrir Asia el lunes",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-20",
+   "cat": "M7",
+   "score": 8,
+   "principal": true,
+   "cifra": "2/3",
+   "cifraTxt": "de los votos que necesita la Cámara, desde este lunes, para aprobar los límites a los chips de IA",
+   "titulo": "El Senado aprueba por unanimidad los límites a la venta de chips de IA a China y pasa la decisión a la Cámara",
+   "paso": "En la madrugada del domingo, el Senado de EE. UU. aprobó sin oposición un paquete para impedir que China consiga los chips de IA más avanzados. Junta tres leyes: una restringe la venta de esos chips a China, otra exige mecanismos de seguridad para que no acaben desviados y la tercera coordina con los aliados el control de las máquinas para fabricarlos. La Cámara espera votarlo desde este lunes 21 por una vía rápida que pide dos tercios de los votos. Todavía no se había publicado el texto final y, si pasa, faltaría la firma de Trump.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Si sale adelante, le costará más vender en China, justo cuando la acción venía de subir un 10,73 % en la semana, hasta 141,22 $. El mercado aún no ha podido reaccionar en la bolsa."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Nvidia pesa mucho en el índice, pero los futuros del Nasdaq 100 apenas bajaban un 0,15 % el domingo por la noche."
+    ]
+   ],
+   "clave": "El obstáculo del Senado ya está superado: para NVDA mandan ahora el voto de la Cámara, la firma de Trump y la letra pequeña del texto final.",
+   "fuente": [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+   ]
+  },
+  {
+   "dia": "2026-12-20",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La semana abre tranquila: Asia sube, el Brent pasa de 90 $ y el dólar casi no se mueve",
+   "paso": "En la mañana del lunes en Asia, el índice MSCI de Asia-Pacífico subía un 0,6 % y los futuros del S&P 500 apenas cambiaban, pese al voto del Senado sobre los chips. El Brent ganaba un 0,53 %, hasta 90,50 $, por los ataques de Irán a petroleros y de los hutíes a Arabia Saudí, donde fue atacado un muelle del puerto de Jazán, junto a una refinería. El euro estaba en 1,0680 $, el dólar en 161,69 yenes y el bono a 10 años en el 4,98 %. El miércoles salen el PIB y la inflación PCE de EE. UU.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Se queda cerca de sus máximos: el mercado espera a la inflación PCE del miércoles antes de moverse más."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Rebota un 0,4 % tras dos semanas de caídas, pero con los bonos cerca del 5 % le cuesta avanzar porque no paga intereses."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Sigue cerca de 162 yenes, la zona en la que Japón ya ha avisado de que puede intervenir."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "El ánimo con la IA ayuda, pero el voto de la Cámara sobre los chips puede cambiarlo."
+    ]
+   ],
+   "clave": "El mercado abre en calma, con poca gente por las fiestas: el petróleo sobre 90 $ y la inflación PCE del miércoles son lo que puede mover al dólar.",
+   "fuente": [
+    "Bloomberg (vía swissinfo)",
+    "https://www.swissinfo.ch/eng/asia-stocks-open-higher-following-wall-street-gain:-markets-wrap/92575480"
+   ]
+  },
   {
    "dia": "2026-12-20",
    "cat": "USD",
@@ -586,9 +647,6 @@
    "dia": "2026-12-18",
    "cat": "USD",
    "score": 8,
-   "principal": true,
-   "cifra": "1,5 %",
-   "cifraTxt": "nueva tasa del Banco de Japón, la más alta desde 1995",
    "titulo": "El Banco de Japón sube su tasa al 1,5 %, la más alta desde 1995, pero el yen apenas reacciona",
    "paso": "El Banco de Japón subió el viernes su tasa un 0,25 %, del 1,25 % al 1,5 %, el nivel más alto desde 1995 y su tercera subida del año. Votaron 7 a 2: Toichiro Asada y Ayano Sato preferían esperar. El banco repitió que seguirá subiendo, pero su gobernador, Kazuo Ueda, no dio fecha para la próxima: decidirá reunión a reunión, también en enero, y avisó de que el yen débil empuja cada vez más la inflación. El yen se fortaleció tras el anuncio, pero devolvió la subida mientras Ueda hablaba: el dólar volvía a 161,30 yenes por la tarde en Asia.",
    "impacto": [
@@ -2340,41 +2398,41 @@
   [
    "AAPL",
    "Apple",
-   29.6
+   20.9
   ],
   [
    "AMZN",
    "Amazon",
-   11.6
+   12.4
   ],
   [
    "META",
    "Meta",
-   -1.4
+   6.6
   ],
   [
    "MSFT",
    "Microsoft",
-   -5.3
+   -9.2
   ],
   [
    "GOOGL",
    "Alphabet",
-   -9.7
+   -12.3
   ],
   [
    "TSLA",
    "Tesla",
-   -22.4
+   -16.4
   ],
   [
    "NVDA",
    "Nvidia",
-   -28.8
+   -26.1
   ]
  ],
- "magFecha": "cierre 9 dic",
- "spy": 6,
+ "magFecha": "cierre 17 dic",
+ "spy": 5.1,
  "magFuente": [
   "Slickcharts",
   "https://www.slickcharts.com/magnificent7/performance"
@@ -2382,8 +2440,8 @@
  "agenda": [
   [
    "2026-12-21",
-   "Votación en la Cámara de las leyes de control de chips",
-   "Chip Security Act, MATCH Act y AI Overwatch Act: hacen falta dos tercios; clave para NVDA."
+   "Votación en la Cámara de los límites a los chips de IA",
+   "El Senado ya los aprobó; en la Cámara hacen falta dos tercios. Clave para NVDA."
   ],
   [
    "2026-12-21",
@@ -2393,7 +2451,7 @@
   [
    "2026-12-23",
    "Inflación PCE de noviembre",
-   "Sale con el PIB del tercer trimestre; se espera una inflación de fondo del 3,3 % en el año."
+   "Sale con el PIB del tercer trimestre; se espera una inflación general del 3,7 % en el año."
   ],
   [
    "2026-12-24",
@@ -2428,7 +2486,7 @@
   [
    "2027-01-27",
    "Decisión de tasas de la Fed",
-   "Reunión del 26 y 27 de enero: el mercado da un 76 % a otra subida de tasas."
+   "Reunión del 26 y 27 de enero: el mercado da cerca de un 85 % a otra subida de tasas."
   ]
  ],
  "cola": []
