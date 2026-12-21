@@ -1,56 +1,138 @@
 {
- "actualizado": "20 dic 2026, 9:45 p. m.",
+ "actualizado": "21 dic 2026, 6:55 a. m.",
  "cinta": [
   [
-   "S&P 500",
-   "+1,46 %",
-   "7.301,33 el viernes, +3,33 % en la semana",
+   "FUT. NASDAQ 100",
+   "+0,58 %",
+   "28.280,50 antes de abrir el lunes",
    "u"
   ],
   [
-   "NASDAQ",
-   "+1,92 %",
-   "24.888,18 el viernes, +5,51 % en la semana",
+   "FUT. S&P 500",
+   "+0,44 %",
+   "7.404,25 antes de abrir el lunes",
    "u"
   ],
   [
    "NVDA",
-   "+2,50 %",
-   "141,22 $ el viernes, antes del voto del Senado",
+   "+2,6 %",
+   "144,90 $ antes de abrir, el día del voto de la Cámara",
+   "u"
+  ],
+  [
+   "GOOGL",
+   "+3,6 %",
+   "antes de abrir, tras lanzar Gemini Helium",
    "u"
   ],
   [
    "DXY",
-   "106,41",
-   "cierre del viernes, octava semana al alza",
-   "u"
-  ],
-  [
-   "EURUSD",
-   "1,0680",
-   "+0,1 % al abrir Asia el lunes",
-   "u"
+   "106,30",
+   "se aleja un poco de su máximo en 21 meses",
+   "d"
   ],
   [
    "ORO",
-   "3.692,90 $",
-   "+0,41 %, futuros del domingo por la noche",
-   "u"
+   "3.662,90 $",
+   "−0,41 %, futuros antes de abrir el lunes",
+   "d"
   ],
   [
    "BONO 10 AÑOS",
    "4,98 %",
-   "casi sin cambios al abrir la semana",
+   "cierre del viernes",
    "n"
   ],
   [
    "BRENT",
-   "90,50 $",
-   "+0,53 % al abrir Asia el lunes",
-   "u"
+   "89,76 $",
+   "−0,29 %, tras tocar 90,84 $",
+   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Alphabet sube más de un 3 % antes de abrir, tras lanzar Gemini Helium, su nueva IA más barata de usar",
+   "paso": "La acción de Google ganaba más de un 3 % antes de la apertura del lunes, la mayor subida entre las 7 Magníficas a esa hora. La prensa lo relaciona con Gemini Helium, el modelo de IA que presentó el viernes 18: se dice que iguala en una prueba a un modelo avanzado de Anthropic, con un coste por tarea cerca de un 70 % menor. La causa no está confirmada, y antes de abrir se negocia poco, así que el precio puede cambiar.",
+   "impacto": [
+    [
+     "GOOGL",
+     "up",
+     "Si hacer funcionar su IA cuesta menos, puede atraer más clientes sin gastar tanto; la acción venía de cerrar en 282,49 $ el viernes."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Alphabet es una de las empresas con más peso del índice: su subida ayuda a los futuros."
+    ]
+   ],
+   "clave": "El mercado premia una IA más barata, pero es un movimiento antes de abrir: espera a ver si GOOGL lo mantiene con la bolsa abierta.",
+   "fuente": [
+    "BlockBeats",
+    "https://en.theblockbeats.news/flash/383953"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Nvidia sube cerca de un 3 % antes de abrir pese al voto de la Cámara, y Wall Street apunta a su cuarto día al alza",
+   "paso": "A las 5:20 a. m. de Nueva York, los futuros del Nasdaq 100 subían un 0,65 %, los del S&P 500 un 0,41 % y los del Dow Jones un 0,12 %. Nvidia ganaba un 3,1 %, Tesla un 2,1 % y Meta un 1,9 %, aunque la Cámara tiene previsto votar hoy los límites a los chips de IA para China. Aun así, el S&P 500 va camino de su cuarto mes seguido en rojo, algo que no pasaba a final de año desde 1941.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Por ahora el mercado no se asusta con la ley, pero el resultado del voto puede cambiar el precio durante el día."
+    ],
+    [
+     "TSLA · META",
+     "up",
+     "Suben con el resto de la tecnología: crece la idea de una subida de fin de año."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Los futuros apuntan a una apertura en verde; la próxima prueba es la inflación PCE del miércoles."
+    ]
+   ],
+   "clave": "El ánimo sigue siendo bueno, pero hoy manda la Cámara: si aprueba la ley de chips, NVDA puede devolver parte de la subida.",
+   "fuente": [
+    "Reuters (vía Investing.com)",
+    "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El petróleo no aguanta sobre 90 $: el Brent toca 90,84 $ y se da la vuelta pese a dos nuevos ataques en Ormuz",
+   "paso": "El Brent llegó a 90,84 $ el lunes, pero bajó hasta 89,76 $, un 0,29 % menos que el viernes. La agencia marítima británica UKMTO informó de ataques a un carguero y a un petrolero en el estrecho de Ormuz; los dos barcos se incendiaron, y el fuego del petrolero ya está apagado, sin heridos. Arabia Saudí dijo que el ataque a Jazán no frenó la actividad del puerto. Pesa la idea de que en 2027 sobrará petróleo: el banco ING espera que el Brent termine ese año cerca de 70 $.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un petróleo que se frena quita algo de presión a la inflación, pero el mercado sigue esperando que la Fed suba tasas en enero."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "El riesgo de guerra lo apoya como refugio, pero con los bonos cerca del 5 % le cuesta subir porque no paga intereses."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Si la energía deja de encarecerse, baja un poco la presión sobre las tasas, algo que ayuda a la tecnología."
+    ]
+   ],
+   "clave": "Los ataques siguen, pero el mercado no ve que falte petróleo: los 90 $ del Brent son el nivel a vigilar esta semana.",
+   "fuente": [
+    "Invezz",
+    "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
+   ]
+  },
   {
    "dia": "2026-12-20",
    "cat": "M7",
@@ -2280,117 +2362,6 @@
    "fuente": [
     "CnEVPost",
     "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/"
-   ]
-  },
-  {
-   "dia": "2026-12-13",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Asia arranca la semana en verde: el Nikkei sube un 2 % y los futuros de Wall Street apuntan arriba",
-   "paso": "En las primeras horas del lunes en Asia, el Nikkei japonés y el Kospi coreano subían cerca de un 2 %, y los futuros del S&P 500 ganaban un 0,5 % y los del Nasdaq un 0,3 %. El petróleo apenas se movía: el Brent subía un 0,3 %, hasta 85,01 $, aunque Irán afirmó que cinco petroleros chocaron con minas en Ormuz el domingo, algo que el Mando Central de EE. UU. desmiente. El dólar estaba en 161,45 yenes, cerca de su máximo en cuatro meses; el euro en 1,0783 $; el oro subía un 0,4 %, hasta 3.744 $, y el bono a 10 años pagaba un 4,903 %.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Tras una semana muy mala, los futuros apuntan a una apertura en verde: aparecen compradores, aunque Nvidia ya ha perdido casi la mitad de su valor desde octubre."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Con el bono a 10 años pagando menos que la semana pasada, el oro, que no paga intereses, recupera algo de atractivo."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "Sigue cerca de su máximo en cuatro meses: las tasas de EE. UU. lo empujan, pero el Banco de Japón debería subir tasas el viernes."
-    ],
-    [
-     "EURUSD",
-     "neu",
-     "El euro se mantiene cerca de su mínimo en 20 meses, a la espera de la subida del BCE del jueves."
-    ]
-   ],
-   "clave": "El mercado ignora por ahora las amenazas en el Golfo: la semana la deciden los bancos centrales (BCE, Inglaterra y Japón suben tasas) y el ánimo con la IA.",
-   "fuente": [
-    "Inside AI News",
-    "https://insideai.news/news/ai-hardware-infrastructure/nvidia-stock-ai-selloff-central-banks/17055/"
-   ]
-  },
-  {
-   "dia": "2026-12-13",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La confianza de las grandes fábricas de Japón toca su nivel más alto desde 1991 y refuerza la subida de tasas del viernes",
-   "paso": "La encuesta Tankan del Banco de Japón, publicada el lunes, mostró que el ánimo de los grandes fabricantes subió a +27 puntos, su nivel más alto desde 1991. Las empresas esperan una inflación de alrededor del 2,5 %. Tras el dato, el bono japonés a 10 años subió hasta cerca del 2,57 % y el mercado sigue esperando que el Banco de Japón suba su tasa al 1,5 % el viernes.",
-   "impacto": [
-    [
-     "USDJPY",
-     "neu",
-     "Un dato tan fuerte da al Banco de Japón razones para seguir subiendo, lo que ayuda al yen; pero el par seguía en 161,40 porque EE. UU. paga mucho más."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Si el yen se fortalece tras la reunión del viernes, le quitaría algo de impulso al índice del dólar."
-    ]
-   ],
-   "clave": "Japón tiene la economía para subir tasas: lo que puede mover el USDJPY es si el banco anuncia más subidas para 2027.",
-   "fuente": [
-    "investingLive",
-    "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/"
-   ]
-  },
-  {
-   "dia": "2026-12-13",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "EE. UU. y Vietnam firman el lunes en el G20 un acuerdo comercial: Vietnam quitará sus aranceles a la industria de EE. UU.",
-   "paso": "Jamieson Greer, representante comercial de EE. UU., dijo el domingo en Fox News que Vietnam bajará a cero sus aranceles a todos los productos industriales de EE. UU. y eliminará casi todos los que cobra a los agrícolas. Trump y el presidente vietnamita, To Lam, firmarán el acuerdo el lunes 14 durante la cumbre del G20 en Miami. Greer no dijo qué arancel pagarán los productos de Vietnam al entrar en EE. UU.: el Gobierno había hablado antes de un máximo del 20 %, que subiría al 35 % si no había acuerdo.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "neu",
-     "Vietnam es un gran exportador de electrónica a EE. UU.: firmar el acuerdo aleja la amenaza del 35 %, pero falta ver la tasa final y qué productos quedan fuera."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Menos riesgo de aranceles más altos quita algo de presión a los precios, pero el dólar sigue guiado por la Fed."
-    ]
-   ],
-   "clave": "Es una buena señal para quienes fabrican en Asia, pero hasta ver el texto firmado no se sabe qué arancel pagará Vietnam.",
-   "fuente": [
-    "Reuters (vía Yahoo Finance)",
-    "https://finance.yahoo.com/economy/policy/articles/vietnam-cut-tariffs-us-industrial-155723576.html"
-   ]
-  },
-  {
-   "dia": "2026-12-13",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Trump cenará con Xi el martes en el G20 de Miami, pero la Casa Blanca no espera anuncios",
-   "paso": "Trump recibirá a Xi Jinping en una cena el martes 15 durante la cumbre del G20 en Miami (14 y 15 de diciembre). Un alto cargo de EE. UU. dijo que Washington quiere alargar la tregua comercial, que vence el 10 de enero, por las mayores compras chinas de productos agrícolas y el flujo de minerales críticos. Pero la portavoz adjunta Anna Kelly describió la cena como un repaso del acuerdo actual y dijo que «no esperamos ningún anuncio»; los controles de exportación, añadió, son «un asunto interno».",
-   "impacto": [
-    [
-     "AAPL · TSLA",
-     "neu",
-     "Fabrican y venden mucho en China: sin anuncio en Miami, la prórroga de la tregua sigue pendiente y el riesgo de aranceles en enero no desaparece."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "EE. UU. dice que los límites a los chips no se negocian con China: la cena no cambiará ese riesgo."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Sin sorpresas comerciales a la vista, el dólar seguirá guiado por la Fed y los datos de la semana."
-    ]
-   ],
-   "clave": "Baja la expectativa de un gran anuncio en Miami: la tregua con China probablemente se decida más cerca del 10 de enero.",
-   "fuente": [
-    "Yeni Şafak (Anadolu)",
-    "https://en.yenisafak.com/world/trump-to-host-xi-for-g20-dinner-as-us-eyes-trade-truce-extension-3726638"
    ]
   }
  ],
