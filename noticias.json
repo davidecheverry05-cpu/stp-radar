@@ -1,56 +1,114 @@
 {
- "actualizado": "21 dic 2026, 12:54 p. m.",
+ "actualizado": "21 dic 2026, 3:52 p. m.",
  "cinta": [
   [
    "S&P 500",
-   "+0,47 %",
-   "7.335,44 a las 11:36 a. m. de Nueva York",
+   "+0,48 %",
+   "7.336,50 hacia las 2:33 p. m. de Nueva York",
    "u"
   ],
   [
    "NASDAQ",
-   "+0,16 %",
-   "24.929,59 a la misma hora: pierde casi toda la subida de la apertura",
+   "+0,26 %",
+   "24.952,71 a la misma hora",
    "u"
   ],
   [
    "GOOGL",
-   "+3,2 %",
-   "la que más sube de las 7 grandes, por su IA Gemini Helium",
+   "+3 %",
+   "a media sesión, por su IA Gemini Helium",
    "u"
   ],
   [
    "META",
-   "+2,5 %",
+   "+2,2 %",
    "a media sesión del lunes",
    "u"
   ],
   [
    "BONO 10 AÑOS",
-   "5,02 %",
+   "5,01 %",
    "vuelve a pasar del 5 %",
    "u"
   ],
   [
    "ORO",
-   "3.619,40 $",
-   "−0,91 % a las 11:31 a. m. de Nueva York",
+   "3.635,40 $",
+   "−1,16 % hacia las 2:33 p. m. de Nueva York",
    "d"
   ],
   [
    "DXY",
    "106,12",
-   "−0,16 %, cerca de su máximo en 21 meses",
+   "−0,16 % en la mañana del lunes, cerca de su máximo en 21 meses",
    "d"
   ],
   [
    "BRENT",
-   "90,66 $",
-   "+0,71 % el lunes",
+   "90,61 $",
+   "+0,7 % al cierre del lunes",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "China promete «medidas firmes» si EE. UU. aprueba la ley de chips, y la tregua comercial vence el 10 de enero",
+   "paso": "El Ministerio de Exteriores de China acusó el lunes a EE. UU. de abusar de los controles de exportación y dijo que tomará medidas para proteger a sus empresas. La tregua comercial vence el 10 de enero y, si se rompe, China podría volver a limitar la venta de tierras raras. La Cámara debatió la ley por la mañana, pero el voto quedó para el final del día: algunos medios publicaron que ya estaba aprobada y fue un error que se corrigió. La Casa Blanca no ha dicho si Trump la firmará.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Si la ley sale adelante, vende menos en China, y además se arriesga a una respuesta de Pekín."
+    ],
+    [
+     "AAPL · TSLA",
+     "neu",
+     "Fabrican y venden mucho en China: si la tregua se complica, vuelve el riesgo de aranceles y de falta de materiales."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "El índice aguanta, pero los fabricantes de máquinas para hacer chips, como Applied Materials, Lam Research y KLA, caían entre un 4 % y un 5 %."
+    ]
+   ],
+   "clave": "El riesgo ya no es solo cuánto vende Nvidia en China: si Pekín responde, la tregua del 10 de enero queda en el aire.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-proposed-chip-restrictions-161730043.html"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El petróleo se da la vuelta y cierra al alza: el Brent termina en 90,61 $ por nuevos ataques a barcos",
+   "paso": "Después de bajar de 90 $ por la mañana, el Brent cerró el lunes en 90,61 $ por barril, un 0,7 % más, y el WTI en 81,67 $, un 1,2 % más. Pesaron los nuevos ataques a petroleros frente a Irak, cerca de Ormuz y en el golfo de Omán, y el ataque hutí al puerto saudí de Jazán. También ayudó que hay poca gente operando a final de año, lo que exagera los movimientos. El Brent sube casi un 50 % en 2026.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Un petróleo caro mantiene alta la inflación y da a la Fed más motivos para subir tasas: apoyo para el dólar."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: aunque hay riesgo de guerra, caía cerca de un 1,2 % por la tarde, con el bono a 10 años en torno al 5 %."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Una energía más cara aleja el alivio en las tasas que necesita la tecnología."
+    ]
+   ],
+   "clave": "El Brent cierra por encima de 90 $: si se mantiene ahí, sube la presión sobre la inflación justo antes del dato PCE del miércoles.",
+   "fuente": [
+    "Rigzone (Bloomberg)",
+    "https://www.rigzone.com/news/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article"
+   ]
+  },
   {
    "dia": "2026-12-21",
    "cat": "M7",
@@ -2658,7 +2716,7 @@
   [
    "2026-12-21",
    "Votación en la Cámara de los límites a los chips de IA",
-   "Se espera hacia las 4 p. m. de Nueva York. El Senado ya los aprobó; hacen falta dos tercios. Clave para NVDA."
+   "El debate terminó por la mañana y el voto se espera al final del día. El Senado ya los aprobó; hacen falta dos tercios. Clave para NVDA."
   ],
   [
    "2026-12-22",
