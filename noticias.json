@@ -1,56 +1,215 @@
 {
- "actualizado": "21 dic 2026, 9:52 a. m.",
+ "actualizado": "21 dic 2026, 12:54 p. m.",
  "cinta": [
   [
-   "NASDAQ",
-   "+0,73 %",
-   "25.069,10 en los primeros minutos del lunes",
+   "S&P 500",
+   "+0,47 %",
+   "7.335,44 a las 11:36 a. m. de Nueva York",
    "u"
   ],
   [
-   "S&P 500",
-   "+0,60 %",
-   "7.345,25 en los primeros minutos del lunes",
+   "NASDAQ",
+   "+0,16 %",
+   "24.929,59 a la misma hora: pierde casi toda la subida de la apertura",
    "u"
   ],
   [
    "GOOGL",
-   "+3,8 %",
-   "antes de abrir, la que más subía de las 7 grandes",
+   "+3,2 %",
+   "la que más sube de las 7 grandes, por su IA Gemini Helium",
    "u"
   ],
   [
    "META",
-   "+2,8 %",
-   "antes de abrir el lunes",
+   "+2,5 %",
+   "a media sesión del lunes",
    "u"
   ],
   [
-   "DXY",
-   "106,15",
-   "−0,1 % antes de abrir, cerca de su máximo en 21 meses",
-   "d"
+   "BONO 10 AÑOS",
+   "5,02 %",
+   "vuelve a pasar del 5 %",
+   "u"
   ],
   [
    "ORO",
-   "3.659,70 $",
-   "−0,49 %, futuros antes de abrir el lunes",
+   "3.619,40 $",
+   "−0,91 % a las 11:31 a. m. de Nueva York",
    "d"
   ],
   [
-   "BONO 10 AÑOS",
-   "4,98 %",
-   "a un paso del 5 %",
-   "n"
+   "DXY",
+   "106,12",
+   "−0,16 %, cerca de su máximo en 21 meses",
+   "d"
   ],
   [
    "BRENT",
-   "90,21 $",
-   "+0,2 % antes de abrir Wall Street",
+   "90,66 $",
+   "+0,71 % el lunes",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "La Cámara vota hoy la ley de chips: prohibiría vender a empresas en China los Blackwell de Nvidia",
+   "paso": "La votación se espera hacia las 4 p. m. de Nueva York (la misma hora en Bogotá), según Tech Times. La ley divide los chips en dos grupos: los «restringidos», como los Blackwell de Nvidia, no podrían recibir permiso para venderse a empresas dentro de China; los «cubiertos», como el H200, sí, avisando al Congreso con 15 días. También limita que empresas chinas alquilen chips avanzados por la nube y obliga a rastrear los que salen del país. Si la Cámara aprueba el mismo texto que el Senado, pasa a Trump, que no ha dicho si lo firmará.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Menos margen para vender en China y más control sobre cada envío. Aun así, la acción subía un poco a media sesión: según Bloomberg, buena parte de estas reglas ya se aplicaba."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Los fabricantes de chips son los más afectados; el resto del índice lo nota poco por ahora."
+    ]
+   ],
+   "clave": "Lo que cuenta es si la Cámara aprueba el mismo texto que el Senado: si lo cambia, la ley tendría que volver a votarse y se retrasaría.",
+   "fuente": [
+    "ABC News",
+    "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El bono a 10 años vuelve a pasar del 5 % y el oro cae cerca de un 1 %, aunque el dólar afloja un poco",
+   "paso": "El lunes por la mañana en Nueva York, el bono de EE. UU. a 10 años pagaba un 5,02 %, casi un 0,04 % más que el viernes. El oro bajaba un 0,91 %, hasta 3.619,40 $, y borraba el pequeño rebote de la noche. El índice del dólar cedía cerca de un 0,16 %, hasta 106,12, y el euro volvía a la zona de 1,07 $, según Trading Economics. El mercado da cerca de un 84 % a que la Fed suba un 0,25 % en enero.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses. Cuando los bonos pagan más del 5 %, el oro pierde atractivo."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Descansa tras ocho semanas de subida, pero unos bonos que pagan tanto siguen siendo un apoyo para el dólar."
+    ],
+    [
+     "EURUSD",
+     "up",
+     "Se aleja un poco de su mínimo en 21 meses, con poca gente operando por las fiestas."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Si un bono seguro paga un 5 %, los inversores se vuelven más exigentes con las acciones tecnológicas."
+    ]
+   ],
+   "clave": "El 5 % del bono a 10 años es el nivel a vigilar: si la inflación PCE del miércoles sale alta, puede subir más y presionar al oro y a la tecnología.",
+   "fuente": [
+    "The Motley Fool",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street pierde fuerza a media sesión: el Nasdaq apenas sube un 0,16 % por la caída de los chips",
+   "paso": "A las 11:36 a. m. de Nueva York, el Nasdaq subía solo un 0,16 %, hasta 24.929,59 puntos, después de ganar más de un 0,7 % al abrir. El S&P 500 sumaba un 0,47 %, hasta 7.335,44, y el Dow Jones un 0,40 %, hasta 49.772,03. Alphabet ganaba un 3,2 % y Meta un 2,5 %, pero un fondo de fabricantes de chips perdía un 3 % hacia las 11 a. m., según Bloomberg. Anthropic caía un 9,7 % en su primer día en el Nasdaq 100. Son datos de media sesión, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "neu",
+     "Las grandes tecnológicas empujan hacia arriba y los chips hacia abajo: el índice se queda casi plano."
+    ],
+    [
+     "GOOGL · META",
+     "up",
+     "Son las que más suben de las 7 grandes; a Alphabet le ayuda la buena acogida de su IA Gemini Helium."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Aguanta en verde por poco mientras otros chips caen, a la espera del voto de la Cámara."
+    ]
+   ],
+   "clave": "El S&P 500 busca su cuarto día al alza, pero la subida depende de pocas empresas: espera al cierre antes de darla por buena.",
+   "fuente": [
+    "GV Wire (Reuters)",
+    "https://gvwire.com/2026/12/21/wall-street-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness/"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Amazon lo hace oficial: comprará durante 20 años la electricidad de una central nuclear en Pensilvania",
+   "paso": "Amazon y Vistra confirmaron el lunes lo que Bloomberg había adelantado el viernes. Amazon firmó un contrato de 20 años para comprar 1.872 megavatios de los dos reactores que ya funcionan en Beaver Valley; empieza el 1 de enero de 2027 y llega al total en 2029. Además, pondrá dinero para estudiar si se pueden construir allí 12 reactores pequeños de X-energy, con hasta 960 megavatios. Esa segunda parte todavía no es una decisión de construir. No se dio ningún precio.",
+   "impacto": [
+    [
+     "AMZN",
+     "neu",
+     "Asegura mucha energía a largo plazo en plena carrera de la IA, pero es otro compromiso de gasto y no se sabe cuánto cuesta."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "La compra de energía ya está firmada; los reactores nuevos, no: no cambia las cuentas de Amazon a corto plazo.",
+   "fuente": [
+    "Stock Analysis",
+    "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Suiza aprueba la conducción asistida de Tesla, que además contratará a miles de personas en Alemania",
+   "paso": "La oficina federal de carreteras de Suiza confirmó el lunes que autorizó Tesla Assisted Driving, y Tesla ya empieza a activarlo por 99 francos al mes. El conductor tiene que vigilar en todo momento. Suiza no es de la UE, donde el permiso se espera para enero. Aparte, el director de la fábrica de Grünheide, cerca de Berlín, dijo que sumará probablemente más de mil empleados a los 13.000 actuales y que quiere fabricar allí el Cybercab desde 2029.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Otro país donde cobrar cada mes por su software, y una señal de que quiere crecer en Europa; la acción subía cerca de un 1 % por la mañana."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "Suiza es un mercado pequeño: lo que de verdad pesa para TSLA es el permiso de toda la UE, que se espera en enero.",
+   "fuente": [
+    "finanzen.ch",
+    "https://finanzen.ch/nachrichten/aktien/tesla-aktie-gefragt-werksleiter-kuendigt-tausende-neue-jobs-in-gruenheide-an-schweizer-zulassung-fuer-fahrassistenten-1036848207"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Singapur abre otra investigación a Megaspeed, la empresa acusada de desviar chips de Nvidia a China",
+   "paso": "El Gobierno de Singapur nombró a un inspector con plenos poderes para revisar los negocios, las cuentas y la dirección de Megaspeed y de otras tres empresas relacionadas. Se suma al caso que la policía y la aduana llevan desde febrero de 2025. El ministro del Interior, K. Shanmugam, dijo que el país está dispuesto a cambiar sus leyes para proteger los chips de EE. UU. Megaspeed ha negado cualquier contrabando. No hay fecha para el informe.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "La investigación apunta a Megaspeed y no a Nvidia, pero puede sacar a la luz nuevos datos sobre cómo llegaron sus chips a China."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "El mercado apenas lo notó: hoy pesan más el voto de la Cámara y los bonos."
+    ]
+   ],
+   "clave": "El caso Megaspeed sigue creciendo fuera de EE. UU.: para NVDA es un riesgo de titulares, no de ventas, por ahora.",
+   "fuente": [
+    "Trend & Ticker",
+    "https://trendandticker.com/news/technology/2026-12-21/singapore-inspector-megaspeed-companies-act-probe"
+   ]
+  },
   {
    "dia": "2026-12-21",
    "cat": "M7",
@@ -2499,12 +2658,12 @@
   [
    "2026-12-21",
    "Votación en la Cámara de los límites a los chips de IA",
-   "El Senado ya los aprobó; en la Cámara hacen falta dos tercios. Clave para NVDA."
+   "Se espera hacia las 4 p. m. de Nueva York. El Senado ya los aprobó; hacen falta dos tercios. Clave para NVDA."
   ],
   [
-   "2026-12-21",
-   "Anthropic entra en el Nasdaq 100",
-   "Los fondos que copian el índice compran sus acciones y recortan un poco el peso de las demás."
+   "2026-12-22",
+   "Confianza del consumidor (Conference Board)",
+   "Se espera 101,9, por debajo del 103,3 de noviembre."
   ],
   [
    "2026-12-23",
