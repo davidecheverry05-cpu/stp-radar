@@ -1,63 +1,116 @@
 {
- "actualizado": "22 dic 2026, 12:45 p. m.",
+ "actualizado": "22 dic 2026, 3:46 p. m.",
  "cinta": [
   [
-   "CONFIANZA",
-   "92,2",
-   "cae 10,2 puntos en diciembre; se esperaba 101,6",
+   "NVDA",
+   "−4,9 %",
+   "a primera hora de la tarde; S&P le baja la nota a AA−",
    "d"
   ],
   [
    "CHIPS",
-   "−6,2 %",
-   "índice de chips a las 10:08 a. m. de Nueva York",
+   "−5,6 %",
+   "índice de chips a las 12:47 p. m. de Nueva York",
    "d"
   ],
   [
    "NASDAQ",
-   "24.667,68",
-   "−1,40 % a las 10:08 a. m. de Nueva York",
+   "24.625,04",
+   "−1,57 % a las 12:47 p. m. de Nueva York",
    "d"
   ],
   [
    "S&P 500",
-   "7.292,05",
-   "−0,78 % a las 10:08 a. m.",
+   "7.292,55",
+   "−0,77 % a las 12:47 p. m.",
    "d"
   ],
   [
    "DOW JONES",
-   "49.709,60",
-   "−0,17 %: aguanta mejor que el resto",
+   "49.665,69",
+   "−0,27 %: aguanta mejor que el resto",
    "d"
   ],
   [
-   "NVDA",
-   "−4 %",
-   "a las 10:08 a. m., tras la ley de chips",
-   "d"
+   "BRENT",
+   "93,26 $",
+   "+2,92 % a las 12:13 p. m., máximo en casi tres semanas",
+   "u"
   ],
   [
    "BONO 10 AÑOS",
-   "5,02 %",
+   "5,01 %",
    "sigue por encima del 5 %",
    "u"
   ],
   [
-   "ORO",
-   "3.597,10 $",
-   "−1,07 % el futuro, cerca de su mínimo en tres semanas",
+   "CONFIANZA",
+   "92,2",
+   "cae 10,2 puntos en diciembre; se esperaba 101,6",
    "d"
   ]
  ],
  "noticias": [
   {
    "dia": "2026-12-22",
-   "cat": "USD",
+   "cat": "M7",
    "score": 8,
    "principal": true,
-   "cifra": "92,2",
-   "cifraTxt": "la confianza del consumidor de EE. UU. en diciembre: su mayor caída en un mes desde abril de 2020",
+   "cifra": "AA−",
+   "cifraTxt": "la nueva nota de crédito de Nvidia según S&P, un escalón por debajo de AA y con perspectiva negativa",
+   "titulo": "S&P le baja la nota de crédito a Nvidia por fallos de control y las investigaciones de exportación",
+   "paso": "La agencia S&P Global rebajó el martes la calificación de crédito de Nvidia de AA a AA−, con perspectiva negativa, después de haberla puesto en vigilancia a finales de noviembre. Señala debilidades en los controles internos y una dirección que no dio el ejemplo adecuado, mientras autoridades federales y estatales investigan si Nvidia cumplió las reglas de exportación. No es por falta de dinero: S&P dice que podría bajarla otra vez si las investigaciones encuentran violaciones graves. La acción caía más de un 4,8 % el martes, en un día ya golpeado por la ley de chips.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Es otra señal de que el problema de gobierno de la empresa no se ha cerrado: suma presión a la caída por la ley de chips."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: su caída arrastra a la tecnología, que perdía cerca de un 1,6 % a mediodía."
+    ]
+   ],
+   "clave": "El riesgo de Nvidia ya no es su negocio sino sus controles: mientras sigan las investigaciones, cada titular puede pesar en NVDA.",
+   "fuente": [
+    "Investing.com (vía Yahoo Finance)",
+    "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El petróleo sube casi un 3 %: el Brent llega a 93,26 $ por ataques a instalaciones saudíes y a petroleros",
+   "paso": "Hacia las 12:13 p. m. de Nueva York, el Brent subía un 2,92 %, hasta 93,26 $ por barril, y el WTI un 2,93 %, hasta 84,06 $, su nivel más alto en casi tres semanas. Los hutíes dijeron haber atacado instalaciones energéticas de Arabia Saudí, entre ellas el puerto de Jazán, la planta de gas de Uthmaniyah y oficinas de Aramco en Riad; Arabia Saudí no lo comentó. Además, un petrolero fue alcanzado en Basora, Irak, este martes.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Un petróleo más caro mantiene alta la inflación de EE. UU. y da a la Fed más motivos para subir tasas en enero: apoyo para el dólar."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "El riesgo de guerra lo apoya como refugio, pero con el bono a 10 años sobre el 5 % le cuesta subir porque no paga intereses."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Energía más cara y tasas altas pesan sobre la tecnología, que ya cae por los chips."
+    ]
+   ],
+   "clave": "El Brent pasa de 93 $ justo antes del dato PCE del miércoles: si la inflación sale alta, la subida de la Fed de enero queda casi asegurada.",
+   "fuente": [
+    "GV Wire (Reuters)",
+    "https://gvwire.com/2026/12/22/oil-prices-jump-3-on-escalating-middle-east-attacks/"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "USD",
+   "score": 8,
    "titulo": "La confianza del consumidor de EE. UU. se desploma a 92,2, su mayor caída mensual desde 2020",
    "paso": "El índice de confianza del consumidor del Conference Board bajó en diciembre a 92,2 puntos, desde 102,4 en noviembre (revisado), cuando se esperaba cerca de 101,6. Es la mayor caída en un mes desde abril de 2020. La parte que mide lo que la gente espera para los próximos meses cayó a 73,8, por debajo de 80, un nivel que el Conference Board relaciona con riesgo de recesión. Menos gente ve empleos fáciles de encontrar (26,3 %, desde 30,1 %). La inflación que esperan para el próximo año bajó por tercer mes, al 5,4 %, pero sigue alta.",
    "impacto": [
