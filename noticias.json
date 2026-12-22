@@ -1,47 +1,47 @@
 {
- "actualizado": "22 dic 2026, 3:46 p. m.",
+ "actualizado": "22 dic 2026, 6:45 p. m.",
  "cinta": [
   [
    "NVDA",
-   "−4,9 %",
-   "a primera hora de la tarde; S&P le baja la nota a AA−",
+   "134,93 $",
+   "−4,6 % al cierre; S&P le baja la nota a AA−",
    "d"
   ],
   [
    "CHIPS",
-   "−5,6 %",
-   "índice de chips a las 12:47 p. m. de Nueva York",
+   "9.662,63",
+   "−4,57 % al cierre: índice de Filadelfia",
    "d"
   ],
   [
    "NASDAQ",
-   "24.625,04",
-   "−1,57 % a las 12:47 p. m. de Nueva York",
+   "24.745,98",
+   "−1,08 % al cierre; corta racha de cuatro días",
    "d"
   ],
   [
    "S&P 500",
-   "7.292,55",
-   "−0,77 % a las 12:47 p. m.",
+   "7.318,07",
+   "−0,42 % al cierre",
    "d"
   ],
   [
-   "DOW JONES",
-   "49.665,69",
-   "−0,27 %: aguanta mejor que el resto",
-   "d"
+   "DXY",
+   "106,11",
+   "casi plano tras el dato de confianza",
+   "n"
   ],
   [
-   "BRENT",
-   "93,26 $",
-   "+2,92 % a las 12:13 p. m., máximo en casi tres semanas",
-   "u"
+   "ORO",
+   "3.600 $",
+   "−0,6 %: tercera caída seguida",
+   "d"
   ],
   [
    "BONO 10 AÑOS",
-   "5,01 %",
-   "sigue por encima del 5 %",
-   "u"
+   "5,02 %",
+   "sin cambios, sobre el 5 %",
+   "n"
   ],
   [
    "CONFIANZA",
@@ -56,8 +56,138 @@
    "cat": "M7",
    "score": 8,
    "principal": true,
-   "cifra": "AA−",
-   "cifraTxt": "la nueva nota de crédito de Nvidia según S&P, un escalón por debajo de AA y con perspectiva negativa",
+   "cifra": "10 días",
+   "cifraTxt": "el plazo que tiene Trump para firmar o vetar la ley de chips; dice que la acaba de recibir",
+   "titulo": "Trump duda de firmar la ley de chips: «Podría hundir mucho estas acciones»",
+   "paso": "Preguntado el martes si firmará la ley que limita la venta de chips de IA a China, Trump respondió: «Ya veremos, la estoy mirando ahora, me acaba de llegar». En una entrevista con The Wall Street Journal advirtió de que la ley podría hacer caer «muy sustancialmente» las acciones de chips, y la Casa Blanca publicó un documento que dice que las leyes actuales ya bastan para regular la IA. Si la veta, el Congreso actual podría anular el veto antes del mediodía del 3 de enero con dos tercios de los votos, o el nuevo Congreso podría volver a aprobarla. Su próxima sesión de firmas es el miércoles a las 4 p. m. de Nueva York.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Que Trump dude es un alivio posible tras caer un 4,6 % el martes, pero la ley pasó por unanimidad y un veto podría ser anulado."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Los chips se moverán con cada palabra de la Casa Blanca hasta que Trump decida, en plena semana de fiestas."
+    ]
+   ],
+   "clave": "Trump no quiere dañar a los chips, pero un veto se puede anular: hasta que decida, NVDA queda a merced de los titulares.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street corta su racha de cuatro días: Nvidia cierra con una caída del 4,6 % y el Nasdaq pierde un 1,08 %",
+   "paso": "El martes, el Nasdaq cerró con una caída del 1,08 %, hasta 24.745,98 puntos; el S&P 500 bajó un 0,42 %, hasta 7.318,07, y el Dow Jones un 0,04 %, hasta 49.781,23. El índice de chips de Filadelfia se hundió un 4,57 %, hasta 9.662,63. Entre las grandes, Nvidia perdió un 4,6 %, hasta 134,93 $, mientras Meta ganó un 1,3 % y Amazon un 1,2 %; Apple y Alphabet bajaron un 0,1 %, y Microsoft y Tesla quedaron casi planas. La mayoría de los sectores del S&P 500 terminó en verde, pero la tecnología cayó más de un 2 %.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Cierra el día con la ley de chips, la rebaja de su nota de crédito y las amenazas de China en contra."
+    ],
+    [
+     "META · AMZN",
+     "up",
+     "Fueron las grandes que más subieron: el dinero sale de los chips y busca otras tecnológicas."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los chips pesan tanto en el índice que bastan para cortar la racha alcista aunque la mayoría de acciones suba."
+    ]
+   ],
+   "clave": "No fue una caída general sino de chips: el resto del mercado aguantó, y el PCE del miércoles marcará el siguiente paso.",
+   "fuente": [
+    "TechFlow (datos de Bitget)",
+    "https://techflowpost.com/en-US/newsletter/150882/us-stocks-close-dec22-2026-nasdaq-down-nvidia"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El dólar no se mueve pese al desplome de la confianza: cierra en 106,11 y el oro baja de 3.600 $",
+   "paso": "El índice del dólar terminó el martes cerca de 106,11, casi sin cambios, después de perder la subida de la mañana tras el mal dato de confianza del consumidor. El bono a 10 años cerró en el 5,02 %, igual que el lunes, y el oro bajó un 0,6 %, hasta unos 3.600 $. El petróleo WTI subió un 3,34 %, hasta 85,23 $, por los ataques a petroleros en el Golfo. El euro quedó en 1,0704 $ y el dólar en 161,67 yenes.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "El mercado no quiere mover fichas antes de la inflación PCE del miércoles: un consumidor débil le resta apoyo y un petróleo caro se lo da."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el bono a 10 años sobre el 5 %, encadena su tercera caída seguida."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Sigue cerca de 162, la zona en la que Japón ya ha avisado de que puede intervenir."
+    ]
+   ],
+   "clave": "Todo queda en pausa hasta el PCE del miércoles: un dato alto empujaría al dólar y hundiría más al oro.",
+   "fuente": [
+    "Babypips",
+    "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Un juez frena la ley de Nueva York que obligaba a Amazon a justificar el despido de repartidores",
+   "paso": "La jueza federal Valerie Caproni impidió que Nueva York aplique a Amazon, Uber e Instacart la ley que les exigía una causa justa y, en algunos casos, aviso previo para dar de baja a sus repartidores. Iba a entrar en vigor el 17 de enero. La jueza cree que las empresas probablemente ganarán el juicio porque la ley choca con sus contratos actuales. Es una medida temporal hasta que haya sentencia y no afecta a la otra ley de reparto que el Concejo aprobó el 17 de diciembre.",
+   "impacto": [
+    [
+     "AMZN",
+     "up",
+     "Mantiene su libertad para gestionar a sus repartidores en Nueva York; la acción subió un 1,2 % el martes."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "Es una victoria legal temporal para Amazon: no cambia sus cuentas, pero frena una de las dos leyes de reparto de Nueva York.",
+   "fuente": [
+    "US News (Reuters)",
+    "https://www.usnews.com/news/top-news/articles/2026-12-22/us-judge-blocks-new-york-city-delivery-driver-protection-law-in-win-for-amazon-uber"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Alemania es el primer país de la UE que aprueba la conducción asistida de Tesla, por 99 € al mes",
+   "paso": "Alemania reconoció el 22 de diciembre la aprobación que había dado la autoridad neerlandesa RDW a Tesla Assisted Driving, y Tesla empezó a activarlo para los dueños alemanes con el ordenador Hardware 4, por 99 € al mes. Es el primer país de la UE en hacerlo tras la votación de todo el bloque. El conductor debe vigilar en todo momento. Ese mismo día se supo que el Model Y volvió a ser el coche más vendido de Europa en 2026, con 202.337 matriculaciones en 11 meses.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Abre el mercado europeo a su suscripción de software, una fuente de ingresos cada mes; la acción cerró con una subida del 0,16 %."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "Lo que faltaba tras Suiza ya llegó: Europa empieza a pagar por el software de Tesla, y el resto de países de la UE pueden seguir a Alemania.",
+   "fuente": [
+    "Tesla News Wire",
+    "https://teslanewswire.com/articles/tesla-assisted-driving-germany-rollout-bmv-recognition-99-euro-hw4-eu-first-dec-2026"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 8,
    "titulo": "S&P le baja la nota de crédito a Nvidia por fallos de control y las investigaciones de exportación",
    "paso": "La agencia S&P Global rebajó el martes la calificación de crédito de Nvidia de AA a AA−, con perspectiva negativa, después de haberla puesto en vigilancia a finales de noviembre. Señala debilidades en los controles internos y una dirección que no dio el ejemplo adecuado, mientras autoridades federales y estatales investigan si Nvidia cumplió las reglas de exportación. No es por falta de dinero: S&P dice que podría bajarla otra vez si las investigaciones encuentran violaciones graves. La acción caía más de un 4,8 % el martes, en un día ya golpeado por la ley de chips.",
    "impacto": [
@@ -2652,9 +2782,19 @@
    "Sale con el PIB del tercer trimestre; se espera una inflación general del 3,7 % en el año."
   ],
   [
+   "2026-12-23",
+   "Sesión de firmas de Trump",
+   "A las 4 p. m. de Nueva York; no ha dicho si firmará la ley de chips."
+  ],
+  [
    "2026-12-24",
    "Wall Street cierra antes por Nochebuena",
    "La bolsa de Nueva York cierra a la 1 p. m. y el 25 no abre."
+  ],
+  [
+   "2027-01-02",
+   "Plazo para la ley de chips",
+   "Trump tiene 10 días, sin contar domingos, para firmarla o vetarla; el Congreso actual termina el 3 de enero."
   ],
   [
    "2026-12-30",
