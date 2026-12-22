@@ -1,63 +1,295 @@
 {
- "actualizado": "21 dic 2026, 6:51 p. m.",
+ "actualizado": "22 dic 2026, 12:45 p. m.",
  "cinta": [
   [
-   "S&P 500",
-   "+0,66 %",
-   "7.349,16 al cierre: cuarto día seguido al alza",
-   "u"
-  ],
-  [
-   "NASDAQ",
-   "+0,52 %",
-   "25.017,28 al cierre del lunes",
-   "u"
-  ],
-  [
-   "GOOGL",
-   "+2,7 %",
-   "290,16 $ al cierre, por su IA Gemini Helium",
-   "u"
-  ],
-  [
-   "NVDA",
-   "+0,2 %",
-   "141,44 $ el día en que la Cámara aprobó la ley de chips",
-   "n"
+   "CONFIANZA",
+   "92,2",
+   "cae 10,2 puntos en diciembre; se esperaba 101,6",
+   "d"
   ],
   [
    "CHIPS",
-   "−0,67 %",
-   "índice de semiconductores de Filadelfia al cierre",
+   "−6,2 %",
+   "índice de chips a las 10:08 a. m. de Nueva York",
+   "d"
+  ],
+  [
+   "NASDAQ",
+   "24.667,68",
+   "−1,40 % a las 10:08 a. m. de Nueva York",
+   "d"
+  ],
+  [
+   "S&P 500",
+   "7.292,05",
+   "−0,78 % a las 10:08 a. m.",
+   "d"
+  ],
+  [
+   "DOW JONES",
+   "49.709,60",
+   "−0,17 %: aguanta mejor que el resto",
+   "d"
+  ],
+  [
+   "NVDA",
+   "−4 %",
+   "a las 10:08 a. m., tras la ley de chips",
    "d"
   ],
   [
    "BONO 10 AÑOS",
    "5,02 %",
-   "cierra sobre el 5 % por primera vez desde el 8 de diciembre",
+   "sigue por encima del 5 %",
    "u"
   ],
   [
    "ORO",
-   "3.634,60 $",
-   "−1,2 % (futuros de febrero) al final del lunes",
+   "3.597,10 $",
+   "−1,07 % el futuro, cerca de su mínimo en tres semanas",
    "d"
-  ],
-  [
-   "BRENT",
-   "90,77 $",
-   "+0,8 % (contrato de febrero) al final del lunes",
-   "u"
   ]
  ],
  "noticias": [
   {
+   "dia": "2026-12-22",
+   "cat": "USD",
+   "score": 8,
+   "principal": true,
+   "cifra": "92,2",
+   "cifraTxt": "la confianza del consumidor de EE. UU. en diciembre: su mayor caída en un mes desde abril de 2020",
+   "titulo": "La confianza del consumidor de EE. UU. se desploma a 92,2, su mayor caída mensual desde 2020",
+   "paso": "El índice de confianza del consumidor del Conference Board bajó en diciembre a 92,2 puntos, desde 102,4 en noviembre (revisado), cuando se esperaba cerca de 101,6. Es la mayor caída en un mes desde abril de 2020. La parte que mide lo que la gente espera para los próximos meses cayó a 73,8, por debajo de 80, un nivel que el Conference Board relaciona con riesgo de recesión. Menos gente ve empleos fáciles de encontrar (26,3 %, desde 30,1 %). La inflación que esperan para el próximo año bajó por tercer mes, al 5,4 %, pero sigue alta.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un consumidor asustado puede gastar menos y dar a la Fed un motivo para frenar las subidas, lo que restaría apoyo al dólar; por ahora el mercado espera al dato PCE del miércoles."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Si la gente gasta menos, venden menos las empresas, en un día en que la tecnología ya cae por la ley de chips."
+    ],
+    [
+     "AMZN · AAPL",
+     "down",
+     "Son las grandes que más dependen del gasto de las familias, justo en plena temporada de compras."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Una economía más débil apoyaría al oro, pero con el bono a 10 años sobre el 5 % le cuesta subir porque no paga intereses."
+    ]
+   ],
+   "clave": "El consumidor se asustó con la caída de la bolsa y las tasas altas: si el PCE del miércoles sale suave, el mercado podría empezar a dudar de la subida de la Fed de enero.",
+   "fuente": [
+    "Advisor Perspectives",
+    "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Los chips se hunden un 6,2 % en la mañana y el Nasdaq cae un 1,4 %, aunque Apple y Microsoft suben un poco",
+   "paso": "Hacia las 10:08 a. m. de Nueva York, el Nasdaq perdía un 1,40 %, hasta 24.667,68 puntos; el S&P 500 un 0,78 %, hasta 7.292,05, y el Dow Jones un 0,17 %, hasta 49.709,60. Un índice amplio de chips caía un 6,2 % y el sector tecnológico del S&P 500 un 2,6 %. Nvidia bajaba un 4 %, AMD un 8 %, Intel un 6 % y Broadcom un 5,2 %, mientras Apple y Microsoft subían ligeramente. Es la reacción a la ley de control de exportaciones de chips. Son datos de media mañana, no de cierre.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "El mercado sigue vendiendo los chips mientras Trump no diga si firma la ley que limita sus ventas a China."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los chips pesan mucho en el índice: la caída se agranda respecto a la apertura y peligra el rebote de fin de año."
+    ],
+    [
+     "AAPL · MSFT",
+     "up",
+     "Suben un poco: el dinero que sale de los chips se refugia en las grandes menos expuestas a la ley."
+    ]
+   ],
+   "clave": "La caída se ha hecho más profunda en los chips, pero no en todo el mercado: vigila si el Nasdaq recupera antes del cierre o si la venta se extiende.",
+   "fuente": [
+    "Shattered (Reuters)",
+    "https://shattered.io/wall-st-falls-chip-export-curbs-jolt-ai-trade-chips-index-6-2-percent-dec-22/"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "La ley de chips podría morir sin firma: el calendario de fin de año le da a Trump un veto silencioso",
+   "paso": "El presidente tiene 10 días, sin contar los domingos, para firmar una ley desde que el Congreso se la entrega oficialmente. Si la recibe este martes 22, el plazo termina el sábado 2 de enero; si la recibe el miércoles o después, el plazo vence cuando ya ha terminado este Congreso, el 3 de enero. En ese caso, si no la firma, la ley puede quedar muerta sin que el Congreso pueda revertirlo, aunque el Senado tiene sesiones breves previstas hasta el 3 de enero y ese punto se puede discutir. La Casa Blanca no ha dicho si la firmará y no se sabe aún cuándo la recibirá.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "Si Trump la deja sin firmar, la presión sobre sus ventas a China se aliviaría; si la firma, el golpe en bolsa podría seguir."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Hasta que se aclare el destino de la ley, los chips seguirán moviéndose con cada titular de la Casa Blanca."
+    ]
+   ],
+   "clave": "La ley aprobada 331 a 0 todavía no es ley: la fecha en que llegue a Trump decide si puede matarla en silencio.",
+   "fuente": [
+    "Tech Times",
+    "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street abre en rojo: el Nasdaq cae un 1 % y Nvidia casi un 4 % por la ley de chips",
+   "paso": "Al abrir el martes, el Nasdaq bajaba un 1,12 %, hasta 24.737,41 puntos; el S&P 500 un 0,48 %, hasta 7.313,68, y el Dow Jones apenas un 0,03 %. Hacia las 9:36 a. m. de Nueva York, Nvidia perdía un 3,93 %, hasta 135,88 $, y Micron un 4,45 %, mientras el Dow ya volvía a terreno positivo. Es la reacción a la ley de control de exportaciones de chips que la Cámara aprobó el lunes por 331 votos a 0. Son datos de apertura, no de cierre.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "El mercado castiga que le será más difícil vender sus chips más potentes en China: cae casi un 4 % en los primeros minutos."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los chips pesan mucho en el índice: si no se recupera, se corta la racha de cuatro días al alza."
+    ],
+    [
+     "AAPL · MSFT",
+     "neu",
+     "Antes de abrir subían menos de un 1 %: el dinero sale de los chips, no de toda la tecnología."
+    ]
+   ],
+   "clave": "La caída se concentra en los chips y el Dow aguanta: no es una huida de la bolsa, pero NVDA seguirá bajo presión hasta que Trump decida si firma la ley.",
+   "fuente": [
+    "JBizNews",
+    "https://jbiznews.com/nasdaq-slides-at-the-open-as-chip-stocks-fall"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "China amenaza con represalias por la ley de chips y Países Bajos dice que no puede aceptarla",
+   "paso": "El Ministerio de Comercio de China dijo el martes que tomará «contramedidas» si EE. UU. sigue adelante con la ley de control de exportaciones aprobada por el Congreso, aunque no dijo cuáles. La ley obliga a aliados como Países Bajos y Japón a limitar la venta de máquinas para fabricar chips a China; si no lo hacen en 150 días, las reglas de EE. UU. podrían alcanzar sus exportaciones. El primer ministro neerlandés, Rob Jetten, la llamó «innecesaria e imprudente», y la Unión Europea pide excepciones. La Casa Blanca aún no ha dicho si Trump la firmará.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Una respuesta de China puede cerrarle todavía más ese mercado, además de lo que ya limita la ley."
+    ],
+    [
+     "AAPL · TSLA",
+     "neu",
+     "Fabrican y venden mucho en China: si Pekín responde, la tregua comercial que vence el 10 de enero queda en riesgo."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los fabricantes de máquinas para chips, como ASML, caían entre un 3 % y un 5 % antes de abrir."
+    ]
+   ],
+   "clave": "La ley ya no es solo un asunto de Nvidia: abre un choque con China y con los aliados de EE. UU., y la firma de Trump decide cuánto dura la presión sobre los chips.",
+   "fuente": [
+    "Quartz",
+    "https://qz.com/china-countermeasures-ai-chip-export-bill-congress-122226"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Nvidia cae cerca de un 4 % antes de abrir y los futuros del Nasdaq bajan un 1 % por la ley de chips",
+   "paso": "El martes antes de la apertura, Nvidia perdía cerca de un 4 % después de que el Congreso aprobara el lunes, por 331 votos a 0, la ley que limita la venta de chips de IA a China. Hacia las 4:30 a. m. de Nueva York, los futuros del Nasdaq 100 bajaban un 0,85 % y luego cerca de un 1 %, los del S&P 500 un 0,2 %, y los del Dow Jones subían un 0,2 %. Oracle caía un 2,4 % e Intel un 2 %. El bono a 10 años seguía en el 5,01 %. Son datos de antes de abrir, no de cierre.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "El mercado ahora sí descuenta la ley: según Bloomberg, una de sus partes impide vender a China chips del nivel de los Blackwell durante al menos 18 meses."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es la empresa con más peso del índice: su caída amenaza con cortar la racha de cuatro días al alza."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "Con el bono a 10 años sobre el 5 %, el oro sigue cerca de 3.600 $, su nivel más bajo en unas tres semanas: no paga intereses."
+    ]
+   ],
+   "clave": "El golpe de la ley de chips llega ahora a la bolsa: si NVDA abre con esta caída, el rebote de fin de año depende del resto de las grandes y del dato PCE del miércoles.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Amazon deja entrar por primera vez a un asistente de IA de fuera en su tienda: el de la startup Instinct",
+   "paso": "Amazon anunció el lunes un acuerdo con Instinct, una startup de San Francisco fundada en 2025: cuando sus usuarios en EE. UU. piden ayuda para comprar, el asistente muestra productos elegidos por Alexa for Shopping, el asistente de compras de Amazon. La compra se termina en la web o la app de Amazon, y las sugerencias pueden incluir anuncios. Hasta ahora Amazon bloqueaba a los asistentes de otras empresas, como ChatGPT de OpenAI o Muse de Meta. No se dieron cifras del acuerdo; la acción subía un 1,3 % por la mañana.",
+   "impacto": [
+    [
+     "AMZN",
+     "up",
+     "Abre la puerta a vender a través de otros asistentes de IA sin perder el control de la compra ni de sus anuncios."
+    ],
+    [
+     "META",
+     "neu",
+     "Amazon negocia con Meta sobre Muse: este acuerdo le da más fuerza para poner sus condiciones."
+    ]
+   ],
+   "clave": "Amazon no se cierra a los asistentes de IA, pero los deja entrar a su manera: con su tienda, sus anuncios y su propio asistente en el centro.",
+   "fuente": [
+    "Stock Analysis",
+    "https://stockanalysis.com/news/amazon-instinct-ai-shopping-partnership/"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Los chips caen un 3,1 % en Asia tras la ley contra China, mientras el dólar y el bono a 10 años se quedan quietos",
+   "paso": "En la sesión del martes en Asia, el índice MSCI de fabricantes de chips de la región bajaba un 3,1 %, y Samsung, SK Hynix y TSMC perdían más de un 2 % cada una, tras la primera caída en cuatro días del índice de chips de Filadelfia. La ley que limita la venta de chips de IA a China, aprobada el lunes por la Cámara por 331 votos a 0, pesó en el sector. El dólar estaba en 161,59 yenes, el euro en 1,0688 $, el bono a 10 años en el 5,01 % y el oro al contado en 3.599,74 $, un 0,6 % menos.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "El mercado duda de que el rebote de los chips dure, y la ley pendiente de la firma de Trump le cierra más el mercado chino."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Los futuros apenas se mueven: las grandes tecnológicas compensan la debilidad de los chips."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Sigue cerca de 162, la zona en la que Japón ya ha avisado de que puede intervenir."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el bono a 10 años sobre el 5 %, le cuesta recuperarse."
+    ]
+   ],
+   "clave": "Los chips siguen siendo el punto débil del rebote: hasta que Trump firme o no la ley, NVDA puede seguir bajo presión.",
+   "fuente": [
+    "Bloomberg (vía swissinfo)",
+    "https://www.swissinfo.ch/eng/asian-chip-stocks-drop-as-investors-rotate-away:-markets-wrap/92581178"
+   ]
+  },
+  {
    "dia": "2026-12-21",
    "cat": "M7",
    "score": 8,
-   "principal": true,
-   "cifra": "331-0",
-   "cifraTxt": "votos en la Cámara: nadie votó en contra de los límites a los chips de IA para China",
    "titulo": "La Cámara aprueba sin votos en contra los límites a los chips de IA para China, y la ley pasa a Trump",
    "paso": "El lunes, en su último día de sesiones de este Congreso, la Cámara de Representantes aprobó por 331 votos a 0 el paquete que el Senado ya había aprobado el domingo por unanimidad. Junta tres leyes: una fija por ley la prohibición de vender los chips de IA más potentes a países como China, Irán o Corea del Norte y deja al Congreso revisar y frenar permisos; otra exige que los chips tengan sistemas para detectar si se desvían, y la tercera impide vender máquinas para fabricar chips a empresas de esos países. Ahora falta la firma de Trump, que no ha dicho si la pondrá.",
    "impacto": [
@@ -2315,421 +2547,6 @@
     "GEroundtable",
     "https://geroundtable.com/apple-intelligence-china-ios-27-3-qwen-launch"
    ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Florida se suma a los estados que investigan a Muse, el agente de IA de Meta, por privacidad",
-   "paso": "El fiscal general de Florida, James Uthmeier, envió el lunes una citación a Meta por Muse, su agente de inteligencia artificial, porque según varios informes accedió a mensajes de texto de los usuarios sin un permiso claro. Montana ya dirige desde el mes pasado una investigación de varios estados sobre Muse, que incluye el uso de datos de contactos que nunca se registraron y el uso por menores. Meta dice que la seguridad es una prioridad y que compartirá más información con el fiscal.",
-   "impacto": [
-    [
-     "META",
-     "down",
-     "Muse es el producto que impulsó a la acción este mes: más investigaciones en EE. UU. se suman a la presión de Europa y el Reino Unido."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "El riesgo regulatorio de Muse ya no es solo europeo: si más estados se suman, puede frenar el entusiasmo por META.",
-   "fuente": [
-    "Reuters (vía Yahoo)",
-    "https://www.yahoo.com/news/politics/articles/florida-joins-states-investigating-metas-230627491.html"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Wall Street borra su subida y cierra con fuertes caídas: el S&P 500 baja de 7.000 puntos",
-   "paso": "El lunes, el S&P 500 cerró con una caída del 1,15 %, en 6.984,58 puntos; el Nasdaq perdió un 1,18 %, hasta 23.308,75, y el Dow Jones un 1,01 %, hasta 48.499,55, después de que el Nasdaq llegara a subir un 1,4 % por la mañana. Pesaron la tecnología y los bancos (JPMorgan cayó casi un 3 %), con un mercado que da un 85 % a otra subida de la Fed en enero. El oro bajó un 1,63 %, hasta 3.682,50 $; el bitcoin un 3,06 %, y el bono a 10 años cerró en el 4,859 %.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "down",
-     "El rebote de la mañana no aguantó: con la Fed hablando de más subidas, los inversores siguen vendiendo tecnología."
-    ],
-    [
-     "META · NVDA · AAPL",
-     "down",
-     "Estuvieron entre las grandes que bajaron en la sesión; a Nvidia le pesa además la presión del Senado sobre sus ventas en Asia."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con un dólar fuerte y apuestas por más subidas de la Fed, pierde atractivo."
-    ]
-   ],
-   "clave": "El S&P 500 ya está más de un 10 % por debajo de su récord: hasta ver el PPI del martes y las ventas minoristas del miércoles, no hay prisa por comprar.",
-   "fuente": [
-    "Vista Partners",
-    "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Oracle gana más de lo esperado y su nube crece un 80 %, pero su cartera de contratos baja",
-   "paso": "Oracle ingresó 22.100 millones de dólares en su trimestre, un 38 % más que hace un año y por encima de los 21.320 millones esperados, con un beneficio ajustado de 2,04 $ por acción frente a 1,89 $ previstos. Su nube creció un 80 %, hasta 14.300 millones. Pero su cartera de contratos pendientes bajó a 638.000 millones, desde 664.000 millones el trimestre anterior, y gastó 30.800 millones en centros de datos, lo que dejó un flujo de caja negativo de 24.400 millones. Firmó 42.000 millones en nuevos contratos de nube, entre ellos con Google y Meta. La acción subía entre un 3 % y un 6 % fuera de hora.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Oracle mantiene su plan de invertir entre 90.000 y 95.000 millones este año en centros de datos, que se llenan de chips de IA: la demanda sigue."
-    ],
-    [
-     "GOOGL · META",
-     "neu",
-     "Aparecen entre los clientes de los nuevos contratos: siguen comprando capacidad de nube para su IA, lo que confirma su gran gasto."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un alivio para el ánimo con la IA tras un cierre en rojo, pero la bajada de la cartera de contratos deja dudas."
-    ]
-   ],
-   "clave": "Las ventas de IA siguen creciendo, pero quien construye los centros de datos quema mucho dinero: el rebote fuera de hora tiene que confirmarse el martes.",
-   "fuente": [
-    "FinanceFeeds",
-    "https://financefeeds.com/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "EE. UU. y Vietnam firman su acuerdo comercial en el G20: los productos vietnamitas pagarán como máximo un 20 %",
-   "paso": "Trump y el presidente de Vietnam, To Lam, firmaron el lunes un acuerdo comercial en el complejo Trump National Doral, cerca de Miami, durante la cumbre del G20. Vietnam bajará a cero sus aranceles a los productos industriales de EE. UU. y quitará casi todos los que cobra a los agrícolas. A cambio, EE. UU. pondrá un máximo del 20 % a los productos de Vietnam, en lugar del 35 % propuesto el 25 de noviembre, aunque todavía no ha detallado la tasa de cada producto. Por ahora solo lo informa una fuente.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "neu",
-     "Vietnam fabrica mucha electrónica para EE. UU.: con el techo del 20 % desaparece la amenaza del 35 %, aunque falta saber la tasa de cada producto."
-    ],
-    [
-     "AAPL",
-     "neu",
-     "Apple fabrica parte de sus productos en Vietnam: un arancel con techo le da más claridad sobre sus costes."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Menos riesgo de aranceles más altos quita algo de presión a los precios, pero el dólar sigue guiado por la Fed."
-    ]
-   ],
-   "clave": "Se cierra un frente comercial: el techo del 20 % aleja el peor escenario para quien fabrica en Vietnam, pero falta la letra pequeña de cada producto.",
-   "fuente": [
-    "Pomegra",
-    "https://pomegra.io/news/trump-vietnam-trade-deal-signed-at-g20-in-miami"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La Casa Blanca celebra a puerta cerrada la audiencia para despedir a Lisa Cook, sin ella y aún sin decisión",
-   "paso": "La Casa Blanca confirmó que la audiencia sobre Lisa Cook, gobernadora de la Fed con voto, se celebró el lunes según lo previsto y a puerta cerrada. La dirigen tres miembros del Gobierno, entre ellos Kevin Hassett, y estudia si Cook cometió fraude hipotecario o una negligencia grave con los papeles de sus casas, lo que sería motivo para destituirla. Cook no asistió: su abogado, Abbe Lowell, dice que no tiene obligación de ir a una audiencia «injusta». El comité enviará después a Trump una recomendación por escrito; por ahora no hay decisión.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Si la recomendación pide despedirla, el mercado puede dudar de que la Fed decida sola, y el dólar perdería parte del apoyo de las tasas altas."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Las dudas sobre la independencia de la Fed suelen llevar dinero al oro como refugio, aunque hoy pesa más el dólar fuerte."
-    ]
-   ],
-   "clave": "La pelota pasa al comité y luego a Trump: un despido de Cook sería la noticia que de verdad movería al dólar y al oro.",
-   "fuente": [
-    "ABC News",
-    "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Senadores de los dos partidos piden quitarle a Nvidia los permisos para vender chips a China y el Sudeste Asiático",
-   "paso": "Un grupo de senadores de los dos partidos, liderado por Elizabeth Warren y con los republicanos Jim Banks y John Kennedy, enviará el lunes una carta al secretario de Comercio, Howard Lutnick, según un borrador que vio The Washington Post. Le piden frenar ya la exportación de los chips de IA de Nvidia, retirar sus permisos para vender a China y a países del Sudeste Asiático, tomar 10 medidas contra empresas sospechosas de contrabando y decidir si los directivos de Nvidia mintieron a los reguladores. Lutnick declara el jueves 17 ante el Comité Bancario del Senado. Según Newsquawk, los futuros de Wall Street recortaron su subida tras la noticia.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Si Comercio retira los permisos, Nvidia perdería ventas en China y en el Sudeste Asiático, que ya están bajo sospecha por el caso Megaspeed."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Nvidia es la empresa con más peso del índice: más presión de Washington resta fuerza al rebote de la tecnología."
-    ]
-   ],
-   "clave": "El riesgo para NVDA ya no es solo la ley de defensa: el jueves 17, con Lutnick en el Senado, puede llegar la presión para cortar sus ventas en Asia.",
-   "fuente": [
-    "The Washington Post",
-    "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Se apaga el rebote de Wall Street: el Nasdaq pasa de subir un 1,3 % a estar en rojo a mediodía",
-   "paso": "El Nasdaq llegó a subir un 1,3 % y el S&P 500 un 0,8 % poco después de abrir, pero hacia el mediodía de Nueva York los tres grandes índices estaban algo abajo: el S&P 500 perdía un 0,3 %, el Nasdaq un 0,1 % y el Dow Jones unos 233 puntos. Ese mismo día, Alberto Musalem, presidente de la Fed de San Luis, dijo en televisión que ve «unas cuantas subidas más» de tasas hasta la primavera. Meta bajaba un 2,23 % y Microsoft un 0,97 % tras sus caídas de servicio, mientras Oracle subía un 3,6 % antes de sus resultados de esta tarde. Son datos de media sesión, no de cierre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "down",
-     "Si la Fed habla de más subidas, los inversores pagan menos por la tecnología y el rebote pierde fuerza."
-    ],
-    [
-     "META · MSFT",
-     "down",
-     "Las caídas de sus servicios pesan en la acción en un día en que el mercado no perdona."
-    ],
-    [
-     "TSLA",
-     "up",
-     "Sigue entre las que más suben de las grandes: cotizaba en 362,17 $ a mediodía, un 3,7 % por encima del cierre del viernes."
-    ]
-   ],
-   "clave": "Un buen arranque no garantiza un buen día: los resultados de Oracle tras el cierre dirán si vuelve la confianza en la IA.",
-   "fuente": [
-    "Trading Differently",
-    "https://tradingdifferently.com/markets-in-60-seconds-midday-2026-12-14/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Instagram, Facebook y WhatsApp sufren una caída masiva en todo el mundo",
-   "paso": "Las principales aplicaciones de Meta fallaron desde alrededor de la medianoche del lunes, hora de Nueva York. Instagram acumuló más de 180.000 avisos de problemas en Downdetector y Facebook unos 40.000; también hubo quejas sobre WhatsApp y sobre Muse, su agente de IA. La propia página de estado de Meta marcaba fallos graves en su herramienta para anunciantes (Marketing API), mientras Ads Manager y WhatsApp Business ya aparecían como resueltos. Llega el mismo día que una caída de la nube Azure de Microsoft.",
-   "impacto": [
-    [
-     "META",
-     "down",
-     "Si los anunciantes no pueden gestionar sus campañas, Meta deja de cobrar publicidad durante el fallo; la acción caía un 2,23 % a media mañana."
-    ],
-    [
-     "MSFT",
-     "neu",
-     "Coincide con su propia caída de Azure: dos fallos grandes el mismo día aumentan las dudas sobre la fiabilidad de los servicios en la nube."
-    ]
-   ],
-   "clave": "Una caída de horas no cambia las cuentas del trimestre, pero sí la confianza de los anunciantes: vigila si Meta explica la causa.",
-   "fuente": [
-    "Investing.com",
-    "https://investing.com/news/stock-market-news/metas-instagram-facebook-and-whatsapp-hit-by-widespread-outage-5084505"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El dólar roza los 162 yenes, el euro baja a 1,0756 $ y el oro cae un 1,4 %",
-   "paso": "El dólar ganaba terreno el lunes a la espera de las subidas de tasas del BCE, el Banco de Inglaterra y el Banco de Japón esta semana. Según AFP, hacia las 11:15 GMT el dólar estaba en 161,97 yenes (161,21 el viernes), el euro en 1,0756 $ (1,0787) y la libra en 1,2886 $ (1,2917). El índice del dólar se mantenía cerca de 105,50, junto a su máximo en 21 meses, tras siete semanas seguidas de subida. El oro perdía un 1,44 %, hasta 3.674 $, y el bono a 10 años bajaba al 4,87 %.",
-   "impacto": [
-    [
-     "USDJPY",
-     "up",
-     "La Fed sigue pagando mucho más que Japón, pero cerca de 162 crece el riesgo de que Japón compre yenes por sorpresa antes de su reunión del viernes."
-    ],
-    [
-     "EURUSD · GBPUSD",
-     "down",
-     "El dinero prefiere el dólar aunque el BCE y el Banco de Inglaterra también suban tasas el jueves."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con el dólar fuerte y la Fed hablando de más subidas, pierde atractivo."
-    ]
-   ],
-   "clave": "El dólar sigue mandando antes de tres bancos centrales: con el USDJPY cerca de 162, comprar dólares contra el yen aquí tiene mucho riesgo de un giro brusco.",
-   "fuente": [
-    "EconomyLens (AFP)",
-    "https://www.economylens.com/stocks-start-week-firmer-on-tech-boost/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "La Casa Blanca admite que no hay ninguna investigación penal contra Lisa Cook, horas antes de la audiencia para destituirla",
-   "paso": "En una carta del 11 de diciembre a los abogados de Lisa Cook, conocida el domingo por la noche, Kevin Hassett, uno de los tres miembros del comité que decide si hay motivo para despedirla de la Fed, escribió que el Departamento de Justicia no tiene ninguna investigación penal activa contra ella y que su personal no irá a la audiencia. La audiencia empezaba el lunes a las 8 a. m. de Nueva York en la Casa Blanca y Cook no tenía previsto asistir. Hassett se negó a apartarse del comité. Su abogado, Abbe Lowell, dijo que si no hay motivo ni para acusarla, tampoco puede haberlo para destituirla.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Si el caso contra Cook se debilita, baja el riesgo de que Trump controle la Fed, y eso protege el apoyo que dan al dólar las tasas altas."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Menos dudas sobre la independencia de la Fed restan algo de demanda de refugio al oro, que además caía un 0,78 % el lunes."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "No cambia las tasas: Cook es de las que piden más subidas, y la Fed votó unida la semana pasada."
-    ]
-   ],
-   "clave": "El caso para despedir a Cook pierde su base penal: si aun así la Casa Blanca la destituye, el mercado lo leerá como presión política sobre la Fed.",
-   "fuente": [
-    "Stock Analysis (CNBC)",
-    "https://stockanalysis.com/news/hassett-no-doj-case-against-fed-cook/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street abre en verde: el Nasdaq sube un 0,8 % y Tesla rebota un 5,6 %",
-   "paso": "En los primeros minutos del lunes, el Nasdaq subía un 0,81 % y el S&P 500 un 0,45 %, mientras el Dow Jones bajaba 6 puntos. Tesla ganaba un 5,6 %, después de llegar a caer un 14 % la semana pasada, y Nvidia un 1,1 %; entre los chips, Marvell subía un 5,6 %, Micron un 4,1 % y Broadcom un 3,2 %. La semana pasada el Dow perdió un 3,5 %, el S&P 500 un 3,2 % y el Nasdaq un 2,5 %. Oracle presenta resultados hoy tras el cierre y Micron el jueves. Son datos de apertura, no de cierre.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Rebota con fuerza tras una semana muy mala, en el día en que su web añade China a los países con suscripción mensual al FSD."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Los chips vuelven a atraer compradores tras las fuertes caídas de la semana pasada."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "La tecnología lidera el rebote, pero los resultados de Oracle esta tarde pueden cambiar el ánimo sobre la IA."
-    ]
-   ],
-   "clave": "Es un rebote tras una semana dura, no un giro: los resultados de Oracle esta tarde y los datos de la semana dirán si aguanta.",
-   "fuente": [
-    "Invezz",
-    "https://invezz.com/news/2026/12/14/nasdaq-opens-higher-as-ai-concerns-persist-oracle-earnings-in-focus/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Trump dice que EE. UU. podría volver a atacar a Irán y el petróleo rebota desde su mínimo en cuatro meses",
-   "paso": "El domingo, en Miami, Trump dijo que vetaría una ley de defensa que limite las operaciones militares contra Irán «porque podríamos pasar a la ofensiva y terminarlo todo», aunque no anunció ninguna decisión de volver a atacar. El lunes, Irán dijo haber atacado un centro de control de drones de EE. UU. en una base de Kuwait, y la agencia británica UKMTO informó de un petrolero incendiado frente a Omán. El Brent subía un 0,84 %, hasta 85,48 $, y el WTI un 0,78 %, hasta 77,80 $, después de caer el viernes a su nivel más bajo desde agosto.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Si el petróleo vuelve a subir, la inflación de EE. UU. aguanta y la Fed tiene más motivos para seguir subiendo tasas: apoyo para el dólar."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Más riesgo de guerra suele llevar dinero al oro como refugio, pero esta mañana caía porque el dólar y los bonos siguen pagando mucho."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Un veto frenaría la ley de defensa, que es la que trae los límites a la venta de chips a China: más retraso, pero los límites no desaparecen."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Un crudo más caro frenaría el alivio en la inflación que ayudó a la tecnología el viernes."
-    ]
-   ],
-   "clave": "Es una amenaza, no una decisión: el petróleo ya no tiene el colchón de la semana pasada y cualquier ataque nuevo puede hacerlo subir rápido.",
-   "fuente": [
-    "Markets Brief (CNBC)",
-    "https://marketsbrief.org/finish-it-all-up-trump-says-us-could-go-on-the-offensive-against-iran/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El oro cae un 0,8 % y los futuros de Wall Street suben un 0,5 % al abrir Europa, en una semana de bancos centrales",
-   "paso": "En la mañana europea del lunes, el oro bajaba un 0,8 %, hasta 3.701 $, y borraba la subida de la noche en Asia. Los futuros del S&P 500 ganaban un 0,5 %, hacia 7.115 puntos, y los del Nasdaq 100 un 0,4 %. El bono a 10 años pagaba entre un 4,90 % y un 4,91 %, el euro estaba en 1,0786 $ y el dólar en 161,40 yenes. Esta semana se esperan subidas de tasas del BCE y del Banco de Inglaterra el jueves y del Banco de Japón el viernes; en EE. UU. salen el PPI el martes y las ventas minoristas el miércoles.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con el dólar firme y los bonos pagando cerca del 4,9 %, pierde atractivo."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Tras una semana muy mala, los futuros apuntan a otra subida, ayudados por un petróleo más barato que hace una semana."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "Cerca de 161,40: la diferencia de tasas lo empuja, pero Japón puede intervenir y su banco central sube tasas el viernes."
-    ],
-    [
-     "EURUSD",
-     "neu",
-     "El dólar se mantiene firme y el euro espera la subida del BCE del jueves."
-    ]
-   ],
-   "clave": "La semana empieza con alivio en la bolsa, pero la deciden tres bancos centrales y dos datos de EE. UU.: no te fíes del primer rebote.",
-   "fuente": [
-    "TalkMarkets",
-    "https://talkmarkets.com/article/market-pulse-monday-dec-14"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Una caída de la nube Azure de Microsoft deja sin servicio a clientes de todo el mundo durante unas 11 horas",
-   "paso": "Desde las 17:30 UTC del domingo hasta cerca de las 04:30 UTC del lunes, parte del almacenamiento de Azure falló en varias regiones del mundo y arrastró a máquinas virtuales, bases de datos y otros servicios. Microsoft culpa a un programa interno de sus servidores, probablemente tras un cambio reciente, y dice que no fue un ciberataque. La aerolínea india IndiGo tuvo que cancelar o cambiar vuelos por el problema. Microsoft da el incidente por resuelto en su mayor parte, aunque algunos recursos pueden seguir con fallos.",
-   "impacto": [
-    [
-     "MSFT",
-     "down",
-     "Azure es uno de sus grandes motores de crecimiento: un fallo tan amplio daña la confianza de los clientes y llega justo después de las nuevas reglas de la UE para su nube."
-    ],
-    [
-     "AMZN · GOOGL",
-     "neu",
-     "Son sus rivales en la nube: los clientes afectados pueden plantearse repartir su trabajo entre varios proveedores."
-    ]
-   ],
-   "clave": "No cambia las cuentas de un trimestre, pero sí la confianza: vigila cómo abre MSFT y si Microsoft explica la causa exacta.",
-   "fuente": [
-    "KernelPost (Microsoft)",
-    "https://kernelpost.com/azure-storage-multiregion-outage/"
-   ]
-  },
-  {
-   "dia": "2026-12-14",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Tesla añade China a los países donde se puede pagar cada mes por su conducción asistida FSD",
-   "paso": "La web de soporte de Tesla en inglés incluye ahora a China entre los 23 mercados donde se puede suscribir cada mes el FSD (Supervisado). Sin embargo, la web china de Tesla todavía solo ofrece el paquete de pago único de 64.000 yuanes (unos 9.540 $), y su servicio al cliente en China dice que no ha recibido ningún aviso. Tesla empezó a activar esta función en China el 4 de diciembre. Antes de abrir la bolsa, la acción subía un 1,78 %, hasta 355,37 $.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Cobrar el FSD cada mes en China le daría ingresos de software que se repiten, en uno de sus mayores mercados, justo cuando busca motivos tras romper la fusión con SpaceX."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "Es una señal, no un lanzamiento: hasta que la web china lo ofrezca no hay ingresos nuevos, y el voto de la UE del martes 15 es la otra cita para TSLA.",
-   "fuente": [
-    "CnEVPost",
-    "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/"
-   ]
   }
  ],
  "mag": [
@@ -2776,11 +2593,6 @@
   "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/"
  ],
  "agenda": [
-  [
-   "2026-12-22",
-   "Confianza del consumidor (Conference Board)",
-   "Se espera 101,9, por debajo del 103,3 de noviembre."
-  ],
   [
    "2026-12-23",
    "Inflación PCE de noviembre",
