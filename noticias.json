@@ -1,63 +1,150 @@
 {
- "actualizado": "22 dic 2026, 6:45 p. m.",
+ "actualizado": "23 dic 2026, 6:55 a. m.",
  "cinta": [
   [
    "NVDA",
-   "134,93 $",
-   "−4,6 % al cierre; S&P le baja la nota a AA−",
+   "+0,7 %",
+   "antes de abrir, tras el pedido de SpaceX",
+   "u"
+  ],
+  [
+   "DXY",
+   "106,16",
+   "cerca de su máximo en 21 meses antes del PCE",
+   "n"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "5,02 %",
+   "sigue sobre el 5 %",
+   "n"
+  ],
+  [
+   "BRENT",
+   "92,38 $",
+   "−1,6 %: Trump sin planes inmediatos sobre Irán",
    "d"
   ],
   [
-   "CHIPS",
-   "9.662,63",
-   "−4,57 % al cierre: índice de Filadelfia",
+   "ORO",
+   "3.599 $",
+   "cerca de su mínimo desde el 27 de noviembre",
+   "d"
+  ],
+  [
+   "TAIWÁN",
+   "−3,6 %",
+   "la bolsa cae por la ley de chips",
    "d"
   ],
   [
    "NASDAQ",
    "24.745,98",
-   "−1,08 % al cierre; corta racha de cuatro días",
+   "−1,08 % al cierre del martes",
    "d"
   ],
   [
-   "S&P 500",
-   "7.318,07",
-   "−0,42 % al cierre",
-   "d"
-  ],
-  [
-   "DXY",
-   "106,11",
-   "casi plano tras el dato de confianza",
+   "PCE",
+   "3,7 %",
+   "inflación esperada para noviembre; 3,4 % la de fondo",
    "n"
-  ],
-  [
-   "ORO",
-   "3.600 $",
-   "−0,6 %: tercera caída seguida",
-   "d"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "5,02 %",
-   "sin cambios, sobre el 5 %",
-   "n"
-  ],
-  [
-   "CONFIANZA",
-   "92,2",
-   "cae 10,2 puntos en diciembre; se esperaba 101,6",
-   "d"
   ]
  ],
  "noticias": [
   {
-   "dia": "2026-12-22",
+   "dia": "2026-12-23",
    "cat": "M7",
    "score": 8,
    "principal": true,
-   "cifra": "10 días",
-   "cifraTxt": "el plazo que tiene Trump para firmar o vetar la ley de chips; dice que la acaba de recibir",
+   "cifra": "91 %",
+   "cifraTxt": "de las tierras raras refinadas para imanes del mundo sale de China",
+   "titulo": "China estudia prohibir la venta de tierras raras como respuesta a la ley de chips",
+   "paso": "Según Reuters, que cita a dos personas al tanto, China estudia nuevas restricciones a la exportación de tierras raras, incluida una prohibición total, como represalia por la ley que limita su acceso a los chips de IA. También piensa extender el control a las máquinas para fabricar chips hechas fuera de China que lleven tierras raras chinas, algo que afectaría a fabricantes como ASML. No hay ninguna decisión todavía. Trump, que no ha dicho si firmará la ley, avisó de que podría provocar una «seria guerra comercial». La tregua con China vence el 10 de enero.",
+   "impacto": [
+    [
+     "AAPL · TSLA",
+     "down",
+     "Usan imanes de tierras raras en sus teléfonos, motores y robots: si China corta el suministro, les sube el coste o les falta material."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "El choque con China crece, pero la amenaza también puede empujar a Trump a no firmar la ley, algo que aliviaría a Nvidia."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Si China ataca a las máquinas para fabricar chips, el golpe llega a todo el sector, también fuera de China."
+    ]
+   ],
+   "clave": "China ya tiene su respuesta preparada: la firma o el veto de Trump decide si la ley de chips se convierte en una guerra comercial que toque a AAPL y TSLA.",
+   "fuente": [
+    "CNBC TV18 (Reuters)",
+    "https://www.cnbctv18.com/world/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-report-20059620.htm"
+   ]
+  },
+  {
+   "dia": "2026-12-23",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "SpaceX comprará unos 250.000 millones de dólares en chips de Nvidia en 2027, según The New York Times",
+   "paso": "Según The New York Times, SpaceX va camino de comprar chips de Nvidia por unos 250.000 millones de dólares el año que viene, cerca de un tercio de los 700.000 millones que se espera que venda Nvidia. Así sería su mayor cliente con diferencia. El diario dice que Nvidia le hace descuentos, le da prioridad en algunos pedidos y que sus reembolsos a SpaceX superaron en los últimos trimestres a los de todos sus demás clientes juntos; Nvidia dice que vende a precios fijos. La acción subía cerca de un 1 % antes de abrir.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Confirma una demanda enorme para 2027 justo tras la caída del 4,6 % del martes, aunque depender tanto de un solo cliente es un riesgo."
+    ],
+    [
+     "TSLA",
+     "neu",
+     "Musk quiere depender menos de Nvidia con Terafab, la fábrica de chips que impulsa con Tesla y SpaceX: es un plan a largo plazo."
+    ]
+   ],
+   "clave": "La demanda de chips de Nvidia sigue muy fuerte, pero un tercio de sus ventas en manos de un solo cliente y con descuentos es un punto a vigilar.",
+   "fuente": [
+    "DailyAI (The New York Times)",
+    "https://dailyai.com/2026/12/nvidia-spacex-rebates-250-billion-chips"
+   ]
+  },
+  {
+   "dia": "2026-12-23",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Todo listo para el PCE: el dólar aguanta en 106,16, el bono a 10 años sigue en el 5 % y el petróleo baja un 1,6 %",
+   "paso": "Antes del dato de inflación PCE de las 8:30 a. m. de Nueva York (la misma hora en Bogotá), el índice del dólar estaba en 106,16, cerca de su máximo en 21 meses; el dólar en 161,64 yenes y el euro en 1,0680 $. El Brent bajaba un 1,6 %, hasta 92,38 $, y el WTI un 1,2 %, hasta 83,30 $, después de que Trump dijera que no tiene planes inmediatos sobre Irán. Los economistas de Reuters esperan una inflación PCE del 3,7 % en noviembre y del 3,4 % la de fondo. En Asia, la bolsa de Taiwán cayó un 3,6 % por la ley de chips y el Nikkei un 1,3 %.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un PCE por encima del 3,4 % de fondo reforzaría la subida de la Fed de enero y daría fuerza al dólar; uno más bajo se la quitaría."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el bono a 10 años sobre el 5 % sigue cerca de 3.600 $, su nivel más bajo desde el 27 de noviembre."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Sigue cerca de 162, la zona en la que Japón ya ha avisado de que puede intervenir."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Los futuros apenas se mueven: el dato de inflación decide si sigue el rebote de fin de año."
+    ]
+   ],
+   "clave": "Hoy manda el PCE: compara la cifra de fondo con el 3,4 % esperado antes de tomar cualquier decisión con el dólar o el oro.",
+   "fuente": [
+    "Asymmetry News (Reuters, AP)",
+    "https://asymmetry.news/overnight-tape-december-23-2026"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 8,
    "titulo": "Trump duda de firmar la ley de chips: «Podría hundir mucho estas acciones»",
    "paso": "Preguntado el martes si firmará la ley que limita la venta de chips de IA a China, Trump respondió: «Ya veremos, la estoy mirando ahora, me acaba de llegar». En una entrevista con The Wall Street Journal advirtió de que la ley podría hacer caer «muy sustancialmente» las acciones de chips, y la Casa Blanca publicó un documento que dice que las leyes actuales ya bastan para regular la IA. Si la veta, el Congreso actual podría anular el veto antes del mediodía del 3 de enero con dos tercios de los votos, o el nuevo Congreso podría volver a aprobarla. Su próxima sesión de firmas es el miércoles a las 4 p. m. de Nueva York.",
    "impacto": [
@@ -2425,310 +2512,6 @@
    "fuente": [
     "Reuters (vía AOL)",
     "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Francia multa a Meta con 275 millones de euros por abusar de su dominio en la publicidad",
-   "paso": "La autoridad de competencia de Francia multó el martes a Meta con 275 millones de euros (unos 295 millones de dólares) por abusar de su posición dominante en la publicidad en redes sociales. Según el organismo, Meta puso condiciones injustas a las empresas independientes que comprueban si los anuncios se ven de verdad y dónde aparecen, y dejó fuera a una de ellas, Adloox. Meta controla cerca del 60 % de la publicidad en redes sociales en Francia, un mercado de unos 4.200 millones de euros. Es la última de varias derrotas de Meta ante reguladores europeos.",
-   "impacto": [
-    [
-     "META",
-     "down",
-     "La multa es pequeña para Meta, pero se suma a la presión de Europa sobre la publicidad, su gran fuente de ingresos."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "No cambia las cuentas de META, pero Europa sigue apretando: suma multas e investigaciones en pocas semanas.",
-   "fuente": [
-    "Reuters (vía Euronext)",
-    "https://live.euronext.com/en/financial-news/french-competition-watchdog-fines-meta-eur275-million-abusing-position-online-ad"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Wall Street cierra con fuertes caídas: el Dow pierde 786 puntos y borra todo lo ganado en 2026",
-   "paso": "El martes, el Dow Jones cerró con una caída del 1,62 %, hasta 47.713,51 puntos, y quedó cerca de un 0,7 % por debajo de donde empezó el año. El S&P 500 perdió un 1,30 %, hasta 6.893,46, y el Nasdaq un 0,87 %, hasta 23.106,43; todos los sectores del S&P 500 bajaron. Nvidia cayó un 3,56 %, hasta 119,22 $, su cierre más bajo desde mayo de 2025, presionada por la preocupación del Congreso por sus chips en China. Oracle subió casi un 10 % por sus resultados, pero no logró arrastrar al resto. Pesó la inflación de fondo de los productores, que subió un 0,4 % en noviembre, el doble de lo esperado.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "down",
-     "Con la Fed lista para seguir subiendo tasas, los inversores pagan menos por la tecnología: el índice ya está en negativo en el año."
-    ],
-    [
-     "NVDA",
-     "down",
-     "Vale cerca de la mitad que en su récord de octubre: a las dudas sobre China se suma la de quién paga los centros de datos."
-    ],
-    [
-     "DXY",
-     "up",
-     "Cuando el miedo hace vender acciones, parte del dinero busca dólares, que además pagan más con una Fed que sigue subiendo tasas."
-    ]
-   ],
-   "clave": "El Dow ya está en negativo en 2026: con la Fed apuntando a más subidas, las ventas minoristas del miércoles pueden decidir si la caída sigue.",
-   "fuente": [
-    "Unbiased Headlines",
-    "https://unbiasedheadlines.com/article/dow-falls-786-points-to-erase-2026-gains-as-nvidia-closes-at-lowest-level-since"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Williams, número dos de la Fed, ve probable seguir subiendo tasas el año que viene",
-   "paso": "John Williams, presidente de la Fed de Nueva York y con voto en todas las reuniones, dijo el martes que «probablemente será apropiado» endurecer algo más la política el año que viene, sin decir cuántas subidas ni cuándo. Ve la inflación «demasiado alta» y con riesgo de subir, en torno al 2,5 % el próximo año y sin volver al 2 % hasta 2029. Aun así, el bono a 5 años bajó cerca de 0,05 %, hasta alrededor del 4,66 %, y el de 10 años al 4,83 %. El mercado da cerca de un 83 % a otra subida en enero.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Otro voto fijo de la Fed confirma más subidas: tener dólares sigue pagando más."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: cada subida que se confirma le quita atractivo."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Tasas altas por más tiempo pesan sobre la tecnología, y el S&P 500 bajó más tras el discurso."
-    ]
-   ],
-   "clave": "La Fed sigue hablando con una sola voz: la subida de enero es el escenario base mientras la inflación no baje.",
-   "fuente": [
-    "FinancialMarkets.com",
-    "https://www.financialmarkets.com/article/the-new-york-feds-williams-says-more-tightening-is-likely-next-year-five-year-yi"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street pierde fuerza a mediodía: el Dow cae un 1,24 % y el petróleo baja más de un 2 %",
-   "paso": "La bolsa abrió en verde por los resultados de Oracle, pero hacia el mediodía de Nueva York del martes el Dow Jones (DIA) perdía un 1,24 % y el S&P 500 (SPY) un 0,6 %, mientras el Nasdaq 100 (QQQ) aún ganaba un 0,2 %. Pesa la inflación de fondo de los productores, que subió un 0,4 % en noviembre, el doble de lo esperado. Tesla subía tras el visto bueno de la UE a su conducción asistida. El Brent caía un 2,11 %, hasta 81,54 $, y el WTI un 2,13 %, hasta 75,87 $. Son datos de media sesión, no de cierre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "neu",
-     "La tecnología aguanta mejor que el resto gracias a Oracle, pero con la Fed lista para subir en enero el rebote es frágil."
-    ],
-    [
-     "TSLA",
-     "up",
-     "Es de las que suben en un día flojo: el permiso de la UE le abre el mercado europeo para su software."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Un petróleo más barato ayuda a bajar la inflación, pero la de fondo sigue alta y eso mantiene el apoyo al dólar."
-    ]
-   ],
-   "clave": "La subida de la mañana no se sostuvo en el Dow: mañana llegan las ventas minoristas y pueden decidir el rumbo de la semana.",
-   "fuente": [
-    "TipRanks",
-    "https://www.tipranks.com/news/u-s-stocks-are-mixed-amid-persistent-inflation-and-ai-optimism"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "El Supremo de EE. UU. rechaza el recurso de Apple en el caso Masimo y Apple retrasa dos funciones de IA del Apple Watch",
-   "paso": "El Tribunal Supremo rechazó, sin dar explicaciones, estudiar el recurso de Apple contra la prohibición de importar relojes ligada a patentes de Masimo sobre la medición del oxígeno en sangre. Los relojes rediseñados pueden seguir vendiéndose, porque en abril la ITC concluyó que no infringen. Aparte, un jurado ya había ordenado a Apple pagar a Masimo unos 818 millones de dólares con intereses, que Apple recurrirá. Además, Apple dejó fuera de su última actualización dos funciones de IA del Apple Watch, Siri Recap y Live Rewind, sin fecha de salida. La acción cerró el lunes en 332,67 $ (−1,77 %), su nivel más bajo desde el 3 de noviembre.",
-   "impacto": [
-    [
-     "AAPL",
-     "down",
-     "El golpe en dinero es pequeño para Apple, pero suma otro retraso en su IA justo cuando la acción ya cae desde su récord de noviembre."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "No cambia las cuentas de Apple, pero sí su imagen en IA: vigila si fija fecha para las funciones retrasadas.",
-   "fuente": [
-    "24/7 Wall St.",
-    "https://247wallst.com/investing/2026/12/15/apple-loses-at-the-supreme-court-and-delays-siri-features/"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "La inflación de los productores baja al 5,7 %, pero la de fondo sube el doble de lo esperado",
-   "paso": "Los precios que cobran los productores de EE. UU. (PPI) bajaron un 0,1 % en noviembre, sobre todo porque la gasolina cayó un 15,6 %, y la subida anual se moderó al 5,7 %, desde el 6,3 % de octubre y por debajo del 6 % esperado. Pero la parte de fondo, sin comida ni energía, subió un 0,4 % en el mes, el doble del 0,2 % previsto, y los servicios subieron un 0,5 %. Tras el dato, el oro mantenía una subida del 1 %, en 3.701 $, y el mercado da cerca de un 85 % a otra subida de la Fed en enero.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "La inflación de fondo no cede: da a la Fed motivos para volver a subir en enero, y tener dólares sigue pagando más."
-    ],
-    [
-     "EURUSD",
-     "down",
-     "Es la otra cara del dólar fuerte, a dos días de la subida de tasas del BCE."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Sube un 1 % como refugio, pero más subidas de tasas le ponen techo, porque el oro no paga intereses."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Una inflación de fondo más alta aleja cualquier alivio en las tasas, y la tecnología es lo que más lo nota."
-    ]
-   ],
-   "clave": "No te fijes solo en la bajada de la gasolina: la inflación de fondo sigue subiendo, y eso sostiene al dólar y la subida de la Fed de enero.",
-   "fuente": [
-    "Quartz",
-    "https://qz.com/wholesale-prices-november-core-inflation-ppi-121526"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "La UE aprueba la conducción asistida de Tesla para toda Europa",
-   "paso": "Los países de la UE aprobaron el martes, por mayoría cualificada en su comité técnico de vehículos (TCMV), que el permiso que dio Países Bajos al sistema de Tesla valga en toda la Unión. En Europa se llamará «Tesla Assisted Driving» (antes FSD Supervisado), y Tesla aceptó condiciones: solo podrá pasar un 10 % por encima del límite de velocidad detectado y la vigilancia del conductor será más estricta. Funciona en coches con el hardware HW4 o más nuevo y se activará cuando la Comisión publique la aprobación, todavía sin fecha. Hasta ahora solo 12 países lo permitían. La acción subía cerca de un 2,5 % tras la noticia.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Le abre mercados grandes como Alemania, Francia o España para vender su software por suscripción, que en EE. UU. cuesta 99 $ al mes."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "Se despeja la cita más esperada para TSLA: ahora falta saber cuándo lo publica la Comisión y cuántos conductores europeos pagan por el sistema.",
-   "fuente": [
-    "Electrek",
-    "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Nvidia frena la venta a China de cuatro chips de IA que sí cumplían las reglas de EE. UU.",
-   "paso": "Según Reuters, que cita a dos personas al tanto, Nvidia avisó a sus clientes chinos de que suspende los envíos de cuatro chips permitidos por las reglas de exportación de EE. UU., entre ellos el L20, el RTX Pro 5000 y el RTX Pro 6000D, y canceló las pequeñas entregas de diciembre del nuevo RTX Pro 5500. ByteDance, Alibaba y Tencent habían pedido más de 3 millones de RTX Pro 5500, por más de 35.000 millones de dólares a precio de lista. No se sabe el motivo ni cuánto durará la pausa, y Nvidia no ha comentado. En su último trimestre ingresó 11.050 millones de dólares de clientes de China y Hong Kong.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Renuncia por ahora a pedidos enormes en China; a cambio, puede rebajar la presión del Congreso antes de que Lutnick declare el jueves 17."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Los futuros de EE. UU. subían pese a la noticia, pero en Asia los chips cayeron con fuerza: SK Hynix perdía un 3,5 %."
-    ]
-   ],
-   "clave": "Nvidia elige protegerse en Washington antes que vender en China: es menos negocio futuro, y la acción seguirá pendiente de Lutnick el jueves 17.",
-   "fuente": [
-    "Reuters (vía AOL)",
-    "https://www.aol.com/articles/exclusive-nvidia-halts-china-shipments-050918000.html"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Nvidia da a Amazon hasta 364 días para pagar sus chips de IA, y a Meta 90 días",
-   "paso": "Según el Financial Times, Nvidia firmó este año un contrato que da a Amazon 364 días para pagar decenas de miles de millones de dólares en sus chips más avanzados, y otro que da a Meta 90 días; lo normal es pagar poco después de la entrega. Así, Nvidia puede contar esas ventas como ingresos de 2026 aunque el dinero llegue más tarde. Lo que sus clientes le deben pasó de 38.500 millones de dólares en enero a 81.000 millones en octubre. Ninguna de las tres empresas lo ha confirmado.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Vende mucho, pero cobra más tarde: el mercado puede pensar que parte de su crecimiento lo financia la propia Nvidia."
-    ],
-    [
-     "AMZN · META",
-     "up",
-     "Tener hasta casi un año para pagar les deja más dinero libre para seguir construyendo centros de datos."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Suma a la gran duda del mercado sobre quién paga la IA, en una semana en que los chips ya sufren."
-    ]
-   ],
-   "clave": "La demanda de IA sigue, pero cada vez se paga más tarde: vigila cuánto dinero le deben a Nvidia en su próximo informe.",
-   "fuente": [
-    "i10X (Financial Times, 10-Q de Nvidia)",
-    "https://i10x.ai/news/nvidia-amazon-364-days-to-pay-receivables-doubled-81-billion-dso-64"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El dólar supera los 106 puntos por primera vez desde marzo de 2025 y Asia cae a su mínimo en tres semanas",
-   "paso": "El índice del dólar pasó de 106 durante la madrugada del martes por primera vez desde marzo de 2025, tras cerrar el lunes en su nivel más alto desde abril de 2025. Las bolsas de Asia cayeron a su mínimo en tres semanas, porque los resultados de Oracle no calmaron las dudas sobre la IA, mientras los futuros del S&P 500 subían un 0,8 % y los del Nasdaq 100 un 0,7 %. El oro ganaba un 0,8 %, hasta 3.695,50 $, el Brent superaba los 85 $ y el bitcoin caía cerca de un 4,5 %, hasta unos 44.292 $. A las 8:30 a. m. de Nueva York sale el PPI de noviembre.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Con dudas sobre la IA y una Fed que quiere seguir subiendo, el dinero busca refugio en el dólar."
-    ],
-    [
-     "EURUSD · GBPUSD",
-     "down",
-     "Son la otra cara del dólar fuerte, aunque el BCE y el Banco de Inglaterra subirán tasas el jueves."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Sube pese al dólar fuerte: cuando cae el ánimo en las bolsas, parte del dinero busca también el oro como refugio."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Los futuros rebotan tras caer más de un 1 % el lunes, pero Asia muestra que el miedo con la IA sigue ahí."
-    ]
-   ],
-   "clave": "El dólar está en máximos de casi dos años: si el PPI de hoy sale más alto de lo esperado, puede tener todavía más fuerza.",
-   "fuente": [
-    "FXBrokerTrust (Bloomberg)",
-    "https://www.fxbrokertrust.com/insights/oracle-earnings-lift-us-futures-as-bitcoin-falls-below-45000"
-   ]
-  },
-  {
-   "dia": "2026-12-15",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Apple Intelligence llega por fin a China, con el modelo Qwen de Alibaba",
-   "paso": "Apple lanzó en China continental sus primeras funciones de Apple Intelligence con iOS 27.3, iPadOS 27.3 y macOS Golden Gate 27.3. Gracias a un acuerdo con Alibaba, su modelo Qwen funciona dentro de Siri, las herramientas de escritura y la inteligencia visual. Llegan, entre otras, la traducción en directo, los resúmenes de correo y notificaciones y Genmoji, pero no Siri AI ni las novedades presentadas en la WWDC 2026. Funciona en el iPhone 15 Pro, el iPhone 16 y modelos posteriores.",
-   "impacto": [
-    [
-     "AAPL",
-     "up",
-     "En China sus iPhone competían sin IA propia frente a marcas locales: ahora tienen un argumento más para vender."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "Apple cierra un hueco en China, aunque con una versión recortada: el efecto en las ventas de iPhone se verá en los próximos trimestres.",
-   "fuente": [
-    "GEroundtable",
-    "https://geroundtable.com/apple-intelligence-china-ios-27-3-qwen-launch"
    ]
   }
  ],
