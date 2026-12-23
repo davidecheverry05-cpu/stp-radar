@@ -1,63 +1,169 @@
 {
- "actualizado": "23 dic 2026, 6:55 a. m.",
+ "actualizado": "23 dic 2026, 9:45 a. m.",
  "cinta": [
   [
-   "NVDA",
-   "+0,7 %",
-   "antes de abrir, tras el pedido de SpaceX",
+   "PCE",
+   "3,8 %",
+   "inflación de noviembre; se esperaba 3,7 %",
    "u"
   ],
   [
+   "PCE DE FONDO",
+   "3,4 %",
+   "la más alta desde noviembre de 2023",
+   "u"
+  ],
+  [
+   "PIB T3",
+   "4,3 %",
+   "crecimiento anual confirmado",
+   "u"
+  ],
+  [
+   "SUBSIDIOS",
+   "181.000",
+   "media de 4 semanas en mínimos desde 1969",
+   "d"
+  ],
+  [
    "DXY",
-   "106,16",
-   "cerca de su máximo en 21 meses antes del PCE",
+   "106,36",
+   "cerca de su máximo en 21 meses tras el PCE",
    "n"
   ],
   [
    "BONO 10 AÑOS",
    "5,02 %",
-   "sigue sobre el 5 %",
+   "sin cambios tras el dato",
    "n"
-  ],
-  [
-   "BRENT",
-   "92,38 $",
-   "−1,6 %: Trump sin planes inmediatos sobre Irán",
-   "d"
   ],
   [
    "ORO",
-   "3.599 $",
-   "cerca de su mínimo desde el 27 de noviembre",
+   "3.594 $",
+   "baja de 3.600 $ tras el PCE",
    "d"
   ],
   [
-   "TAIWÁN",
-   "−3,6 %",
-   "la bolsa cae por la ley de chips",
+   "NVDA",
+   "134,93 $",
+   "−4,6 % al cierre del martes",
    "d"
-  ],
-  [
-   "NASDAQ",
-   "24.745,98",
-   "−1,08 % al cierre del martes",
-   "d"
-  ],
-  [
-   "PCE",
-   "3,7 %",
-   "inflación esperada para noviembre; 3,4 % la de fondo",
-   "n"
   ]
  ],
  "noticias": [
   {
    "dia": "2026-12-23",
-   "cat": "M7",
+   "cat": "USD",
    "score": 8,
    "principal": true,
-   "cifra": "91 %",
-   "cifraTxt": "de las tierras raras refinadas para imanes del mundo sale de China",
+   "cifra": "3,4 %",
+   "cifraTxt": "inflación de fondo PCE en noviembre, la más alta desde noviembre de 2023",
+   "titulo": "La inflación PCE sube al 3,8 % y la de fondo al 3,4 %: la subida de la Fed de enero gana fuerza",
+   "paso": "Los precios PCE, la medida de inflación que más mira la Fed, subieron un 0,1 % en noviembre y un 3,8 % en un año, por encima del 3,7 % esperado; en octubre fue un 3,9 %. Sin alimentos ni energía subieron un 0,2 % en el mes y un 3,4 % en el año, desde el 3,3 %, el nivel más alto desde noviembre de 2023. El gasto de las familias creció un 0,4 % y el PIB del tercer trimestre se confirmó en un 4,3 % anual. Tras el dato, el mercado dio un 82,7 % a que la Fed suba un 0,25 % el 26 y 27 de enero.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Una inflación que no baja da a la Fed motivos para seguir subiendo tasas: el índice se quedó en 106,36, cerca de su máximo en 21 meses."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: tras el dato bajó de 3.600 $, hasta unos 3.597 $."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los futuros del Nasdaq bajaron cerca de un 0,2 % tras el dato: tasas altas durante más tiempo pesan sobre la tecnología."
+    ]
+   ],
+   "clave": "La inflación de fondo sigue subiendo: la subida de la Fed de enero es casi un hecho y el dólar conserva su ventaja.",
+   "fuente": [
+    "FXEmpire (BEA)",
+    "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685"
+   ]
+  },
+  {
+   "dia": "2026-12-23",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Las peticiones de subsidio por desempleo se quedan en 181.000 y su media de cuatro semanas es la más baja desde 1969",
+   "paso": "En la semana que terminó el 19 de diciembre, las nuevas peticiones de subsidio por desempleo en EE. UU. se quedaron en 181.000, igual que la semana anterior, cuando se esperaba una subida hasta 190.000. La media de cuatro semanas bajó a 184.500, la más baja desde junio de 1969. Las personas que siguen cobrando el subsidio bajaron hasta 1,65 millones, su nivel más bajo desde febrero de 2023.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Un empleo tan fuerte da a la Fed otro motivo para subir tasas en enero, y eso apoya al dólar."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "Con más subidas de tasas a la vista, el oro, que no paga intereses, pierde atractivo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Un empleo firme sostiene las ventas de las empresas, pero también las tasas altas que pesan sobre la tecnología."
+    ]
+   ],
+   "clave": "Los despidos siguen en mínimos de más de 50 años: junto al PCE, el empleo no le da a la Fed ningún motivo para frenar.",
+   "fuente": [
+    "Stock Analysis (Departamento de Trabajo)",
+    "https://stockanalysis.com/news/jobless-claims-december-23-2026"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "EE. UU. encuentra chips de Nvidia dentro de drones iraníes que atacaron a sus tropas, según The New York Times",
+   "paso": "Según The New York Times, que cita a funcionarios de defensa, la inteligencia de EE. UU. halló chips Jetson de Nvidia, pequeños ordenadores para robots y máquinas autónomas, en drones iraníes lanzados contra fuerzas de EE. UU. en Oriente Medio en los últimos seis meses. Eran modelos Jetson Orin y Jetson Thor, este último con un procesador Blackwell. Llegaron a Irán este año a través de intermediarios en el Sudeste Asiático, sobre todo Malasia, y en China. El informe no dice que Nvidia vendiera nada a Irán, y la empresa dice que se opone a que ejércitos rivales usen sus productos.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Da más argumentos para endurecer los controles justo cuando Trump decide si firma la ley de chips, y pone bajo la lupa también a los Jetson."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es otra presión sobre los chips, que ya cayeron con fuerza el martes."
+    ]
+   ],
+   "clave": "El problema ya no son solo los chips de centros de datos: también los Jetson, y eso suma presión para que Trump firme la ley.",
+   "fuente": [
+    "The Next Web (The New York Times)",
+    "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Intel logra compromisos en China por más de 2 millones de chips de IA, en el hueco que deja Nvidia",
+   "paso": "Según Reuters, que cita a tres personas al tanto, ByteDance, Alibaba y Tencent están entre las empresas chinas que se comprometieron a comprar más de 2 millones de chips Crescent Island de Intel, que podrían valer más de 20.000 millones de dólares, aunque aún no hay pedidos en firme. Intel los ofrece como alternativa al RTX Pro 5500 de Nvidia, cuyos envíos a China están suspendidos, a entre 8.000 y 11.000 $ por chip. La producción en masa empezaría en el segundo trimestre de 2027, y no está claro cómo le afectará la nueva ley de chips.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Pierde terreno en un mercado que su CEO calcula en unos 50.000 millones de dólares al año: si tarda en volver, otros ocupan su sitio."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Son compromisos sin firmar de una empresa fuera de las 7 grandes: mueven poco al índice."
+    ]
+   ],
+   "clave": "China no espera a Nvidia: cada mes sin vender allí es un cliente que puede irse a Intel.",
+   "fuente": [
+    "US News (Reuters)",
+    "https://money.usnews.com/investing/news/articles/2026-12-22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters"
+   ]
+  },
+  {
+   "dia": "2026-12-23",
+   "cat": "M7",
+   "score": 8,
    "titulo": "China estudia prohibir la venta de tierras raras como respuesta a la ley de chips",
    "paso": "Según Reuters, que cita a dos personas al tanto, China estudia nuevas restricciones a la exportación de tierras raras, incluida una prohibición total, como represalia por la ley que limita su acceso a los chips de IA. También piensa extender el control a las máquinas para fabricar chips hechas fuera de China que lleven tierras raras chinas, algo que afectaría a fabricantes como ASML. No hay ninguna decisión todavía. Trump, que no ha dicho si firmará la ley, avisó de que podría provocar una «seria guerra comercial». La tregua con China vence el 10 de enero.",
    "impacto": [
@@ -2561,11 +2667,6 @@
  "agenda": [
   [
    "2026-12-23",
-   "Inflación PCE de noviembre",
-   "Sale con el PIB del tercer trimestre; se espera una inflación general del 3,7 % en el año."
-  ],
-  [
-   "2026-12-23",
    "Sesión de firmas de Trump",
    "A las 4 p. m. de Nueva York; no ha dicho si firmará la ley de chips."
   ],
@@ -2575,14 +2676,14 @@
    "La bolsa de Nueva York cierra a la 1 p. m. y el 25 no abre."
   ],
   [
-   "2027-01-02",
-   "Plazo para la ley de chips",
-   "Trump tiene 10 días, sin contar domingos, para firmarla o vetarla; el Congreso actual termina el 3 de enero."
-  ],
-  [
    "2026-12-30",
    "Actas de la reunión de la Fed de diciembre",
    "Mostrarán cuántos miembros quieren seguir subiendo tasas en 2027."
+  ],
+  [
+   "2027-01-01",
+   "Plazo para la ley de chips",
+   "Trump la recibió el 21 de diciembre y tiene 10 días, sin contar domingos, para firmarla o vetarla; si decide ese día, la bolsa reaccionaría el lunes 4."
   ],
   [
    "2027-01-05",
@@ -2607,7 +2708,7 @@
   [
    "2027-01-27",
    "Decisión de tasas de la Fed",
-   "Reunión del 26 y 27 de enero: el mercado da cerca de un 85 % a otra subida de tasas."
+   "Reunión del 26 y 27 de enero: el mercado da cerca de un 83 % a otra subida de tasas."
   ]
  ],
  "cola": []
