@@ -1,5 +1,5 @@
 {
- "actualizado": "23 dic 2026, 9:45 a. m.",
+ "actualizado": "23 dic 2026, 3:50 p. m.",
  "cinta": [
   [
    "PCE",
@@ -14,43 +14,130 @@
    "u"
   ],
   [
-   "PIB T3",
-   "4,3 %",
-   "crecimiento anual confirmado",
+   "FED ENERO",
+   "85 %",
+   "probabilidad de subida de 0,25 % según CME",
    "u"
   ],
   [
-   "SUBSIDIOS",
-   "181.000",
-   "media de 4 semanas en mínimos desde 1969",
-   "d"
-  ],
-  [
    "DXY",
-   "106,36",
-   "cerca de su máximo en 21 meses tras el PCE",
-   "n"
+   "106,4",
+   "cerca de su máximo desde marzo de 2025",
+   "u"
   ],
   [
    "BONO 10 AÑOS",
    "5,02 %",
-   "sin cambios tras el dato",
-   "n"
+   "sigue sobre el 5 % tras el PCE",
+   "u"
   ],
   [
    "ORO",
-   "3.594 $",
-   "baja de 3.600 $ tras el PCE",
+   "3.585 $",
+   "−0,35 % tras el PCE",
+   "d"
+  ],
+  [
+   "BRENT",
+   "90,80 $",
+   "−3,3 %; Trump sin planes inmediatos sobre Irán",
    "d"
   ],
   [
    "NVDA",
-   "134,93 $",
-   "−4,6 % al cierre del martes",
-   "d"
+   "+3,57 %",
+   "rebote del miércoles a las 3:03 p. m.",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-23",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La venta de casas nuevas en EE. UU. cae a su nivel más bajo desde septiembre de 2022",
+   "paso": "En noviembre se vendieron casas nuevas a un ritmo de 562.000 al año, un 26 % menos que hace un año y el nivel más bajo desde septiembre de 2022. Además, el dato de octubre se revisó con fuerza a la baja, de 701.000 a 632.000. El precio medio fue de 411.800 $, un 2,3 % más que hace un año.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "La vivienda sufre con tasas altas, pero con la inflación PCE subiendo el mercado sigue esperando que la Fed suba en enero."
+    ],
+    [
+     "XAUUSD",
+     "neu",
+     "Una economía que se enfría ayudaría al oro, pero con el bono a 10 años sobre el 5 % le cuesta subir porque no paga intereses."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una señal de que las tasas altas ya frenan parte de la economía, aunque hoy pesan más los chips y el PCE."
+    ]
+   ],
+   "clave": "Las tasas altas ya golpean a la vivienda: si el enfriamiento se extiende, la Fed tendría menos motivos para seguir subiendo después de enero.",
+   "fuente": [
+    "Yahoo Finance (Oficina del Censo)",
+    "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   ]
+  },
+  {
+   "dia": "2026-12-23",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Nvidia recupera un 3,6 % tras el PCE y las mineras de tierras raras se disparan por la amenaza de China",
+   "paso": "A las 3:03 p. m. de Nueva York (la misma hora en Bogotá), Nvidia subía un 3,57 % y recuperaba cerca de tres cuartas partes de lo que perdió el martes. El fondo que sigue al Nasdaq 100 (QQQ) ganaba un 0,89 %, el del S&P 500 (SPY) un 0,56 % y el de chips (SMH) un 0,94 %. Las mineras de tierras raras de EE. UU. volaban tras la noticia de Reuters de que China estudia prohibir sus exportaciones: Critical Metals subía un 36,9 % y USA Rare Earth un 21,2 %. El Brent caía un 3,3 %, hasta 90,80 $. Son datos de antes del cierre.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Rebota tras la caída del 4,6 % del martes, ayudada por la noticia de que SpaceX le compraría unos 250.000 millones de dólares en chips en 2027."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "La bolsa no se asustó con la inflación PCE más alta de lo esperado y recupera la caída del martes."
+    ],
+    [
+     "AAPL · TSLA",
+     "neu",
+     "Si China corta las tierras raras, fabricar teléfonos, motores y robots les saldría más caro; por eso el mercado compra a las mineras de EE. UU."
+    ]
+   ],
+   "clave": "El mercado digirió bien el PCE y volvió a comprar Nvidia, pero que las mineras de tierras raras se disparen muestra que el riesgo de una guerra comercial con China se toma en serio.",
+   "fuente": [
+    "Stock Titan",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   ]
+  },
+  {
+   "dia": "2026-12-23",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Tras el PCE, el mercado sube al 85 % la apuesta por una subida de la Fed en enero; el dólar llega a 106,4 y el oro baja a 3.585 $",
+   "paso": "Después del dato de inflación PCE, el índice del dólar subió hasta 106,4, cerca de su nivel más alto desde marzo de 2025, y gana más de un 8 % en 2026. El bono a 10 años pagaba un 5,02 %, frente al 5,011 % del martes, y el oro al contado bajaba un 0,35 %, hasta 3.584,89 $. Según la herramienta FedWatch de CME, la probabilidad de que la Fed suba un 0,25 % en enero pasó del 82,7 % del martes al 85 %. El Brent caía un 3,5 % después de que Trump dijera que no tiene planes inmediatos sobre Irán.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Más apuestas por una subida de tasas hacen que tener dólares pague más: el índice sigue en máximos de casi dos años."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el bono a 10 años sobre el 5 %, baja hasta su nivel más bajo en casi un mes."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Las tasas altas pesan sobre la tecnología, pero un petróleo más barato alivia algo la presión sobre la inflación."
+    ]
+   ],
+   "clave": "La subida de la Fed de enero ya es el escenario casi seguro: mientras sea así, el dólar manda y el oro lo tiene difícil.",
+   "fuente": [
+    "Shattered (Reuters)",
+    "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+   ]
+  },
   {
    "dia": "2026-12-23",
    "cat": "USD",
