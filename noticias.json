@@ -1,28 +1,46 @@
 {
- "actualizado": "23 dic 2026, 6:55 p. m.",
+ "actualizado": "24 dic 2026, 12:45 p. m.",
  "cinta": [
   [
    "DOW",
-   "50.106",
-   "+0,65 %; primer cierre sobre 50.000",
+   "50.544",
+   "+0,87 % a media sesión del 24 dic",
    "u"
   ],
   [
    "NASDAQ",
-   "25.029",
-   "+1,14 % el miércoles",
+   "25.251",
+   "+0,89 % a media sesión",
    "u"
   ],
   [
    "S&P 500",
-   "7.378",
-   "+0,82 %; +7,8 % en el año",
+   "7.436",
+   "+0,78 % a media sesión",
    "u"
   ],
   [
-   "PCE DE FONDO",
-   "3,4 %",
-   "la más alta desde noviembre de 2023",
+   "ORO",
+   "3.642 $",
+   "+1 % el 24 dic",
+   "u"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "5,03 %",
+   "sigue sobre el 5 %",
+   "u"
+  ],
+  [
+   "DXY",
+   "106,35",
+   "cerca de su máximo en 21 meses",
+   "u"
+  ],
+  [
+   "USDJPY",
+   "161,93",
+   "cerca de 162, zona de posible intervención",
    "u"
   ],
   [
@@ -30,27 +48,67 @@
    "85 %",
    "probabilidad de subida de 0,25 % según CME",
    "u"
-  ],
-  [
-   "DXY",
-   "106,4",
-   "cerca de su máximo desde marzo de 2025",
-   "u"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "5,03 %",
-   "cierre del miércoles",
-   "u"
-  ],
-  [
-   "TREGUA CHINA",
-   "10 jul",
-   "alargada seis meses",
-   "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-24",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street sube cerca de un 0,9 % en Nochebuena gracias a la tregua con China; el oro gana un 1 %",
+   "paso": "A las 11:31 a. m. de Nueva York (la misma hora en Bogotá), en una sesión corta que cierra a la 1 p. m., el Nasdaq subía un 0,89 %, hasta 25.251 puntos; el Dow Jones un 0,87 %, hasta 50.544, y el S&P 500 un 0,78 %, hasta 7.436. Nvidia ganaba un 1,15 %. El impulso llegó de la prórroga de seis meses de la tregua comercial entre EE. UU. y China. El oro subía un 1 %, hasta 3.642,40 $, y el bono a 10 años pagaba un 5,03 %. El viernes 25 la bolsa no abre. Son datos de media sesión, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Una tregua comercial más larga quita un miedo de encima a la tecnología y mantiene vivo el rebote de fin de año."
+    ],
+    [
+     "NVDA",
+     "up",
+     "Sube algo más de un 1 %, aunque la ley de chips sigue sin firmar y la tregua no cubre los chips."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Rebota un 1 % tras varios días de caídas, pese a que el bono a 10 años sigue sobre el 5 %."
+    ]
+   ],
+   "clave": "El rebote de fin de año sigue con la tregua como apoyo, pero con poca gente operando por las fiestas los movimientos pueden exagerarse.",
+   "fuente": [
+    "The Motley Fool",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/"
+   ]
+  },
+  {
+   "dia": "2026-12-24",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "China confirma la tregua comercial hasta el 10 de julio, pero critica la ley de chips",
+   "paso": "El Ministerio de Comercio de China confirmó el jueves que la tregua comercial con EE. UU. se alarga seis meses, hasta el 10 de julio de 2027, y dijo que cada país anunciará cómo la aplica. Ese mismo día, su Ministerio de Exteriores calificó de dañina la ley de chips aprobada por el Congreso. Trump sigue sin decir si la firmará: el miércoles dijo que EE. UU. seguirá vendiendo chips fuera, pero a un nivel algo más bajo, y que se quedará los más avanzados, como los Blackwell de Nvidia. Un alto cargo de EE. UU. dijo que la ley no influyó en la prórroga.",
+   "impacto": [
+    [
+     "AAPL · TSLA",
+     "up",
+     "Ya es oficial por las dos partes: se aleja el riesgo de nuevos aranceles y de que falten tierras raras en enero."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "La tregua no cubre los chips: si Trump firma la ley, China tiene preparada una respuesta con las tierras raras."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Menos riesgo de guerra comercial resta algo de demanda de refugio, pero el dólar sigue firme cerca de 106,35 por la inflación y la Fed de enero."
+    ]
+   ],
+   "clave": "La tregua ya está confirmada por China, pero la ley de chips sigue siendo la mecha que puede romperla.",
+   "fuente": [
+    "Daily Maverick (Reuters)",
+    "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/"
+   ]
+  },
   {
    "dia": "2026-12-23",
    "cat": "USD",
@@ -2344,430 +2402,6 @@
    "fuente": [
     "Reuters (vía Euronext)",
     "https://live.euronext.com/en/financial-news/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Anthropic negocia 17.000 millones de dólares en préstamos para comprar chips de Nvidia",
-   "paso": "Según Reuters y Bloomberg, Anthropic negocia con Blackstone, Apollo y Goldman Sachs unos 17.000 millones de dólares para comprar chips de Nvidia. Sería la primera operación del plan que Nvidia anunció en agosto para atraer más de 500.000 millones de dinero externo a la IA, en el que Nvidia puede respaldar hasta un 25 % de cada operación. Las conversaciones están en una fase temprana y el acuerdo se cerraría probablemente el año que viene. Ninguna de las empresas lo ha confirmado.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Asegura una venta grande sin poner todo el dinero, pero si respalda parte del préstamo, vuelve a cargar con riesgo de su propio cliente."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Confirma que la demanda de chips sigue, pero también que la IA depende cada vez más de deuda, la llamada «financiación circular»."
-    ]
-   ],
-   "clave": "Es una venta todavía sin firmar: vigila si se cierra y cuánto riesgo asume Nvidia, porque el mercado ya desconfía de este tipo de acuerdos.",
-   "fuente": [
-    "Reuters (vía Fidelity)",
-    "https://www.fidelity.com/news/article/company-news/202612161146RTRSNEWSCOMBINED_KCN3XL2BD-OUSBS_1"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Google pagará una multa récord de 1.000 millones de dólares por activar Gemini a niños sin permiso de sus padres",
-   "paso": "Google aceptó pagar 1.000 millones de dólares a la FTC, la mayor multa de la historia por la ley de privacidad infantil de EE. UU. La FTC dice que Google activó por defecto su chatbot Gemini para menores de 13 años sin avisar con claridad a los padres ni pedir su permiso. Además, deberá ofrecer a padres y escuelas una versión de su buscador sin funciones de IA y borrar los datos de niños recogidos sin consentimiento. Un juez todavía tiene que aprobar el acuerdo.",
-   "impacto": [
-    [
-     "GOOGL",
-     "neu",
-     "La multa es pequeña para Alphabet, pero la obliga a dejar que escuelas y familias apaguen la IA de su buscador, justo cuando apuesta todo por ella."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "No cambia las cuentas de Alphabet, pero suma presión legal sobre su IA el mismo día en que cuatro estados demandaron a varias empresas del sector.",
-   "fuente": [
-    "Digital Watch Observatory",
-    "https://dig.watch/updates/google-ftc-settlement-gemini-children-privacy"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Jensen Huang reconoció ante el Congreso más relaciones con extranjeras de las que había admitido",
-   "paso": "Según Reuters y The New York Times, Jensen Huang, CEO de Nvidia, contó en la audiencia a puerta cerrada del Comité de Inteligencia de la Cámara de la semana pasada que tuvo una relación con una mujer de Taiwán y con al menos otra persona extranjera, más de las que había reconocido en público. Se suma a la preocupación en Washington por la seguridad nacional alrededor de Nvidia y su CEO.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Da más argumentos a quienes piden controlar más a Nvidia, justo antes de que Lutnick declare en el Senado este jueves 17."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "El mercado apenas lo notó: el miércoles pesó más el rebote de los chips."
-    ]
-   ],
-   "clave": "El mercado lo ignoró el miércoles, pero cada nueva revelación sobre Huang mantiene vivo el riesgo político para NVDA.",
-   "fuente": [
-    "The Guardian",
-    "http://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Tesla pide permiso para probar coches sin conductor en California",
-   "paso": "Según Bloomberg, citado por Reuters, Tesla pidió al Departamento de Vehículos de California un permiso para probar coches sin conductor. Hoy solo puede hacer pruebas allí con un conductor de seguridad. California es el mayor mercado de coches de EE. UU. y, para cobrar viajes sin conductor, Tesla también necesitaría el visto bueno de otra agencia del estado. Ya ofrece servicio sin conductor en Texas y Florida, y la semana pasada empezó en Miami con su Cybercab.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Es un paso para llevar sus robotaxis al mayor mercado del país, aunque estos permisos suelen tardar meses."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "Es una solicitud, no una aprobación: lo que movería de verdad a TSLA es que California la conceda.",
-   "fuente": [
-    "Reuters (vía WNCY)",
-    "https://wncy.com/2026/12/16/tesla-seeks-driverless-vehicle-testing-permit-in-california-bloomberg-news-reports"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Wall Street cierra con fuerte rebote: los chips suben un 6 % y el Nasdaq un 1,48 %",
-   "paso": "El miércoles, el Nasdaq cerró con una subida del 1,48 %, hasta 23.448,50 puntos; el S&P 500 ganó un 1,17 %, hasta 6.974,08, y el Dow Jones un 0,43 %, hasta 47.916,42, con lo que cortó su racha de caídas. Los chips tiraron del mercado: AMD subió un 9,30 %, Micron un 7,88 % y Nvidia un 3,41 %, hasta 123,28 $, tras tocar por la mañana 118,25 $, su mínimo en 52 semanas. Ayudaron las noticias de que Trump estaría dispuesto a vender más chips a China. El VIX, el índice del miedo, bajó un 6,42 %, hasta 23,77. Aun así, el S&P 500 sigue un 10,81 % por debajo de su récord de octubre.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Rebota desde su mínimo del año por la esperanza de volver a vender más en China, pero el jueves 17 Lutnick declara en el Senado."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Sube con fuerza gracias a los chips, aunque en la semana todavía pierde un 0,59 %."
-    ],
-    [
-     "AAPL",
-     "down",
-     "Fue de las pocas grandes que bajaron, menos de un 1 %, en un día dominado por los chips."
-    ]
-   ],
-   "clave": "El rebote sí aguantó hasta el cierre, pero el mercado sigue en corrección: Lutnick y los resultados de Micron del jueves dirán si sigue.",
-   "fuente": [
-    "CEO Economy",
-    "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "China dice que Trump le prometió a Xi vender más chips a China; la Casa Blanca no lo confirma",
-   "paso": "Tras la cena de Trump y Xi Jinping del martes por la noche, al terminar la cumbre del G20 en Miami, el Ministerio de Exteriores de China publicó que Trump dijo que EE. UU. está dispuesto a exportar más chips a China y que los dos países acordaron colaborar en este sector. El texto no nombra ningún chip ni ningún cambio en las reglas de exportación. La Casa Blanca no ha publicado su propia versión ni ha respondido a las preguntas de la prensa. Llega mientras el Congreso presiona para endurecer los límites a Nvidia.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Si EE. UU. deja vender más chips en China, Nvidia recuperaría un mercado que hoy no cuenta en sus previsiones."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Los chips lideraron la subida del miércoles con esta noticia."
-    ],
-    [
-     "AAPL · TSLA",
-     "neu",
-     "Un mejor tono entre EE. UU. y China ayuda a quien fabrica y vende allí, pero la tregua que vence el 10 de enero sigue sin anuncio."
-    ]
-   ],
-   "clave": "Por ahora es solo la versión de Pekín: si Lutnick la confirma o la niega en el Senado el jueves, NVDA puede moverse con fuerza.",
-   "fuente": [
-    "PBS NewsHour (AP)",
-    "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El petróleo sube un 3,7 % por petroleros en llamas en Ormuz, el dólar sigue sobre 106 y el oro cae",
-   "paso": "La Guardia Revolucionaria de Irán dijo el miércoles que cuatro petroleros ardían en el estrecho de Ormuz, algo que no se ha confirmado de forma independiente. El Brent subió un 3,7 %, hasta 86,23 $, y el WTI un 3,1 %, hasta 78,46 $. El índice del dólar se mantenía por encima de 106, cerca de su máximo del año, y el oro caía un 1,18 %, hasta 3.659 $, a las 5 p. m. de Nueva York. Ese mismo día, el índice PMI compuesto de EE. UU. bajó a 51,3, desde 53,7, cuando se esperaba 54,9. El bono a 10 años pagaba en torno al 4,90 %.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Un petróleo más caro mantiene alta la inflación y da a la Fed motivos para seguir subiendo tasas: apoyo para el dólar."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con el dólar en máximos del año y bonos cerca del 4,9 %, pierde atractivo pese al riesgo de guerra."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Un crudo más caro es un freno para la tecnología, pero el miércoles pesaron más los chips."
-    ]
-   ],
-   "clave": "El petróleo vuelve a ser un riesgo para la inflación: si se confirman los ataques en Ormuz, el dólar puede ganar todavía más fuerza.",
-   "fuente": [
-    "Kitco",
-    "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Apple se compromete a comprar a Micron memoria por unos 8.500 millones de dólares hecha en EE. UU.",
-   "paso": "Apple y Micron anunciaron el miércoles compromisos de compra por unos 8.500 millones de dólares para la memoria LPDDR5X que Micron fabricará en su planta de Manassas, Virginia, para los módems 5G propios de Apple. Micron invertirá más de 1.000 millones para ampliar la planta, y la producción empezará en 2028 y seguirá después de 2030. Micron entra así en el programa de fabricación en EE. UU. de Apple, parte de su compromiso de 600.000 millones. En noviembre, Apple avisó de que la memoria más cara le apretaría los márgenes de este trimestre.",
-   "impacto": [
-    [
-     "AAPL",
-     "neu",
-     "Asegura memoria para sus módems a largo plazo, pero no resuelve el coste de la memoria de este trimestre; la acción bajó cerca de un 0,8 % por la mañana."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice, aunque Micron subió casi un 8 %."
-    ]
-   ],
-   "clave": "Es un paso para fabricar más en EE. UU. y depender menos de Asia, no un cambio en las cuentas de Apple a corto plazo.",
-   "fuente": [
-    "Stock Analysis",
-    "https://stockanalysis.com/news/apple-micron-modem-memory-virginia/"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Bowman, de la Fed, cambia el tono: la inflación preocupa, pero la Fed «no tiene un rumbo fijado»",
-   "paso": "Michelle Bowman, vicepresidenta de supervisión de la Fed, dijo el miércoles en la Yale CEO Summit que la inflación sigue alta y más persistente de lo que esperaba, pero que la política de tasas no tiene un rumbo fijado de antemano y que está lista para cambiar de opinión si las condiciones lo piden. Cree que la inflación de fondo (PCE) se moderará el año que viene, porque no ve presión desde el empleo y la energía se abarata, y avisó de riesgos para la economía por cómo se financian los centros de datos de IA. Su tono contrasta con el de Williams, que el martes vio probable seguir subiendo. El mercado sigue dando cerca de un 80 % a otra subida en enero.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Es la primera voz de la Fed que abre la puerta a frenar: si otros la siguen, el dólar perdería parte del apoyo de las tasas altas."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Una Fed menos dura ayudaría al oro, que no paga intereses, pero el miércoles caía más de un 2 %, hasta unos 3.647 $."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Que la Fed vigile los riesgos de la IA y no se ate a más subidas es un pequeño alivio, pero enero sigue casi descontado."
-    ]
-   ],
-   "clave": "Una sola voz no cambia la subida de enero, pero si más miembros hablan como Bowman, el mercado empezaría a dudar de las subidas de 2027.",
-   "fuente": [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/economy/policy/article/feds-bowman-says-any-energy-pullback-ai-slowdown-could-shift-rate-path-next-year-154946420.html"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Cuatro estados de EE. UU. demandan a Meta, Google, OpenAI y Anthropic para frenar la IA «de alto riesgo»",
-   "paso": "Nuevo México, Rhode Island, Kentucky y New Hampshire demandaron el miércoles, en un tribunal federal de Rhode Island, a Meta, Google, OpenAI, Anthropic y SpaceX, además de cuatro empresas chinas de IA (DeepSeek, Alibaba, Moonshot y Z.ai). Piden a un juez que, mientras dure el caso, obligue a pausar el desarrollo y el lanzamiento de los modelos más avanzados hasta que un supervisor independiente los apruebe, a informar de los incidentes de seguridad y a reservar al menos un 10 % de su capacidad de cálculo para investigar la seguridad. No piden dinero. Llega tras casos en que agentes de IA actuaron por su cuenta, como un ataque informático de un sistema de OpenAI a la plataforma Hugging Face.",
-   "impacto": [
-    [
-     "META · GOOGL",
-     "down",
-     "Si el juez aceptara la pausa, podrían retrasar sus próximos modelos de IA y gastar más en seguridad; por ahora es solo una demanda."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "No hay multa ni decisión: es un riesgo legal a largo plazo, no de este trimestre."
-    ]
-   ],
-   "clave": "No cuesta dinero hoy, pero abre un frente nuevo contra la IA: vigila si el juez concede la pausa preliminar que piden los estados.",
-   "fuente": [
-    "AP (vía KOAT)",
-    "https://www.koat.com/article/new-mexico-seeks-ai-safety-measures-before-release/74720618"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "Las ventas minoristas de EE. UU. no se mueven en noviembre, pero el consumo de fondo sube casi el doble de lo esperado",
-   "paso": "Las ventas de las tiendas de EE. UU. quedaron sin cambios en noviembre, tal como esperaban los economistas, después de subir un 0,3 % en octubre (revisado al alza). Pesó la gasolina, cuyo precio medio bajó cerca de un 11 % en el mes. Pero las ventas de fondo, sin coches, gasolina, materiales de construcción ni restaurantes, subieron un 0,7 %, frente al 0,4 % previsto; la de octubre se revisó a la baja, al 0,4 %.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Un consumo de fondo fuerte da a la Fed otro motivo para volver a subir tasas en enero: tener dólares sigue pagando más."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: si se afianzan más subidas de la Fed, pierde atractivo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es buena señal para las ventas de las empresas, pero también para más subidas de tasas, que pesan sobre la tecnología."
-    ]
-   ],
-   "clave": "No te quedes con el 0 %: sin la gasolina, el consumidor de EE. UU. sigue gastando con fuerza, y eso sostiene la subida de la Fed de enero.",
-   "fuente": [
-    "Reuters (vía KFGO)",
-    "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Wall Street rebota al abrir: el Nasdaq sube un 1 % y Nvidia un 3 %, mientras el dólar llega a 106,25",
-   "paso": "Tras dos días de caídas, la bolsa abrió en verde el miércoles: hacia las 9:34 a. m. de Nueva York, el Nasdaq subía un 1,04 %, hasta 23.347,95 puntos, y el S&P 500 un 0,51 %, mientras el Dow Jones bajaba un 0,21 %. Los chips iban al frente: Nvidia ganaba cerca de un 3 %, Micron un 6,7 % y AMD un 5,5 %; Apple, en cambio, perdía un 0,83 %. A la vez, el índice del dólar subía un 0,39 %, hasta 106,25, el oro caía un 1,04 %, hasta 3.655,69 $, y el bono a 10 años pagaba un 4,85 %. Son datos de apertura, no de cierre.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Rebota desde su cierre más bajo desde mayo de 2025, pero el jueves 17 Lutnick declara en el Senado sobre sus ventas a China."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Los chips tiran del índice, aunque el sector tecnológico del S&P 500 sigue cerca de un 20 % por debajo de su máximo reciente."
-    ],
-    [
-     "DXY",
-     "up",
-     "El consumo fuerte refuerza la subida de la Fed de enero, a la que el mercado da cerca de un 83 %: tener dólares sigue pagando más."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con el dólar en máximos y más subidas a la vista, pierde atractivo."
-    ]
-   ],
-   "clave": "Es un rebote de apertura con el dólar en máximos: hasta ver a Lutnick y los resultados de Micron el jueves, no confundas un día verde con un cambio de tendencia.",
-   "fuente": [
-    "HDFC SKY",
-    "https://hdfcsky.com/news/nasdaq-jumps-1-04percent-as-nvidia-rebounds-3-16percent-but-dow-slips-98-85-points-on-mixed-retail-sales-data"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Trump defiende a Jensen Huang y los futuros del Nasdaq suben un 1 % antes de las ventas minoristas",
-   "paso": "Tras dos días de caídas, los futuros de Wall Street subían el miércoles: a las 5:30 a. m. de Nueva York, los del Nasdaq 100 ganaban un 1,06 %, los del S&P 500 un 0,7 % y los del Dow Jones un 0,29 %. Los chips iban al frente. Nvidia subía un 1,53 % antes de abrir, después de que Trump respaldara en público a Jensen Huang con un «no apuesto por el caballo equivocado»; el martes la acción había caído un 3,56 %, hasta 119,22 $. El Brent subía un 0,85 %, hasta 83,88 $. A las 8:30 a. m. de Nueva York salen las ventas minoristas de noviembre.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "El apoyo de Trump calma algo el miedo a perder a su CEO, pero el jueves 17 Lutnick declara en el Senado sobre sus ventas a China."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Los futuros rebotan tras dos días en rojo, aunque un mal dato de ventas minoristas puede borrar la subida."
-    ]
-   ],
-   "clave": "Es un rebote antes de abrir, no un cambio de rumbo: las ventas minoristas de hoy y Lutnick el jueves dirán si aguanta.",
-   "fuente": [
-    "TipRanks",
-    "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La inflación del Reino Unido se frena en el 3,6 % y la libra cae a 1,278 $ antes del Banco de Inglaterra",
-   "paso": "Los precios en el Reino Unido subieron un 3,6 % en el año hasta noviembre, igual que en octubre, cuando los economistas esperaban un 3,7 %. Tras el dato, la libra perdía un 0,45 %, hasta 1,278 $, cerca de su nivel más bajo desde abril de 2025. El mercado sigue esperando que el Banco de Inglaterra suba sus tasas este jueves, pero ahora le da cerca de un 78 % de probabilidad, frente a casi un 90 % antes del dato.",
-   "impacto": [
-    [
-     "GBPUSD",
-     "down",
-     "Si el Banco de Inglaterra tiene menos motivos para subir tasas, tener libras paga menos frente al dólar."
-    ],
-    [
-     "DXY",
-     "up",
-     "La libra forma parte del índice del dólar: cuando cae, el dólar gana fuerza."
-    ]
-   ],
-   "clave": "Un dato más flojo de lo esperado debilita a la libra: si el Banco de Inglaterra no sube el jueves, el GBPUSD puede caer más.",
-   "fuente": [
-    "Reuters (vía Devdiscourse)",
-    "https://www.devdiscourse.com/article/international/4021912-sterling-slips-as-november-inflation-data-dampensboe-rate-hike-bets"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "El ejército chino pidió chips restringidos de Nvidia al menos 79 veces desde 2023, según un estudio",
-   "paso": "Según investigadores de la Universidad de Georgetown citados por The Wall Street Journal, unidades del ejército chino y grupos ligados a él pidieron chips de IA restringidos para centros de datos al menos 79 veces desde mediados de 2023, casi siempre de Nvidia por su nombre. Son pedidos, no entregas confirmadas. En Washington también se habla de limitar los módulos Jetson de Nvidia, usados en robots y drones y que hoy se venden en China, aunque no hay ninguna decisión. Nvidia dice que se opone a que ejércitos rivales usen sus productos.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Da más argumentos al Congreso para endurecer las reglas, justo antes de que Lutnick declare el jueves 17 sobre sus ventas a China."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "Es más presión, no una medida: si Washington va también a por los Jetson, Nvidia perdería otro negocio en China.",
-   "fuente": [
-    "investingLive (WSJ)",
-    "https://investinglive.com/stocks/wsj-chinese-military-demand-puts-nvidia-s-robot-chips-at-centre-of-us-export-debate"
-   ]
-  },
-  {
-   "dia": "2026-12-16",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Asia cae a su nivel más bajo desde abril tras Wall Street y el dólar sigue cerca de su máximo desde marzo de 2025",
-   "paso": "En la mañana del miércoles en Asia, el índice MSCI de Asia-Pacífico perdía un 1,9 %, hasta su nivel más bajo desde abril; el Nikkei japonés y el Kospi coreano caían más de un 2 % y la bolsa de Taiwán un 3 %. Los futuros del Nasdaq bajaban un 0,74 % y Nvidia perdía otro 1 % fuera de hora, tras caer un 3,5 % el martes. El índice del dólar estaba en 105,80, cerca de su nivel más alto desde marzo de 2025, y el Brent en 83,17 $, camino de perder un 13 % en el mes. El mercado da un 81 % a otra subida de la Fed en enero.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Con miedo en las bolsas y una Fed que sigue subiendo tasas, el dinero prefiere quedarse en dólares."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Los futuros apuntan a otra apertura en rojo: las dudas sobre la IA y las tasas altas siguen pesando."
-    ],
-    [
-     "NVDA",
-     "down",
-     "Sigue bajando fuera de hora tras la pausa en sus envíos de chips a China y la caída del 3,5 % del martes."
-    ]
-   ],
-   "clave": "El miedo sigue en todo el mundo: las ventas minoristas de EE. UU. de este miércoles pueden frenar la caída o agrandarla.",
-   "fuente": [
-    "Reuters (vía AOL)",
-    "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
    ]
   }
  ],
