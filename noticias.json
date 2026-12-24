@@ -1,10 +1,22 @@
 {
- "actualizado": "23 dic 2026, 3:50 p. m.",
+ "actualizado": "23 dic 2026, 6:55 p. m.",
  "cinta": [
   [
-   "PCE",
-   "3,8 %",
-   "inflación de noviembre; se esperaba 3,7 %",
+   "DOW",
+   "50.106",
+   "+0,65 %; primer cierre sobre 50.000",
+   "u"
+  ],
+  [
+   "NASDAQ",
+   "25.029",
+   "+1,14 % el miércoles",
+   "u"
+  ],
+  [
+   "S&P 500",
+   "7.378",
+   "+0,82 %; +7,8 % en el año",
    "u"
   ],
   [
@@ -27,30 +39,84 @@
   ],
   [
    "BONO 10 AÑOS",
-   "5,02 %",
-   "sigue sobre el 5 % tras el PCE",
+   "5,03 %",
+   "cierre del miércoles",
    "u"
   ],
   [
-   "ORO",
-   "3.585 $",
-   "−0,35 % tras el PCE",
-   "d"
-  ],
-  [
-   "BRENT",
-   "90,80 $",
-   "−3,3 %; Trump sin planes inmediatos sobre Irán",
-   "d"
-  ],
-  [
-   "NVDA",
-   "+3,57 %",
-   "rebote del miércoles a las 3:03 p. m.",
-   "u"
+   "TREGUA CHINA",
+   "10 jul",
+   "alargada seis meses",
+   "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-23",
+   "cat": "USD",
+   "score": 8,
+   "principal": true,
+   "cifra": "10 jul",
+   "cifraTxt": "nueva fecha de fin de la tregua comercial entre EE. UU. y China; antes vencía el 10 de enero",
+   "titulo": "EE. UU. y China alargan seis meses su tregua comercial, hasta el 10 de julio de 2027",
+   "paso": "El secretario del Tesoro, Scott Bessent, y el representante comercial, Jamieson Greer, anunciaron el miércoles en un comunicado conjunto que la tregua comercial con China, que vencía el 10 de enero, seguirá hasta el 10 de julio de 2027. Bajo el acuerdo, China se compromete a no restringir la venta de tierras raras y a comprar productos agrícolas de EE. UU., y EE. UU. mantiene sus aranceles bajos. China todavía no lo ha confirmado. Llega mientras Trump decide si firma la ley de chips, que según él podría desatar una nueva guerra comercial.",
+   "impacto": [
+    [
+     "AAPL · TSLA",
+     "up",
+     "Fabrican y venden mucho en China y usan tierras raras: se aleja el riesgo de nuevos aranceles y de que les falte material en enero."
+    ],
+    [
+     "NVDA",
+     "neu",
+     "Baja la tensión con China, pero la ley de chips sigue sin firmar y podría romper el buen tono."
+    ],
+    [
+     "DXY",
+     "neu",
+     "Menos riesgo de guerra comercial resta algo de demanda de refugio al dólar, aunque mandan la inflación y la Fed de enero."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Quita uno de los grandes miedos de enero para la tecnología."
+    ]
+   ],
+   "clave": "Se aleja el choque comercial de enero, pero falta que China lo confirme y que Trump decida sobre la ley de chips, que puede deshacerlo.",
+   "fuente": [
+    "Yahoo Finance",
+    "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html"
+   ]
+  },
+  {
+   "dia": "2026-12-23",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "El Dow cierra por primera vez sobre 50.000 puntos y el Nasdaq sube un 1,14 % con el rebote de Nvidia",
+   "paso": "El miércoles, el Dow Jones subió un 0,65 %, hasta 50.106,46 puntos, su primer cierre por encima de 50.000. El S&P 500 ganó un 0,82 %, hasta 7.378,44, y el Nasdaq un 1,14 %, hasta 25.028,96. Nvidia subió cerca de un 3 % tras caer más de un 4 % el martes, Tesla un 0,47 %, hasta 394,02 $, y Anthropic casi un 11 %. El petróleo cayó un 3,64 % y el VIX, el índice del miedo, bajó a 15,73. La inflación PCE más alta de lo esperado no frenó a la bolsa.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "up",
+     "Recupera de sobra la caída del martes: el mercado prefiere mirar el rebote de los chips que la inflación alta."
+    ],
+    [
+     "NVDA",
+     "up",
+     "Rebota cerca de un 3 %, aunque Trump sigue sin decir si firma la ley de chips."
+    ],
+    [
+     "TSLA",
+     "up",
+     "Sube poco, un 0,47 %, y cierra en 394,02 $: se mueve con el resto de la bolsa."
+    ]
+   ],
+   "clave": "El rebote de fin de año sigue vivo y el Dow marca un récord simbólico, pero la ley de chips y la Fed de enero siguen siendo los riesgos a vigilar.",
+   "fuente": [
+    "AP (vía ABC News)",
+    "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+   ]
+  },
   {
    "dia": "2026-12-23",
    "cat": "USD",
@@ -142,9 +208,6 @@
    "dia": "2026-12-23",
    "cat": "USD",
    "score": 8,
-   "principal": true,
-   "cifra": "3,4 %",
-   "cifraTxt": "inflación de fondo PCE en noviembre, la más alta desde noviembre de 2023",
    "titulo": "La inflación PCE sube al 3,8 % y la de fondo al 3,4 %: la subida de la Fed de enero gana fuerza",
    "paso": "Los precios PCE, la medida de inflación que más mira la Fed, subieron un 0,1 % en noviembre y un 3,8 % en un año, por encima del 3,7 % esperado; en octubre fue un 3,9 %. Sin alimentos ni energía subieron un 0,2 % en el mes y un 3,4 % en el año, desde el 3,3 %, el nivel más alto desde noviembre de 2023. El gasto de las familias creció un 0,4 % y el PIB del tercer trimestre se confirmó en un 4,3 % anual. Tras el dato, el mercado dio un 82,7 % a que la Fed suba un 0,25 % el 26 y 27 de enero.",
    "impacto": [
@@ -2753,11 +2816,6 @@
  ],
  "agenda": [
   [
-   "2026-12-23",
-   "Sesión de firmas de Trump",
-   "A las 4 p. m. de Nueva York; no ha dicho si firmará la ley de chips."
-  ],
-  [
    "2026-12-24",
    "Wall Street cierra antes por Nochebuena",
    "La bolsa de Nueva York cierra a la 1 p. m. y el 25 no abre."
@@ -2781,11 +2839,6 @@
    "2027-01-06",
    "Cierre de comentarios sobre aranceles a baterías",
    "Último día para opinar en la investigación de Comercio: puede afectar a TSLA."
-  ],
-  [
-   "2027-01-10",
-   "Vence la tregua comercial con China",
-   "China dijo el 17 de diciembre que la prolongará; falta conocer la nueva fecha."
   ],
   [
    "2027-01-13",
