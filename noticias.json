@@ -1,23 +1,29 @@
 {
- "actualizado": "24 dic 2026, 12:45 p. m.",
+ "actualizado": "24 dic 2026, 3:45 p. m.",
  "cinta": [
   [
    "DOW",
-   "50.544",
-   "+0,87 % a media sesión del 24 dic",
+   "50.539",
+   "+0,86 % al cierre del 24 dic",
    "u"
   ],
   [
    "NASDAQ",
-   "25.251",
-   "+0,89 % a media sesión",
+   "25.187",
+   "+0,63 % al cierre; +1,2 % en la semana",
    "u"
   ],
   [
    "S&P 500",
-   "7.436",
-   "+0,78 % a media sesión",
+   "7.431",
+   "+0,71 %; máximo en seis semanas",
    "u"
+  ],
+  [
+   "VIX",
+   "14,69",
+   "el índice del miedo, en calma",
+   "d"
   ],
   [
    "ORO",
@@ -29,18 +35,12 @@
    "BONO 10 AÑOS",
    "5,03 %",
    "sigue sobre el 5 %",
-   "u"
+   "n"
   ],
   [
    "DXY",
    "106,35",
    "cerca de su máximo en 21 meses",
-   "u"
-  ],
-  [
-   "USDJPY",
-   "161,93",
-   "cerca de 162, zona de posible intervención",
    "u"
   ],
   [
@@ -51,6 +51,67 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-24",
+   "cat": "M7",
+   "score": 9,
+   "principal": true,
+   "cifra": "331–0",
+   "cifraTxt": "votos con los que la Cámara aprobó la ley de chips que Trump ahora dice que firmará",
+   "titulo": "Trump dice que firmará la ley que limita la venta de chips de IA a China",
+   "paso": "Trump dijo el jueves a NBC News que firmará la ley de control de exportaciones de chips «en cuanto me la envíen» y que no la vetará: «Creo que puede causar muchos problemas, pero la voy a firmar». Añadió que no la ve necesaria porque la relación con Xi Jinping es buena, pero que «podemos vivir con ella». La ley endurece la venta de chips avanzados de IA a China, obliga a rastrear dónde están los chips, limita el acceso desde la nube y presiona a los aliados para vender menos máquinas de fabricar chips a China. Tras la noticia, el S&P 500 recortó parte de su subida y las acciones de chips bajaron, aunque Nvidia cerró con un alza del 0,7 %.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Se acaba la esperanza de un veto: tendrá más límites y más controles para vender en China, aunque el cierre en verde muestra que gran parte ya estaba en el precio."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Applied Materials y ASML cayeron un 1,5 %, Lam Research un 1,2 % y AMD un 1,3 % al cierre: los fabricantes de máquinas para chips son los más afectados."
+    ],
+    [
+     "AAPL · TSLA",
+     "neu",
+     "China había avisado de que respondería con las tierras raras si la ley salía adelante; la tregua recién alargada queda a prueba."
+    ]
+   ],
+   "clave": "La duda se resolvió: la ley de chips será ley, y ahora lo que vigilar es cómo responde China y si pone en riesgo la tregua.",
+   "fuente": [
+    "Investing.com (vía Yahoo Finance)",
+    "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html"
+   ]
+  },
+  {
+   "dia": "2026-12-24",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street cierra la Nochebuena en verde y suma su segunda semana seguida al alza",
+   "paso": "En la sesión corta del jueves, que terminó a la 1 p. m. de Nueva York (la misma hora en Bogotá), el Dow Jones subió un 0,86 %, hasta 50.539,15 puntos; el S&P 500 un 0,71 %, hasta 7.430,92, y el Nasdaq un 0,63 %, hasta 25.187,15. En la semana, el Dow ganó un 1,95 %, el S&P 500 un 1,78 % y el Nasdaq un 1,2 %. Las comunicaciones, con Alphabet y Meta, fueron el sector que más subió (1,2 %), y Nvidia ganó un 0,7 %, pero el índice de chips de Filadelfia perdió un 4,4 % en la semana. Se negociaron un 44 % menos de acciones que la media. La bolsa reabre el lunes 28.",
+   "impacto": [
+    [
+     "GOOGL · META",
+     "up",
+     "Tiraron del sector que más subió el día: el dinero sigue buscando tecnología fuera de los chips."
+    ],
+    [
+     "NVDA",
+     "up",
+     "Sube un 0,7 % pese a que Trump dijo que firmará la ley de chips: el mercado ya contaba con ella."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Segunda semana al alza, aunque con muy poco volumen: los movimientos de estos días pueden exagerarse."
+    ]
+   ],
+   "clave": "El rebote de fin de año sigue vivo, pero con poca gente operando y la ley de chips a punto de firmarse, el lunes 28 es la verdadera prueba.",
+   "fuente": [
+    "Economy Worldwide (Reuters)",
+    "https://economyworldwide.com/en/2026-12-24/wall-street-christmas-eve-close-anthropic-marvell"
+   ]
+  },
   {
    "dia": "2026-12-24",
    "cat": "M7",
@@ -113,9 +174,6 @@
    "dia": "2026-12-23",
    "cat": "USD",
    "score": 8,
-   "principal": true,
-   "cifra": "10 jul",
-   "cifraTxt": "nueva fecha de fin de la tregua comercial entre EE. UU. y China; antes vencía el 10 de enero",
    "titulo": "EE. UU. y China alargan seis meses su tregua comercial, hasta el 10 de julio de 2027",
    "paso": "El secretario del Tesoro, Scott Bessent, y el representante comercial, Jamieson Greer, anunciaron el miércoles en un comunicado conjunto que la tregua comercial con China, que vencía el 10 de enero, seguirá hasta el 10 de julio de 2027. Bajo el acuerdo, China se compromete a no restringir la venta de tierras raras y a comprar productos agrícolas de EE. UU., y EE. UU. mantiene sus aranceles bajos. China todavía no lo ha confirmado. Llega mientras Trump decide si firma la ley de chips, que según él podría desatar una nueva guerra comercial.",
    "impacto": [
@@ -2450,11 +2508,6 @@
  ],
  "agenda": [
   [
-   "2026-12-24",
-   "Wall Street cierra antes por Nochebuena",
-   "La bolsa de Nueva York cierra a la 1 p. m. y el 25 no abre."
-  ],
-  [
    "2026-12-30",
    "Actas de la reunión de la Fed de diciembre",
    "Mostrarán cuántos miembros quieren seguir subiendo tasas en 2027."
@@ -2462,7 +2515,7 @@
   [
    "2027-01-01",
    "Plazo para la ley de chips",
-   "Trump la recibió el 21 de diciembre y tiene 10 días, sin contar domingos, para firmarla o vetarla; si decide ese día, la bolsa reaccionaría el lunes 4."
+   "Trump dijo el 24 de diciembre que la firmará en cuanto se la envíen y que no la vetará; vigila la respuesta de China."
   ],
   [
    "2027-01-05",
