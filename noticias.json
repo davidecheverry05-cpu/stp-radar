@@ -1,10 +1,10 @@
 {
- "actualizado": "24 dic 2026, 3:45 p. m.",
+ "actualizado": "25 dic 2026, 9:45 a. m.",
  "cinta": [
   [
    "DOW",
    "50.539",
-   "+0,86 % al cierre del 24 dic",
+   "+0,86 % al cierre del 24 dic; reabre el lunes 28",
    "u"
   ],
   [
@@ -16,41 +16,99 @@
   [
    "S&P 500",
    "7.431",
-   "+0,71 %; máximo en seis semanas",
+   "+0,71 %; a menos de un 5 % de su récord",
    "u"
   ],
   [
-   "VIX",
-   "14,69",
-   "el índice del miedo, en calma",
-   "d"
-  ],
-  [
    "ORO",
-   "3.642 $",
+   "3.658 $",
    "+1 % el 24 dic",
    "u"
   ],
   [
    "BONO 10 AÑOS",
    "5,03 %",
-   "sigue sobre el 5 %",
+   "sin cambios en Navidad",
    "n"
   ],
   [
    "DXY",
-   "106,35",
+   "106,25",
    "cerca de su máximo en 21 meses",
-   "u"
+   "n"
   ],
   [
-   "FED ENERO",
-   "85 %",
-   "probabilidad de subida de 0,25 % según CME",
-   "u"
+   "USDJPY",
+   "161,90",
+   "cerca de 162, zona de posible intervención",
+   "d"
+  ],
+  [
+   "BRENT",
+   "88,22 $",
+   "−0,3 %; casi 94 $ hace dos días",
+   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-25",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "China promete «contramedidas firmes» después de que Trump confirme que firmará la ley de chips",
+   "paso": "La embajada de China en Washington pidió a EE. UU. que frene la ley de chips y avisó de que, si sigue adelante, China responderá con «contramedidas firmes»; no dijo cuáles. Trump, desde Palm Beach, dijo el jueves que leería la ley con calma esa misma noche y que la firmará, y explicó que EE. UU. seguirá vendiendo chips normales por todo el mundo, pero guardará los más avanzados. Añadió que cree que no habrá problema porque tiene buena relación con China. Nvidia cerró la sesión corta con un alza del 0,72 %, hasta 141,83 $, y bajaba un 0,68 %, hasta 140,86 $, fuera de hora.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Con la firma casi segura y China preparando respuesta, sus ventas allí siguen en duda; ya bajaba un 0,68 % fuera de hora."
+    ],
+    [
+     "AAPL · TSLA",
+     "down",
+     "Si China responde con las tierras raras, como ha estudiado, fabricar teléfonos, coches y robots les saldría más caro."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "La bolsa está cerrada el 25: el primer examen de esta amenaza llega con la apertura del lunes 28."
+    ]
+   ],
+   "clave": "La ley ya tiene la firma prometida y China tiene la respuesta anunciada: lo que vigilar ahora es qué contramedida elige y si pone en riesgo la tregua.",
+   "fuente": [
+    "Benzinga (vía Yahoo Finance)",
+    "https://finance.yahoo.com/technology/articles/ll-sign-trump-says-us-014903080.html"
+   ]
+  },
+  {
+   "dia": "2026-12-25",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Asia baja en Navidad y la inflación de Tokio pasa del 3 %; el dólar se queda cerca de 162 yenes",
+   "paso": "Con casi todas las bolsas cerradas, el Nikkei japonés cayó un 0,6 %, hasta 60.247 puntos, y la bolsa de Shanghái un 0,4 %. En Tokio, los precios sin alimentos frescos subieron un 3,1 % en el año hasta diciembre, desde el 2,9 %; es la primera vez que pasan del 3 % desde junio de 2025, aunque se esperaba un 3,2 %. El dólar bajó un poco, hasta 161,90 yenes, y el Brent un 0,3 %, hasta 88,22 $. El bono a 10 años de EE. UU. sigue en el 5,03 %.",
+   "impacto": [
+    [
+     "USDJPY",
+     "neu",
+     "Una inflación más alta en Japón da motivos al Banco de Japón para volver a subir, pero el dólar sigue cerca de 162, donde Japón ya ha avisado de que puede intervenir."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Sube cerca de un 1 %, hasta unos 3.658 $, con un dólar algo más flojo y pocos operadores por las fiestas."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "La caída de Asia refleja la ley de chips, pero Wall Street no abre hasta el lunes 28."
+    ]
+   ],
+   "clave": "Japón tiene más motivos para seguir subiendo tasas, pero mientras la Fed apunte a subir en enero, el USDJPY seguirá alto y con riesgo de intervención.",
+   "fuente": [
+    "AP (vía WDBO)",
+    "https://www.wdbo.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
+   ]
+  },
   {
    "dia": "2026-12-24",
    "cat": "M7",
@@ -1518,30 +1576,6 @@
    ]
   },
   {
-   "dia": "2026-12-17",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Comercio prepara una regla para que los chips de IA lleven localizador y se apaguen si llegan a China",
-   "paso": "El secretario de Comercio, Howard Lutnick, dijo ante el Senado que su departamento redacta una regla que obligará a los fabricantes a poner en sus chips de IA un programa que verifique dónde están y a apagarlos si aparecen en China. Cree que saldrá en las próximas semanas o en un mes, pero todavía no hay texto. Nombró a Nvidia, AMD e Intel. En la misma audiencia confirmó que EE. UU. dio licencias para vender unos 127.000 chips H200 de Nvidia a China, y avisó de que Nvidia podría enfrentarse a multas muy grandes si no controló bien a sus clientes.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Más costes y más control sobre dónde acaban sus chips; según la prensa, Nvidia se opone en privado a un botón de apagado obligatorio."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Afecta sobre todo a los fabricantes de chips; por ahora es un anuncio, no una regla publicada."
-    ]
-   ],
-   "clave": "Washington quiere que el propio chip vigile a dónde va: vigila cuándo sale el texto, porque marcará cuánto le cuesta a NVDA vender fuera de EE. UU.",
-   "fuente": [
-    "Reuters (vía AOL)",
-    "https://www.aol.com/articles/lutnick-says-chip-tracking-requirement-212758000.html"
-   ]
-  },
-  {
    "dia": "2026-12-19",
    "cat": "USD",
    "score": 7,
@@ -2037,430 +2071,6 @@
     "investingLive",
     "https://investinglive.com/central-banks/japan-core-inflation-hits-one-year-high-but-the-boj-s-underlying-gauge-hasn-t-moved/"
    ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Nvidia propone quedarse con los servidores fuera de EE. UU. y repartir los ingresos con las nubes",
-   "paso": "Según Bloomberg, Nvidia ya ofrece a las nubes regionales un nuevo modelo para sus chips Vera Rubin 200 fuera de EE. UU.: Nvidia seguiría siendo la dueña de los servidores y cobraría por su uso. Se quedaría con unos primeros 5 $ por hora de alquiler de cada chip, la nube con lo que cobre entre 5 $ y unos 8 $, y por encima de eso se repartirían el resto. Pide compromisos de varios años y estudia usarlo también en algunos centros de EE. UU. Jensen Huang dijo que así será más difícil desviar chips a China. Los detalles aún pueden cambiar y Nvidia no comentó.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "Le ayuda a defenderse en Washington, pero pasa de vender chips a ser dueña de servidores: necesita más dinero propio y sus ingresos dependerán de cuánto se alquilen."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es un cambio de una sola empresa, aunque convierte a Nvidia en la llave de la IA fuera de EE. UU."
-    ]
-   ],
-   "clave": "Nvidia cambia su forma de vender para calmar a Washington: menos riesgo político, pero ingresos más lentos y más ligados al uso real de la IA.",
-   "fuente": [
-    "The Business Times (Bloomberg)",
-    "https://www.businesstimes.com.sg/companies-markets/nvidia-proposes-new-revenue-sharing-terms-cloud-providers"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "EE. UU. exige revisión antimonopolio para los acuerdos de «licencia y fichaje» con startups de IA",
-   "paso": "La FTC y el Departamento de Justicia dijeron el jueves que los acuerdos en los que una empresa licencia la tecnología de otra y contrata a sus fundadores, directivos o a la mayoría de sus ingenieros cuentan como una compra de activos. Si superan los 133,9 millones de dólares, habrá que avisar al Gobierno y esperar 30 días antes de cerrarlos; si no se avisa, el Gobierno puede pedir a un juez que los bloquee o que imponga multas. Es la fórmula que las grandes tecnológicas han usado para quedarse con equipos de startups de IA sin comprarlas.",
-   "impacto": [
-    [
-     "MSFT · GOOGL · AMZN · META",
-     "neu",
-     "Pierden la vía más rápida para sumar equipos de IA: no cambia sus cuentas, pero cada fichaje grande pasará por una revisión de 30 días."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una regla de procedimiento, no una multa: apenas mueve al índice."
-    ]
-   ],
-   "clave": "No frena la carrera de la IA, pero la hace más lenta y más vigilada: las grandes ya no podrán absorber startups sin pasar por el regulador.",
-   "fuente": [
-    "Edit USA",
-    "https://www.editusa.com/business/ftc-doj-tech-hiring-licensing-antitrust-review"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Nueva York aprueba una ley que cambia cómo reparte Amazon sus paquetes en la ciudad",
-   "paso": "El Concejo de Nueva York aprobó el jueves por 41 votos a 8 la Ley de Protección del Reparto, que apoya el alcalde Zohran Mamdani. Las empresas con más de 3.000 entregas al mes en la ciudad necesitarán una licencia, y Amazon tendrá que contratar directamente a sus repartidores, usar empresas como UPS o FedEx, o dejar que sus subcontratas trabajen de verdad por su cuenta. Amazon dice que podría cobrar hasta 5 $ más por pedido y que hay 5.000 empleos en riesgo; el Concejo cita un estudio pagado por la propia Amazon que calcula unos 0,15 $.",
-   "impacto": [
-    [
-     "AMZN",
-     "down",
-     "Repartir en la mayor ciudad de EE. UU. le saldrá más caro, aunque un analista lo ve más como una molestia que como un golpe grande a sus cuentas."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "No cambia las cuentas de Amazon a corto plazo, pero si otras ciudades copian a Nueva York, su modelo de reparto barato quedaría en duda.",
-   "fuente": [
-    "The Company Chronicle",
-    "https://thecompanychronicle.com/story/nyc-council-passes-delivery-protection-act-41-8-amazon-december-17-2026"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "Wall Street cierra con su mejor día desde noviembre: el Nasdaq sube un 4,14 % y las 7 Magníficas terminan en verde",
-   "paso": "El jueves, el Nasdaq cerró con una subida del 4,14 %, hasta 24.420,18 puntos; el S&P 500 ganó un 3,19 %, hasta 7.196,60, y el Dow Jones un 2,21 %, hasta 48.973,79, con más de 1.000 puntos de alza. Fue la mayor subida del S&P 500 desde el 23 de noviembre y ningún sector bajó. Las siete grandes subieron: Nvidia un 12 %, Alphabet un 5,3 %, Microsoft un 4,1 %, Meta y Amazon un 3,7 %, Tesla un 3,4 % y Apple un 0,6 %. Aun así, el S&P 500 sigue cerca de un 8 % por debajo de su récord de octubre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Dos días seguidos de fuertes compras en chips: el índice ya gana un 3,5 % en la semana."
-    ],
-    [
-     "NVDA · GOOGL · MSFT",
-     "up",
-     "Fueron las que más empujaron al S&P 500, tras la audiencia de Lutnick y el acuerdo de chips que negocia Anthropic."
-    ],
-    [
-     "META · AMZN · TSLA",
-     "up",
-     "Subieron entre un 3 % y un 4 % con el regreso de las compras a la tecnología."
-    ],
-    [
-     "AAPL",
-     "neu",
-     "Fue la que menos subió de las siete, apenas un 0,6 %."
-    ]
-   ],
-   "clave": "El rebote se confirmó al cierre y con fuerza, pero el mercado sigue lejos de su récord: la caída de Micron fuera de hora y el Banco de Japón del viernes son la siguiente prueba.",
-   "fuente": [
-    "TechFlow (datos de Bitget)",
-    "https://techflowpost.com/en-US/newsletter/150284/us-stocks-close-dec17-2026-nasdaq-up-nvidia"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Micron vende un récord de 63.610 millones de dólares, pero su acción cae cerca de un 5 % fuera de hora",
-   "paso": "Micron, fabricante de memoria para la IA, ingresó 63.610 millones de dólares en su trimestre, frente a 13.640 millones hace un año y por encima de los 62.120 millones esperados. Ganó 39,93 $ por acción, frente a 38,34 $ previstos. Para el próximo trimestre espera unos 68.000 millones de ingresos y amplió en 36.000 millones su plan de recompra de acciones. Aun así, tras subir un 7,24 % en la sesión, hasta 859,81 $, la acción caía más de un 5 % fuera de hora.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "Ventas récord de memoria confirman que la demanda de chips para IA sigue fuerte, pero la caída de Micron fuera de hora puede enfriar el rebote del sector."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Tras dos días de fuertes subidas, el mercado esperaba aún más: el viernes puede abrir con dudas en los chips."
-    ]
-   ],
-   "clave": "Los números son excelentes, pero tras subir tanto el mercado pide más: vigila si la caída de Micron arrastra a los chips el viernes.",
-   "fuente": [
-    "Swingfolio (CNBC, LSEG)",
-    "https://swingfolio.com/daily/us/2026-12-17/afternoon"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "China dice que alargará la tregua comercial con EE. UU. que vencía el 10 de enero",
-   "paso": "El Ministerio de Comercio de China dijo el jueves que los dos países seguirán prolongando los acuerdos comerciales que ya habían alcanzado, para dar un entorno estable a sus empresas. La tregua vencía el 10 de enero. Además, Trump dijo a Reuters que estaría dispuesto a vender a China chips que no sean los más avanzados, y el secretario del Tesoro, Scott Bessent, lo respaldó. Todavía no se conocen la nueva fecha ni las condiciones.",
-   "impacto": [
-    [
-     "AAPL · TSLA",
-     "up",
-     "Fabrican y venden mucho en China: si la tregua sigue, baja el riesgo de nuevos aranceles en enero."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Abre la puerta a vender chips menos avanzados en China, aunque un funcionario de EE. UU. dijo que la política de exportación no ha cambiado."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Menos riesgo de una guerra comercial quita algo de demanda de refugio al dólar, que bajó un 0,53 % el jueves."
-    ]
-   ],
-   "clave": "Se aleja el riesgo de aranceles en enero, pero falta el texto oficial con la nueva fecha: hasta entonces, es una buena señal, no un acuerdo cerrado.",
-   "fuente": [
-    "Maeil Business (MK)",
-    "https://www.mk.co.kr/en/world/12236915"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Goolsbee avisa de una inflación «mucho más peligrosa» por la IA y Hammack ve «unas cuantas» subidas más en 2027",
-   "paso": "Austan Goolsbee, presidente de la Fed de Chicago, dijo el jueves en CNBC que el efecto de la energía y los aranceles sobre los precios se está apagando, pero que llega otra inflación por exceso de demanda, impulsada por la construcción de centros de datos de IA, que suele durar más y es «mucho más peligrosa». No dijo si apoyará más subidas. Ese mismo día, Beth Hammack, presidenta de la Fed de Cleveland, escribió que espera que la Fed tenga que subir las tasas «unas cuantas veces más» en 2027. El bono a 10 años terminó cerca del 4,97 %.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Más voces de la Fed hablando de subir tasas sostienen la ventaja de tener dólares, aunque el jueves el índice bajó por el BCE."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "El oro rebotaba con fuerza el jueves, pero más subidas de la Fed le ponen techo porque no paga intereses."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Si la propia IA alimenta la inflación, la Fed tendría motivos para mantener tasas altas, algo que pesa sobre la tecnología."
-    ]
-   ],
-   "clave": "La Fed sigue con el pie en el freno: la subida de enero es el escenario base y la IA ya aparece como un motivo de inflación.",
-   "fuente": [
-    "Quartz (CNBC)",
-    "http://qz.com/goolsbee-ai-data-center-inflation-fed-121726"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "M7",
-   "score": 9,
-   "titulo": "Nvidia se dispara cerca de un 10 % después de que Lutnick defienda a Jensen Huang ante el Senado",
-   "paso": "Durante más de tres horas de preguntas en el Comité Bancario del Senado, el secretario de Comercio, Howard Lutnick, dijo que no cree que Jensen Huang pusiera en riesgo la seguridad nacional ni que deba ser acusado, y que Nvidia hizo lo correcto al dejar de venderle a Megaspeed en junio de 2025. Sí espera que acusen pronto a Alice Huang. Además, el secretario del Tesoro, Scott Bessent, dijo que hoy el H200 es el chip más avanzado que se puede vender a China, pero que ese límite subirá a medida que salgan chips nuevos. La acción de Nvidia llegó a subir cerca de un 10 %, hasta unos 135 $, y puede sumar más de 300.000 millones de dólares de valor si mantiene la subida. El Senado pedirá en enero que declaren miembros del consejo de Nvidia y su jefe legal.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Se aleja el peor escenario, que el Gobierno culpara a Nvidia y a su CEO, y vuelve la esperanza de vender más chips en China."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Nvidia es la empresa con más peso del índice: su subida tira de todos los chips y de la tecnología."
-    ]
-   ],
-   "clave": "Es un gran alivio para NVDA, pero no el final del caso: la acusación de Alice Huang y las declaraciones del consejo en enero pueden traer más volatilidad.",
-   "fuente": [
-    "Reuters (vía AOL)",
-    "https://www.aol.com/articles/nvidia-shares-jump-lutnick-defends-170055000.html"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Wall Street sube con fuerza: el Nasdaq gana un 3 % y Meta y Alphabet más de un 3 %",
-   "paso": "El jueves por la mañana, la bolsa de EE. UU. siguió con el rebote del miércoles. Hacia las 10:55 a. m. de Nueva York, el Nasdaq subía un 3,01 %, hasta 24.154,25 puntos; el S&P 500 un 2,26 %, hasta 7.131,94, y el Dow Jones un 1,52 %. El índice de chips subía un 5,6 %, a su nivel más alto desde el 3 de diciembre. Entre las grandes, Meta ganaba un 4,1 % y Alphabet un 3,5 % poco después de abrir. Solo bajaban los sectores defensivos, como consumo básico y salud. Son datos de media sesión, no de cierre; tras el cierre llegan los resultados de Micron.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Vuelven los compradores a la tecnología tras semanas de caídas, ayudados por la audiencia de Lutnick."
-    ],
-    [
-     "META · GOOGL",
-     "up",
-     "Recuperan parte de lo perdido este mes, cuando sufrieron por las demandas y las dudas sobre el gasto en IA."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Lidera la subida con un alza cercana al 10 %."
-    ]
-   ],
-   "clave": "Dos días seguidos de subida, pero el S&P 500 sigue en corrección: los resultados de Micron de esta tarde dirán si el rebote tiene fuerza.",
-   "fuente": [
-    "Reuters (vía Kitco)",
-    "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La industria de Filadelfia se frena: el índice cae a 2,3 cuando se esperaba 12",
-   "paso": "El índice de la Fed de Filadelfia, que mide la actividad de las fábricas de la región, bajó a 2,3 en diciembre desde 6,3 en noviembre, cuando los economistas esperaban 12,0. Es su nivel más bajo desde mayo, aunque sigue en positivo, lo que indica que la actividad todavía crece. El empleo de las fábricas bajó a 5,3 desde 11,6, pero los nuevos pedidos subieron a 21,5 desde −0,4. Los precios que pagan las fábricas bajaron a 51,3 desde 58,2.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un dato más flojo de lo esperado resta algo de apoyo al dólar, que hoy bajaba, aunque los pedidos fuertes lo compensan."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Si la industria se enfría, la Fed tendría menos prisa por subir tasas, algo que ayuda al oro, que no paga intereses."
-    ]
-   ],
-   "clave": "Es un dato regional y mezclado: la actividad se frena, pero los pedidos suben; no cambia por sí solo la subida de la Fed de enero.",
-   "fuente": [
-    "RTTNews (vía TradingCharts)",
-    "https://forex.tradingcharts.com/international_financial_news/philly_fed_index_unexpectedly_dips_12172026_0498.html"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "Las peticiones de subsidio por desempleo caen a 181.000, su nivel más bajo desde 1969",
-   "paso": "Las nuevas peticiones de subsidio por desempleo en EE. UU. bajaron en 14.000, hasta 181.000, en la semana que terminó el 12 de diciembre, cuando se esperaban unas 195.000. Es el nivel más bajo desde 1969. Pero hay letra pequeña: las fiestas y una ola de ciberataques contra los sistemas de subsidio de al menos 17 estados pudieron frenar las solicitudes. Las personas que siguen cobrando el subsidio subieron en 30.000, hasta 1,683 millones.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un empleo tan fuerte da a la Fed motivos para seguir subiendo tasas, pero el dólar bajaba un 0,42 %, hasta 106,15, porque pesaron más el BCE y el Banco de Inglaterra."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "El oro subía algo con el dólar más flojo, pero más subidas de la Fed le ponen techo porque no paga intereses."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Un empleo firme es bueno para las ventas de las empresas, pero sostiene la subida de tasas de enero, que pesa sobre la tecnología."
-    ]
-   ],
-   "clave": "El empleo de EE. UU. sigue fuerte y sostiene la subida de la Fed de enero, aunque los ciberataques pueden haber exagerado la caída: confírmalo con el dato de la semana que viene.",
-   "fuente": [
-    "Reuters (vía PiQ Markets)",
-    "https://piqmarkets.com/reuters/us-weekly-jobless-claims-lowest-in-more-than-57-years-2026-12-17-13-41-41"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El BCE sube sus tasas al 2,75 %, la tercera subida del año, y el euro vuelve por encima de 1,07 $",
-   "paso": "El Banco Central Europeo subió su tasa de depósito un 0,25 %, del 2,50 % al 2,75 %, tal como se esperaba; el cambio entra en vigor el 23 de diciembre. Elevó su previsión de inflación para 2027 al 3,1 %, desde el 2,5 %, por la energía cara, pero dijo que los riesgos están «más equilibrados» y no se comprometió a nuevas subidas. Tras la decisión, el euro cotizaba en 1,0714 $, en positivo en el día.",
-   "impacto": [
-    [
-     "EURUSD",
-     "up",
-     "Una tasa más alta en Europa hace más atractivo tener euros, y el euro rebota desde su mínimo en 21 meses."
-    ],
-    [
-     "DXY",
-     "down",
-     "El euro es la moneda con más peso en el índice del dólar: cuando sube, el DXY baja."
-    ]
-   ],
-   "clave": "El BCE sube, pero sin prometer más: el euro respira, aunque mientras la Fed siga subiendo, el dólar conserva la ventaja.",
-   "fuente": [
-    "Reuters (vía Euronext)",
-    "https://live.euronext.com/en/financial-news/ecb-raises-rates-third-time-year"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "Sorpresa en Londres: el Banco de Inglaterra no sube tasas y la libra cae a su nivel más bajo desde abril de 2025",
-   "paso": "El Banco de Inglaterra mantuvo su tasa en el 4 % por 5 votos a 4; los otros cuatro miembros querían subirla al 4,25 %. El mercado daba cerca de un 80 % a una subida. El banco explicó que la energía se ha abaratado y ahora espera que la inflación toque techo en torno al 4 % a mediados de 2027, frente al 5 % que preveía en noviembre, aunque dejó abierta una subida en febrero. Tras la decisión, la libra cayó hasta 1,2711 $, su nivel más bajo frente al dólar desde abril de 2025.",
-   "impacto": [
-    [
-     "GBPUSD",
-     "down",
-     "Si el Banco de Inglaterra sube menos de lo esperado, tener libras paga menos frente al dólar."
-    ],
-    [
-     "DXY",
-     "neu",
-     "La libra pesa en el índice del dólar: su caída le da algo de apoyo, aunque hoy el euro tiraba en sentido contrario."
-    ]
-   ],
-   "clave": "La libra pierde un apoyo: mientras el Banco de Inglaterra dude, al GBPUSD le costará recuperarse; la próxima cita es el 4 de febrero.",
-   "fuente": [
-    "NEWS1 (The Guardian)",
-    "http://news1.fr/news/bank-of-england-holds-rates-at-four-percent-in-close-vote"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Lutnick, ante el Senado: espera que acusen «muy pronto» a Alice Huang, la exdirectiva de Megaspeed",
-   "paso": "El secretario de Comercio, Howard Lutnick, comparece desde las 9 a. m. de Nueva York ante el Comité Bancario del Senado por cómo llegaron chips de Nvidia a China. Al empezar, dijo que espera que Alice Huang y su socio Kang Wei sean acusados «muy pronto», aunque esa decisión es del Departamento de Justicia, no de Comercio. Defiende que su departamento investiga a Megaspeed desde finales de 2024 y que Nvidia dejó de venderle chips en junio de 2025. Antes de la audiencia, cuatro senadores le pidieron suspender las licencias de chips de Nvidia para China y el Sudeste Asiático. La audiencia sigue en marcha.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "Si se confirma que Nvidia cortó a tiempo con Megaspeed, ayuda a su CEO; si los senadores logran suspender licencias, perdería ventas en Asia."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Nvidia es la empresa con más peso del índice: lo que salga de la audiencia puede mover a todo el sector de chips."
-    ]
-   ],
-   "clave": "La audiencia no ha terminado: para NVDA lo clave es si Comercio suspende licencias y qué fecha se confirma para el corte de ventas a Megaspeed.",
-   "fuente": [
-    "TechCrunch",
-    "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Asia sube tras el rebote de Wall Street: Taiwán gana un 3,2 % y el Nikkei un 1,6 % antes del BCE y el Banco de Inglaterra",
-   "paso": "En la mañana del jueves en Asia, la bolsa de Taiwán subía un 3,2 %, el Nikkei japonés un 1,6 % y el índice MSCI de Asia-Pacífico sin Japón un 1,2 %, siguiendo la subida de los chips en Wall Street. El índice del dólar seguía en su nivel más alto en 21 meses y el Brent subía un 0,5 %, hasta 86,63 $. Los futuros del Nasdaq 100 ganaban un 0,26 % la tarde del miércoles. Hoy se espera que el BCE y el Banco de Inglaterra suban sus tasas un 0,25 %, y el viernes decide el Banco de Japón.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Asia confirma el rebote de los chips y los futuros apuntan a otra apertura en verde, a la espera de Lutnick y Micron."
-    ],
-    [
-     "DXY",
-     "up",
-     "Sigue en máximos de 21 meses: con la Fed subiendo tasas, tener dólares paga más."
-    ],
-    [
-     "EURUSD · GBPUSD",
-     "neu",
-     "El BCE y el Banco de Inglaterra suben hoy: si avisan de más subidas, el euro y la libra pueden recuperar algo frente al dólar."
-    ]
-   ],
-   "clave": "El rebote se contagia a Asia, pero el día lo deciden el BCE, el Banco de Inglaterra, Lutnick en el Senado y los resultados de Micron.",
-   "fuente": [
-    "IUX",
-    "https://www.iux24.com/news/asian-stocks-climb-following-wall-street-gains-as-global-central-banks-prepare-for-upcoming-interest-rate-decisions-20261217/"
-   ]
-  },
-  {
-   "dia": "2026-12-17",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El dólar pasa de 162 yenes y el índice del dólar toca 106,65, su máximo desde marzo de 2025",
-   "paso": "En la mañana del jueves en Asia, el dólar superó los 162 yenes por primera vez esta semana y cotizaba en 162,1, cerca de su nivel más alto en cinco meses, a un día de la decisión del Banco de Japón. El índice del dólar llegó a 106,65 durante la noche, su máximo desde marzo de 2025, y luego estaba en 106,56. El euro (1,0674 $) y la libra (1,2761 $) siguen cerca de sus niveles más bajos en más de 18 meses. El bono a 10 años de EE. UU. subió al 4,91 % y el mercado da un 80,4 % a otra subida de la Fed en enero.",
-   "impacto": [
-    [
-     "USDJPY",
-     "up",
-     "EE. UU. paga mucho más que Japón, pero por encima de 162 crece el riesgo de que Japón compre yenes, como hizo a finales de julio."
-    ],
-    [
-     "DXY",
-     "up",
-     "Una Fed que sigue subiendo y datos de EE. UU. mejores que los de Europa mantienen el dinero en dólares."
-    ],
-    [
-     "EURUSD · GBPUSD",
-     "down",
-     "Hoy deciden el BCE (se espera subida al 2,75 %) y el Banco de Inglaterra (el mercado le da un 74 % a subir): si no avisan de más subidas, pueden caer más."
-    ]
-   ],
-   "clave": "El dólar está en máximos de casi dos años antes de tres bancos centrales: con el USDJPY sobre 162, el riesgo de una intervención de Japón es alto.",
-   "fuente": [
-    "Reuters (vía Euronext)",
-    "https://live.euronext.com/en/financial-news/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings"
-   ]
   }
  ],
  "mag": [
@@ -2515,7 +2125,7 @@
   [
    "2027-01-01",
    "Plazo para la ley de chips",
-   "Trump dijo el 24 de diciembre que la firmará en cuanto se la envíen y que no la vetará; vigila la respuesta de China."
+   "Trump dijo que la leería el 24 por la noche y que la firmará; China promete «contramedidas firmes»."
   ],
   [
    "2027-01-05",
