@@ -1,56 +1,252 @@
 {
- "actualizado": "26 dic 2026, 6:45 p. m.",
+ "actualizado": "28 dic 2026, 6:50 a. m.",
  "cinta": [
   [
-   "DOW",
-   "50.539",
-   "+0,86 % al cierre del 24 dic; reabre el lunes 28",
-   "u"
-  ],
-  [
-   "NASDAQ",
-   "25.187",
-   "+0,63 % al cierre; +1,2 % en la semana",
-   "u"
-  ],
-  [
-   "S&P 500",
-   "7.431",
-   "+0,71 %; a menos de un 5 % de su récord",
-   "u"
-  ],
-  [
-   "ORO",
-   "3.658 $",
-   "+1 % el 24 dic",
-   "u"
-  ],
-  [
-   "BONO 10 AÑOS",
-   "5,03 %",
-   "sin cambios en Navidad",
-   "n"
-  ],
-  [
-   "DXY",
-   "106,25",
-   "cerca de su máximo en 21 meses",
-   "n"
-  ],
-  [
-   "USDJPY",
-   "161,90",
-   "cerca de 162, zona de posible intervención",
+   "NASDAQ 100 FUT",
+   "−0,8 %",
+   "lunes por la mañana, por la ley de chips",
    "d"
   ],
   [
-   "BRENT",
-   "88,22 $",
-   "−0,3 %; casi 94 $ hace dos días",
+   "S&P 500 FUT",
+   "−0,4 %",
+   "lunes por la mañana",
+   "d"
+  ],
+  [
+   "NVDA",
+   "−2,4 %",
+   "negociación nocturna",
+   "d"
+  ],
+  [
+   "DÓLAR BBG",
+   "+0,2 %",
+   "índice del dólar de Bloomberg",
+   "u"
+  ],
+  [
+   "USDJPY",
+   "162,58",
+   "el yen cae un 0,4 %",
+   "u"
+  ],
+  [
+   "EURUSD",
+   "1,0691",
+   "−0,2 %",
+   "d"
+  ],
+  [
+   "BONO 10 AÑOS",
+   "5,02 %",
+   "baja un 0,01 %",
+   "d"
+  ],
+  [
+   "ORO",
+   "3.605,73 $",
+   "al contado, −0,9 %",
    "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-28",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Asia y los futuros caen por la ley de chips: Nvidia baja un 2,4 % fuera de hora",
+   "paso": "El lunes por la mañana, el índice MSCI de Asia-Pacífico bajaba un 0,7 %, arrastrado por una caída del 2 % en Corea del Sur, la bolsa con más peso de fabricantes de chips; el Hang Seng perdía un 1,2 % y Shanghái un 0,2 %. En la negociación nocturna de EE. UU., Nvidia caía un 2,4 % y la mayoría de las grandes con centros de datos también bajaban. Los futuros del Nasdaq 100 perdían un 0,8 % y los del S&P 500 un 0,4 %. Es la reacción a que Trump dejará que la ley de chips entre en vigor sin su firma.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Es la más expuesta a la ley: tendrá más límites y más controles para vender en China, y el mercado lo descuenta antes de abrir."
+    ],
+    [
+     "MSFT · AMZN · GOOGL · META",
+     "down",
+     "Las grandes con centros de datos también bajaban fuera de hora: el golpe no se queda solo en los chips."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los futuros caen el doble que los del S&P 500 porque la tecnología pesa más en el índice."
+    ]
+   ],
+   "clave": "La apertura de hoy es la primera prueba real de la ley: si NVDA mantiene la caída, la presión se extiende al resto de la tecnología.",
+   "fuente": [
+    "Bloomberg (vía swissinfo)",
+    "https://www.swissinfo.ch/eng/stocks-fall-on-chip-concerns,-dollar-strengthens:-markets-wrap/92602665"
+   ]
+  },
+  {
+   "dia": "2026-12-28",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El dólar se fortalece, el yen cae hasta 162,58 y el oro pierde un 0,9 %",
+   "paso": "El lunes por la mañana, el índice del dólar de Bloomberg subía un 0,2 % y el dólar llegaba a 162,58 yenes, un 0,4 % más. El euro bajaba un 0,2 %, hasta 1,0691 $, y el bono a 10 años de EE. UU. cedía un poco, hasta el 5,02 %. El oro al contado caía un 0,9 %, hasta 3.605,73 $, y el bitcoin un 2,6 %, hasta unos 48.370 $. Los operadores siguen apostando a otra subida de tasas de la Fed en enero, y las actas de su última reunión salen el miércoles.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Con más apuestas por una subida de tasas, tener dólares paga más, y en días de miedo el dólar atrae dinero."
+    ],
+    [
+     "USDJPY",
+     "up",
+     "Pasa de 162,5, la zona en la que Japón ya ha avisado de que puede intervenir: crece el riesgo de un giro brusco."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el bono a 10 años sobre el 5 % y un dólar más fuerte, pierde atractivo."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Baja a 1,0691 $ porque el dólar gana fuerza frente a casi todas las monedas."
+    ]
+   ],
+   "clave": "El dólar sigue mandando antes de las actas de la Fed: con el USDJPY por encima de 162,5, ojo a una posible intervención de Japón.",
+   "fuente": [
+    "Bloomberg (vía swissinfo)",
+    "https://www.swissinfo.ch/eng/stocks-fall-on-chip-concerns,-dollar-strengthens:-markets-wrap/92602665"
+   ]
+  },
+  {
+   "dia": "2026-12-28",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Singapur lleva a juicio a Megaspeed, la empresa del caso de los chips de Nvidia desviados a China",
+   "paso": "Singapur es el primer país que presenta cargos penales contra Megaspeed International, la empresa acusada de desviar chips de Nvidia a China. Según documentos judiciales, enfrenta dos cargos bajo la ley que castiga mover dinero obtenido de delitos graves; no se ha dicho de qué delito ni qué cantidad. Si la condenan, la multa puede llegar a 1 millón de dólares de Singapur o al doble del dinero en juego, lo que sea mayor. Megaspeed niega haber hecho nada malo.",
+   "impacto": [
+    [
+     "NVDA",
+     "neu",
+     "No acusan a Nvidia, pero el caso mantiene vivo el escándalo justo cuando la ley de chips va a entrar en vigor."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa fuera del índice: mueve poco."
+    ]
+   ],
+   "clave": "El caso Megaspeed llega a los tribunales: para NVDA es más ruido de titulares, no un golpe directo a sus ventas.",
+   "fuente": [
+    "Stock Analysis",
+    "https://stockanalysis.com/news/singapore-to-charge-megaspeed-criminal-proceeds/"
+   ]
+  },
+  {
+   "dia": "2026-12-27",
+   "cat": "M7",
+   "score": 9,
+   "principal": true,
+   "cifra": "−0,8 %",
+   "cifraTxt": "lo que bajaban los futuros del Nasdaq 100 el domingo por la noche tras el giro de Trump",
+   "titulo": "Trump no firmará la ley de chips, pero dejará que entre en vigor",
+   "paso": "El domingo, en Truth Social, Trump dijo que no firmará la ley que limita la venta de chips avanzados de IA a China, aunque tampoco la vetará, así que se convertirá en ley sin su firma. La llamó «equivocada» y «mala y peligrosa» para el país, y dijo que dañará la relación con China. Tres días antes había dicho que la firmaría. Según The Wall Street Journal y Axios, avisó a algunos republicanos de que la ley haría «inevitable» una invasión china de Taiwán. Hacia las 8:57 p. m. de Nueva York, los futuros del Nasdaq 100 caían un 0,8 %, hasta 28.049, y los del S&P 500 un 0,4 %.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "La ley sale adelante de todos modos: tendrá más límites para vender en China y más control sobre cada envío."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los futuros bajan un 0,8 % y el Kospi coreano, lleno de empresas de chips, cae más de un 1 %: la tecnología es la que más sufre."
+    ],
+    [
+     "AAPL · TSLA",
+     "down",
+     "China prometió «contramedidas firmes»; si responde con las tierras raras, fabricar teléfonos, coches y robots les saldría más caro."
+    ]
+   ],
+   "clave": "La ley de chips será ley aunque Trump la critique: el lunes 28 la presión vuelve a NVDA y lo que vigilar es qué responde China.",
+   "fuente": [
+    "Reuters",
+    "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27"
+   ]
+  },
+  {
+   "dia": "2026-12-27",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La última semana del año arranca con cautela: el dólar sigue en 106,11 y el yen cerca de 162",
+   "paso": "En las primeras horas del lunes en Asia, el índice del dólar estaba estable en 106,11, cerca de su máximo en 21 meses, y va camino de ganar un 8 % en 2026, su mayor subida anual desde 2022. El dólar estaba en 161,98 yenes y el euro subía un 0,2 %, hasta 1,0700 $. El bono a 10 años de EE. UU. bajaba a un 5,00 % y el oro (futuros de febrero) un 0,5 %, hasta 3.627 $. En el resumen de su reunión de diciembre, el Banco de Japón debatió cuánto sube los precios un yen débil.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Se queda quieto cerca de máximos: las apuestas por otra subida de la Fed en enero lo sostienen."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Casi en 162, la zona en la que Japón ya ha avisado de que puede intervenir; el Banco de Japón vigila el yen débil."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "Baja un 0,5 %: con el bono cerca del 5 %, el oro, que no paga intereses, sigue sin fuerza."
+    ]
+   ],
+   "clave": "Semana corta y con poca gente: el dólar espera a las actas de la Fed del miércoles 30 y el yen sigue en zona de intervención.",
+   "fuente": [
+    "Free Malaysia Today (Reuters)",
+    "https://freemalaysiatoday.com/category/business/2026/12/28/stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow"
+   ]
+  },
+  {
+   "dia": "2026-12-27",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "El regulador británico obliga a Meta a dejar funcionar en WhatsApp a los asistentes de IA rivales",
+   "paso": "La autoridad de competencia del Reino Unido (CMA) ordenó a Meta, como medida temporal, que deje operar en WhatsApp a asistentes de IA distintos de Muse, el suyo. La CMA abrió el 9 de diciembre una investigación para ver si Meta abusa de su posición al bloquear a los chatbots de otras empresas. No se ha dicho cuánto durará la medida. En junio, la Comisión Europea impuso una orden parecida y Meta la recurrió.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "Le cuesta más usar WhatsApp para que la gente elija Muse en lugar de asistentes rivales."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "Europa y el Reino Unido ya frenan a Meta en WhatsApp: su plan de IA no podrá apoyarse en cerrar la puerta a los rivales.",
+   "fuente": [
+    "FeaturedDaily",
+    "https://featureddaily.com/news/uk-orders-meta-to-let-rival-ai-agents-run-on-whatsapp"
+   ]
+  },
+  {
+   "dia": "2026-12-24",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Un juez de Ámsterdam prohíbe a Meta vender sus gafas con cámara en Países Bajos",
+   "paso": "Un tribunal de Ámsterdam ordenó el 24 de diciembre a Meta dejar de vender sus gafas con cámara, incluidas las hechas con Ray-Ban y Oakley, en Países Bajos, porque permiten grabar a la gente sin que se dé cuenta. También le prohíbe usar imágenes o audio que identifiquen a personas del país sin base legal, incluso para entrenar IA. Desde el 18 de enero de 2027, si no cumple, pagará 100.000 € al día, hasta 10 millones. Meta dice que el juez se equivoca y que recurrirá.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "Pierde un mercado para uno de sus productos de IA, y otros países podrían seguir el ejemplo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Países Bajos es un mercado pequeño: mueve poco al índice."
+    ]
+   ],
+   "clave": "La multa es pequeña para Meta; el riesgo real es que otros jueces europeos copien el fallo contra sus gafas.",
+   "fuente": [
+    "AI World Today (AP)",
+    "https://aiworldtoday.com/news/meta-appeal-dutch-smart-glasses-sales-ban"
+   ]
+  },
   {
    "dia": "2026-12-25",
    "cat": "M7",
@@ -166,9 +362,6 @@
    "dia": "2026-12-24",
    "cat": "M7",
    "score": 9,
-   "principal": true,
-   "cifra": "331–0",
-   "cifraTxt": "votos con los que la Cámara aprobó la ley de chips que Trump ahora dice que firmará",
    "titulo": "Trump dice que firmará la ley que limita la venta de chips de IA a China",
    "paso": "Trump dijo el jueves a NBC News que firmará la ley de control de exportaciones de chips «en cuanto me la envíen» y que no la vetará: «Creo que puede causar muchos problemas, pero la voy a firmar». Añadió que no la ve necesaria porque la relación con Xi Jinping es buena, pero que «podemos vivir con ella». La ley endurece la venta de chips avanzados de IA a China, obliga a rastrear dónde están los chips, limita el acceso desde la nube y presiona a los aliados para vender menos máquinas de fabricar chips a China. Tras la noticia, el S&P 500 recortó parte de su subida y las acciones de chips bajaron, aunque Nvidia cerró con un alza del 0,7 %.",
    "impacto": [
@@ -1378,35 +1571,6 @@
    ]
   },
   {
-   "dia": "2026-12-20",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Trump pide que la Fed baje las tasas 3 puntos de golpe, justo cuando el mercado espera otra subida en enero",
-   "paso": "El domingo, Trump publicó en Truth Social que bajar las tasas 3 puntos porcentuales daría a EE. UU. 20 billones de dólares en beneficios en diez años. No explicó cómo hizo la cuenta. El portal Seeking Alpha calcula que, incluso aplicando la bajada a toda la deuda pública, el ahorro sería de unos 1,23 billones al año, no 2 billones. El mercado va en sentido contrario: da cerca de un 83 % a que la Fed suba un 0,25 % a finales de enero, y el bono a 10 años sigue en torno al 4,98 %.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "El mercado no le cree por ahora y el dólar sigue cerca de su máximo en 21 meses; si la presión sobre la Fed crece, puede perder apoyo."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Las dudas sobre la independencia de la Fed ayudan al oro como refugio, pero hoy pesan más las tasas altas."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Unas tasas más bajas ayudarían a la tecnología, pero la Fed no da señales de bajarlas."
-    ]
-   ],
-   "clave": "Es presión política, no un cambio de rumbo: para el dólar mandan la inflación PCE del miércoles y la Fed de enero.",
-   "fuente": [
-    "Seeking Alpha",
-    "https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade"
-   ]
-  },
-  {
    "dia": "2026-12-21",
    "cat": "M7",
    "score": 7,
@@ -1487,127 +1651,6 @@
     "Invezz",
     "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
    ]
-  },
-  {
-   "dia": "2026-12-20",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "El Senado aprueba por unanimidad los límites a la venta de chips de IA a China y pasa la decisión a la Cámara",
-   "paso": "En la madrugada del domingo, el Senado de EE. UU. aprobó sin oposición un paquete para impedir que China consiga los chips de IA más avanzados. Junta tres leyes: una restringe la venta de esos chips a China, otra exige mecanismos de seguridad para que no acaben desviados y la tercera coordina con los aliados el control de las máquinas para fabricarlos. La Cámara espera votarlo desde este lunes 21 por una vía rápida que pide dos tercios de los votos. Todavía no se había publicado el texto final y, si pasa, faltaría la firma de Trump.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Si sale adelante, le costará más vender en China, justo cuando la acción venía de subir un 10,73 % en la semana, hasta 141,22 $. El mercado aún no ha podido reaccionar en la bolsa."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Nvidia pesa mucho en el índice, pero los futuros del Nasdaq 100 apenas bajaban un 0,15 % el domingo por la noche."
-    ]
-   ],
-   "clave": "El obstáculo del Senado ya está superado: para NVDA mandan ahora el voto de la Cámara, la firma de Trump y la letra pequeña del texto final.",
-   "fuente": [
-    "CNBC",
-    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-   ]
-  },
-  {
-   "dia": "2026-12-20",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La semana abre tranquila: Asia sube, el Brent pasa de 90 $ y el dólar casi no se mueve",
-   "paso": "En la mañana del lunes en Asia, el índice MSCI de Asia-Pacífico subía un 0,6 % y los futuros del S&P 500 apenas cambiaban, pese al voto del Senado sobre los chips. El Brent ganaba un 0,53 %, hasta 90,50 $, por los ataques de Irán a petroleros y de los hutíes a Arabia Saudí, donde fue atacado un muelle del puerto de Jazán, junto a una refinería. El euro estaba en 1,0680 $, el dólar en 161,69 yenes y el bono a 10 años en el 4,98 %. El miércoles salen el PIB y la inflación PCE de EE. UU.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Se queda cerca de sus máximos: el mercado espera a la inflación PCE del miércoles antes de moverse más."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Rebota un 0,4 % tras dos semanas de caídas, pero con los bonos cerca del 5 % le cuesta avanzar porque no paga intereses."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "Sigue cerca de 162 yenes, la zona en la que Japón ya ha avisado de que puede intervenir."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "El ánimo con la IA ayuda, pero el voto de la Cámara sobre los chips puede cambiarlo."
-    ]
-   ],
-   "clave": "El mercado abre en calma, con poca gente por las fiestas: el petróleo sobre 90 $ y la inflación PCE del miércoles son lo que puede mover al dólar.",
-   "fuente": [
-    "Bloomberg (vía swissinfo)",
-    "https://www.swissinfo.ch/eng/asia-stocks-open-higher-following-wall-street-gain:-markets-wrap/92575480"
-   ]
-  },
-  {
-   "dia": "2026-12-20",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Irán eleva a cuatro los petroleros que ardieron el sábado y los hutíes amenazan los puertos saudíes del mar Rojo",
-   "paso": "La Guardia Revolucionaria de Irán dice que cuatro petroleros explotaron y ardieron el sábado en Ormuz y al este del estrecho, dos de ellos mientras pasaban crudo de un barco a otro; no dio nombres ni heridos y nadie lo ha confirmado de forma independiente. El Mando Central de EE. UU. rechaza que fueran minas, porque las rutas principales están limpias. Además, los hutíes de Yemen avisaron de que Yeda y todos los puertos saudíes del mar Rojo, la ruta que usa Arabia Saudí para evitar Ormuz, serán objetivo. Irán cerró el paso por Ormuz del sábado por la noche al domingo por la mañana por mal tiempo.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Si el petróleo sigue caro, la inflación de EE. UU. aguanta y la Fed tiene más motivos para subir tasas en enero: apoyo para el dólar."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Más riesgo en el Golfo atrae dinero al oro como refugio, pero el dólar y los bonos cerca del 5 % lo frenan."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Un crudo más caro y bonos pagando más suelen pesar sobre las tecnológicas."
-    ]
-   ],
-   "clave": "El riesgo ya no es solo Ormuz, también el mar Rojo: si se confirman ataques a puertos saudíes, el Brent puede pasar con claridad de 90 $ esta semana.",
-   "fuente": [
-    "The Gold Herald (Reuters)",
-    "https://thegoldherald.com/news/gh-news-20261220-iran-four-more-tankers-hormuz-mines"
-   ]
-  },
-  {
-   "dia": "2026-12-19",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Irán dice que otros dos petroleros arden en Ormuz y lleva sus ataques fuera del Golfo",
-   "paso": "La Guardia Revolucionaria de Irán dijo este sábado que dos petroleros explotaron y quedaron en llamas en el estrecho de Ormuz por usar rutas «no autorizadas». Según CNN, Irán ya ataca también frente a Omán y al puerto emiratí de Fujairah, donde se pasaba el crudo de un barco a otro, y el petróleo que cruza Ormuz bajó de casi el 85 % de lo normal en octubre a cerca del 60 % a comienzos de diciembre. Además, el viernes EE. UU. sancionó a 12 empresas y 4 personas de siete países por comerciar con petróleo iraní.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Un petróleo más caro empuja la inflación de EE. UU. y refuerza la idea de que la Fed seguirá subiendo tasas, lo que sostiene al dólar."
-    ],
-    [
-     "USDJPY",
-     "up",
-     "Japón compra fuera casi todo su petróleo: si el crudo sube, necesita más dólares y el yen se debilita."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Más tensión en Oriente Medio atrae dinero al oro como refugio, pero las tasas altas en EE. UU. lo frenan."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Energía más cara y bonos pagando más suelen pesar en las tecnológicas."
-    ]
-   ],
-   "clave": "Lo ocurrido el fin de semana puede hacer abrir el lunes con el petróleo más caro: vigila si el Brent pasa de 90 $ y si eso empuja al dólar y a los bonos.",
-   "fuente": [
-    "CNN",
-    "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
-   ]
   }
  ],
  "mag": [
@@ -1657,12 +1700,12 @@
   [
    "2026-12-30",
    "Actas de la reunión de la Fed de diciembre",
-   "Mostrarán cuántos miembros quieren seguir subiendo tasas en 2027."
+   "2 p. m. de Nueva York: mostrarán cuántos miembros quieren seguir subiendo tasas en 2027."
   ],
   [
    "2027-01-01",
    "Plazo para la ley de chips",
-   "Trump dijo que la leería el 24 por la noche y que la firmará; China promete «contramedidas firmes»."
+   "Entra en vigor sin la firma de Trump; China promete «contramedidas firmes» y vigila sus tierras raras."
   ],
   [
    "2027-01-05",
@@ -1675,6 +1718,11 @@
    "Último día para opinar en la investigación de Comercio: puede afectar a TSLA."
   ],
   [
+   "2027-01-08",
+   "Informe de empleo de diciembre",
+   "El último gran dato de empleo antes de la reunión de la Fed de enero."
+  ],
+  [
    "2027-01-13",
    "Inflación CPI de diciembre",
    "Es el último dato de precios al consumidor antes de la reunión de la Fed de enero."
@@ -1682,7 +1730,7 @@
   [
    "2027-01-27",
    "Decisión de tasas de la Fed",
-   "Reunión del 26 y 27 de enero: el mercado da cerca de un 83 % a otra subida de tasas."
+   "Reunión del 26 y 27 de enero: el mercado da cerca de un 85 % a otra subida de tasas."
   ]
  ],
  "cola": []
