@@ -1,56 +1,124 @@
 {
- "actualizado": "28 dic 2026, 9:43 a. m.",
+ "actualizado": "28 dic 2026, 3:43 p. m.",
  "cinta": [
   [
-   "NASDAQ 100 FUT",
-   "27.988",
-   "−1,0 % a las 8:07 a. m.",
+   "NASDAQ",
+   "24.968,56",
+   "−0,87 % a las 10:10 a. m.",
    "d"
   ],
   [
-   "S&P 500 FUT",
-   "7.448,75",
-   "−0,6 %",
+   "S&P 500",
+   "7.390,75",
+   "−0,54 %",
+   "d"
+  ],
+  [
+   "TSLA",
+   "381,27 $",
+   "−3,1 %, la que más cae",
    "d"
   ],
   [
    "NVDA",
-   "139,00 $",
-   "−2,0 % antes de abrir",
+   "−2 %",
+   "a primera hora de la tarde",
    "d"
   ],
   [
    "DXY",
-   "106,37",
-   "+0,2 % tras el ataque a Cuba",
+   "106,43",
+   "+0,3 %; +8,3 % en 2026",
    "u"
   ],
   [
    "USDJPY",
-   "162,7",
-   "el yen sigue débil",
+   "162,9",
+   "máximo desde finales de julio",
    "u"
   ],
   [
    "ORO",
-   "3.601,24 $",
-   "al contado, −1,1 %",
+   "3.600 $",
+   "cerca de −1,3 %",
    "d"
   ],
   [
-   "BRENT",
-   "91,01 $",
-   "+0,23 %",
-   "u"
-  ],
-  [
    "VIX",
-   "17,15",
-   "desde 14,82",
+   "casi 16",
+   "+7 % a primera hora de la tarde",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-28",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Tesla cae más de un 3 % y es la gran tecnológica que más baja en un lunes de ventas",
+   "paso": "Con la bolsa ya abierta, Tesla perdía un 3,11 %, hasta 381,27 $, la peor de las grandes tecnológicas. Alphabet bajaba un 1,94 %, hasta 287,23 $; Meta un 1,90 %, hasta 722,89 $; Apple un 0,71 %, hasta 343,20 $, y Amazon un 0,61 %, hasta 272,54 $. Hacia las 10:10 a. m. de Nueva York (la misma hora en Bogotá), el Nasdaq caía un 0,87 %, hasta 24.968,56 puntos, y el S&P 500 un 0,54 %, hasta 7.390,75. No hay una noticia propia detrás de Tesla: pesan la toma de ganancias, el ataque a Cuba y la ley de chips. Son datos de media mañana, no de cierre.",
+   "impacto": [
+    [
+     "TSLA",
+     "down",
+     "Venía de subir un 4,65 % en cinco sesiones: con el mercado nervioso, los inversores recogen ganancias primero en lo que más subió."
+    ],
+    [
+     "GOOGL · META",
+     "down",
+     "La venta ya alcanza a las grandes de publicidad e IA, no solo a los chips."
+    ],
+    [
+     "AAPL · AMZN",
+     "down",
+     "Caen menos: el dinero se refugia en las que dependen menos de los chips y de China."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Con casi todas las grandes en rojo, el índice cae más que el S&P 500."
+    ]
+   ],
+   "clave": "La caída ya no es solo de chips: si TSLA, GOOGL y META no recuperan antes del cierre, el rebote de fin de año se complica.",
+   "fuente": [
+    "Longbridge",
+    "https://longbridge.com/en/news/309891505"
+   ]
+  },
+  {
+   "dia": "2026-12-28",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El dólar sube a 106,43 y pasa de 162,90 yenes, algo que no pasaba desde finales de julio",
+   "paso": "El índice del dólar subía un 0,3 %, hasta 106,43, y gana un 8,3 % en 2026. El dólar llegó a superar los 162,90 yenes por primera vez desde finales de julio, cuando EE. UU. y Japón intervinieron juntos para frenar la caída del yen. El euro bajaba un 0,2 %, hasta 1,0674 $, y el oro caía por debajo de 3.600 $. En el resumen de su reunión de diciembre, el Banco de Japón dijo que el yen débil es uno de los factores que más suben los precios en el país.",
+   "impacto": [
+    [
+     "USDJPY",
+     "up",
+     "Se acerca a 163, la zona que ya provocó una intervención en julio: cuanto más sube, mayor el riesgo de un giro brusco a la baja."
+    ],
+    [
+     "DXY",
+     "up",
+     "Las apuestas por otra subida de la Fed en enero y el miedo por el ataque a Cuba atraen dinero al dólar."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Baja a 1,0674 $: el euro pierde un 9,1 % frente al dólar en el año."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con un dólar más fuerte y el bono a 10 años en el 5 %, cae por debajo de 3.600 $."
+    ]
+   ],
+   "clave": "El USDJPY está en la zona que ya hizo intervenir a Japón en julio: si operas el yen, cuidado con un desplome repentino.",
+   "fuente": [
+    "Kitco (Reuters)",
+    "https://www.kitco.com/news/off-the-wire/2026-12-28/dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+   ]
+  },
   {
    "dia": "2026-12-28",
    "cat": "USD",
