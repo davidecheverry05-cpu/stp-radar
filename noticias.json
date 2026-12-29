@@ -1,56 +1,148 @@
 {
- "actualizado": "28 dic 2026, 9:43 p. m.",
+ "actualizado": "29 dic 2026, 12:43 p. m.",
  "cinta": [
   [
    "NASDAQ",
-   "25.091",
-   "−0,38 % al cierre del lunes",
+   "25.033",
+   "−0,23 % a mediodía del martes",
    "d"
   ],
   [
    "S&P 500",
-   "7.419",
-   "−0,16 % al cierre",
+   "7.399",
+   "−0,27 % a mediodía",
    "d"
   ],
   [
-   "NVDA",
-   "141,85 $",
-   "casi plana tras caer un 2 %",
-   "n"
+   "GOOGL",
+   "−1,4 %",
+   "robo de código de Gemini",
+   "d"
   ],
   [
-   "TSLA",
-   "385,83 $",
-   "−1,95 %, la que más cayó",
-   "d"
+   "BONO 10A",
+   "5,10 %",
+   "máximo en casi 4 semanas",
+   "u"
   ],
   [
    "DXY",
-   "106,37",
-   "estable en Asia; +8 % en 2026",
+   "106,43",
+   "firme, cerca de máximos de 21 meses",
    "n"
   ],
   [
    "USDJPY",
-   "162,65",
-   "tocó 162,91, máximo desde julio",
-   "u"
+   "162,75",
+   "tocó 162,91 el lunes",
+   "n"
   ],
   [
    "ORO",
-   "3.602 $",
-   "+0,3 % en Asia",
-   "u"
+   "3.588 $",
+   "−0,1 %, bajo 3.600 $",
+   "d"
   ],
   [
-   "BONO 10A",
-   "5,03 %",
-   "algo más bajo tras subastas flojas",
+   "DÉFICIT EE. UU.",
+   "162.700 M$",
+   "récord en bienes (noviembre)",
    "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-29",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El bono a 10 años sube al 5,06 %, máximo en tres semanas, y el dólar se mantiene firme en 106,43",
+   "paso": "El martes, el bono a 10 años de EE. UU. subió hasta el 5,06 %, su nivel más alto en tres semanas según Trading Economics, por las apuestas a más subidas de la Fed y el temor a que el Gobierno necesite emitir mucha deuda. El índice del dólar ganaba un 0,05 %, hasta 106,43, tras subir un 0,25 % el lunes; el dólar estaba quieto en 162,74 yenes y el euro en 1,0669 $. Cuba rompió relaciones diplomáticas con EE. UU. tras el ataque del lunes, y los operadores dan un 81,5 % a que la Fed suba un 0,25 % en enero.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Bonos que pagan más y apuestas por otra subida de la Fed hacen que tener dólares rinda más."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Sigue cerca de 162,91, su máximo desde julio; según un estratega de SMBC, Japón podría esperar a que pase de 164 antes de intervenir."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el bono a 10 años en máximos de tres semanas, pierde atractivo."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Si un bono seguro paga más del 5 %, los inversores exigen más a las acciones tecnológicas."
+    ]
+   ],
+   "clave": "El bono a 10 años vuelve a subir antes de las actas de la Fed del miércoles: mientras siga sobre el 5 %, el dólar manda y el oro sufre.",
+   "fuente": [
+    "Business Day (Reuters)",
+    "https://www.businessday.co.za/markets/2026-12-29-dollar-holds-firm-after-us-strikes-on-cuba/"
+   ]
+  },
+  {
+   "dia": "2026-12-29",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Un hacker copió código de dos modelos de Gemini en Navidad, y Alphabet cae cerca de un 1,5 %",
+   "paso": "Alphabet informó el martes al regulador de la bolsa (SEC) de que un atacante entró el 24 y el 25 de diciembre en un entorno de pruebas de Google en la nube, usando un fallo ligado a la credencial de un empleado, y copió código de Gemini 4 Hydrogen y Gemini 4 Carbon, dos de sus modelos de IA ya disponibles para el público. Google dice que bloqueó el acceso, que no ve señales de que se tocaran datos de clientes, de usuarios o de entrenamiento ni sus modelos sin lanzar, y que trabaja con la policía. No dijo cuánto código se llevó. La acción bajaba un 1,4 % a mediodía y fue la que más restó al Dow; CrowdStrike y Palo Alto subían cerca de un 2 %.",
+   "impacto": [
+    [
+     "GOOGL",
+     "down",
+     "Es la primera vez que avisa a la SEC de un ataque de este tipo: el mercado castiga la duda sobre cuánto se llevó el atacante."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Alphabet pesa mucho en el índice, pero el golpe es pequeño porque Google dice que sus productos funcionan con normalidad."
+    ]
+   ],
+   "clave": "El daño parece limitado, pero hasta que Google aclare qué código se llevó, GOOGL carga con un riesgo extra de titulares.",
+   "fuente": [
+    "CNBC",
+    "http://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+   ]
+  },
+  {
+   "dia": "2026-12-29",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street baja a mediodía: el bono a 10 años sube al 5,10 % y frena a las grandes tecnológicas",
+   "paso": "A las 11:45 a. m. de Nueva York (10:45 a. m. en Bogotá), el Nasdaq perdía un 0,23 %, hasta 25.033 puntos; el S&P 500 un 0,27 %, hasta 7.398,94, y el Dow Jones un 0,12 %, hasta 50.419,30. Alphabet caía un 1,4 %, Meta y Microsoft un 0,4 % y Nvidia un 0,5 %; Micron perdía un 2,4 %. El bono a 10 años subió hasta el 5,10 %, su nivel más alto en casi cuatro semanas, y va camino de su noveno día seguido al alza. El mercado da un 82,7 % a que la Fed suba un 0,25 % en enero. Son datos de media sesión, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Si un bono seguro paga más del 5 %, los inversores exigen más a las acciones tecnológicas y venden las que más subieron."
+    ],
+    [
+     "GOOGL · META · MSFT",
+     "down",
+     "Las grandes caen por segundo día seguido; a Alphabet además le pesa el robo de código de Gemini."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Los chips siguen débiles a tres días de que entre en vigor la ley que limita sus ventas a China."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el bono subiendo, se queda por debajo de 3.600 $."
+    ]
+   ],
+   "clave": "El bono a 10 años es hoy el que manda: mientras siga subiendo antes de las actas de la Fed, a la tecnología le cuesta recuperar.",
+   "fuente": [
+    "Reuters (vía MarketScreener)",
+    "https://www.marketscreener.com/news/wall-st-slips-as-ai-jitters-rising-yields-curb-risk-appetite-ce7959d8dd88f427"
+   ]
+  },
   {
    "dia": "2026-12-29",
    "cat": "USD",
@@ -83,6 +175,35 @@
    "fuente": [
     "Reuters (vía Yahoo Finance)",
     "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html"
+   ]
+  },
+  {
+   "dia": "2026-12-28",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "El déficit comercial de bienes de EE. UU. marca un récord de 162.700 millones de dólares por las compras para la IA",
+   "paso": "En noviembre, EE. UU. compró al exterior 162.700 millones de dólares más en bienes de los que vendió, un 8,7 % más que en octubre y el mayor déficit desde que hay registros. Los economistas esperaban que bajara a unos 146.400 millones. Las importaciones subieron un 1,8 %, hasta un récord de 373.600 millones, empujadas por un 5,2 % más de compras de equipos para empresas, sobre todo para la IA; las exportaciones cayeron un 3 %, hasta 210.900 millones. El dato puede restar crecimiento al PIB del cuarto trimestre.",
+   "impacto": [
+    [
+     "DXY",
+     "neu",
+     "Un déficit récord suele ser malo para el dólar, pero hoy pesan más los bonos al 5 % y la Fed: el índice sigue cerca de máximos."
+    ],
+    [
+     "NVDA · MSFT · AMZN · GOOGL · META",
+     "neu",
+     "Confirma que el gasto en centros de datos de IA sigue a toda máquina, algo que sostiene las ventas de chips."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Si el PIB del cuarto trimestre sale más flojo por este dato, podría bajar algo la presión sobre la Fed."
+    ]
+   ],
+   "clave": "El déficit récord no viene de un consumo desbocado sino de máquinas para la IA: es un freno al PIB, no una señal de alarma para el dólar.",
+   "fuente": [
+    "Reuters (vía MarketScreener)",
+    "http://www.marketscreener.com/news/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge-ce7959dbd18ff727"
    ]
   },
   {
@@ -418,30 +539,6 @@
    ]
   },
   {
-   "dia": "2026-12-24",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Un juez de Ámsterdam prohíbe a Meta vender sus gafas con cámara en Países Bajos",
-   "paso": "Un tribunal de Ámsterdam ordenó el 24 de diciembre a Meta dejar de vender sus gafas con cámara, incluidas las hechas con Ray-Ban y Oakley, en Países Bajos, porque permiten grabar a la gente sin que se dé cuenta. También le prohíbe usar imágenes o audio que identifiquen a personas del país sin base legal, incluso para entrenar IA. Desde el 18 de enero de 2027, si no cumple, pagará 100.000 € al día, hasta 10 millones. Meta dice que el juez se equivoca y que recurrirá.",
-   "impacto": [
-    [
-     "META",
-     "down",
-     "Pierde un mercado para uno de sus productos de IA, y otros países podrían seguir el ejemplo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Países Bajos es un mercado pequeño: mueve poco al índice."
-    ]
-   ],
-   "clave": "La multa es pequeña para Meta; el riesgo real es que otros jueces europeos copien el fallo contra sus gafas.",
-   "fuente": [
-    "AI World Today (AP)",
-    "https://aiworldtoday.com/news/meta-appeal-dutch-smart-glasses-sales-ban"
-   ]
-  },
-  {
    "dia": "2026-12-25",
    "cat": "M7",
    "score": 6,
@@ -468,30 +565,6 @@
    "fuente": [
     "Moneywise (Reuters)",
     "https://moneywise.com/news/top-stories/trump-china-ai-chip-bill-export-restrictions-retaliation"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Alemania aprueba que Tesla compre parte de EMAG, un fabricante de máquinas para piezas de robots",
-   "paso": "La oficina de competencia de Alemania (Bundeskartellamt) aprobó el miércoles 23 que Tesla compre parte de los activos de EMAG, una empresa de Salach que fabrica máquinas de alta precisión para mecanizar piezas de metal, una tecnología que se usa para hacer los motores de las articulaciones de robots humanoides. Tesla se queda también con patentes y personal. El regulador dijo que no ve problemas de competencia porque Tesla no vende esas máquinas. No se dio el precio de la compra.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Le da control sobre las máquinas que necesita para fabricar su robot Optimus en grandes cantidades, uno de los planes que sostienen su valor."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una compra pequeña de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "Tesla compra las máquinas para fabricar sus robots: no cambia sus cuentas hoy, pero muestra que Optimus avanza hacia la producción.",
-   "fuente": [
-    "Drive Tesla Canada",
-    "https://driveteslacanada.ca/news/germany-clears-tesla-emag-acquisition-optimus/"
    ]
   },
   {
@@ -550,6 +623,30 @@
    "fuente": [
     "AP (vía WDBO)",
     "https://www.wdbo.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
+   ]
+  },
+  {
+   "dia": "2026-12-24",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Un juez de Ámsterdam prohíbe a Meta vender sus gafas con cámara en Países Bajos",
+   "paso": "Un tribunal de Ámsterdam ordenó el 24 de diciembre a Meta dejar de vender sus gafas con cámara, incluidas las hechas con Ray-Ban y Oakley, en Países Bajos, porque permiten grabar a la gente sin que se dé cuenta. También le prohíbe usar imágenes o audio que identifiquen a personas del país sin base legal, incluso para entrenar IA. Desde el 18 de enero de 2027, si no cumple, pagará 100.000 € al día, hasta 10 millones. Meta dice que el juez se equivoca y que recurrirá.",
+   "impacto": [
+    [
+     "META",
+     "down",
+     "Pierde un mercado para uno de sus productos de IA, y otros países podrían seguir el ejemplo."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Países Bajos es un mercado pequeño: mueve poco al índice."
+    ]
+   ],
+   "clave": "La multa es pequeña para Meta; el riesgo real es que otros jueces europeos copien el fallo contra sus gafas.",
+   "fuente": [
+    "AI World Today (AP)",
+    "https://aiworldtoday.com/news/meta-appeal-dutch-smart-glasses-sales-ban"
    ]
   },
   {
@@ -666,6 +763,30 @@
    "fuente": [
     "Daily Maverick (Reuters)",
     "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/"
+   ]
+  },
+  {
+   "dia": "2026-12-23",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Alemania aprueba que Tesla compre parte de EMAG, un fabricante de máquinas para piezas de robots",
+   "paso": "La oficina de competencia de Alemania (Bundeskartellamt) aprobó el miércoles 23 que Tesla compre parte de los activos de EMAG, una empresa de Salach que fabrica máquinas de alta precisión para mecanizar piezas de metal, una tecnología que se usa para hacer los motores de las articulaciones de robots humanoides. Tesla se queda también con patentes y personal. El regulador dijo que no ve problemas de competencia porque Tesla no vende esas máquinas. No se dio el precio de la compra.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Le da control sobre las máquinas que necesita para fabricar su robot Optimus en grandes cantidades, uno de los planes que sostienen su valor."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una compra pequeña de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "Tesla compra las máquinas para fabricar sus robots: no cambia sus cuentas hoy, pero muestra que Optimus avanza hacia la producción.",
+   "fuente": [
+    "Drive Tesla Canada",
+    "https://driveteslacanada.ca/news/germany-clears-tesla-emag-acquisition-optimus/"
    ]
   },
   {
@@ -877,54 +998,6 @@
    ]
   },
   {
-   "dia": "2026-12-22",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "EE. UU. encuentra chips de Nvidia dentro de drones iraníes que atacaron a sus tropas, según The New York Times",
-   "paso": "Según The New York Times, que cita a funcionarios de defensa, la inteligencia de EE. UU. halló chips Jetson de Nvidia, pequeños ordenadores para robots y máquinas autónomas, en drones iraníes lanzados contra fuerzas de EE. UU. en Oriente Medio en los últimos seis meses. Eran modelos Jetson Orin y Jetson Thor, este último con un procesador Blackwell. Llegaron a Irán este año a través de intermediarios en el Sudeste Asiático, sobre todo Malasia, y en China. El informe no dice que Nvidia vendiera nada a Irán, y la empresa dice que se opone a que ejércitos rivales usen sus productos.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Da más argumentos para endurecer los controles justo cuando Trump decide si firma la ley de chips, y pone bajo la lupa también a los Jetson."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es otra presión sobre los chips, que ya cayeron con fuerza el martes."
-    ]
-   ],
-   "clave": "El problema ya no son solo los chips de centros de datos: también los Jetson, y eso suma presión para que Trump firme la ley.",
-   "fuente": [
-    "The Next Web (The New York Times)",
-    "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt"
-   ]
-  },
-  {
-   "dia": "2026-12-22",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Intel logra compromisos en China por más de 2 millones de chips de IA, en el hueco que deja Nvidia",
-   "paso": "Según Reuters, que cita a tres personas al tanto, ByteDance, Alibaba y Tencent están entre las empresas chinas que se comprometieron a comprar más de 2 millones de chips Crescent Island de Intel, que podrían valer más de 20.000 millones de dólares, aunque aún no hay pedidos en firme. Intel los ofrece como alternativa al RTX Pro 5500 de Nvidia, cuyos envíos a China están suspendidos, a entre 8.000 y 11.000 $ por chip. La producción en masa empezaría en el segundo trimestre de 2027, y no está claro cómo le afectará la nueva ley de chips.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Pierde terreno en un mercado que su CEO calcula en unos 50.000 millones de dólares al año: si tarda en volver, otros ocupan su sitio."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Son compromisos sin firmar de una empresa fuera de las 7 grandes: mueven poco al índice."
-    ]
-   ],
-   "clave": "China no espera a Nvidia: cada mes sin vender allí es un cliente que puede irse a Intel.",
-   "fuente": [
-    "US News (Reuters)",
-    "https://money.usnews.com/investing/news/articles/2026-12-22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters"
-   ]
-  },
-  {
    "dia": "2026-12-23",
    "cat": "M7",
    "score": 8,
@@ -1009,6 +1082,54 @@
    "fuente": [
     "Asymmetry News (Reuters, AP)",
     "https://asymmetry.news/overnight-tape-december-23-2026"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "EE. UU. encuentra chips de Nvidia dentro de drones iraníes que atacaron a sus tropas, según The New York Times",
+   "paso": "Según The New York Times, que cita a funcionarios de defensa, la inteligencia de EE. UU. halló chips Jetson de Nvidia, pequeños ordenadores para robots y máquinas autónomas, en drones iraníes lanzados contra fuerzas de EE. UU. en Oriente Medio en los últimos seis meses. Eran modelos Jetson Orin y Jetson Thor, este último con un procesador Blackwell. Llegaron a Irán este año a través de intermediarios en el Sudeste Asiático, sobre todo Malasia, y en China. El informe no dice que Nvidia vendiera nada a Irán, y la empresa dice que se opone a que ejércitos rivales usen sus productos.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Da más argumentos para endurecer los controles justo cuando Trump decide si firma la ley de chips, y pone bajo la lupa también a los Jetson."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es otra presión sobre los chips, que ya cayeron con fuerza el martes."
+    ]
+   ],
+   "clave": "El problema ya no son solo los chips de centros de datos: también los Jetson, y eso suma presión para que Trump firme la ley.",
+   "fuente": [
+    "The Next Web (The New York Times)",
+    "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Intel logra compromisos en China por más de 2 millones de chips de IA, en el hueco que deja Nvidia",
+   "paso": "Según Reuters, que cita a tres personas al tanto, ByteDance, Alibaba y Tencent están entre las empresas chinas que se comprometieron a comprar más de 2 millones de chips Crescent Island de Intel, que podrían valer más de 20.000 millones de dólares, aunque aún no hay pedidos en firme. Intel los ofrece como alternativa al RTX Pro 5500 de Nvidia, cuyos envíos a China están suspendidos, a entre 8.000 y 11.000 $ por chip. La producción en masa empezaría en el segundo trimestre de 2027, y no está claro cómo le afectará la nueva ley de chips.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Pierde terreno en un mercado que su CEO calcula en unos 50.000 millones de dólares al año: si tarda en volver, otros ocupan su sitio."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Son compromisos sin firmar de una empresa fuera de las 7 grandes: mueven poco al índice."
+    ]
+   ],
+   "clave": "China no espera a Nvidia: cada mes sin vender allí es un cliente que puede irse a Intel.",
+   "fuente": [
+    "US News (Reuters)",
+    "https://money.usnews.com/investing/news/articles/2026-12-22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters"
    ]
   },
   {
@@ -1369,30 +1490,6 @@
    ]
   },
   {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Amazon deja entrar por primera vez a un asistente de IA de fuera en su tienda: el de la startup Instinct",
-   "paso": "Amazon anunció el lunes un acuerdo con Instinct, una startup de San Francisco fundada en 2025: cuando sus usuarios en EE. UU. piden ayuda para comprar, el asistente muestra productos elegidos por Alexa for Shopping, el asistente de compras de Amazon. La compra se termina en la web o la app de Amazon, y las sugerencias pueden incluir anuncios. Hasta ahora Amazon bloqueaba a los asistentes de otras empresas, como ChatGPT de OpenAI o Muse de Meta. No se dieron cifras del acuerdo; la acción subía un 1,3 % por la mañana.",
-   "impacto": [
-    [
-     "AMZN",
-     "up",
-     "Abre la puerta a vender a través de otros asistentes de IA sin perder el control de la compra ni de sus anuncios."
-    ],
-    [
-     "META",
-     "neu",
-     "Amazon negocia con Meta sobre Muse: este acuerdo le da más fuerza para poner sus condiciones."
-    ]
-   ],
-   "clave": "Amazon no se cierra a los asistentes de IA, pero los deja entrar a su manera: con su tienda, sus anuncios y su propio asistente en el centro.",
-   "fuente": [
-    "Stock Analysis",
-    "https://stockanalysis.com/news/amazon-instinct-ai-shopping-partnership/"
-   ]
-  },
-  {
    "dia": "2026-12-22",
    "cat": "M7",
    "score": 6,
@@ -1424,426 +1521,6 @@
    "fuente": [
     "Bloomberg (vía swissinfo)",
     "https://www.swissinfo.ch/eng/asian-chip-stocks-drop-as-investors-rotate-away:-markets-wrap/92581178"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "La Cámara aprueba sin votos en contra los límites a los chips de IA para China, y la ley pasa a Trump",
-   "paso": "El lunes, en su último día de sesiones de este Congreso, la Cámara de Representantes aprobó por 331 votos a 0 el paquete que el Senado ya había aprobado el domingo por unanimidad. Junta tres leyes: una fija por ley la prohibición de vender los chips de IA más potentes a países como China, Irán o Corea del Norte y deja al Congreso revisar y frenar permisos; otra exige que los chips tengan sistemas para detectar si se desvían, y la tercera impide vender máquinas para fabricar chips a empresas de esos países. Ahora falta la firma de Trump, que no ha dicho si la pondrá.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Le será más difícil vender en China y cada envío tendrá más control. Aun así, la acción cerró con una subida del 0,2 %, hasta 141,44 $: el mercado ya lo esperaba."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "El índice de chips de Filadelfia bajó un 0,67 % en el día, pero el Nasdaq cerró en verde gracias a otras grandes tecnológicas."
-    ],
-    [
-     "AAPL · TSLA",
-     "neu",
-     "Si China responde, como ha avisado, podría complicarse la tregua comercial que vence el 10 de enero."
-    ]
-   ],
-   "clave": "El Congreso ya dijo que sí casi sin oposición: para NVDA lo que queda es si Trump firma y cómo responde China.",
-   "fuente": [
-    "LavX News (CNBC)",
-    "https://news.lavx.hu/article/house-passes-ai-export-control-bills-331-0-after-nvidia-scandal"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street cierra su cuarto día seguido al alza, con Alphabet, Amazon y Microsoft al frente",
-   "paso": "El lunes, el S&P 500 cerró con una subida del 0,66 %, hasta 7.349,16 puntos; el Nasdaq ganó un 0,52 %, hasta 25.017,28, y el Dow Jones un 0,45 %, hasta 49.799,83. En cuatro sesiones, el S&P 500 sube un 6,6 %, aunque sigue un 6 % por debajo de su récord del 6 de octubre. Alphabet ganó un 2,7 %, hasta 290,16 $; Amazon un 2,0 %, hasta 269,62 $; Microsoft un 1,5 %, hasta 458,76 $; Meta un 1,4 %, hasta 722,49 $, y Nvidia un 0,2 %. Los chips bajaron y Anthropic cayó un 4,2 % en su primer día en el Nasdaq 100. El bono a 10 años cerró en el 5,02 %.",
-   "impacto": [
-    [
-     "GOOGL · AMZN · MSFT · META",
-     "up",
-     "Fueron las grandes que más subieron: el dinero sigue volviendo a la tecnología que no depende tanto de los chips."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Casi plana, el mismo día en que la Cámara aprobó los límites a la venta de chips a China."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Sube por cuarto día, pero menos que el S&P 500 porque los chips frenan."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "Con el bono a 10 años pagando más del 5 %, el oro perdió un 1,2 %: no paga intereses."
-    ]
-   ],
-   "clave": "El rebote sigue vivo, pero con el bono sobre el 5 % y la inflación PCE del miércoles, la subida de fin de año todavía no está asegurada.",
-   "fuente": [
-    "The Company Chronicle",
-    "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "China promete «medidas firmes» si EE. UU. aprueba la ley de chips, y la tregua comercial vence el 10 de enero",
-   "paso": "El Ministerio de Exteriores de China acusó el lunes a EE. UU. de abusar de los controles de exportación y dijo que tomará medidas para proteger a sus empresas. La tregua comercial vence el 10 de enero y, si se rompe, China podría volver a limitar la venta de tierras raras. La Cámara debatió la ley por la mañana, pero el voto quedó para el final del día: algunos medios publicaron que ya estaba aprobada y fue un error que se corrigió. La Casa Blanca no ha dicho si Trump la firmará.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Si la ley sale adelante, vende menos en China, y además se arriesga a una respuesta de Pekín."
-    ],
-    [
-     "AAPL · TSLA",
-     "neu",
-     "Fabrican y venden mucho en China: si la tregua se complica, vuelve el riesgo de aranceles y de falta de materiales."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "El índice aguanta, pero los fabricantes de máquinas para hacer chips, como Applied Materials, Lam Research y KLA, caían entre un 4 % y un 5 %."
-    ]
-   ],
-   "clave": "El riesgo ya no es solo cuánto vende Nvidia en China: si Pekín responde, la tregua del 10 de enero queda en el aire.",
-   "fuente": [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-proposed-chip-restrictions-161730043.html"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El petróleo se da la vuelta y cierra al alza: el Brent termina en 90,61 $ por nuevos ataques a barcos",
-   "paso": "Después de bajar de 90 $ por la mañana, el Brent cerró el lunes en 90,61 $ por barril, un 0,7 % más, y el WTI en 81,67 $, un 1,2 % más. Pesaron los nuevos ataques a petroleros frente a Irak, cerca de Ormuz y en el golfo de Omán, y el ataque hutí al puerto saudí de Jazán. También ayudó que hay poca gente operando a final de año, lo que exagera los movimientos. El Brent sube casi un 50 % en 2026.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Un petróleo caro mantiene alta la inflación y da a la Fed más motivos para subir tasas: apoyo para el dólar."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: aunque hay riesgo de guerra, caía cerca de un 1,2 % por la tarde, con el bono a 10 años en torno al 5 %."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Una energía más cara aleja el alivio en las tasas que necesita la tecnología."
-    ]
-   ],
-   "clave": "El Brent cierra por encima de 90 $: si se mantiene ahí, sube la presión sobre la inflación justo antes del dato PCE del miércoles.",
-   "fuente": [
-    "Rigzone (Bloomberg)",
-    "https://www.rigzone.com/news/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "La Cámara vota hoy la ley de chips: prohibiría vender a empresas en China los Blackwell de Nvidia",
-   "paso": "La votación se espera hacia las 4 p. m. de Nueva York (la misma hora en Bogotá), según Tech Times. La ley divide los chips en dos grupos: los «restringidos», como los Blackwell de Nvidia, no podrían recibir permiso para venderse a empresas dentro de China; los «cubiertos», como el H200, sí, avisando al Congreso con 15 días. También limita que empresas chinas alquilen chips avanzados por la nube y obliga a rastrear los que salen del país. Si la Cámara aprueba el mismo texto que el Senado, pasa a Trump, que no ha dicho si lo firmará.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Menos margen para vender en China y más control sobre cada envío. Aun así, la acción subía un poco a media sesión: según Bloomberg, buena parte de estas reglas ya se aplicaba."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Los fabricantes de chips son los más afectados; el resto del índice lo nota poco por ahora."
-    ]
-   ],
-   "clave": "Lo que cuenta es si la Cámara aprueba el mismo texto que el Senado: si lo cambia, la ley tendría que volver a votarse y se retrasaría.",
-   "fuente": [
-    "ABC News",
-    "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El bono a 10 años vuelve a pasar del 5 % y el oro cae cerca de un 1 %, aunque el dólar afloja un poco",
-   "paso": "El lunes por la mañana en Nueva York, el bono de EE. UU. a 10 años pagaba un 5,02 %, casi un 0,04 % más que el viernes. El oro bajaba un 0,91 %, hasta 3.619,40 $, y borraba el pequeño rebote de la noche. El índice del dólar cedía cerca de un 0,16 %, hasta 106,12, y el euro volvía a la zona de 1,07 $, según Trading Economics. El mercado da cerca de un 84 % a que la Fed suba un 0,25 % en enero.",
-   "impacto": [
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses. Cuando los bonos pagan más del 5 %, el oro pierde atractivo."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Descansa tras ocho semanas de subida, pero unos bonos que pagan tanto siguen siendo un apoyo para el dólar."
-    ],
-    [
-     "EURUSD",
-     "up",
-     "Se aleja un poco de su mínimo en 21 meses, con poca gente operando por las fiestas."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Si un bono seguro paga un 5 %, los inversores se vuelven más exigentes con las acciones tecnológicas."
-    ]
-   ],
-   "clave": "El 5 % del bono a 10 años es el nivel a vigilar: si la inflación PCE del miércoles sale alta, puede subir más y presionar al oro y a la tecnología.",
-   "fuente": [
-    "The Motley Fool",
-    "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street pierde fuerza a media sesión: el Nasdaq apenas sube un 0,16 % por la caída de los chips",
-   "paso": "A las 11:36 a. m. de Nueva York, el Nasdaq subía solo un 0,16 %, hasta 24.929,59 puntos, después de ganar más de un 0,7 % al abrir. El S&P 500 sumaba un 0,47 %, hasta 7.335,44, y el Dow Jones un 0,40 %, hasta 49.772,03. Alphabet ganaba un 3,2 % y Meta un 2,5 %, pero un fondo de fabricantes de chips perdía un 3 % hacia las 11 a. m., según Bloomberg. Anthropic caía un 9,7 % en su primer día en el Nasdaq 100. Son datos de media sesión, no de cierre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "neu",
-     "Las grandes tecnológicas empujan hacia arriba y los chips hacia abajo: el índice se queda casi plano."
-    ],
-    [
-     "GOOGL · META",
-     "up",
-     "Son las que más suben de las 7 grandes; a Alphabet le ayuda la buena acogida de su IA Gemini Helium."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Aguanta en verde por poco mientras otros chips caen, a la espera del voto de la Cámara."
-    ]
-   ],
-   "clave": "El S&P 500 busca su cuarto día al alza, pero la subida depende de pocas empresas: espera al cierre antes de darla por buena.",
-   "fuente": [
-    "GV Wire (Reuters)",
-    "https://gvwire.com/2026/12/21/wall-street-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness/"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Amazon lo hace oficial: comprará durante 20 años la electricidad de una central nuclear en Pensilvania",
-   "paso": "Amazon y Vistra confirmaron el lunes lo que Bloomberg había adelantado el viernes. Amazon firmó un contrato de 20 años para comprar 1.872 megavatios de los dos reactores que ya funcionan en Beaver Valley; empieza el 1 de enero de 2027 y llega al total en 2029. Además, pondrá dinero para estudiar si se pueden construir allí 12 reactores pequeños de X-energy, con hasta 960 megavatios. Esa segunda parte todavía no es una decisión de construir. No se dio ningún precio.",
-   "impacto": [
-    [
-     "AMZN",
-     "neu",
-     "Asegura mucha energía a largo plazo en plena carrera de la IA, pero es otro compromiso de gasto y no se sabe cuánto cuesta."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "La compra de energía ya está firmada; los reactores nuevos, no: no cambia las cuentas de Amazon a corto plazo.",
-   "fuente": [
-    "Stock Analysis",
-    "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Suiza aprueba la conducción asistida de Tesla, que además contratará a miles de personas en Alemania",
-   "paso": "La oficina federal de carreteras de Suiza confirmó el lunes que autorizó Tesla Assisted Driving, y Tesla ya empieza a activarlo por 99 francos al mes. El conductor tiene que vigilar en todo momento. Suiza no es de la UE, donde el permiso se espera para enero. Aparte, el director de la fábrica de Grünheide, cerca de Berlín, dijo que sumará probablemente más de mil empleados a los 13.000 actuales y que quiere fabricar allí el Cybercab desde 2029.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Otro país donde cobrar cada mes por su software, y una señal de que quiere crecer en Europa; la acción subía cerca de un 1 % por la mañana."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "Suiza es un mercado pequeño: lo que de verdad pesa para TSLA es el permiso de toda la UE, que se espera en enero.",
-   "fuente": [
-    "finanzen.ch",
-    "https://finanzen.ch/nachrichten/aktien/tesla-aktie-gefragt-werksleiter-kuendigt-tausende-neue-jobs-in-gruenheide-an-schweizer-zulassung-fuer-fahrassistenten-1036848207"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Singapur abre otra investigación a Megaspeed, la empresa acusada de desviar chips de Nvidia a China",
-   "paso": "El Gobierno de Singapur nombró a un inspector con plenos poderes para revisar los negocios, las cuentas y la dirección de Megaspeed y de otras tres empresas relacionadas. Se suma al caso que la policía y la aduana llevan desde febrero de 2025. El ministro del Interior, K. Shanmugam, dijo que el país está dispuesto a cambiar sus leyes para proteger los chips de EE. UU. Megaspeed ha negado cualquier contrabando. No hay fecha para el informe.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "La investigación apunta a Megaspeed y no a Nvidia, pero puede sacar a la luz nuevos datos sobre cómo llegaron sus chips a China."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "El mercado apenas lo notó: hoy pesan más el voto de la Cámara y los bonos."
-    ]
-   ],
-   "clave": "El caso Megaspeed sigue creciendo fuera de EE. UU.: para NVDA es un riesgo de titulares, no de ventas, por ahora.",
-   "fuente": [
-    "Trend & Ticker",
-    "https://trendandticker.com/news/technology/2026-12-21/singapore-inspector-megaspeed-companies-act-probe"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "La Unión Europea revisará la compra de Hugging Face por Nvidia, y los demócratas avisan de que tendría demasiado poder",
-   "paso": "La Comisión Europea dijo el lunes que revisará la compra de Hugging Face, la gran plataforma donde se comparten modelos de IA, por 12.930 millones de dólares. Lo pidió la propia Nvidia, para pasar un solo examen en vez de tres (Alemania, Irlanda e Italia). Nvidia todavía tiene que presentar los papeles y no puede cerrar la compra sin el visto bueno; espera hacerlo en la primera mitad de 2027. En EE. UU., Chuck Schumer y otros líderes demócratas advirtieron de que la operación puede reforzar su dominio en la IA.",
-   "impacto": [
-    [
-     "NVDA",
-     "neu",
-     "Un solo examen simplifica el trámite, pero Bruselas puede poner condiciones o frenar la compra, y crece la presión política en EE. UU."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una noticia de una sola empresa y la decisión tardará meses: mueve poco al índice."
-    ]
-   ],
-   "clave": "No es un no, es el inicio del examen: para NVDA el riesgo a vigilar es que Bruselas exija condiciones para aprobar la compra.",
-   "fuente": [
-    "The Next Web",
-    "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street abre en verde y busca su cuarto día al alza: el Nasdaq sube un 0,7 %, con Alphabet y Meta al frente",
-   "paso": "En los primeros minutos del lunes, el Nasdaq subía un 0,73 %, hasta 25.069,10 puntos; el S&P 500 un 0,60 %, hasta 7.345,25, y el Dow Jones un 0,29 %, hasta 49.717,33. Antes de abrir, Alphabet ganaba un 3,8 %, Meta un 2,8 %, Tesla un 1,8 % y Nvidia un 1,3 %, menos que de madrugada. En cambio, los fabricantes de máquinas para hacer chips bajaban por la ley que vota hoy la Cámara: Lam Research perdía un 1,8 % y KLA un 1,6 %. Son datos de apertura, no de cierre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Las grandes tecnológicas tiran del índice y crece la idea de una subida de fin de año."
-    ],
-    [
-     "GOOGL · META",
-     "up",
-     "Eran las que más subían de las 7 grandes antes de abrir; a Alphabet le ayuda su nueva IA, Gemini Helium."
-    ],
-    [
-     "TSLA",
-     "up",
-     "Sube con el resto de las grandes, sin una noticia propia detrás."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Pierde parte de la fuerza que tenía de madrugada: el voto de la Cámara sobre los chips para China sigue pendiente."
-    ]
-   ],
-   "clave": "La bolsa abre con buen ánimo, pero esta semana hay poca gente operando por las fiestas y los movimientos pueden exagerarse: espera al voto de la Cámara y al cierre.",
-   "fuente": [
-    "Reuters (vía Yahoo Finance)",
-    "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-higher-megacaps-143719636.html"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Alphabet sube más de un 3 % antes de abrir, tras lanzar Gemini Helium, su nueva IA más barata de usar",
-   "paso": "La acción de Google ganaba más de un 3 % antes de la apertura del lunes, la mayor subida entre las 7 Magníficas a esa hora. La prensa lo relaciona con Gemini Helium, el modelo de IA que presentó el viernes 18: se dice que iguala en una prueba a un modelo avanzado de Anthropic, con un coste por tarea cerca de un 70 % menor. La causa no está confirmada, y antes de abrir se negocia poco, así que el precio puede cambiar.",
-   "impacto": [
-    [
-     "GOOGL",
-     "up",
-     "Si hacer funcionar su IA cuesta menos, puede atraer más clientes sin gastar tanto; la acción venía de cerrar en 282,49 $ el viernes."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Alphabet es una de las empresas con más peso del índice: su subida ayuda a los futuros."
-    ]
-   ],
-   "clave": "El mercado premia una IA más barata, pero es un movimiento antes de abrir: espera a ver si GOOGL lo mantiene con la bolsa abierta.",
-   "fuente": [
-    "BlockBeats",
-    "https://en.theblockbeats.news/flash/383953"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Nvidia sube cerca de un 3 % antes de abrir pese al voto de la Cámara, y Wall Street apunta a su cuarto día al alza",
-   "paso": "A las 5:20 a. m. de Nueva York, los futuros del Nasdaq 100 subían un 0,65 %, los del S&P 500 un 0,41 % y los del Dow Jones un 0,12 %. Nvidia ganaba un 3,1 %, Tesla un 2,1 % y Meta un 1,9 %, aunque la Cámara tiene previsto votar hoy los límites a los chips de IA para China. Aun así, el S&P 500 va camino de su cuarto mes seguido en rojo, algo que no pasaba a final de año desde 1941.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Por ahora el mercado no se asusta con la ley, pero el resultado del voto puede cambiar el precio durante el día."
-    ],
-    [
-     "TSLA · META",
-     "up",
-     "Suben con el resto de la tecnología: crece la idea de una subida de fin de año."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Los futuros apuntan a una apertura en verde; la próxima prueba es la inflación PCE del miércoles."
-    ]
-   ],
-   "clave": "El ánimo sigue siendo bueno, pero hoy manda la Cámara: si aprueba la ley de chips, NVDA puede devolver parte de la subida.",
-   "fuente": [
-    "Reuters (vía Investing.com)",
-    "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760"
-   ]
-  },
-  {
-   "dia": "2026-12-21",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "El petróleo no aguanta sobre 90 $: el Brent toca 90,84 $ y se da la vuelta pese a dos nuevos ataques en Ormuz",
-   "paso": "El Brent llegó a 90,84 $ el lunes, pero bajó hasta 89,76 $, un 0,29 % menos que el viernes. La agencia marítima británica UKMTO informó de ataques a un carguero y a un petrolero en el estrecho de Ormuz; los dos barcos se incendiaron, y el fuego del petrolero ya está apagado, sin heridos. Arabia Saudí dijo que el ataque a Jazán no frenó la actividad del puerto. Pesa la idea de que en 2027 sobrará petróleo: el banco ING espera que el Brent termine ese año cerca de 70 $.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un petróleo que se frena quita algo de presión a la inflación, pero el mercado sigue esperando que la Fed suba tasas en enero."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "El riesgo de guerra lo apoya como refugio, pero con los bonos cerca del 5 % le cuesta subir porque no paga intereses."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Si la energía deja de encarecerse, baja un poco la presión sobre las tasas, algo que ayuda a la tecnología."
-    ]
-   ],
-   "clave": "Los ataques siguen, pero el mercado no ve que falte petróleo: los 90 $ del Brent son el nivel a vigilar esta semana.",
-   "fuente": [
-    "Invezz",
-    "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
    ]
   }
  ],
@@ -1897,6 +1574,11 @@
    "2 p. m. de Nueva York: mostrarán cuántos miembros quieren seguir subiendo tasas en 2027."
   ],
   [
+   "2026-12-31",
+   "Peticiones de subsidio por desempleo",
+   "Se esperan 190.000, frente a 181.000 la semana anterior."
+  ],
+  [
    "2027-01-01",
    "Plazo para la ley de chips",
    "Entra en vigor sin la firma de Trump; China promete «contramedidas firmes» y vigila sus tierras raras."
@@ -1927,5 +1609,40 @@
    "Reunión del 26 y 27 de enero: el mercado da cerca de un 85 % a otra subida de tasas."
   ]
  ],
- "cola": []
+ "cola": [
+  {
+   "dia": "2026-12-29",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El dólar marca un nuevo máximo del año en 106,69 y el oro cae por debajo de 3.560 $",
+   "paso": "El martes por la tarde, el índice del dólar subía un 0,26 %, hasta 106,69, su nivel más alto de 2026. El oro caía más de un 1 %, hasta unos 3.554 $, después de haber llegado cerca de 3.624 $ en el día; ya ha perdido cerca de un 36 % desde su máximo de enero, de unos 5.600 $. La probabilidad de que la Fed suba un 0,25 % el 27 de enero pasó del 82 % al 85 %. El mercado espera las actas de la Fed del miércoles.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Más apuestas por otra subida de la Fed hacen que tener dólares pague más: el índice rompe su máximo del año."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con un dólar más fuerte y bonos sobre el 5 %, pierde atractivo y baja de 3.560 $."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Si el dólar gana fuerza frente a casi todas las monedas, el euro baja."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Tasas más altas durante más tiempo pesan sobre la tecnología, que sigue en rojo por la tarde."
+    ]
+   ],
+   "clave": "El dólar está en máximos del año antes de las actas de la Fed: mientras se espere otra subida en enero, el oro lo tiene difícil.",
+   "fuente": [
+    "FXStreet",
+    "https://www.fxstreet.com/news/gold-price-sinks-below-3-600-as-us-dollar-hits-fresh-2026-high-202612291809"
+   ]
+  }
+ ]
 }
