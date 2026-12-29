@@ -1,56 +1,124 @@
 {
- "actualizado": "29 dic 2026, 12:43 p. m.",
+ "actualizado": "29 dic 2026, 6:43 p. m.",
  "cinta": [
   [
    "NASDAQ",
-   "25.033",
-   "−0,23 % a mediodía del martes",
+   "24.936",
+   "−0,61 % al cierre del martes",
    "d"
   ],
   [
    "S&P 500",
-   "7.399",
-   "−0,27 % a mediodía",
+   "7.393",
+   "−0,35 % al cierre",
    "d"
   ],
   [
-   "GOOGL",
-   "−1,4 %",
-   "robo de código de Gemini",
+   "DXY",
+   "106,80",
+   "+0,36 %, máximo del año",
+   "u"
+  ],
+  [
+   "EURUSD",
+   "1,0621",
+   "mínimo del año",
+   "d"
+  ],
+  [
+   "GBPUSD",
+   "1,2728",
+   "mínimo del año",
+   "d"
+  ],
+  [
+   "ORO",
+   "3.553 $",
+   "−1,38 % al cierre",
    "d"
   ],
   [
    "BONO 10A",
-   "5,10 %",
-   "máximo en casi 4 semanas",
+   "5,06 %",
+   "cerca de máximos de un mes",
    "u"
   ],
   [
-   "DXY",
-   "106,43",
-   "firme, cerca de máximos de 21 meses",
-   "n"
-  ],
-  [
    "USDJPY",
-   "162,75",
-   "tocó 162,91 el lunes",
+   "162,71",
+   "cerca de la zona de intervención",
    "n"
-  ],
-  [
-   "ORO",
-   "3.588 $",
-   "−0,1 %, bajo 3.600 $",
-   "d"
-  ],
-  [
-   "DÉFICIT EE. UU.",
-   "162.700 M$",
-   "récord en bienes (noviembre)",
-   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-29",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Wall Street cierra en rojo: el Nasdaq baja un 0,61 % y Alphabet, Nvidia y Meta pierden más de un 1 %",
+   "paso": "El martes, el Nasdaq cerró con una caída del 0,61 %, hasta 24.936,33 puntos; el S&P 500 bajó un 0,35 %, hasta 7.393,40, y el Dow Jones un 0,05 %, hasta 50.455,94. Entre las grandes, Alphabet perdió un 1,4 %, hasta 281,75 $; Nvidia un 1,2 %, hasta 140,11 $, y Meta un 1,0 %, hasta 722,07 $, mientras Microsoft y Tesla cedieron un 0,4 %, Apple un 0,1 % y Amazon quedó plana. Micron se hundió un 4,54 % por dudas sobre los precios de la memoria. El oro cayó un 1,38 %, hasta 3.553,50 $, y el bono a 10 años quedó cerca del 5,06 %.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Con el bono a 10 años sobre el 5 %, los inversores siguen vendiendo tecnología antes de las actas de la Fed."
+    ],
+    [
+     "GOOGL · META",
+     "down",
+     "Las comunicaciones fueron el sector más flojo; a Alphabet además le pesa el robo de código de Gemini."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Los chips vuelven a caer, arrastrados por Micron y a dos días de que entre en vigor la ley de chips."
+    ],
+    [
+     "AAPL · AMZN · MSFT · TSLA",
+     "neu",
+     "Caen poco o nada: el dinero se refugia en las grandes menos ligadas a los chips."
+    ]
+   ],
+   "clave": "Segundo día seguido en rojo para la tecnología: hasta que pasen las actas de la Fed del miércoles, el bono a 10 años sigue marcando el paso.",
+   "fuente": [
+    "The Motley Fool",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+   ]
+  },
+  {
+   "dia": "2026-12-29",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El dólar marca un nuevo máximo del año en 106,69 y el oro cae por debajo de 3.560 $",
+   "paso": "El martes por la tarde, el índice del dólar subía un 0,26 %, hasta 106,69, su nivel más alto de 2026. El oro caía más de un 1 %, hasta unos 3.554 $, después de haber llegado cerca de 3.624 $ en el día; ya ha perdido cerca de un 36 % desde su máximo de enero, de unos 5.600 $. La probabilidad de que la Fed suba un 0,25 % el 27 de enero pasó del 82 % al 85 %. El mercado espera las actas de la Fed del miércoles.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Más apuestas por otra subida de la Fed hacen que tener dólares pague más: el índice rompe su máximo del año."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con un dólar más fuerte y bonos sobre el 5 %, pierde atractivo y baja de 3.560 $."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Si el dólar gana fuerza frente a casi todas las monedas, el euro baja."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Tasas más altas durante más tiempo pesan sobre la tecnología, que sigue en rojo por la tarde."
+    ]
+   ],
+   "clave": "El dólar está en máximos del año antes de las actas de la Fed: mientras se espere otra subida en enero, el oro lo tiene difícil.",
+   "fuente": [
+    "FXStreet",
+    "https://www.fxstreet.com/news/gold-price-sinks-below-3-600-as-us-dollar-hits-fresh-2026-high-202612291809"
+   ]
+  },
   {
    "dia": "2026-12-29",
    "cat": "USD",
@@ -1609,40 +1677,5 @@
    "Reunión del 26 y 27 de enero: el mercado da cerca de un 85 % a otra subida de tasas."
   ]
  ],
- "cola": [
-  {
-   "dia": "2026-12-29",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "El dólar marca un nuevo máximo del año en 106,69 y el oro cae por debajo de 3.560 $",
-   "paso": "El martes por la tarde, el índice del dólar subía un 0,26 %, hasta 106,69, su nivel más alto de 2026. El oro caía más de un 1 %, hasta unos 3.554 $, después de haber llegado cerca de 3.624 $ en el día; ya ha perdido cerca de un 36 % desde su máximo de enero, de unos 5.600 $. La probabilidad de que la Fed suba un 0,25 % el 27 de enero pasó del 82 % al 85 %. El mercado espera las actas de la Fed del miércoles.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Más apuestas por otra subida de la Fed hacen que tener dólares pague más: el índice rompe su máximo del año."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con un dólar más fuerte y bonos sobre el 5 %, pierde atractivo y baja de 3.560 $."
-    ],
-    [
-     "EURUSD",
-     "down",
-     "Si el dólar gana fuerza frente a casi todas las monedas, el euro baja."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Tasas más altas durante más tiempo pesan sobre la tecnología, que sigue en rojo por la tarde."
-    ]
-   ],
-   "clave": "El dólar está en máximos del año antes de las actas de la Fed: mientras se espere otra subida en enero, el oro lo tiene difícil.",
-   "fuente": [
-    "FXStreet",
-    "https://www.fxstreet.com/news/gold-price-sinks-below-3-600-as-us-dollar-hits-fresh-2026-high-202612291809"
-   ]
-  }
- ]
+ "cola": []
 }
