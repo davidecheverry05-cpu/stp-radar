@@ -1,56 +1,151 @@
 {
- "actualizado": "30 dic 2026, 9:43 a. m.",
+ "actualizado": "30 dic 2026, 3:45 p. m.",
  "cinta": [
   [
    "NASDAQ",
-   "24.974",
-   "+0,2 % en la apertura del miércoles",
-   "u"
-  ],
-  [
-   "S&P 500",
-   "7.397",
-   "+0,1 % en la apertura",
-   "u"
-  ],
-  [
-   "BONO 10A",
-   "5,105 %",
-   "máximo desde el 4 de dic",
-   "u"
-  ],
-  [
-   "DXY",
-   "106,78",
-   "cerca del máximo del año",
-   "n"
-  ],
-  [
-   "EURUSD",
-   "1,0608",
-   "−0,2 % tras la inflación de España",
+   "24.659",
+   "−1,11 % en la tarde tras las actas",
    "d"
   ],
   [
-   "USDJPY",
-   "162,46",
-   "el yen se recupera un poco",
+   "S&P 500",
+   "7.322",
+   "−0,96 % en la tarde",
+   "d"
+  ],
+  [
+   "DOW",
+   "49.981",
+   "vuelve a bajar de 50.000",
+   "d"
+  ],
+  [
+   "BONO 10A",
+   "5,06 %",
+   "−0,01 % tras las actas",
+   "n"
+  ],
+  [
+   "DXY",
+   "106,94",
+   "cerca de su máximo en 22 meses",
+   "u"
+  ],
+  [
+   "EURUSD",
+   "1,0609",
+   "mínimo en unos 22 meses",
    "d"
   ],
   [
    "ORO",
-   "3.537 $",
-   "−0,2 % al contado",
+   "3.527 $",
+   "−0,4 %, mínimo en unos 16 meses",
    "d"
   ],
   [
-   "BRENT",
-   "87,23 $",
-   "−2,4 % por más crudo en EE. UU.",
+   "WTI",
+   "−2,9 %",
+   "quinto día seguido de caídas",
    "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-30",
+   "cat": "USD",
+   "score": 9,
+   "titulo": "Las actas de la Fed confirman que casi todos sus miembros quieren seguir subiendo las tasas en 2027",
+   "paso": "Las actas de la reunión del 8 y 9 de diciembre, publicadas este miércoles a las 2 p. m. de Nueva York (la misma hora en Bogotá), muestran que todos los miembros apoyaron la subida de 0,25 %, que dejó las tasas entre el 4 % y el 4,25 %, y que casi todos ven necesarias más subidas en su escenario base. Un par de miembros vieron motivos para subir 0,50 % en diciembre, y un par dijeron que podrían hacer falta subidas mayores de 0,25 % si la inflación no baja de forma clara. La mayoría cree que el avance contra la inflación se ha frenado. Tras el dato, el índice del dólar de Bloomberg subió un 0,1 %, a su nivel más alto en unos 21 meses, y el oro bajó un 0,4 %, a su mínimo en unos 16 meses.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Si la Fed va a seguir subiendo tasas, tener dólares paga más: el dólar va camino de su mejor año desde 2024."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "El euro cae un 0,2 %, a su nivel más bajo en unos 22 meses, porque la diferencia de tasas favorece al dólar."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con más subidas a la vista, cae a unos 3.527 $, su mínimo en unos 16 meses."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Tasas más altas durante más tiempo pesan sobre la tecnología: el Nasdaq 100 cae un 1,1 %."
+    ]
+   ],
+   "clave": "La Fed deja claro que no ha terminado de subir: mientras la inflación no ceda, el dólar tiene viento a favor y el oro y la tecnología, en contra.",
+   "fuente": [
+    "Bloomberg (vía swissinfo)",
+    "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes%3a-markets-wrap/92612489"
+   ],
+   "principal": true,
+   "cifra": "12-0",
+   "cifraTxt": "votación unánime para subir las tasas en diciembre; casi todos ven más subidas por delante"
+  },
+  {
+   "dia": "2026-12-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street cae cerca de un 1 % tras las actas de la Fed y Nvidia pierde casi un 3 %",
+   "paso": "En la última parte de la sesión del miércoles, el Dow Jones perdía un 0,94 %, hasta 49.980,70 puntos, y volvía a quedar por debajo de 50.000; el S&P 500 bajaba un 0,96 %, hasta 7.322,31, y el Nasdaq un 1,11 %, hasta 24.659,05. Nvidia caía un 2,9 % con el resto de los chips. SpaceX bajaba más de un 3 % y Tesla algo menos, después de que The New York Times publicara que ingenieros de SpaceX usaron a escondidas los modelos de IA de Anthropic para entrenar a Grok. A mediodía, Meta perdía un 2,2 %, Alphabet un 1,4 % y Apple un 0,9 %, mientras Microsoft subía un 0,2 %. Son datos de antes del cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Las actas apuntan a más subidas de tasas y vuelven las dudas sobre la IA: tercer día seguido en rojo para la tecnología."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Cae casi un 3 %: a las tasas altas se suma la ley de chips, que entra en vigor el 1 de enero."
+    ],
+    [
+     "META · GOOGL · AAPL",
+     "down",
+     "Las grandes de publicidad e IA vuelven a caer; a Alphabet todavía le pesa el robo de código de Gemini."
+    ],
+    [
+     "TSLA",
+     "down",
+     "Baja poco, arrastrada por el caso de SpaceX y Anthropic, otra empresa de Musk."
+    ]
+   ],
+   "clave": "Las actas de la Fed rompieron la calma: si el bono sigue sobre el 5 %, el cierre de año para la tecnología viene cuesta arriba.",
+   "fuente": [
+    "Reuters (vía MarketScreener)",
+    "https://www.marketscreener.com/news/wall-street-slumps-as-ai-uncertainty-flares-ce7959d8d08ff723"
+   ]
+  },
+  {
+   "dia": "2026-12-30",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "El regulador de EE. UU. amplía a 3,7 millones de coches su investigación sobre las manillas de Tesla",
+   "paso": "La agencia de seguridad vial de EE. UU. (NHTSA) pasó al siguiente nivel su investigación sobre las manillas de las puertas de Tesla, que pueden dejar a las personas atrapadas dentro del coche. La revisión cubre ahora unos 3,7 millones de vehículos y pasa de evaluación preliminar a análisis de ingeniería, la fase que puede terminar en una orden de llamada a revisión. Todavía no se ha ordenado ninguna.",
+   "impacto": [
+    [
+     "TSLA",
+     "down",
+     "Si termina en una llamada a revisión, tendría que arreglar millones de coches y sumaría otro golpe a su imagen."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "No hay orden de revisión todavía, pero TSLA suma otro frente con el regulador justo cuando va camino de su primer año en rojo desde 2022.",
+   "fuente": [
+    "The Hindu (Reuters)",
+    "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece"
+   ]
+  },
   {
    "dia": "2026-12-30",
    "cat": "USD",
@@ -243,10 +338,7 @@
    "fuente": [
     "FXStreet",
     "https://www.fxstreet.com/news/gold-price-sinks-below-3-600-as-us-dollar-hits-fresh-2026-high-202612291809"
-   ],
-   "principal": true,
-   "cifra": "106,69",
-   "cifraTxt": "nivel del índice del dólar el martes por la tarde, el más alto de 2026"
+   ]
   },
   {
    "dia": "2026-12-29",
@@ -1324,11 +1416,6 @@
  ],
  "agenda": [
   [
-   "2026-12-30",
-   "Actas de la reunión de la Fed de diciembre",
-   "2 p. m. de Nueva York: mostrarán cuántos miembros quieren seguir subiendo tasas en 2027."
-  ],
-  [
    "2026-12-31",
    "Peticiones de subsidio por desempleo",
    "Se esperan 190.000, frente a 181.000 la semana anterior."
@@ -1362,6 +1449,11 @@
    "2027-01-27",
    "Decisión de tasas de la Fed",
    "Reunión del 26 y 27 de enero: el mercado da cerca de un 85 % a otra subida de tasas."
+  ],
+  [
+   "2027-02-09",
+   "Los jefes de Google, Meta, SpaceX, OpenAI y Anthropic, ante el Congreso",
+   "Audiencia sobre seguridad de la IA: puede traer nuevas reglas para GOOGL y META."
   ]
  ],
  "cola": []
