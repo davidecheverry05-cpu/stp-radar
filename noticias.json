@@ -1,22 +1,22 @@
 {
- "actualizado": "30 dic 2026, 3:45 p. m.",
+ "actualizado": "30 dic 2026, 6:45 p. m.",
  "cinta": [
   [
    "NASDAQ",
-   "24.659",
-   "−1,11 % en la tarde tras las actas",
+   "24.729,82",
+   "−0,83 %, tercer día en rojo",
    "d"
   ],
   [
    "S&P 500",
-   "7.322",
-   "−0,96 % en la tarde",
+   "7.331,44",
+   "−0,84 % al cierre",
    "d"
   ],
   [
    "DOW",
-   "49.981",
-   "vuelve a bajar de 50.000",
+   "49.962,51",
+   "primer cierre bajo 50.000 desde el 22 dic",
    "d"
   ],
   [
@@ -27,30 +27,117 @@
   ],
   [
    "DXY",
-   "106,94",
-   "cerca de su máximo en 22 meses",
+   "106,98",
+   "+0,17 %, máximo desde inicios de 2025",
    "u"
   ],
   [
-   "EURUSD",
-   "1,0609",
-   "mínimo en unos 22 meses",
-   "d"
-  ],
-  [
    "ORO",
-   "3.527 $",
-   "−0,4 %, mínimo en unos 16 meses",
+   "3.560,80 $",
+   "−0,9 % (futuros de febrero)",
    "d"
   ],
   [
    "WTI",
-   "−2,9 %",
-   "quinto día seguido de caídas",
+   "76,36 $",
+   "−3,3 % por más reservas en EE. UU.",
    "d"
+  ],
+  [
+   "VIX",
+   "16,82",
+   "+8,17 %, sube el miedo",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street cierra en rojo por tercer día: el Dow queda bajo 50.000 y Nvidia y Meta pierden más de un 2 %",
+   "paso": "Al cierre del miércoles, el S&P 500 bajó un 0,84 %, hasta 7.331,44 puntos; el Nasdaq un 0,83 %, hasta 24.729,82, y el Dow Jones un 0,98 %, hasta 49.962,51, su primer cierre por debajo de 50.000 desde el 22 de diciembre. Nvidia perdió un 2,46 %, hasta 136,67 $; Meta un 2,34 %, después de que su jefe de IA, Alexandr Wang, pidiera perdón por unos comentarios ofensivos; Alphabet un 1,23 % y Apple un 1 %, mientras Microsoft ganó un 0,07 %. Las de ciberseguridad subieron por segundo día tras el robo de código de Gemini: CrowdStrike ganó un 3,41 %. El VIX, el índice del miedo, subió un 8,17 %, hasta 16,82.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Las actas de la Fed apuntan a más subidas de tasas: con un bono seguro que paga más del 5 %, se vende tecnología."
+    ],
+    [
+     "NVDA",
+     "down",
+     "Cierra en 136,67 $: a las tasas se suman la ley de chips y las cancelaciones de pedidos en sus distribuidores."
+    ],
+    [
+     "META · GOOGL · AAPL",
+     "down",
+     "Meta carga además con la polémica de su jefe de IA, y Alphabet con el robo de código de Gemini."
+    ],
+    [
+     "MSFT",
+     "neu",
+     "Casi plana: es de las pocas grandes que aguanta un día de ventas generalizadas."
+    ]
+   ],
+   "clave": "Tres días seguidos de caídas antes del último día del año: el rebote de fin de año se apaga y la tecnología cierra 2026 a la defensiva.",
+   "fuente": [
+    "RYZM",
+    "https://ryzm.app/articles/us-close-december-30-2026"
+   ]
+  },
+  {
+   "dia": "2026-12-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Algunos distribuidores de Nvidia ven más cancelaciones de pedidos, según Reuters",
+   "paso": "Reuters informó el martes 29 de que algunos distribuidores de chips de Nvidia tienen más cancelaciones de pedidos en los últimos meses, según un directivo del sector que habla con ellos a menudo. Lo atribuye a tres cosas: el caos en la dirección de Nvidia (Jensen Huang dimitió en noviembre y volvió 11 días después), la vigilancia del Congreso por los chips desviados a China y créditos más difíciles para los compradores. No se dio ninguna cifra de pedidos ni de dinero, y Nvidia no respondió. La empresa dice que la demanda sigue siendo mayor que lo que puede fabricar; tiene compromisos de compra por 390.000 millones de dólares.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Si los compradores dudan, a Nvidia le puede costar colocar todo lo que ya encargó: la acción cayó un 2,46 % el miércoles."
+    ],
+    [
+     "GOOGL",
+     "up",
+     "Varias grandes tecnológicas buscan otras fuentes de computación, como los chips propios de Google."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Nvidia es una de las empresas que más pesan en el índice: sus dudas arrastran a todo el sector de chips."
+    ]
+   ],
+   "clave": "Todavía no hay cifras, pero es la primera señal de grietas en las ventas de NVDA: vigila sus resultados del 24 de febrero.",
+   "fuente": [
+    "Reuters (vía BNN Bloomberg)",
+    "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist"
+   ]
+  },
+  {
+   "dia": "2026-12-30",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Tesla publica lo que esperan los analistas: unas 481.871 entregas en el cuarto trimestre, casi un récord anual",
+   "paso": "El equipo de relación con inversores de Tesla publicó el martes la media de 28 previsiones de analistas: 481.871 coches entregados en el cuarto trimestre, cerca de un 15 % más que hace un año. Tesla necesita 483.901 para superar su mejor año, 2023; la media se queda 2.030 coches corta, pero la mediana, 484.831, sí lo superaría. Con la media, 2026 terminaría cerca de un 10 % por encima de 2025 y sería su primer año de crecimiento desde 2023.",
+   "impacto": [
+    [
+     "TSLA",
+     "neu",
+     "El listón está muy alto: si entrega menos de unas 482.000, el mercado lo verá como una decepción; si pasa de 483.901, tendrá récord anual."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un dato de una sola empresa: mueve poco al índice."
+    ]
+   ],
+   "clave": "El dato de entregas de principios de enero decide si TSLA cierra un año récord: el listón es 483.901 coches.",
+   "fuente": [
+    "Tesla North",
+    "https://teslanorth.com/2026/12/30/tesla-q4-2026-delivery-consensus-annual-record"
+   ]
+  },
   {
    "dia": "2026-12-30",
    "cat": "USD",
