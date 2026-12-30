@@ -1,5 +1,5 @@
 {
- "actualizado": "29 dic 2026, 6:43 p. m.",
+ "actualizado": "29 dic 2026, 9:43 p. m.",
  "cinta": [
   [
    "NASDAQ",
@@ -10,7 +10,7 @@
   [
    "S&P 500",
    "7.393",
-   "−0,35 % al cierre",
+   "−0,35 %; «cruce de la muerte»",
    "d"
   ],
   [
@@ -21,15 +21,15 @@
   ],
   [
    "EURUSD",
-   "1,0621",
-   "mínimo del año",
+   "1,0631",
+   "cerca de mínimos de varios meses",
    "d"
   ],
   [
-   "GBPUSD",
-   "1,2728",
-   "mínimo del año",
-   "d"
+   "USDJPY",
+   "162,67",
+   "−0,06 % en Asia",
+   "n"
   ],
   [
    "ORO",
@@ -40,17 +40,80 @@
   [
    "BONO 10A",
    "5,06 %",
-   "cerca de máximos de un mes",
+   "subasta a 7 años floja",
    "u"
   ],
   [
-   "USDJPY",
-   "162,71",
-   "cerca de la zona de intervención",
-   "n"
+   "BRENT",
+   "88,57 $",
+   "−0,9 % en Asia",
+   "d"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-29",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Asia cae antes de las actas de la Fed: el Kospi pierde un 1,3 % y el dólar sigue cerca de máximos de 22 meses",
+   "paso": "En las primeras horas del miércoles en Asia, el índice MSCI de Asia-Pacífico sin Japón bajaba un 0,55 %, el Kospi coreano un 1,3 % y el Nikkei un 0,23 %. Los futuros del Nasdaq subían un 0,12 % y los del S&P 500 un 0,02 %. El dólar seguía cerca de su máximo en 22 meses: bajaba un 0,06 %, hasta 162,67 yenes, y el euro estaba en 1,0631 $, cerca de mínimos de varios meses. El Brent caía un 0,9 %, hasta 88,57 $. El mercado ya cuenta con al menos dos subidas más de la Fed en 2027, y Trump dijo que su paciencia con Cuba «no es ilimitada».",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Con al menos dos subidas de la Fed más en el precio, tener dólares sigue pagando más: el índice no se aleja de sus máximos."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "El euro sigue débil, en 1,0631 $, porque el dólar gana frente a casi todas las monedas."
+    ],
+    [
+     "USDJPY",
+     "neu",
+     "Baja muy poco, pero sigue en la zona en la que EE. UU. y Japón intervinieron juntos en julio."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Los futuros apenas suben: todo espera a las actas de la Fed de esta tarde."
+    ]
+   ],
+   "clave": "El mercado está en pausa hasta las actas de la Fed del miércoles: si confirman más subidas, el dólar puede volver a subir.",
+   "fuente": [
+    "Free Malaysia Today (Reuters)",
+    "https://www.freemalaysiatoday.com/category/business/2026/12/30/asian-shares-stumble-ahead-of-fed-minutes"
+   ]
+  },
+  {
+   "dia": "2026-12-29",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "La subasta de bonos a 7 años tiene la demanda más floja desde 2021 y el S&P 500 marca un «cruce de la muerte»",
+   "paso": "El martes, el Tesoro de EE. UU. vendió 44.000 millones de dólares en bonos a 7 años a un 4,985 %, algo más de lo que esperaba el mercado, y la demanda fue la más baja desde diciembre de 2021. Eso ayudó a mantener el bono a 10 años por encima del 5 %. Al cierre, la media de 50 días del S&P 500 (7.394) quedó por debajo de la de 200 días (7.399), una señal técnica llamada «cruce de la muerte» que no se veía desde abril de 2025. El VIX, el índice del miedo, subió a 15,56.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Si los compradores piden más interés para prestar al Gobierno, los bonos pagan más y el dólar atrae dinero."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "El oro no paga intereses: con el bono a 10 años sobre el 5 %, cayó un 1,4 %, hasta unos 3.554 $."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Bonos que pagan más y una señal técnica negativa pesan sobre la tecnología, que cayó un 0,6 %."
+    ]
+   ],
+   "clave": "Hay menos apetito por la deuda de EE. UU.: mientras eso empuje los bonos al alza, la bolsa y el oro lo tienen difícil.",
+   "fuente": [
+    "TheStreet Pro",
+    "https://pro.thestreet.com/stock-market-today/2026-12-29"
+   ]
+  },
   {
    "dia": "2026-12-29",
    "cat": "M7",
@@ -380,6 +443,9 @@
    "dia": "2026-12-28",
    "cat": "USD",
    "score": 8,
+   "principal": true,
+   "cifra": "−1,1 %",
+   "cifraTxt": "lo que caía el oro al contado tras el ataque de EE. UU. a La Habana, hasta 3.601 $",
    "titulo": "EE. UU. ataca un puerto militar en La Habana: el dólar sube y el oro cae un 1,1 %",
    "paso": "Trump anunció en Truth Social, hacia las 2:08 a. m. de Nueva York del lunes, que EE. UU. destruyó una instalación militar y un astillero naval en el puerto de La Habana, y dijo que el objetivo eran los programas de drones y misiles de Cuba. Avisó de un ataque más fuerte si Cuba responde; el presidente cubano habló de un herido. El índice del dólar subía un 0,2 %, hasta 106,37, el oro al contado caía un 1,1 %, hasta 3.601,24 $, y el Brent subía un 0,23 %, hasta 91,01 $. La FAA cerró el espacio aéreo cubano a los vuelos de EE. UU. hasta las 2 p. m., y las aerolíneas y navieras de cruceros caían antes de abrir.",
    "impacto": [
@@ -525,9 +591,6 @@
    "dia": "2026-12-27",
    "cat": "M7",
    "score": 9,
-   "principal": true,
-   "cifra": "−0,8 %",
-   "cifraTxt": "lo que bajaban los futuros del Nasdaq 100 el domingo por la noche tras el giro de Trump",
    "titulo": "Trump no firmará la ley de chips, pero dejará que entre en vigor",
    "paso": "El domingo, en Truth Social, Trump dijo que no firmará la ley que limita la venta de chips avanzados de IA a China, aunque tampoco la vetará, así que se convertirá en ley sin su firma. La llamó «equivocada» y «mala y peligrosa» para el país, y dijo que dañará la relación con China. Tres días antes había dicho que la firmaría. Según The Wall Street Journal y Axios, avisó a algunos republicanos de que la ley haría «inevitable» una invasión china de Taiwán. Hacia las 8:57 p. m. de Nueva York, los futuros del Nasdaq 100 caían un 0,8 %, hasta 28.049, y los del S&P 500 un 0,4 %.",
    "impacto": [
