@@ -1,56 +1,148 @@
 {
- "actualizado": "31 dic 2026, 6:50 a. m.",
+ "actualizado": "31 dic 2026, 9:45 a. m.",
  "cinta": [
   [
    "S&P 500 FUT",
-   "7.367,25",
-   "−0,33 %, último día del año",
+   "−0,3 %",
+   "9:06 a. m., cuarto día en rojo",
    "d"
   ],
   [
    "NASDAQ 100 FUT",
-   "27.741",
-   "−0,28 %",
+   "−0,4 %",
+   "las 7 grandes bajan antes de abrir",
    "d"
   ],
   [
-   "S&P 500 2026",
-   "+7,1 %",
-   "en el año, antes del último día",
-   "u"
-  ],
-  [
    "BRENT",
-   "88,90 $",
-   "+2,15 % por las minas en Ormuz",
-   "u"
-  ],
-  [
-   "ORO",
-   "3.574,90 $",
-   "+1,17 %, rebota como refugio",
+   "89 $",
+   "+5,5 % por la amenaza de ataques a Irán",
    "u"
   ],
   [
    "BONO 10A",
-   "5,06 %",
-   "cierre del 30 dic",
-   "n"
-  ],
-  [
-   "DXY",
-   "+0,02 %",
-   "casi plano, cerca de máximos",
-   "n"
-  ],
-  [
-   "VIX",
-   "17,59",
-   "+4,58 %, sube el miedo",
+   "5,14 %",
+   "+0,07, rumbo a cerrar el año sobre el 5 %",
    "u"
+  ],
+  [
+   "ORO",
+   "+1,4 %",
+   "sube como refugio",
+   "u"
+  ],
+  [
+   "COBRE",
+   "+18 %",
+   "subida máxima en el día por el arancel del 15 %",
+   "u"
+  ],
+  [
+   "PETICIONES",
+   "188.000",
+   "subsidio por desempleo; se esperaban 190.000",
+   "n"
+  ],
+  [
+   "USDJPY",
+   "162,68",
+   "−0,2 %",
+   "n"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-31",
+   "cat": "USD",
+   "score": 8,
+   "titulo": "El petróleo se dispara un 5,5 % por la amenaza de ataques a Irán y el bono a 10 años sube al 5,14 %",
+   "paso": "El último día del año, el Brent subía un 5,5 %, hasta unos 89 $, y el WTI un 5,4 %, su mayor alza desde el 1 de diciembre, después de que The New York Times publicara que Trump estudia volver a atacar Irán a gran escala; todavía no hay decisión. El bono a 10 años de EE. UU. subía 0,07 puntos, hasta el 5,14 %, y va camino de cerrar un año por encima del 5 % por primera vez desde 2001. A las 9:06 a. m. de Nueva York (la misma hora en Bogotá), los futuros del S&P 500 bajaban un 0,3 %, rumbo a su cuarto día seguido en rojo, y los del Nasdaq 100 un 0,4 %. Antes de abrir caían las siete grandes: Alphabet cerca de un 1 %, Nvidia, Amazon y Meta alrededor de un 0,8 %, Microsoft un 0,5 %, y Apple y Tesla un 0,4 %.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Un petróleo más caro puede subir la inflación y empujar a la Fed a subir más las tasas: los futuros caen por cuarto día."
+    ],
+    [
+     "GOOGL · NVDA · AMZN · META · MSFT · AAPL · TSLA",
+     "down",
+     "Las siete bajan antes de abrir: con el bono al 5,14 %, los inversores piden más a la tecnología."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "El oro al contado sube un 1,4 %: el miedo a una guerra pesa hoy más que las tasas altas."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El índice del dólar de Bloomberg casi no se mueve y va camino de ganar cerca de un 6 % en el año."
+    ]
+   ],
+   "clave": "2026 cierra con el petróleo y los bonos al alza por Irán: mientras el bono a 10 años siga sobre el 5 %, la tecnología arranca 2027 con viento en contra.",
+   "fuente": [
+    "Bloomberg (vía swissinfo)",
+    "https://www.swissinfo.ch/eng/oil-surge-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+   ]
+  },
+  {
+   "dia": "2026-12-31",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "EE. UU. pondrá un arancel del 15 % al cobre refinado desde el 1 de enero y el cobre llega a subir un 18 %",
+   "paso": "Trump firmó una proclamación que pone un arancel del 15 % a las importaciones de cobre refinado y aleaciones de cobre desde el 1 de enero de 2027, y que sube al 30 % un año después. Ningún país queda exento; el mineral, el concentrado y la chatarra se salvan. El cobre en Nueva York (Comex) llegó a subir un 18 % y luego quedaba cerca de un 10 % arriba; en Londres llegó a ganar un 9 %, por encima de 13.000 $ la tonelada. Freeport-McMoRan subía un 12 % antes de abrir.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "El cobre se usa en cables, chips y centros de datos: si importarlo cuesta más, construir para la IA sale más caro."
+    ],
+    [
+     "TSLA",
+     "down",
+     "Los coches eléctricos usan mucho cobre: el arancel puede subir sus costes de fabricación en EE. UU."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El dólar casi no reacciona: el mercado mira más a Irán y a la Fed que a este arancel."
+    ]
+   ],
+   "clave": "Nuevo arancel en vigor en horas: el cobre más caro es un coste extra para los coches eléctricos y los centros de datos de IA en 2027.",
+   "fuente": [
+    "ZeroHedge (vía itbehere)",
+    "https://ifttt.itbehere.com/2026/12/31/futures-slide-oil-and-copper-soar-as-trump-rings-out-2026-with-iran-strike-threat-metal-tariffs/"
+   ]
+  },
+  {
+   "dia": "2026-12-31",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Las peticiones de subsidio por desempleo suben a 188.000, menos de lo esperado",
+   "paso": "En la semana que terminó el 26 de diciembre, 188.000 personas pidieron por primera vez el subsidio por desempleo en EE. UU., 6.000 más que la semana anterior (182.000, cifra revisada). Los economistas esperaban 190.000. Las personas que siguen cobrando el subsidio bajaron en 1.000, hasta 1,637 millones, su nivel más bajo desde febrero de 2023. Unos 15 estados tienen sus sistemas afectados por ciberataques, lo que puede distorsionar el dato.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Un empleo tan fuerte deja a la Fed libre para seguir subiendo tasas, y eso sostiene al dólar."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "Más motivos para tasas altas restan atractivo al oro, que no paga intereses, aunque hoy lo sostiene el miedo por Irán."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Sin señales de enfriamiento en el empleo, la Fed no tiene prisa por aflojar: malo para la tecnología."
+    ]
+   ],
+   "clave": "El empleo sigue muy fuerte: otro argumento para que la Fed suba las tasas el 27 de enero.",
+   "fuente": [
+    "Reuters (vía KELO)",
+    "https://kelo.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/"
+   ]
+  },
   {
    "dia": "2026-12-31",
    "cat": "USD",
@@ -1294,11 +1386,6 @@
   "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/"
  ],
  "agenda": [
-  [
-   "2026-12-31",
-   "Peticiones de subsidio por desempleo",
-   "Se esperan 190.000, frente a 181.000 la semana anterior."
-  ],
   [
    "2027-01-01",
    "Plazo para la ley de chips",
