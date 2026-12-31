@@ -1,34 +1,34 @@
 {
- "actualizado": "31 dic 2026, 9:45 a. m.",
+ "actualizado": "31 dic 2026, 12:45 p. m.",
  "cinta": [
   [
-   "S&P 500 FUT",
-   "−0,3 %",
-   "9:06 a. m., cuarto día en rojo",
+   "S&P 500",
+   "−1,17 %",
+   "7.246 a las 11:31 a. m., cuarto día en rojo",
    "d"
   ],
   [
-   "NASDAQ 100 FUT",
-   "−0,4 %",
-   "las 7 grandes bajan antes de abrir",
+   "NASDAQ",
+   "−1,41 %",
+   "24.380 a media sesión",
    "d"
   ],
   [
    "BRENT",
-   "89 $",
-   "+5,5 % por la amenaza de ataques a Irán",
+   "90 $",
+   "+6,9 % por la amenaza de ataques a Irán",
    "u"
   ],
   [
    "BONO 10A",
-   "5,14 %",
-   "+0,07, rumbo a cerrar el año sobre el 5 %",
+   "5,18 %",
+   "+0,10, cierra el año sobre el 5 %",
    "u"
   ],
   [
    "ORO",
-   "+1,4 %",
-   "sube como refugio",
+   "3.572,70 $",
+   "+1,42 % como refugio",
    "u"
   ],
   [
@@ -40,17 +40,75 @@
   [
    "PETICIONES",
    "188.000",
-   "subsidio por desempleo; se esperaban 190.000",
+   "subsidio por desempleo, +6.000",
    "n"
   ],
   [
-   "USDJPY",
-   "162,68",
-   "−0,2 %",
-   "n"
+   "BITCOIN",
+   "49.842 $",
+   "+2,1 %",
+   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-31",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street cae más de un 1 % a mediodía del último día del año y casi todas las grandes bajan",
+   "paso": "Hacia las 11:31 a. m. de Nueva York (la misma hora en Bogotá), el S&P 500 caía un 1,17 %, hasta 7.246 puntos; el Nasdaq un 1,41 %, hasta 24.380, y el Dow Jones un 1,08 %, hasta 49.424, camino de su cuarto día seguido en rojo. Entre las grandes, Microsoft perdía un 1,6 %, Nvidia y Meta un 1,4 %, Amazon un 1,3 %, Apple un 1 % y Alphabet un 0,9 %, mientras Tesla quedaba casi plana. El Brent llegó a subir un 6,9 %, hasta 90 $, y el bono a 10 años subía al 5,19 %. Son datos de media sesión, no de cierre.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Petróleo más caro y bonos que pagan más del 5 % llevan a vender tecnología: el Nasdaq cae más que el resto."
+    ],
+    [
+     "MSFT · NVDA · META · AMZN · AAPL · GOOGL",
+     "down",
+     "Las grandes pierden entre un 0,9 % y un 1,6 %: cierran el año con cuatro días seguidos de ventas."
+    ],
+    [
+     "TSLA",
+     "neu",
+     "Casi no se mueve: es la única de las siete que aguanta el día."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "El oro sube un 1,42 %, hasta 3.572,70 $, porque el miedo a una guerra con Irán pesa más que las tasas."
+    ]
+   ],
+   "clave": "2026 se despide con la tecnología en rojo: el petróleo y el bono a 10 años marcan el inicio de 2027.",
+   "fuente": [
+    "The Motley Fool",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+   ]
+  },
+  {
+   "dia": "2026-12-31",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Trump firma la ley que prohíbe los coches chinos en EE. UU. durante al menos 15 años",
+   "paso": "El jueves por la mañana, Trump firmó la ley de seguridad de los vehículos conectados, que prohíbe durante al menos 15 años importar, fabricar y vender en EE. UU. coches y ciertos programas y piezas de automoción ligados a China, Rusia, Irán o Corea del Norte. El Congreso la aprobó el 16 y el 17 de diciembre, y los fabricantes de EE. UU. y el sindicato UAW la celebran. Aun así, Ford caía un 0,6 % y GM un 1,2 % a primera hora, en un día de caídas generales. China ya había dicho que defenderá los derechos de sus empresas.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Deja fuera de EE. UU. durante años a los fabricantes chinos de coches eléctricos: menos competencia para Tesla en su mercado de casa."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia del sector del automóvil: mueve poco al índice."
+    ]
+   ],
+   "clave": "Los coches chinos quedan fuera de EE. UU. durante al menos 15 años: un escudo para TSLA en casa, aunque suma otra fricción con China.",
+   "fuente": [
+    "AP (vía BNN Bloomberg)",
+    "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+   ]
+  },
   {
    "dia": "2026-12-31",
    "cat": "USD",
