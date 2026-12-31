@@ -1,56 +1,148 @@
 {
- "actualizado": "31 dic 2026, 12:45 p. m.",
+ "actualizado": "31 dic 2026, 6:45 p. m.",
  "cinta": [
   [
    "S&P 500",
-   "−1,17 %",
-   "7.246 a las 11:31 a. m., cuarto día en rojo",
+   "−0,90 %",
+   "7.265,61 al cierre; +6,1 % en 2026",
    "d"
   ],
   [
    "NASDAQ",
-   "−1,41 %",
-   "24.380 a media sesión",
+   "−0,96 %",
+   "24.493,17; +5,4 % en el año",
    "d"
   ],
   [
-   "BRENT",
-   "90 $",
-   "+6,9 % por la amenaza de ataques a Irán",
+   "DXY",
+   "107,47",
+   "+0,42 %, máximo en 21 meses",
+   "u"
+  ],
+  [
+   "EURUSD",
+   "1,0545",
+   "−0,50 %, mínimo en 21 meses",
+   "d"
+  ],
+  [
+   "USDJPY",
+   "162,87",
+   "+0,28 %",
    "u"
   ],
   [
    "BONO 10A",
-   "5,18 %",
-   "+0,10, cierra el año sobre el 5 %",
+   "5,21 %",
+   "máximo en dos meses y medio",
+   "u"
+  ],
+  [
+   "WTI",
+   "+5,91 %",
+   "cierre por la amenaza de ataques a Irán",
    "u"
   ],
   [
    "ORO",
-   "3.572,70 $",
-   "+1,42 % como refugio",
-   "u"
-  ],
-  [
-   "COBRE",
-   "+18 %",
-   "subida máxima en el día por el arancel del 15 %",
-   "u"
-  ],
-  [
-   "PETICIONES",
-   "188.000",
-   "subsidio por desempleo, +6.000",
-   "n"
-  ],
-  [
-   "BITCOIN",
-   "49.842 $",
-   "+2,1 %",
+   "+1,79 %",
+   "Comex febrero; peor año desde 2013",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-31",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "El dólar cierra 2026 en su nivel más alto en 21 meses y el euro cae a 1,0545 $",
+   "paso": "El índice del dólar terminó el jueves con una subida del 0,42 %, cerca de 107,47, su nivel más alto en unos 21 meses. El euro cayó un 0,50 %, hasta 1,0545 $, su mínimo en el mismo periodo, y el dólar subió un 0,28 %, hasta 162,87 yenes. Lo empujaron el petróleo (el WTI de febrero cerró con un alza del 5,91 %) y el bono a 10 años, que llegó al 5,21 %, su nivel más alto en dos meses y medio. El oro de febrero en Comex cerró con una subida del 1,79 %.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "Un petróleo más caro puede subir la inflación y empujar a la Fed a subir tasas: eso hace que tener dólares pague más."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Europa compra fuera casi toda su energía: con el petróleo disparado y el dólar fuerte, el euro cae a mínimos de 21 meses."
+    ],
+    [
+     "USDJPY",
+     "up",
+     "Japón importa más del 90 % de su energía: el petróleo caro y los bonos de EE. UU. al alza debilitan al yen."
+    ],
+    [
+     "XAUUSD",
+     "up",
+     "Sube por el miedo a una guerra con Irán, aunque el dólar fuerte y los bonos altos le frenan la subida."
+    ]
+   ],
+   "clave": "2026 termina con el dólar en máximos y el euro en mínimos: mientras el petróleo y el bono a 10 años sigan subiendo, el dólar arranca 2027 con ventaja.",
+   "fuente": [
+    "Barchart",
+    "https://barchart.com/story/news/9498273/dollar-rallies-on-crude-oil-strength-and-soaring-t-note-yields"
+   ]
+  },
+  {
+   "dia": "2026-12-31",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Wall Street cierra 2026 con cuatro días en rojo: el S&P 500 gana un 6,1 % en el año, su peor año desde 2022",
+   "paso": "En la última sesión del año, el S&P 500 bajó un 0,9 %, hasta 7.265,61 puntos; el Dow Jones un 0,9 %, hasta 49.520,78, y el Nasdaq un 1 %, hasta 24.493,17. Es el cuarto día seguido de caídas. En la semana, el S&P 500 perdió un 2,2 % y el Nasdaq un 2,8 %. En todo 2026, el S&P 500 sube un 6,1 %, su menor alza anual desde 2022; el Nasdaq un 5,4 % y el Dow un 3 %. La bolsa no abre el viernes 1 de enero.",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "El petróleo por Irán y el bono a 10 años sobre el 5,2 % llevaron a vender tecnología: el Nasdaq fue el que más cayó en la semana."
+    ],
+    [
+     "NVDA · AAPL · MSFT",
+     "down",
+     "Fueron las que más puntos le restaron al S&P 500 el último día."
+    ],
+    [
+     "TSLA",
+     "up",
+     "Una de las pocas grandes que subió en la sesión."
+    ]
+   ],
+   "clave": "2026 se cierra con ganancias modestas y la tecnología a la defensiva: el primer examen de 2027 llega el lunes 4 de enero.",
+   "fuente": [
+    "AP",
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-5100e06c7dfd3bae4fc2b18021c0b273"
+   ]
+  },
+  {
+   "dia": "2026-12-31",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Balance de 2026: Apple gana un 24,1 % y Nvidia pierde un 27,7 %; solo tres de las 7 Magníficas suben",
+   "paso": "Con los precios de cierre del 31 de diciembre, solo tres de las siete terminaron 2026 en verde: Apple (+24,1 %, a 337,33 $), Amazon (+17 %, a 270,02 $) y Meta (+6,5 %, a 703,13 $). Bajaron Microsoft (−5,4 %), Alphabet (−10,1 %), Tesla (−13,3 %) y Nvidia (−27,7 %, a 134,85 $). La media de las siete fue −1,3 %, frente al +6,1 % del S&P 500: solo Apple, Amazon y Meta le ganaron al índice.",
+   "impacto": [
+    [
+     "AAPL · AMZN · META",
+     "up",
+     "Las únicas que terminan el año en positivo y por delante del S&P 500."
+    ],
+    [
+     "NVDA",
+     "down",
+     "La peor de las siete: los controles de chips a China, los líos de su dirección y las tasas altas le quitaron más de una cuarta parte de su valor."
+    ],
+    [
+     "MSFT · GOOGL · TSLA",
+     "down",
+     "Cierran el año en rojo y por detrás del índice."
+    ]
+   ],
+   "clave": "2026 fue el año en que las 7 Magníficas dejaron de subir en bloque: elegir bien la empresa importó más que apostar por el grupo.",
+   "fuente": [
+    "Compound Research",
+    "https://compound.ie/wealth/mag-7-2026-review"
+   ]
+  },
   {
    "dia": "2026-12-31",
    "cat": "M7",
@@ -1404,44 +1496,44 @@
   [
    "AAPL",
    "Apple",
-   24.7
+   24.1
   ],
   [
    "AMZN",
    "Amazon",
-   14.5
+   17
   ],
   [
    "META",
    "Meta",
-   8.3
+   6.5
   ],
   [
    "MSFT",
    "Microsoft",
-   -5.7
+   -5.4
   ],
   [
    "GOOGL",
    "Alphabet",
-   -9.5
+   -10.1
   ],
   [
    "TSLA",
    "Tesla",
-   -12.5
+   -13.3
   ],
   [
    "NVDA",
    "Nvidia",
-   -24
+   -27.7
   ]
  ],
- "magFecha": "cierre 18 dic",
- "spy": 6.7,
+ "magFecha": "cierre 31 dic",
+ "spy": 6.1,
  "magFuente": [
-  "24/7 Wall St.",
-  "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/"
+  "Compound Research",
+  "https://compound.ie/wealth/mag-7-2026-review"
  ],
  "agenda": [
   [
