@@ -1,56 +1,109 @@
 {
- "actualizado": "30 dic 2026, 9:45 p. m.",
+ "actualizado": "31 dic 2026, 6:50 a. m.",
  "cinta": [
   [
-   "NASDAQ",
-   "24.729,82",
-   "−0,83 %, tercer día en rojo",
+   "S&P 500 FUT",
+   "7.367,25",
+   "−0,33 %, último día del año",
    "d"
   ],
   [
-   "S&P 500",
-   "7.331,44",
-   "−0,84 % al cierre",
+   "NASDAQ 100 FUT",
+   "27.741",
+   "−0,28 %",
    "d"
+  ],
+  [
+   "S&P 500 2026",
+   "+7,1 %",
+   "en el año, antes del último día",
+   "u"
+  ],
+  [
+   "BRENT",
+   "88,90 $",
+   "+2,15 % por las minas en Ormuz",
+   "u"
+  ],
+  [
+   "ORO",
+   "3.574,90 $",
+   "+1,17 %, rebota como refugio",
+   "u"
   ],
   [
    "BONO 10A",
    "5,06 %",
-   "−0,01 % tras las actas",
+   "cierre del 30 dic",
    "n"
   ],
   [
    "DXY",
-   "106,98",
-   "+0,17 %, máximo desde inicios de 2025",
-   "u"
-  ],
-  [
-   "USDJPY",
-   "162,42",
-   "yen quieto en Asia",
+   "+0,02 %",
+   "casi plano, cerca de máximos",
    "n"
   ],
   [
-   "ORO",
-   "3.510 $",
-   "cuarto día de caída",
-   "d"
-  ],
-  [
-   "BRENT",
-   "86,33 $",
-   "+2,4 % por Irán",
-   "u"
-  ],
-  [
    "VIX",
-   "16,82",
-   "+8,17 %, sube el miedo",
+   "17,59",
+   "+4,58 %, sube el miedo",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-31",
+   "cat": "USD",
+   "score": 8,
+   "titulo": "Irán dice que siete petroleros se incendiaron tras chocar con minas en Ormuz: el petróleo y el oro suben",
+   "paso": "Según la televisión estatal iraní, que cita a la Armada, siete petroleros se incendiaron al chocar con minas en el estrecho de Ormuz entre las 11:30 p. m. del miércoles y las 2 a. m. del jueves, hora local; el Ejército iraní cuenta 13 barcos en las dos últimas noches y dice que entraron en una zona restringida sin coordinarse con sus fuerzas. No se han dado nacionalidades ni víctimas, y la cifra no está confirmada por otras fuentes. El canciller iraní dijo que el país está «listo para la guerra». Hacia las 10:47 de la mañana en Londres, el Brent subía un 2,15 %, hasta 88,90 $, y el oro un 1,17 %, hasta 3.574,90 $; los futuros del S&P 500 caían un 0,33 % y los del Nasdaq 100 un 0,28 %.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Esta vez el miedo pesa más que las tasas: el oro rebota tras cuatro días de caídas porque se busca refugio."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El dólar apenas se mueve (+0,02 %): ya está cerca de máximos y espera qué decide Trump sobre Irán."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Un petróleo más caro puede subir la inflación y dar a la Fed más motivos para subir tasas, algo que pesa sobre la tecnología."
+    ]
+   ],
+   "clave": "Ormuz se calienta justo cuando Trump estudia nuevos ataques a Irán: si se confirman más barcos dañados, espera petróleo y oro más altos y una bolsa nerviosa.",
+   "fuente": [
+    "TRT World",
+    "https://www.trtworld.com/article/1af53ae7a948"
+   ]
+  },
+  {
+   "dia": "2026-12-31",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Último día de 2026: el S&P 500 llega con una subida del 7,1 % en el año tras tres días en rojo",
+   "paso": "Wall Street llega al último día del año después de tres sesiones seguidas en rojo. El S&P 500 gana un 7,1 % en 2026, el Nasdaq un 6,4 % y el Dow Jones cerca de un 4 %; el sector de energía sube alrededor de un 40 %. El miércoles, Nvidia y Meta perdieron más de un 2 % cada una. En Asia, los futuros apenas se movían: el S&P 500 bajaba un 0,08 %, el Nasdaq 100 un 0,1 % y el Dow 24 puntos. Además, la media de 50 días del S&P 500 sigue por debajo de la de 200 días, la señal técnica llamada «cruce de la muerte».",
+   "impacto": [
+    [
+     "NASDAQ",
+     "down",
+     "Las tasas altas, las dudas sobre la IA y la tensión con Irán hacen que la tecnología cierre el año por detrás del S&P 500."
+    ],
+    [
+     "NVDA · META",
+     "down",
+     "Fueron las grandes que más cayeron el miércoles y llegan débiles al cierre del año."
+    ]
+   ],
+   "clave": "2026 termina con ganancias modestas para la bolsa y la energía como gran ganadora: la tecnología llega a 2027 a la defensiva.",
+   "fuente": [
+    "Dimsum Daily",
+    "https://www.dimsumdaily.hk/us-stock-futures-flat-as-traders-enter-final-trading-day-of-2026/"
+   ]
+  },
   {
    "dia": "2026-12-30",
    "cat": "USD",
@@ -1194,325 +1247,6 @@
    "fuente": [
     "Daily Maverick (Reuters)",
     "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Alemania aprueba que Tesla compre parte de EMAG, un fabricante de máquinas para piezas de robots",
-   "paso": "La oficina de competencia de Alemania (Bundeskartellamt) aprobó el miércoles 23 que Tesla compre parte de los activos de EMAG, una empresa de Salach que fabrica máquinas de alta precisión para mecanizar piezas de metal, una tecnología que se usa para hacer los motores de las articulaciones de robots humanoides. Tesla se queda también con patentes y personal. El regulador dijo que no ve problemas de competencia porque Tesla no vende esas máquinas. No se dio el precio de la compra.",
-   "impacto": [
-    [
-     "TSLA",
-     "up",
-     "Le da control sobre las máquinas que necesita para fabricar su robot Optimus en grandes cantidades, uno de los planes que sostienen su valor."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una compra pequeña de una sola empresa: mueve poco al índice."
-    ]
-   ],
-   "clave": "Tesla compra las máquinas para fabricar sus robots: no cambia sus cuentas hoy, pero muestra que Optimus avanza hacia la producción.",
-   "fuente": [
-    "Drive Tesla Canada",
-    "https://driveteslacanada.ca/news/germany-clears-tesla-emag-acquisition-optimus/"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "EE. UU. y China alargan seis meses su tregua comercial, hasta el 10 de julio de 2027",
-   "paso": "El secretario del Tesoro, Scott Bessent, y el representante comercial, Jamieson Greer, anunciaron el miércoles en un comunicado conjunto que la tregua comercial con China, que vencía el 10 de enero, seguirá hasta el 10 de julio de 2027. Bajo el acuerdo, China se compromete a no restringir la venta de tierras raras y a comprar productos agrícolas de EE. UU., y EE. UU. mantiene sus aranceles bajos. China todavía no lo ha confirmado. Llega mientras Trump decide si firma la ley de chips, que según él podría desatar una nueva guerra comercial.",
-   "impacto": [
-    [
-     "AAPL · TSLA",
-     "up",
-     "Fabrican y venden mucho en China y usan tierras raras: se aleja el riesgo de nuevos aranceles y de que les falte material en enero."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "Baja la tensión con China, pero la ley de chips sigue sin firmar y podría romper el buen tono."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Menos riesgo de guerra comercial resta algo de demanda de refugio al dólar, aunque mandan la inflación y la Fed de enero."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Quita uno de los grandes miedos de enero para la tecnología."
-    ]
-   ],
-   "clave": "Se aleja el choque comercial de enero, pero falta que China lo confirme y que Trump decida sobre la ley de chips, que puede deshacerlo.",
-   "fuente": [
-    "Yahoo Finance",
-    "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "El Dow cierra por primera vez sobre 50.000 puntos y el Nasdaq sube un 1,14 % con el rebote de Nvidia",
-   "paso": "El miércoles, el Dow Jones subió un 0,65 %, hasta 50.106,46 puntos, su primer cierre por encima de 50.000. El S&P 500 ganó un 0,82 %, hasta 7.378,44, y el Nasdaq un 1,14 %, hasta 25.028,96. Nvidia subió cerca de un 3 % tras caer más de un 4 % el martes, Tesla un 0,47 %, hasta 394,02 $, y Anthropic casi un 11 %. El petróleo cayó un 3,64 % y el VIX, el índice del miedo, bajó a 15,73. La inflación PCE más alta de lo esperado no frenó a la bolsa.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Recupera de sobra la caída del martes: el mercado prefiere mirar el rebote de los chips que la inflación alta."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Rebota cerca de un 3 %, aunque Trump sigue sin decir si firma la ley de chips."
-    ],
-    [
-     "TSLA",
-     "up",
-     "Sube poco, un 0,47 %, y cierra en 394,02 $: se mueve con el resto de la bolsa."
-    ]
-   ],
-   "clave": "El rebote de fin de año sigue vivo y el Dow marca un récord simbólico, pero la ley de chips y la Fed de enero siguen siendo los riesgos a vigilar.",
-   "fuente": [
-    "AP (vía ABC News)",
-    "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "La venta de casas nuevas en EE. UU. cae a su nivel más bajo desde septiembre de 2022",
-   "paso": "En noviembre se vendieron casas nuevas a un ritmo de 562.000 al año, un 26 % menos que hace un año y el nivel más bajo desde septiembre de 2022. Además, el dato de octubre se revisó con fuerza a la baja, de 701.000 a 632.000. El precio medio fue de 411.800 $, un 2,3 % más que hace un año.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "La vivienda sufre con tasas altas, pero con la inflación PCE subiendo el mercado sigue esperando que la Fed suba en enero."
-    ],
-    [
-     "XAUUSD",
-     "neu",
-     "Una economía que se enfría ayudaría al oro, pero con el bono a 10 años sobre el 5 % le cuesta subir porque no paga intereses."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Es una señal de que las tasas altas ya frenan parte de la economía, aunque hoy pesan más los chips y el PCE."
-    ]
-   ],
-   "clave": "Las tasas altas ya golpean a la vivienda: si el enfriamiento se extiende, la Fed tendría menos motivos para seguir subiendo después de enero.",
-   "fuente": [
-    "Yahoo Finance (Oficina del Censo)",
-    "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "Nvidia recupera un 3,6 % tras el PCE y las mineras de tierras raras se disparan por la amenaza de China",
-   "paso": "A las 3:03 p. m. de Nueva York (la misma hora en Bogotá), Nvidia subía un 3,57 % y recuperaba cerca de tres cuartas partes de lo que perdió el martes. El fondo que sigue al Nasdaq 100 (QQQ) ganaba un 0,89 %, el del S&P 500 (SPY) un 0,56 % y el de chips (SMH) un 0,94 %. Las mineras de tierras raras de EE. UU. volaban tras la noticia de Reuters de que China estudia prohibir sus exportaciones: Critical Metals subía un 36,9 % y USA Rare Earth un 21,2 %. El Brent caía un 3,3 %, hasta 90,80 $. Son datos de antes del cierre.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Rebota tras la caída del 4,6 % del martes, ayudada por la noticia de que SpaceX le compraría unos 250.000 millones de dólares en chips en 2027."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "La bolsa no se asustó con la inflación PCE más alta de lo esperado y recupera la caída del martes."
-    ],
-    [
-     "AAPL · TSLA",
-     "neu",
-     "Si China corta las tierras raras, fabricar teléfonos, motores y robots les saldría más caro; por eso el mercado compra a las mineras de EE. UU."
-    ]
-   ],
-   "clave": "El mercado digirió bien el PCE y volvió a comprar Nvidia, pero que las mineras de tierras raras se disparen muestra que el riesgo de una guerra comercial con China se toma en serio.",
-   "fuente": [
-    "Stock Titan",
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Tras el PCE, el mercado sube al 85 % la apuesta por una subida de la Fed en enero; el dólar llega a 106,4 y el oro baja a 3.585 $",
-   "paso": "Después del dato de inflación PCE, el índice del dólar subió hasta 106,4, cerca de su nivel más alto desde marzo de 2025, y gana más de un 8 % en 2026. El bono a 10 años pagaba un 5,02 %, frente al 5,011 % del martes, y el oro al contado bajaba un 0,35 %, hasta 3.584,89 $. Según la herramienta FedWatch de CME, la probabilidad de que la Fed suba un 0,25 % en enero pasó del 82,7 % del martes al 85 %. El Brent caía un 3,5 % después de que Trump dijera que no tiene planes inmediatos sobre Irán.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Más apuestas por una subida de tasas hacen que tener dólares pague más: el índice sigue en máximos de casi dos años."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con el bono a 10 años sobre el 5 %, baja hasta su nivel más bajo en casi un mes."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Las tasas altas pesan sobre la tecnología, pero un petróleo más barato alivia algo la presión sobre la inflación."
-    ]
-   ],
-   "clave": "La subida de la Fed de enero ya es el escenario casi seguro: mientras sea así, el dólar manda y el oro lo tiene difícil.",
-   "fuente": [
-    "Shattered (Reuters)",
-    "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "USD",
-   "score": 8,
-   "titulo": "La inflación PCE sube al 3,8 % y la de fondo al 3,4 %: la subida de la Fed de enero gana fuerza",
-   "paso": "Los precios PCE, la medida de inflación que más mira la Fed, subieron un 0,1 % en noviembre y un 3,8 % en un año, por encima del 3,7 % esperado; en octubre fue un 3,9 %. Sin alimentos ni energía subieron un 0,2 % en el mes y un 3,4 % en el año, desde el 3,3 %, el nivel más alto desde noviembre de 2023. El gasto de las familias creció un 0,4 % y el PIB del tercer trimestre se confirmó en un 4,3 % anual. Tras el dato, el mercado dio un 82,7 % a que la Fed suba un 0,25 % el 26 y 27 de enero.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Una inflación que no baja da a la Fed motivos para seguir subiendo tasas: el índice se quedó en 106,36, cerca de su máximo en 21 meses."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: tras el dato bajó de 3.600 $, hasta unos 3.597 $."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Los futuros del Nasdaq bajaron cerca de un 0,2 % tras el dato: tasas altas durante más tiempo pesan sobre la tecnología."
-    ]
-   ],
-   "clave": "La inflación de fondo sigue subiendo: la subida de la Fed de enero es casi un hecho y el dólar conserva su ventaja.",
-   "fuente": [
-    "FXEmpire (BEA)",
-    "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Las peticiones de subsidio por desempleo se quedan en 181.000 y su media de cuatro semanas es la más baja desde 1969",
-   "paso": "En la semana que terminó el 19 de diciembre, las nuevas peticiones de subsidio por desempleo en EE. UU. se quedaron en 181.000, igual que la semana anterior, cuando se esperaba una subida hasta 190.000. La media de cuatro semanas bajó a 184.500, la más baja desde junio de 1969. Las personas que siguen cobrando el subsidio bajaron hasta 1,65 millones, su nivel más bajo desde febrero de 2023.",
-   "impacto": [
-    [
-     "DXY",
-     "up",
-     "Un empleo tan fuerte da a la Fed otro motivo para subir tasas en enero, y eso apoya al dólar."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "Con más subidas de tasas a la vista, el oro, que no paga intereses, pierde atractivo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Un empleo firme sostiene las ventas de las empresas, pero también las tasas altas que pesan sobre la tecnología."
-    ]
-   ],
-   "clave": "Los despidos siguen en mínimos de más de 50 años: junto al PCE, el empleo no le da a la Fed ningún motivo para frenar.",
-   "fuente": [
-    "Stock Analysis (Departamento de Trabajo)",
-    "https://stockanalysis.com/news/jobless-claims-december-23-2026"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "M7",
-   "score": 8,
-   "titulo": "China estudia prohibir la venta de tierras raras como respuesta a la ley de chips",
-   "paso": "Según Reuters, que cita a dos personas al tanto, China estudia nuevas restricciones a la exportación de tierras raras, incluida una prohibición total, como represalia por la ley que limita su acceso a los chips de IA. También piensa extender el control a las máquinas para fabricar chips hechas fuera de China que lleven tierras raras chinas, algo que afectaría a fabricantes como ASML. No hay ninguna decisión todavía. Trump, que no ha dicho si firmará la ley, avisó de que podría provocar una «seria guerra comercial». La tregua con China vence el 10 de enero.",
-   "impacto": [
-    [
-     "AAPL · TSLA",
-     "down",
-     "Usan imanes de tierras raras en sus teléfonos, motores y robots: si China corta el suministro, les sube el coste o les falta material."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "El choque con China crece, pero la amenaza también puede empujar a Trump a no firmar la ley, algo que aliviaría a Nvidia."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Si China ataca a las máquinas para fabricar chips, el golpe llega a todo el sector, también fuera de China."
-    ]
-   ],
-   "clave": "China ya tiene su respuesta preparada: la firma o el veto de Trump decide si la ley de chips se convierte en una guerra comercial que toque a AAPL y TSLA.",
-   "fuente": [
-    "CNBC TV18 (Reuters)",
-    "https://www.cnbctv18.com/world/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-report-20059620.htm"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "SpaceX comprará unos 250.000 millones de dólares en chips de Nvidia en 2027, según The New York Times",
-   "paso": "Según The New York Times, SpaceX va camino de comprar chips de Nvidia por unos 250.000 millones de dólares el año que viene, cerca de un tercio de los 700.000 millones que se espera que venda Nvidia. Así sería su mayor cliente con diferencia. El diario dice que Nvidia le hace descuentos, le da prioridad en algunos pedidos y que sus reembolsos a SpaceX superaron en los últimos trimestres a los de todos sus demás clientes juntos; Nvidia dice que vende a precios fijos. La acción subía cerca de un 1 % antes de abrir.",
-   "impacto": [
-    [
-     "NVDA",
-     "up",
-     "Confirma una demanda enorme para 2027 justo tras la caída del 4,6 % del martes, aunque depender tanto de un solo cliente es un riesgo."
-    ],
-    [
-     "TSLA",
-     "neu",
-     "Musk quiere depender menos de Nvidia con Terafab, la fábrica de chips que impulsa con Tesla y SpaceX: es un plan a largo plazo."
-    ]
-   ],
-   "clave": "La demanda de chips de Nvidia sigue muy fuerte, pero un tercio de sus ventas en manos de un solo cliente y con descuentos es un punto a vigilar.",
-   "fuente": [
-    "DailyAI (The New York Times)",
-    "https://dailyai.com/2026/12/nvidia-spacex-rebates-250-billion-chips"
-   ]
-  },
-  {
-   "dia": "2026-12-23",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "Todo listo para el PCE: el dólar aguanta en 106,16, el bono a 10 años sigue en el 5 % y el petróleo baja un 1,6 %",
-   "paso": "Antes del dato de inflación PCE de las 8:30 a. m. de Nueva York (la misma hora en Bogotá), el índice del dólar estaba en 106,16, cerca de su máximo en 21 meses; el dólar en 161,64 yenes y el euro en 1,0680 $. El Brent bajaba un 1,6 %, hasta 92,38 $, y el WTI un 1,2 %, hasta 83,30 $, después de que Trump dijera que no tiene planes inmediatos sobre Irán. Los economistas de Reuters esperan una inflación PCE del 3,7 % en noviembre y del 3,4 % la de fondo. En Asia, la bolsa de Taiwán cayó un 3,6 % por la ley de chips y el Nikkei un 1,3 %.",
-   "impacto": [
-    [
-     "DXY",
-     "neu",
-     "Un PCE por encima del 3,4 % de fondo reforzaría la subida de la Fed de enero y daría fuerza al dólar; uno más bajo se la quitaría."
-    ],
-    [
-     "XAUUSD",
-     "down",
-     "El oro no paga intereses: con el bono a 10 años sobre el 5 % sigue cerca de 3.600 $, su nivel más bajo desde el 27 de noviembre."
-    ],
-    [
-     "USDJPY",
-     "neu",
-     "Sigue cerca de 162, la zona en la que Japón ya ha avisado de que puede intervenir."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Los futuros apenas se mueven: el dato de inflación decide si sigue el rebote de fin de año."
-    ]
-   ],
-   "clave": "Hoy manda el PCE: compara la cifra de fondo con el 3,4 % esperado antes de tomar cualquier decisión con el dólar o el oro.",
-   "fuente": [
-    "Asymmetry News (Reuters, AP)",
-    "https://asymmetry.news/overnight-tape-december-23-2026"
    ]
   }
  ],
