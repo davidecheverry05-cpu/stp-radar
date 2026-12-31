@@ -1,5 +1,5 @@
 {
- "actualizado": "30 dic 2026, 6:45 p. m.",
+ "actualizado": "30 dic 2026, 9:45 p. m.",
  "cinta": [
   [
    "NASDAQ",
@@ -11,12 +11,6 @@
    "S&P 500",
    "7.331,44",
    "−0,84 % al cierre",
-   "d"
-  ],
-  [
-   "DOW",
-   "49.962,51",
-   "primer cierre bajo 50.000 desde el 22 dic",
    "d"
   ],
   [
@@ -32,16 +26,22 @@
    "u"
   ],
   [
+   "USDJPY",
+   "162,42",
+   "yen quieto en Asia",
+   "n"
+  ],
+  [
    "ORO",
-   "3.560,80 $",
-   "−0,9 % (futuros de febrero)",
+   "3.510 $",
+   "cuarto día de caída",
    "d"
   ],
   [
-   "WTI",
-   "76,36 $",
-   "−3,3 % por más reservas en EE. UU.",
-   "d"
+   "BRENT",
+   "86,33 $",
+   "+2,4 % por Irán",
+   "u"
   ],
   [
    "VIX",
@@ -51,6 +51,64 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2026-12-30",
+   "cat": "USD",
+   "score": 8,
+   "titulo": "Trump estudia volver a bombardear Irán: el petróleo rebota cerca de un 3 % y el oro cae por cuarto día",
+   "paso": "The New York Times informó la noche del miércoles, citando a funcionarios de EE. UU. e Israel, que Trump estudia en serio una nueva ronda de grandes ataques militares contra Irán, molesto por los ataques iraníes a barcos en el estrecho de Ormuz y por la falta de avances en las negociaciones. Su equipo de seguridad se reunió ese día en Mar-a-Lago y todavía no hay decisión. En los primeros cambios del jueves en Asia, el Brent subía un 2,4 %, hasta 86,33 $, después de caer cerca de un 3 % el miércoles. El oro bajaba por cuarto día, hasta unos 3.510 $; el dólar estaba en 162,42 yenes y el euro en 1,0598 $. Los futuros del S&P 500 y del Nasdaq 100 cedían un 0,1 %.",
+   "impacto": [
+    [
+     "DXY",
+     "up",
+     "En momentos de tensión militar el dinero busca refugio en el dólar, que va camino de su mejor año desde 2024."
+    ],
+    [
+     "XAUUSD",
+     "down",
+     "Ni la tensión con Irán lo levanta: con una Fed que quiere subir tasas, el oro, que no paga intereses, sigue cayendo."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "El euro se queda en 1,0598 $, cerca de sus mínimos de casi dos años, porque el dólar gana como refugio."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Un petróleo más caro puede subir la inflación y dar a la Fed más motivos para subir tasas, algo que pesa sobre la tecnología."
+    ]
+   ],
+   "clave": "Es solo una opción sobre la mesa, no una orden: si Trump confirma los ataques, espera petróleo y dólar más altos y más presión sobre la bolsa.",
+   "fuente": [
+    "Bloomberg (vía Moneycontrol)",
+    "http://www.moneycontrol.com/news/markets/global-markets/asian-stocks-drop-in-thin-trading-oil-advances-14114155.html"
+   ]
+  },
+  {
+   "dia": "2026-12-30",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "The New York Times: Jensen Huang ayudó a Megaspeed a convertirse en una vía de chips de Nvidia hacia China",
+   "paso": "Una investigación de The New York Times, basada en cientos de documentos internos de Megaspeed y decenas de entrevistas, dice que el jefe de Nvidia, Jensen Huang, ayudó a esta empresa de Singapur y a su directiva Alice Huang a conseguir socios y crecer en el sudeste asiático, mientras servía a clientes ligados a China. Según el diario, una semana después de conocerse a finales de 2023, Megaspeed ofreció 1.500 servidores con chips de Nvidia a Alibaba, y al mes siguiente cerró un acuerdo de 820 millones de dólares. Para septiembre de 2024, su filial en Malasia había recibido al menos 165 envíos de servidores de Nvidia por más de 1.100 millones de dólares, y presentaciones internas la señalaban como el mayor cliente de Nvidia en la región.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Pone por escrito el papel del propio Huang justo cuando entra en vigor la ley de chips: aumenta el riesgo de multas, investigaciones y más controles."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "El golpe se concentra en Nvidia, aunque por su peso en el índice puede arrastrar al resto de los chips."
+    ]
+   ],
+   "clave": "El escándalo Megaspeed ya no es solo de una empresa de Singapur: ahora apunta al jefe de NVDA, y eso puede traer más vigilancia del Congreso en 2027.",
+   "fuente": [
+    "Hindustan Times (The New York Times)",
+    "https://www.hindustantimes.com/world-news/us-news/jensen-huang-helped-singapore-firm-supply-nvidia-ai-chips-to-china-report-101798599738009.html"
+   ]
+  },
   {
    "dia": "2026-12-30",
    "cat": "M7",
