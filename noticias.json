@@ -1,10 +1,10 @@
 {
- "actualizado": "31 dic 2026, 6:45 p. m.",
+ "actualizado": "1 ene 2027, 6:45 p. m.",
  "cinta": [
   [
-   "S&P 500",
-   "−0,90 %",
-   "7.265,61 al cierre; +6,1 % en 2026",
+   "IRÁN",
+   "5 ciudades",
+   "explosiones tras nuevos ataques de EE. UU. e Israel",
    "d"
   ],
   [
@@ -26,22 +26,22 @@
    "d"
   ],
   [
-   "USDJPY",
-   "162,87",
-   "+0,28 %",
-   "u"
-  ],
-  [
    "BONO 10A",
    "5,21 %",
    "máximo en dos meses y medio",
    "u"
   ],
   [
-   "WTI",
-   "+5,91 %",
-   "cierre por la amenaza de ataques a Irán",
+   "BRENT",
+   "90,33 $",
+   "+7,1 % el jueves; cerca de +48 % en 2026",
    "u"
+  ],
+  [
+   "ORMUZ",
+   "−75 %",
+   "tráfico de barcos frente a antes de la guerra (UKMTO)",
+   "d"
   ],
   [
    "ORO",
@@ -51,6 +51,217 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2027-01-01",
+   "cat": "USD",
+   "score": 10,
+   "titulo": "EE. UU. e Israel vuelven a atacar Irán: explosiones en Teherán, Mashhad y otras ciudades",
+   "paso": "La noche del viernes 1 de enero (madrugada del sábado en Irán), funcionarios de EE. UU. e Israel dijeron a Axios que los dos países lanzaron nuevos ataques contra varios objetivos en Irán; según un funcionario estadounidense, Trump decidió reanudar los combates el jueves por la noche. La televisión estatal iraní informó de explosiones en Teherán, Mashhad, Isfahán, Karaj y Sanandaj, y sonaron sirenas en todo Israel ante un posible lanzamiento de misiles. La Casa Blanca no había confirmado nada en las primeras horas, e Irán había prometido una respuesta fuerte. El Brent había cerrado el jueves en 90,33 $, con una subida del 7,1 %, antes del ataque; los mercados están cerrados por el festivo.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Una guerra abierta de nuevo dispara la búsqueda de refugio, y el oro es el refugio clásico."
+    ],
+    [
+     "DXY",
+     "up",
+     "El miedo lleva dinero al dólar, y un petróleo aún más caro puede subir la inflación y dar a la Fed más motivos para subir tasas."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Petróleo más caro, más inflación y tasas altas: la tecnología es la que más sufre cuando reabra la bolsa el lunes 4."
+    ],
+    [
+     "TSLA · AAPL",
+     "down",
+     "Si sube la energía y se complica el comercio mundial, fabricar y vender coches y teléfonos sale más caro."
+    ]
+   ],
+   "clave": "Vuelve la guerra con Irán justo antes de la primera sesión de 2027: espera petróleo, oro y dólar al alza, y una apertura difícil para la tecnología el lunes 4.",
+   "fuente": [
+    "Reuters (vía Yahoo)",
+    "https://ca.news.yahoo.com/iran-renews-threats-hit-global-222838035.html"
+   ],
+   "principal": true,
+   "cifra": "5 ciudades",
+   "cifraTxt": "con explosiones en Irán (Teherán, Mashhad, Isfahán, Karaj y Sanandaj), según la televisión estatal iraní"
+  },
+  {
+   "dia": "2027-01-01",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Irán dice que otros cuatro petroleros ardieron por minas en Ormuz, con el tráfico un 75 % por debajo de lo normal",
+   "paso": "El viernes 1 de enero, la Armada del Ejército iraní y la de la Guardia Revolucionaria dijeron en dos comunicados que otros cuatro petroleros se incendiaron tras chocar con minas en el estrecho de Ormuz y cerca de él; no dieron nombres ni víctimas y nadie lo ha confirmado. Irán afirma que el paso ya funciona bajo las órdenes de sus fuerzas armadas. Según datos de la agencia marítima británica UKMTO, en los últimos siete días cruzaron el estrecho 217 barcos, cerca de un 75 % menos que antes de la guerra, y hubo 14 incidentes marítimos en la zona. El domingo, cinco cancilleres de la región viajan a Teherán.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Cuanto más se complica el paso del petróleo, más se busca el oro como refugio."
+    ],
+    [
+     "DXY",
+     "up",
+     "Un petróleo caro por más tiempo alimenta la inflación en EE. UU. y da a la Fed motivos para subir tasas."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Con el Brent cerca de 90 $, la tecnología arranca la semana del lunes 4 con presión por las tasas."
+    ]
+   ],
+   "clave": "Irán quiere controlar Ormuz: mientras el tráfico siga un 75 % por debajo de lo normal, el petróleo caro sigue siendo el gran riesgo de inicio de 2027.",
+   "fuente": [
+    "The Gold Herald",
+    "https://thegoldherald.com/news/gh-news-20270101-iran-claims-four-more-tankers-mines-hormuz"
+   ]
+  },
+  {
+   "dia": "2027-01-01",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "Corea del Sur bate su récord de exportaciones por los chips para la IA: 74.450 millones de dólares en diciembre",
+   "paso": "Corea del Sur exportó 141.300 millones de dólares en diciembre, un 103,3 % más que hace un año y un nuevo récord mensual. Los chips fueron el motor: sus ventas al exterior subieron un 258 %, hasta 74.450 millones, la primera vez que un solo producto pasa de 70.000 millones en un mes. El Gobierno lo atribuye a la inversión en infraestructura de IA y a la acumulación de envíos a final de año. Son datos preliminares.",
+   "impacto": [
+    [
+     "NVDA",
+     "up",
+     "Corea fabrica la memoria que va en los servidores de IA: que sus ventas se disparen indica que la demanda de centros de datos sigue fuerte."
+    ],
+    [
+     "MSFT · AMZN · GOOGL · META",
+     "neu",
+     "Confirma que las grandes siguen gastando mucho en centros de datos, algo que el mercado vigila por su coste."
+    ],
+    [
+     "NASDAQ",
+     "up",
+     "Es un contrapeso a las dudas sobre la IA de la semana pasada, aunque la bolsa no reacciona hasta el lunes 4."
+    ]
+   ],
+   "clave": "El gasto en IA no se frena: la cifra récord de Corea es la mejor señal para los chips antes de que reabra la bolsa el lunes.",
+   "fuente": [
+    "Yonhap",
+    "https://en.yna.co.kr/view/AEN20270101001453320"
+   ]
+  },
+  {
+   "dia": "2027-01-01",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Otro petrolero sufre una explosión frente a Omán e Irán convoca a sus vecinos para hablar el domingo",
+   "paso": "La agencia marítima británica UKMTO informó de que un petrolero sufrió una explosión por un proyectil desconocido a 9 millas náuticas al norte de Sohar (Omán), a las 22:56 UTC del jueves 31; no hay heridos conocidos ni se sabe quién lo lanzó. Por separado, India dijo que un proyectil alcanzó el superpetrolero Al Faya cuando iba hacia Fujairah y que faltan tres tripulantes. Irán ya eleva a nueve los petroleros incendiados por minas desde el miércoles, algo que nadie ha confirmado. A la vez, Teherán quiere reunir el domingo a los cancilleres de Catar, Turquía, Arabia Saudí, Egipto y Pakistán para mostrar que busca el diálogo. El Brent cerró el jueves en 90,33 $, con una subida del 7,1 %, y ganó cerca de un 48 % en 2026.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Cada barco atacado mantiene vivo el miedo a una guerra y el oro conserva su papel de refugio."
+    ],
+    [
+     "DXY",
+     "up",
+     "Un petróleo caro puede subir la inflación en EE. UU. y dar a la Fed más motivos para subir tasas, lo que sostiene al dólar."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Si el petróleo abre el lunes por encima de 90 $, la tecnología sigue con viento en contra por las tasas."
+    ]
+   ],
+   "clave": "Los ataques a barcos siguen pese a que Trump no ve un ataque «inminente»: la reunión regional del domingo es la primera señal de si baja la tensión antes de que reabra el mercado.",
+   "fuente": [
+    "Oil & Gas Middle East",
+    "http://www.oilandgasmiddleeast.com/news/hormuz-sohar-tanker-explosion"
+   ]
+  },
+  {
+   "dia": "2026-12-31",
+   "cat": "USD",
+   "score": 6,
+   "titulo": "Trump sube al 35 % el arancel a los coches y piezas de Canadá",
+   "paso": "El jueves 31, Trump firmó una proclamación que sube del 25 % al 35 % el arancel a los coches de pasajeros fabricados en Canadá y pone también un 35 % a sus piezas principales (motores, transmisiones, ejes). Para los coches y piezas que cumplen el tratado USMCA, el arancel solo se cobra sobre la parte que no es de EE. UU. Es menos que el 50 % con el que amenazó en agosto, y todavía no hay fecha de inicio: el Departamento de Comercio debe fijarla en un aviso oficial, como máximo una semana después de publicarlo. El primer ministro canadiense, Mark Carney, lo llamó «injustificado» y prometió responder.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Tesla fabrica en EE. UU. y depende poco de Canadá: a sus rivales de Detroit, que usan muchas piezas canadienses, les sube más el coste."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El dólar casi no reacciona: el mercado mira más a Irán y a la Fed."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es una noticia del sector del automóvil: mueve poco al índice."
+    ]
+   ],
+   "clave": "Otra subida de aranceles sin fecha de inicio: el golpe es para los fabricantes que dependen de piezas canadienses, no tanto para TSLA.",
+   "fuente": [
+    "PolicyQuant",
+    "https://policyquant.com/news/trump-raises-canada-auto-tariff-35-percent-core-parts-section-232-2026"
+   ]
+  },
+  {
+   "dia": "2027-01-01",
+   "cat": "USD",
+   "score": 7,
+   "titulo": "Trump dice que no hay un ataque «inminente» contra Irán, aunque acusa a Teherán de «portarse mal»",
+   "paso": "La noche del jueves 31, al llegar a su fiesta de Año Nuevo en Mar-a-Lago (Florida), Trump dijo que no hay «nada inminente» contra Irán, aunque repitió que Irán «se porta mal» y que no avisaría antes de atacar. Un funcionario de EE. UU. dijo a AFP que no hubo ataques esa noche; medios iraníes hablaron de explosiones cerca del estrecho de Ormuz y Trump dijo no saber nada de ellas. Un día antes, su equipo de seguridad había estudiado volver a atacar Irán. Las bolsas de EE. UU. no abren hasta el lunes 4 de enero.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "down",
+     "Si baja el miedo a una guerra, el oro pierde parte del empuje de refugio que lo hizo subir el jueves."
+    ],
+    [
+     "DXY",
+     "neu",
+     "El dólar ya está en máximos de 21 meses: sin ataque a la vista, la atención vuelve a la Fed y al dato de empleo del 8 de enero."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Podría respirar si el petróleo se calma, pero Trump no descarta nada: la primera reacción llega el lunes 4."
+    ]
+   ],
+   "clave": "Por ahora no hay ataque, pero tampoco calma: Trump deja la puerta abierta y Ormuz sigue siendo el gran riesgo para el petróleo al empezar 2027.",
+   "fuente": [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving"
+   ]
+  },
+  {
+   "dia": "2027-01-01",
+   "cat": "M7",
+   "score": 7,
+   "titulo": "Entra en vigor la ley de chips: Nvidia ya no podrá vender sus chips más potentes a China",
+   "paso": "La ley que moderniza los controles de exportación entró en vigor este viernes 1 de enero sin la firma de Trump. Obliga a pedir licencia para vender chips avanzados de IA a China y a otros países señalados, como Irán, Rusia o Corea del Norte, también a través de la nube, y prohíbe para siempre las licencias de los chips más potentes, una clase que la prensa equipara a los Blackwell de Nvidia. Jefferies ya calculaba que unos 44.000 millones de dólares de ingresos de Nvidia en 2027 estaban en riesgo. China prometió contramedidas, pero todavía no ha anunciado ninguna.",
+   "impacto": [
+    [
+     "NVDA",
+     "down",
+     "Pierde del todo la opción de vender sus mejores chips en China y tendrá más controles sobre cada envío."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Los chips pesan mucho en el índice: la primera reacción llegará el lunes 4, cuando reabra la bolsa."
+    ],
+    [
+     "AAPL · TSLA",
+     "down",
+     "Si China responde con las tierras raras, como estudian sus asesores, fabricar teléfonos y coches saldría más caro."
+    ]
+   ],
+   "clave": "La ley ya manda: lo que vigilar ahora es la primera respuesta de China y cómo abre NVDA el lunes 4.",
+   "fuente": [
+    "ICT Business",
+    "https://ictbusiness.org/en/new-us-law-tightens-ai-chip-export-curbs-nvidia-revenue-threat"
+   ]
+  },
   {
    "dia": "2026-12-31",
    "cat": "USD",
@@ -523,10 +734,7 @@
    "fuente": [
     "Bloomberg (vía swissinfo)",
     "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes%3a-markets-wrap/92612489"
-   ],
-   "principal": true,
-   "cifra": "12-0",
-   "cifraTxt": "votación unánime para subir las tasas en diciembre; casi todos ven más subidas por delante"
+   ]
   },
   {
    "dia": "2026-12-30",
@@ -1350,146 +1558,6 @@
     "AP (vía WDBO)",
     "https://www.wdbo.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
    ]
-  },
-  {
-   "dia": "2026-12-24",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Un juez de Ámsterdam prohíbe a Meta vender sus gafas con cámara en Países Bajos",
-   "paso": "Un tribunal de Ámsterdam ordenó el 24 de diciembre a Meta dejar de vender sus gafas con cámara, incluidas las hechas con Ray-Ban y Oakley, en Países Bajos, porque permiten grabar a la gente sin que se dé cuenta. También le prohíbe usar imágenes o audio que identifiquen a personas del país sin base legal, incluso para entrenar IA. Desde el 18 de enero de 2027, si no cumple, pagará 100.000 € al día, hasta 10 millones. Meta dice que el juez se equivoca y que recurrirá.",
-   "impacto": [
-    [
-     "META",
-     "down",
-     "Pierde un mercado para uno de sus productos de IA, y otros países podrían seguir el ejemplo."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "Países Bajos es un mercado pequeño: mueve poco al índice."
-    ]
-   ],
-   "clave": "La multa es pequeña para Meta; el riesgo real es que otros jueces europeos copien el fallo contra sus gafas.",
-   "fuente": [
-    "AI World Today (AP)",
-    "https://aiworldtoday.com/news/meta-appeal-dutch-smart-glasses-sales-ban"
-   ]
-  },
-  {
-   "dia": "2026-12-24",
-   "cat": "M7",
-   "score": 9,
-   "titulo": "Trump dice que firmará la ley que limita la venta de chips de IA a China",
-   "paso": "Trump dijo el jueves a NBC News que firmará la ley de control de exportaciones de chips «en cuanto me la envíen» y que no la vetará: «Creo que puede causar muchos problemas, pero la voy a firmar». Añadió que no la ve necesaria porque la relación con Xi Jinping es buena, pero que «podemos vivir con ella». La ley endurece la venta de chips avanzados de IA a China, obliga a rastrear dónde están los chips, limita el acceso desde la nube y presiona a los aliados para vender menos máquinas de fabricar chips a China. Tras la noticia, el S&P 500 recortó parte de su subida y las acciones de chips bajaron, aunque Nvidia cerró con un alza del 0,7 %.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Se acaba la esperanza de un veto: tendrá más límites y más controles para vender en China, aunque el cierre en verde muestra que gran parte ya estaba en el precio."
-    ],
-    [
-     "NASDAQ",
-     "down",
-     "Applied Materials y ASML cayeron un 1,5 %, Lam Research un 1,2 % y AMD un 1,3 % al cierre: los fabricantes de máquinas para chips son los más afectados."
-    ],
-    [
-     "AAPL · TSLA",
-     "neu",
-     "China había avisado de que respondería con las tierras raras si la ley salía adelante; la tregua recién alargada queda a prueba."
-    ]
-   ],
-   "clave": "La duda se resolvió: la ley de chips será ley, y ahora lo que vigilar es cómo responde China y si pone en riesgo la tregua.",
-   "fuente": [
-    "Investing.com (vía Yahoo Finance)",
-    "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html"
-   ]
-  },
-  {
-   "dia": "2026-12-24",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street cierra la Nochebuena en verde y suma su segunda semana seguida al alza",
-   "paso": "En la sesión corta del jueves, que terminó a la 1 p. m. de Nueva York (la misma hora en Bogotá), el Dow Jones subió un 0,86 %, hasta 50.539,15 puntos; el S&P 500 un 0,71 %, hasta 7.430,92, y el Nasdaq un 0,63 %, hasta 25.187,15. En la semana, el Dow ganó un 1,95 %, el S&P 500 un 1,78 % y el Nasdaq un 1,2 %. Las comunicaciones, con Alphabet y Meta, fueron el sector que más subió (1,2 %), y Nvidia ganó un 0,7 %, pero el índice de chips de Filadelfia perdió un 4,4 % en la semana. Se negociaron un 44 % menos de acciones que la media. La bolsa reabre el lunes 28.",
-   "impacto": [
-    [
-     "GOOGL · META",
-     "up",
-     "Tiraron del sector que más subió el día: el dinero sigue buscando tecnología fuera de los chips."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Sube un 0,7 % pese a que Trump dijo que firmará la ley de chips: el mercado ya contaba con ella."
-    ],
-    [
-     "NASDAQ",
-     "up",
-     "Segunda semana al alza, aunque con muy poco volumen: los movimientos de estos días pueden exagerarse."
-    ]
-   ],
-   "clave": "El rebote de fin de año sigue vivo, pero con poca gente operando y la ley de chips a punto de firmarse, el lunes 28 es la verdadera prueba.",
-   "fuente": [
-    "Economy Worldwide (Reuters)",
-    "https://economyworldwide.com/en/2026-12-24/wall-street-christmas-eve-close-anthropic-marvell"
-   ]
-  },
-  {
-   "dia": "2026-12-24",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "Wall Street sube cerca de un 0,9 % en Nochebuena gracias a la tregua con China; el oro gana un 1 %",
-   "paso": "A las 11:31 a. m. de Nueva York (la misma hora en Bogotá), en una sesión corta que cierra a la 1 p. m., el Nasdaq subía un 0,89 %, hasta 25.251 puntos; el Dow Jones un 0,87 %, hasta 50.544, y el S&P 500 un 0,78 %, hasta 7.436. Nvidia ganaba un 1,15 %. El impulso llegó de la prórroga de seis meses de la tregua comercial entre EE. UU. y China. El oro subía un 1 %, hasta 3.642,40 $, y el bono a 10 años pagaba un 5,03 %. El viernes 25 la bolsa no abre. Son datos de media sesión, no de cierre.",
-   "impacto": [
-    [
-     "NASDAQ",
-     "up",
-     "Una tregua comercial más larga quita un miedo de encima a la tecnología y mantiene vivo el rebote de fin de año."
-    ],
-    [
-     "NVDA",
-     "up",
-     "Sube algo más de un 1 %, aunque la ley de chips sigue sin firmar y la tregua no cubre los chips."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Rebota un 1 % tras varios días de caídas, pese a que el bono a 10 años sigue sobre el 5 %."
-    ]
-   ],
-   "clave": "El rebote de fin de año sigue con la tregua como apoyo, pero con poca gente operando por las fiestas los movimientos pueden exagerarse.",
-   "fuente": [
-    "The Motley Fool",
-    "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/"
-   ]
-  },
-  {
-   "dia": "2026-12-24",
-   "cat": "USD",
-   "score": 7,
-   "titulo": "China confirma la tregua comercial hasta el 10 de julio, pero critica la ley de chips",
-   "paso": "El Ministerio de Comercio de China confirmó el jueves que la tregua comercial con EE. UU. se alarga seis meses, hasta el 10 de julio de 2027, y dijo que cada país anunciará cómo la aplica. Ese mismo día, su Ministerio de Exteriores calificó de dañina la ley de chips aprobada por el Congreso. Trump sigue sin decir si la firmará: el miércoles dijo que EE. UU. seguirá vendiendo chips fuera, pero a un nivel algo más bajo, y que se quedará los más avanzados, como los Blackwell de Nvidia. Un alto cargo de EE. UU. dijo que la ley no influyó en la prórroga.",
-   "impacto": [
-    [
-     "AAPL · TSLA",
-     "up",
-     "Ya es oficial por las dos partes: se aleja el riesgo de nuevos aranceles y de que falten tierras raras en enero."
-    ],
-    [
-     "NVDA",
-     "neu",
-     "La tregua no cubre los chips: si Trump firma la ley, China tiene preparada una respuesta con las tierras raras."
-    ],
-    [
-     "DXY",
-     "neu",
-     "Menos riesgo de guerra comercial resta algo de demanda de refugio, pero el dólar sigue firme cerca de 106,35 por la inflación y la Fed de enero."
-    ]
-   ],
-   "clave": "La tregua ya está confirmada por China, pero la ley de chips sigue siendo la mecha que puede romperla.",
-   "fuente": [
-    "Daily Maverick (Reuters)",
-    "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/"
-   ]
   }
  ],
  "mag": [
@@ -1537,14 +1605,24 @@
  ],
  "agenda": [
   [
-   "2027-01-01",
-   "Plazo para la ley de chips",
-   "Entra en vigor sin la firma de Trump; China promete «contramedidas firmes» y vigila sus tierras raras."
+   "2027-01-03",
+   "Reunión regional convocada por Irán",
+   "Cancilleres de Catar, Turquía, Arabia Saudí, Egipto y Pakistán, según Axios."
+  ],
+  [
+   "2027-01-04",
+   "Primera sesión de Wall Street en 2027",
+   "La bolsa reabre con la ley de chips en vigor y la tensión con Irán."
   ],
   [
    "2027-01-05",
    "Cierre de comentarios sobre los nuevos aranceles",
    "Último día para opinar sobre las tasas propuestas (Vietnam hasta 35 %, UE 15 %)."
+  ],
+  [
+   "2027-01-05",
+   "ISM manufacturero y vacantes JOLTS",
+   "Primeros datos de la semana: el ISM se espera cerca de 55."
   ],
   [
    "2027-01-06",
@@ -1555,6 +1633,11 @@
    "2027-01-08",
    "Informe de empleo de diciembre",
    "El último gran dato de empleo antes de la reunión de la Fed de enero."
+  ],
+  [
+   "2027-01-10",
+   "Termina la pausa de China en los controles de tierras raras",
+   "Si no la alarga, fabricar teléfonos y coches sale más caro: ojo a AAPL y TSLA."
   ],
   [
    "2027-01-13",
