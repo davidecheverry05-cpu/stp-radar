@@ -1,17 +1,29 @@
 {
- "actualizado": "1 ene 2027, 9:43 p. m.",
+ "actualizado": "2 ene 2027, 6:44 a. m.",
  "cinta": [
   [
    "IRÁN",
-   "varios días",
-   "operación de EE. UU. e Israel; Irán responde con misiles",
+   "27 de 31",
+   "provincias atacadas, según la Media Luna Roja iraní",
    "d"
   ],
   [
-   "NASDAQ",
-   "−0,96 %",
-   "24.493,17; +5,4 % en el año",
+   "PETROLEROS",
+   "5 p. m. sáb",
+   "Irán prohíbe atracar en las terminales del Golfo",
    "d"
+  ],
+  [
+   "WTI",
+   "≈+8 %",
+   "cotización de fin de semana en IG (indicativa)",
+   "u"
+  ],
+  [
+   "BRENT",
+   "90,33 $",
+   "cierre 2026; reabre el domingo por la tarde",
+   "u"
   ],
   [
    "DXY",
@@ -20,27 +32,15 @@
    "u"
   ],
   [
-   "EURUSD",
-   "1,0545",
-   "−0,50 %, mínimo en 21 meses",
-   "d"
-  ],
-  [
    "BONO 10A",
    "5,21 %",
    "máximo en dos meses y medio",
    "u"
   ],
   [
-   "BRENT",
-   "90,33 $",
-   "+7,1 % el jueves; cerca de +48 % en 2026",
-   "u"
-  ],
-  [
-   "ORMUZ",
-   "−75 %",
-   "tráfico de barcos frente a antes de la guerra (UKMTO)",
+   "NASDAQ",
+   "−0,96 %",
+   "24.493,17; +5,4 % en el año",
    "d"
   ],
   [
@@ -51,6 +51,40 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2027-01-02",
+   "cat": "USD",
+   "score": 9,
+   "titulo": "Irán dispara misiles contra países del Golfo y prohíbe a los petroleros atracar en sus terminales; Trump dice que ya no busca un acuerdo",
+   "paso": "Tras la nueva ola de ataques de EE. UU. e Israel, que según la Media Luna Roja iraní alcanzó al menos 27 de las 31 provincias de Irán, Teherán lanzó misiles y drones contra Israel y contra países del Golfo con bases de EE. UU.: Arabia Saudí dijo haber derribado 5 misiles balísticos dirigidos a Al Kharj, y Kuwait, Catar y los Emiratos activaron sus defensas. La Guardia Revolucionaria prohibió a todos los petroleros atracar en las terminales del golfo Pérsico y del golfo de Omán desde las 5 p. m. del sábado (hora local) y avisó de que atacará a quien no cumpla. Trump dijo al New York Times que «no busca un acuerdo» y que la operación no acabará pronto. Según Reuters, el WTI subía cerca de un 8 % en las cotizaciones de fin de semana del bróker IG, que son solo indicativas; el mercado de petróleo reabre el domingo por la tarde.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Una guerra que se extiende a todo el Golfo dispara la búsqueda de refugio, y el oro es el refugio clásico."
+    ],
+    [
+     "DXY",
+     "up",
+     "Si los petroleros no pueden cargar en el Golfo, el petróleo sube, la inflación también y la Fed tiene más motivos para subir tasas."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Petróleo hacia los 100 $ y tasas altas: la tecnología es la más expuesta en la apertura del lunes 4."
+    ],
+    [
+     "TSLA · AAPL",
+     "down",
+     "Energía y transporte más caros encarecen fabricar y mover coches y teléfonos por el mundo."
+    ]
+   ],
+   "clave": "La guerra ya no es solo entre Irán e Israel: con la amenaza a los petroleros del Golfo, espera un salto fuerte del petróleo cuando reabra el domingo por la tarde y una apertura difícil para la bolsa el lunes 4.",
+   "fuente": [
+    "CNN",
+    "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+   ]
+  },
   {
    "dia": "2027-01-01",
    "cat": "USD",
@@ -1528,93 +1562,6 @@
    "fuente": [
     "FeaturedDaily",
     "https://featureddaily.com/news/uk-orders-meta-to-let-rival-ai-agents-run-on-whatsapp"
-   ]
-  },
-  {
-   "dia": "2026-12-25",
-   "cat": "M7",
-   "score": 6,
-   "titulo": "El Ministerio de Comercio de China avisa de «enormes sacudidas y caos» si Trump firma la ley de chips",
-   "paso": "En un comunicado el día de Navidad, el Ministerio de Comercio de China, el que aprueba los permisos para exportar, dijo que Pekín tomará «sin duda» contramedidas firmes si se firma la ley de chips, y que EE. UU. tendría que asumir toda la responsabilidad por las «enormes sacudidas y caos» en las cadenas de suministro del mundo. No dijo qué medidas tomará. Trump dijo que leería la ley esa noche y que la firmará; hasta ahora ninguna fuente confirma que ya la haya firmado. La tregua comercial alargada no cubre los controles de exportación.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Cada nuevo aviso de China hace más probable que pierda casi del todo ese mercado."
-    ],
-    [
-     "AAPL · TSLA",
-     "down",
-     "Si la respuesta son las tierras raras, como estudia China, fabricar teléfonos, motores y robots les saldría más caro."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "La bolsa reabre el lunes 28: es la primera ocasión para reaccionar a este aviso."
-    ]
-   ],
-   "clave": "La amenaza ya llega del ministerio que decide las exportaciones de China: el lunes 28, vigila cómo abren NVDA, AAPL y TSLA.",
-   "fuente": [
-    "Moneywise (Reuters)",
-    "https://moneywise.com/news/top-stories/trump-china-ai-chip-bill-export-restrictions-retaliation"
-   ]
-  },
-  {
-   "dia": "2026-12-25",
-   "cat": "M7",
-   "score": 7,
-   "titulo": "China promete «contramedidas firmes» después de que Trump confirme que firmará la ley de chips",
-   "paso": "La embajada de China en Washington pidió a EE. UU. que frene la ley de chips y avisó de que, si sigue adelante, China responderá con «contramedidas firmes»; no dijo cuáles. Trump, desde Palm Beach, dijo el jueves que leería la ley con calma esa misma noche y que la firmará, y explicó que EE. UU. seguirá vendiendo chips normales por todo el mundo, pero guardará los más avanzados. Añadió que cree que no habrá problema porque tiene buena relación con China. Nvidia cerró la sesión corta con un alza del 0,72 %, hasta 141,83 $, y bajaba un 0,68 %, hasta 140,86 $, fuera de hora.",
-   "impacto": [
-    [
-     "NVDA",
-     "down",
-     "Con la firma casi segura y China preparando respuesta, sus ventas allí siguen en duda; ya bajaba un 0,68 % fuera de hora."
-    ],
-    [
-     "AAPL · TSLA",
-     "down",
-     "Si China responde con las tierras raras, como ha estudiado, fabricar teléfonos, coches y robots les saldría más caro."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "La bolsa está cerrada el 25: el primer examen de esta amenaza llega con la apertura del lunes 28."
-    ]
-   ],
-   "clave": "La ley ya tiene la firma prometida y China tiene la respuesta anunciada: lo que vigilar ahora es qué contramedida elige y si pone en riesgo la tregua.",
-   "fuente": [
-    "Benzinga (vía Yahoo Finance)",
-    "https://finance.yahoo.com/technology/articles/ll-sign-trump-says-us-014903080.html"
-   ]
-  },
-  {
-   "dia": "2026-12-25",
-   "cat": "USD",
-   "score": 6,
-   "titulo": "Asia baja en Navidad y la inflación de Tokio pasa del 3 %; el dólar se queda cerca de 162 yenes",
-   "paso": "Con casi todas las bolsas cerradas, el Nikkei japonés cayó un 0,6 %, hasta 60.247 puntos, y la bolsa de Shanghái un 0,4 %. En Tokio, los precios sin alimentos frescos subieron un 3,1 % en el año hasta diciembre, desde el 2,9 %; es la primera vez que pasan del 3 % desde junio de 2025, aunque se esperaba un 3,2 %. El dólar bajó un poco, hasta 161,90 yenes, y el Brent un 0,3 %, hasta 88,22 $. El bono a 10 años de EE. UU. sigue en el 5,03 %.",
-   "impacto": [
-    [
-     "USDJPY",
-     "neu",
-     "Una inflación más alta en Japón da motivos al Banco de Japón para volver a subir, pero el dólar sigue cerca de 162, donde Japón ya ha avisado de que puede intervenir."
-    ],
-    [
-     "XAUUSD",
-     "up",
-     "Sube cerca de un 1 %, hasta unos 3.658 $, con un dólar algo más flojo y pocos operadores por las fiestas."
-    ],
-    [
-     "NASDAQ",
-     "neu",
-     "La caída de Asia refleja la ley de chips, pero Wall Street no abre hasta el lunes 28."
-    ]
-   ],
-   "clave": "Japón tiene más motivos para seguir subiendo tasas, pero mientras la Fed apunte a subir en enero, el USDJPY seguirá alto y con riesgo de intervención.",
-   "fuente": [
-    "AP (vía WDBO)",
-    "https://www.wdbo.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
    ]
   }
  ],
