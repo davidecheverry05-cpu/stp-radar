@@ -1,28 +1,28 @@
 {
- "actualizado": "2 ene 2027, 9:44 a. m.",
+ "actualizado": "2 ene 2027, 12:44 p. m.",
  "cinta": [
   [
-   "TSLA",
-   "511.037",
-   "entregas récord del 4.º trimestre; esperaban 481.871",
-   "u"
-  ],
-  [
    "ORMUZ",
-   "sin escolta",
-   "EE. UU. suspende su apoyo a los barcos, según Bloomberg",
+   "≈0",
+   "petróleo cruzando el estrecho, según Kpler",
    "d"
   ],
   [
-   "RIAD",
-   "12 muertos",
-   "por restos de misiles iraníes interceptados",
+   "RAS TANURA",
+   "atacada",
+   "Arabia Saudí confirma el ataque a su mayor refinería",
    "d"
   ],
   [
-   "PETROLEROS",
-   "5 p. m. sáb",
-   "Irán prohíbe atracar en las terminales del Golfo",
+   "CATAR",
+   "puertos cerrados",
+   "Ras Laffan y Mesaieed, el centro de su gas",
+   "d"
+  ],
+  [
+   "IRAK",
+   "sin exportar",
+   "frena el petróleo de sus terminales del sur",
    "d"
   ],
   [
@@ -44,13 +44,79 @@
    "u"
   ],
   [
-   "BONO 10A",
-   "5,21 %",
-   "máximo en dos meses y medio",
+   "TSLA",
+   "511.037",
+   "entregas récord del 4.º trimestre; esperaban 481.871",
    "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2027-01-02",
+   "cat": "USD",
+   "score": 10,
+   "titulo": "Arabia Saudí confirma el ataque a su mayor refinería, Catar cierra sus puertos de gas e Irak frena sus exportaciones",
+   "paso": "El Ministerio de Defensa saudí confirmó que Irán atacó la refinería de Ras Tanura, la mayor del país, y la planta de gas de Tanajib, sin dar detalles de los daños. QatarEnergy suspendió las operaciones en sus puertos de Ras Laffan y Mesaieed, el centro de sus exportaciones de gas natural licuado, y ordenó salir a todos los barcos; según cuatro fuentes de Reuters, Irak detuvo las exportaciones de petróleo de todas sus terminales del sur. Kpler cree que el petróleo que cruza Ormuz está «probablemente cerca de cero», frente a unos 10,9 millones de barriles al día en la semana hasta el 29 de diciembre y 17,1 millones antes de la guerra.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Con el petróleo y el gas del Golfo casi parados, el miedo sube y el oro es el refugio clásico."
+    ],
+    [
+     "DXY",
+     "up",
+     "Energía mucho más cara significa más inflación en EE. UU. y más motivos para que la Fed suba tasas, lo que sostiene al dólar."
+    ],
+    [
+     "EURUSD",
+     "down",
+     "Europa compra fuera casi todo su gas y su petróleo: cortar el gas de Catar la golpea más que a EE. UU."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Petróleo disparado y tasas altas por más tiempo: la tecnología es la más expuesta cuando reabra la bolsa el lunes 4."
+    ]
+   ],
+   "clave": "Ya no son amenazas: el Golfo casi ha dejado de exportar petróleo y gas, así que espera un salto fuerte de la energía cuando reabra el mercado el domingo por la tarde.",
+   "fuente": [
+    "Reuters (vía Al-Monitor)",
+    "https://www.al-monitor.com/originals/2027/01/iran-threatens-gulf-oil-terminal-attacks-saudi-arabia-says-largest-refinery-hit"
+   ],
+   "principal": true,
+   "cifra": "≈0 barriles",
+   "cifraTxt": "de petróleo cruzando Ormuz, según Kpler; antes de la guerra pasaban 17,1 millones al día"
+  },
+  {
+   "dia": "2027-01-02",
+   "cat": "USD",
+   "score": 9,
+   "titulo": "Trump promete seguir atacando Irán hasta la «victoria total» y Hegseth da por cerradas las negociaciones",
+   "paso": "En una rueda de prensa en Mar-a-Lago (Florida), Trump dijo que EE. UU. seguirá «hasta completar todos los objetivos militares» y que la victoria significa que Irán nunca tenga un arma nuclear; añadió que destruir la maquinaria de guerra iraní «no tardará». Su secretario de Defensa, Pete Hegseth, dijo que la etapa de negociar «está cerrada» y que «ahora negociamos con bombas», y que esta operación usa el doble de fuerza aérea y naval que el ataque inicial de febrero. Los líderes demócratas, que toman el control del Congreso, prometen votar para poner fin a la guerra y cortar su financiación.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Una guerra sin fecha de final mantiene alta la demanda de refugio."
+    ],
+    [
+     "DXY",
+     "up",
+     "Si la guerra sigue, el petróleo caro alimenta la inflación y la Fed tiene más razones para subir tasas."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Sin salida negociada a la vista, la bolsa abre el lunes 4 con el riesgo de una guerra larga y energía cara."
+    ]
+   ],
+   "clave": "No hay pausa a la vista: el único freno posible ahora es el nuevo Congreso, así que vigila esa votación además del petróleo.",
+   "fuente": [
+    "NPR",
+    "https://npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+   ]
+  },
   {
    "dia": "2027-01-02",
    "cat": "USD",
@@ -233,10 +299,7 @@
    "fuente": [
     "Reuters (vía Yahoo)",
     "https://ca.news.yahoo.com/iran-renews-threats-hit-global-222838035.html"
-   ],
-   "principal": true,
-   "cifra": "5 ciudades",
-   "cifraTxt": "con explosiones en Irán (Teherán, Mashhad, Isfahán, Karaj y Sanandaj), según la televisión estatal iraní"
+   ]
   },
   {
    "dia": "2027-01-01",
@@ -1670,7 +1733,12 @@
   [
    "2027-01-03",
    "Reunión regional convocada por Irán",
-   "Cancilleres de Catar, Turquía, Arabia Saudí, Egipto y Pakistán, según Axios."
+   "Cancilleres de Catar, Turquía, Arabia Saudí, Egipto y Pakistán; en duda tras los nuevos ataques."
+  ],
+  [
+   "2027-01-03",
+   "Nuevo Congreso con mayoría demócrata",
+   "Prometen votar para terminar la guerra con Irán y cortar su financiación."
   ],
   [
    "2027-01-04",
