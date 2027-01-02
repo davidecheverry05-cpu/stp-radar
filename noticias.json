@@ -1,10 +1,22 @@
 {
- "actualizado": "2 ene 2027, 6:44 a. m.",
+ "actualizado": "2 ene 2027, 9:44 a. m.",
  "cinta": [
   [
-   "IRÁN",
-   "27 de 31",
-   "provincias atacadas, según la Media Luna Roja iraní",
+   "TSLA",
+   "511.037",
+   "entregas récord del 4.º trimestre; esperaban 481.871",
+   "u"
+  ],
+  [
+   "ORMUZ",
+   "sin escolta",
+   "EE. UU. suspende su apoyo a los barcos, según Bloomberg",
+   "d"
+  ],
+  [
+   "RIAD",
+   "12 muertos",
+   "por restos de misiles iraníes interceptados",
    "d"
   ],
   [
@@ -36,21 +48,67 @@
    "5,21 %",
    "máximo en dos meses y medio",
    "u"
-  ],
-  [
-   "NASDAQ",
-   "−0,96 %",
-   "24.493,17; +5,4 % en el año",
-   "d"
-  ],
-  [
-   "ORO",
-   "+1,79 %",
-   "Comex febrero; peor año desde 2013",
-   "u"
   ]
  ],
  "noticias": [
+  {
+   "dia": "2027-01-02",
+   "cat": "USD",
+   "score": 9,
+   "titulo": "Irán dice haber atacado refinerías de Arabia Saudí y Emiratos, y EE. UU. deja de proteger a los barcos en Ormuz",
+   "paso": "La Guardia Revolucionaria, citada por la agencia iraní Fars, dijo haber atacado la refinería saudí de Ras Tanura, plantas petroquímicas de Jubail y la refinería de Ruwais en Emiratos, como respuesta a los ataques contra la refinería iraní de Shazand; ninguno de los dos países lo ha confirmado. En Riad, los restos de dos misiles interceptados mataron a 12 personas e hirieron a 13, según la Defensa Civil saudí, y Kuwait informó de tres muertos por restos caídos. Según Bloomberg, el ejército de EE. UU. suspendió su apoyo de seguridad a los barcos que cruzan Ormuz, varios navieros cancelaron envíos y las cargas en Sohar (Omán) y Fujairah (Emiratos) parecen detenidas.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Si la guerra llega a las refinerías del Golfo, el miedo crece y el oro es el refugio clásico."
+    ],
+    [
+     "DXY",
+     "up",
+     "Con menos petróleo saliendo del Golfo, sube la inflación y la Fed tiene más motivos para subir tasas, lo que sostiene al dólar."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Analistas de Eurasia Group ven el petróleo en 100 $ o más: tasas altas y energía cara pesan sobre la tecnología el lunes 4."
+    ],
+    [
+     "TSLA · AAPL",
+     "down",
+     "Energía y transporte más caros encarecen fabricar y mover coches y teléfonos."
+    ]
+   ],
+   "clave": "El golpe ya apunta a la producción y al transporte de petróleo del Golfo, no solo a Irán: espera un salto fuerte del petróleo al reabrir el domingo por la tarde.",
+   "fuente": [
+    "The Peninsula Qatar",
+    "https://thepeninsulaqatar.com/article/02/01/2027/live-updates-us-launches-new-wave-of-strike-on-iran-qatar-issues-security-alert"
+   ]
+  },
+  {
+   "dia": "2027-01-02",
+   "cat": "M7",
+   "score": 8,
+   "titulo": "Tesla entrega un récord de 511.037 coches en el cuarto trimestre y cierra su mejor año",
+   "paso": "Tesla entregó 511.037 coches entre octubre y diciembre, un récord y cerca de un 22 % más que hace un año; los analistas reunidos por la propia empresa esperaban 481.871. En todo 2026 entregó 1.835.718, por encima de su anterior récord de 2023 (1.808.581), y también batió su marca en almacenamiento de energía, con 20,7 GWh instalados en el trimestre. Publicará sus resultados el 21 de enero.",
+   "impacto": [
+    [
+     "TSLA",
+     "up",
+     "Supera lo esperado por unos 29.000 coches y cierra un año récord: justo lo que el mercado no daba por hecho."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "Es un buen dato de una sola empresa: el lunes 4 el índice lo mueve más la guerra con Irán."
+    ]
+   ],
+   "clave": "TSLA llega al lunes con un año récord, aunque la guerra con Irán puede tapar la buena noticia en la apertura.",
+   "fuente": [
+    "The Circuitry (datos de Tesla)",
+    "https://thecircuitry.to/article/tesla-delivers-a-record-511037-vehicles-in-q4-2026-myei9jx0"
+   ]
+  },
   {
    "dia": "2027-01-02",
    "cat": "USD",
@@ -1610,11 +1668,6 @@
  ],
  "agenda": [
   [
-   "2027-01-02",
-   "Entregas de Tesla del 4.º trimestre",
-   "Los analistas esperan de media 481.871 coches; el récord anual pide 483.901."
-  ],
-  [
    "2027-01-03",
    "Reunión regional convocada por Irán",
    "Cancilleres de Catar, Turquía, Arabia Saudí, Egipto y Pakistán, según Axios."
@@ -1653,6 +1706,11 @@
    "2027-01-13",
    "Inflación CPI de diciembre",
    "Es el último dato de precios al consumidor antes de la reunión de la Fed de enero."
+  ],
+  [
+   "2027-01-21",
+   "Resultados de Tesla del 4.º trimestre",
+   "Tras las entregas récord, el mercado mirará márgenes y caja."
   ],
   [
    "2027-01-27",
