@@ -1,10 +1,10 @@
 {
- "actualizado": "1 ene 2027, 6:45 p. m.",
+ "actualizado": "1 ene 2027, 9:43 p. m.",
  "cinta": [
   [
    "IRÁN",
-   "5 ciudades",
-   "explosiones tras nuevos ataques de EE. UU. e Israel",
+   "varios días",
+   "operación de EE. UU. e Israel; Irán responde con misiles",
    "d"
   ],
   [
@@ -51,6 +51,64 @@
   ]
  ],
  "noticias": [
+  {
+   "dia": "2027-01-01",
+   "cat": "USD",
+   "score": 9,
+   "titulo": "Trump confirma el ataque a Irán, que responde con misiles contra Israel: la operación durará varios días",
+   "paso": "Trump confirmó en Truth Social que EE. UU. atacó Irán con misiles, aviones y drones, y lo justificó por planes de atentados, armas químicas y ataques al tráfico en Ormuz, sin mostrar pruebas. El ejército israelí dijo que apuntó a mandos militares, lanzaderas de misiles y defensas aéreas, y según cinco fuentes citadas por CNN será una operación de varios días. Irán respondió lanzando misiles contra Israel y avisó de que todos los intereses de EE. UU. e Israel son ahora objetivos; Israel cerró sus aeropuertos civiles. Fars informó de 2 muertos y 20 heridos en Mashhad.",
+   "impacto": [
+    [
+     "XAUUSD",
+     "up",
+     "Una guerra de varios días con respuesta iraní aumenta la búsqueda de refugio, y el oro es el refugio clásico."
+    ],
+    [
+     "DXY",
+     "up",
+     "El miedo lleva dinero al dólar, y si el petróleo sube más, la inflación puede dar a la Fed motivos para seguir subiendo tasas."
+    ],
+    [
+     "NASDAQ",
+     "down",
+     "Petróleo más caro y tasas altas por más tiempo: la tecnología es la más expuesta cuando reabra la bolsa el lunes 4."
+    ]
+   ],
+   "clave": "Ya no es un ataque aislado sino una operación de varios días con respuesta de Irán: prepárate para una apertura muy nerviosa el lunes 4, con petróleo, oro y dólar al alza.",
+   "fuente": [
+    "BBC News",
+    "https://www.bbc.com/news/live/cm9wwgg2vnk9t?post=asset:29c49c0c-cfa2-4a0f-99d1-1dff1776d315"
+   ]
+  },
+  {
+   "dia": "2027-01-01",
+   "cat": "M7",
+   "score": 6,
+   "titulo": "China promete represalias contra la ley que prohíbe sus coches en EE. UU.",
+   "paso": "El Ministerio de Comercio de China dijo el viernes 1 de enero que se opone con firmeza a la ley firmada por Trump el miércoles, que deja fuera del mercado de EE. UU. a los coches chinos al menos hasta 2042, y que tomará contramedidas para defender su soberanía, su seguridad y su desarrollo. No dijo cuáles. Se suma a las contramedidas ya prometidas contra la ley de chips, que entró en vigor el mismo día.",
+   "impacto": [
+    [
+     "TSLA",
+     "down",
+     "Tesla fabrica y vende mucho en China: si Pekín responde contra empresas de EE. UU., es de las más expuestas."
+    ],
+    [
+     "AAPL",
+     "down",
+     "Apple depende de China para fabricar y vender: cualquier represalia comercial le puede salpicar."
+    ],
+    [
+     "NASDAQ",
+     "neu",
+     "La bolsa está cerrada: la primera reacción llegará el lunes 4."
+    ]
+   ],
+   "clave": "China ya tiene dos leyes de EE. UU. a las que responder: vigila qué medidas anuncia, porque TSLA y AAPL son las más expuestas.",
+   "fuente": [
+    "Reuters (vía Investing.com)",
+    "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638"
+   ]
+  },
   {
    "dia": "2027-01-01",
    "cat": "USD",
@@ -1604,6 +1662,11 @@
   "https://compound.ie/wealth/mag-7-2026-review"
  ],
  "agenda": [
+  [
+   "2027-01-02",
+   "Entregas de Tesla del 4.º trimestre",
+   "Los analistas esperan de media 481.871 coches; el récord anual pide 483.901."
+  ],
   [
    "2027-01-03",
    "Reunión regional convocada por Irán",
